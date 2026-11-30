@@ -38,8 +38,10 @@ S = `series/<series id>` (channel.json → series.id); R = `S/reels/<ID>`. Keep 
 - `ELEVENLABS_API_KEY=proxy-injected nohup sh -c "python3 make_reel.py narration R api 2 && python3 make_reel.py narration R import" > R/out/narr.log 2>&1 &`
   (record the verse's 3 takes first so `api` skips them).
 - New MAJOR character → audition 3 library voices on one of its lines (`/v1/shared-voices` search), send them, the owner picks. Minor: you pick.
-- Music: `nohup python3 engine/py/gen_score.py R 2 &` → `R/audio/score_takes/take{1,2}.mp3`; pick by the energy curve vs. the story beats
-  (quiet under the verse, peak at the climax), copy to `R/audio/score.mp3`, note it in `score.take`. Music may sit high: `score.gain` ~1.9, `score.duck` ~0.72.
+- Music (default, 0 credits): `python3 ../scripts/music_lib.py use <ID> <style>` → fits a library track to the reel (PLAYBOOK 43); then `make_reel.py audio`.
+  Only for a reel-specific score: `nohup python3 engine/py/gen_score.py R 2 &` → `R/audio/score_takes/take{1,2}.mp3`; pick by the energy curve vs. the story beats
+  (quiet under the verse, peak at the climax), copy to `R/audio/score.mp3`, note it in `score.take`. Music sits high (owner: viewers should hear it): `score.gain` ~2.3, `score.duck` ~0.6
+  (series.json → score_defaults). Pick `score.style` from series.json → score_styles to fit the story, vary it across reels, and note in `score.take` how it lands.
 
 ## 5. Art (step 5)
 - `R/src/shots.js` from the shared library (`engine/art`): sets `buildHermitage`, `buildForest`, `buildCourt`, `buildPalace`, `buildBattlefield`,
@@ -62,7 +64,9 @@ S = `series/<series id>` (channel.json → series.id); R = `S/reels/<ID>`. Keep 
 - `python3 make_reel.py thumb R 2s,20s,...` → pick a frame, set `thumbnail.frame` (+ `art_shift`), `python3 make_reel.py thumb R`, LOOK at the cover.
 - `python3 make_reel.py sheet R`, `python3 make_reel.py desk R`; set `S/reels/stages.json → <ID>: "review"`.
 - From the repo root: `python3 scripts/sync.py`, `python3 scripts/media.py <ID> preview|thumbnail|citations|caption <file>`, `python3 scripts/masters.py <ID>`,
-  `python3 scripts/audiopack.py push <ID>`, `python3 scripts/cast_media.py` if a character appeared or changed, `python3 scripts/status.py idle`.
+  `python3 scripts/audiopack.py push <ID>`, `python3 scripts/cast_media.py` if a character appeared or changed, `python3 scripts/status.py done <ID>`; anything the owner must do (approve, re-approve, pick a look) → `python3 scripts/status.py ask "..." --reel <ID> --pri 1` (their For you page)
+  (marks it uploaded on Live studio; `status.py queued <ID>` for reels waiting their turn), `python3 scripts/status.py idle` when nothing is left.
+- ONE RENDER at a time (owner): never two renders at once; research, scripts, art, recording, checks and uploads can run alongside.
 - Commit + push. Send the owner the preview + cover with a short summary (claims checked, what to review).
 
 ## Changing an existing reel

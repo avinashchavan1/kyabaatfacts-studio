@@ -1,3 +1,4 @@
+import { VoiceBudget } from "./VoiceBudget";
 import clsx from "clsx";
 import { ArrowLeft, Check, ChevronRight, Circle, Hand, ListOrdered, Loader2, Moon } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -44,23 +45,24 @@ export function WorkPage() {
           <div className="flex items-center gap-3 rounded-3xl bg-night-900 p-6 text-parchment"><Moon size={22} className="text-gold" />
             <div><div className="font-semibold">Nothing running right now.</div><div className="text-sm opacity-75">When Claude starts on reels, the live progress shows up here.</div></div></div>
         ) : <Panel s={s} />}
+      <VoiceBudget />
     </div>
   );
 }
 
 function useMeta(s: WorkStatus) {
   const since = Math.round((Date.now() - new Date(s.updated_at).getTime()) / 1000);
-  const waiting = s.state === "waiting", stale = s.state === "working" && since > 15 * 60;
+  const waiting = s.state === "waiting", stale = s.state === "working" && since > 10 * 60;   // no heartbeat for 10 min: the renderer or the machine stopped (shown in the bar itself)
   const pct = s.pct === null ? null : Math.round(Number(s.pct));
   return { waiting, stale, pct, left: mins(s.eta_min), queueLeft: mins(s.info?.overall_eta_min), since };
 }
 
 // collapsed: on phones a thin one-line strip at the top (away from the thumbs); on computers a small pill in the corner
 function Pill({ s, onOpen }: { s: WorkStatus; onOpen: () => void }) {
-  const { waiting, stale, pct, left } = useMeta(s);
+  const { waiting, stale, pct, left, since } = useMeta(s);
   const icon = (size: number) => waiting ? <Hand size={size} className="shrink-0" /> : <Loader2 size={size} className={clsx("shrink-0 text-gold", !stale && "animate-spin")} />;
   const b = batchOf(s);
-  const label = <span className="min-w-0 truncate">{waiting ? "Needs you" : s.reel_code ?? "Working"}{!waiting && s.task ? ` · ${s.task}` : ""}{!waiting && b ? ` · reel ${b.doneN + (b.doneN < b.total ? 1 : 0)}/${b.total}` : ""}</span>;
+  const label = stale ? <span className="min-w-0 truncate text-amber-400">⚠ {s.reel_code ?? "Work"} · stopped? no update for {Math.round(since / 60)} min</span> : <span className="min-w-0 truncate">{waiting ? "Needs you" : s.reel_code ?? "Working"}{!waiting && s.task ? ` · ${s.task}` : ""}{!waiting && b ? ` · reel ${b.doneN + (b.doneN < b.total ? 1 : 0)}/${b.total}` : ""}</span>;
   const nums = !waiting && <>{pct !== null && <span className="tabular shrink-0 opacity-80">{pct}%</span>}{left && <span className="shrink-0 opacity-70">· ~{left}</span>}</>;
   const tone = waiting ? "bg-amber-100 text-amber-950 dark:bg-amber-900 dark:text-amber-50" : "bg-night-900 text-parchment";
   return (
@@ -199,16 +201,18 @@ function Bar({ pct, big = false }: { pct: number | null; big?: boolean }) {
 }
 
 function Batch({ info, current }: { info: NonNullable<WorkStatus["info"]>; current: string | null }) {
-  const reels = info.reels ?? {}, codes = (info.batch?.codes ?? []).filter((c) => reels[c]);
-  const doneN = codes.filter((c) => reels[c].state === "done").length, pct = Math.round(Number(info.batch_pct ?? 0));
+  const reels = info.reels ?? {}, all = Array.from(new Set([...(info.batch?.codes ?? []), ...Object.keys(reels)])).filter((c) => reels[c]);
+  const done = all.filter((c) => reels[c].state === "done"), codes = all.filter((c) => reels[c].state !== "done");   // finished reels leave the queue (owner)
+  const doneN = done.length, pct = Math.round(Number(info.batch_pct ?? 0));
   return (
     <div className="mt-3 rounded-2xl bg-white/5 p-3 ring-1 ring-white/10">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <div className="text-xs font-black uppercase tracking-wider text-gold">{info.batch?.title}</div>
-        <div className="text-xs font-semibold opacity-80"><span className="tabular">{doneN}</span> of <span className="tabular">{codes.length}</span> reels ready · <span className="tabular">{pct}%</span></div>
+        <div className="text-xs font-semibold opacity-80"><span className="tabular">{codes.length}</span> left in the queue · <span className="tabular">{pct}%</span></div>
       </div>
       <div className="mt-2 flex items-center gap-2"><Bar pct={pct} big /></div>
-      <div className="mt-3 grid grid-cols-2 gap-2 lg:grid-cols-4">
+      {doneN > 0 && <Link to="/reels" className="mt-2 block text-xs font-semibold text-gold underline">{doneN} uploaded · in review: {done.join(", ")} →</Link>}
+      {codes.length === 0 ? <p className="mt-2 text-sm opacity-75">Nothing left in the queue.</p> : <div className="mt-3 grid grid-cols-2 gap-2 lg:grid-cols-4">
         {codes.map((c) => {
           const r = reels[c], st = r.state ?? "queued", step = r.step ?? 0, live = c === current && st === "running";
           return (
@@ -227,7 +231,7 @@ function Batch({ info, current }: { info: NonNullable<WorkStatus["info"]>; curre
             </Link>
           );
         })}
-      </div>
+      </div>}
     </div>
   );
 }

@@ -101,3 +101,37 @@ Each rule has a mechanism in the engine; keep both.
     camera over the art (push-ins, punches on sentence starts, whip-ins), `FX_CUT(ctx, TL, i, u, t)` replaces the soft cut, and
     `FX_UI(ctx, sh, u, t, i, TL)` draws on top (progress bar, transition wipes, beat sparkles). Put them in `series/<id>/art/` behind a per-reel switch,
     so old reels render unchanged; aim for something moving or changing every 2-3 s.
+
+38. **Narrator house style.** `series.json → narration_energy: "storytelling"` makes the narrator an energetic storyteller (cast.json
+    voice_settings ≈ stability 0.32, style 0.6, speed 1.18; tags [storytelling] [engaged] [intense] [confident] [serious] [curious] [warmly] [pause], and [excited] [dramatically] [energetic] for big moments).
+    `make_reel.py check` rejects [softly]/[thoughtfully] and "…" inside narrator lines in that style (they made the voice slow and moaning);
+    the picker's guard is the narrator's `f0_hz + f0_max_rise` (set it from an audition). Audition a new style on 3 lines before switching.
+39. **Preparing long-form videos.** Plan each as `longform/<code>/longform.json` (stage "idea": arc, candidate beats marked "verify in the
+    base text", derived reels, characters to ask about) so it shows on the Long-form page. Then research one video at a time: save every
+    chapter of the arc (`source_verse.py`), pin each beat to its verse (`python3 scripts/verse_find.py "<word>" "<saved pages>"`), note page gaps,
+    and write `longform/<code>/research/README.md`. An absence claim ("X is not in the text") needs every chapter of the episode complete on the page.
+
+40. **Lessons learned (Nov 28 2026), not optional.** (a) ONE RENDER at a time (the machine overloads otherwise); research, scripts, art, recording,
+    checks and uploads may run alongside it (owner clarified, Nov 28 2026). (b) After every upload run `python3 scripts/status.py done <ID>` so Live studio shows it
+    as uploaded; reels waiting their turn: `status.py queued <ID>`. (c) The cloud machine can restart: after any pause check
+    `uptime` and `pgrep -af make_reel`, and resume renders (they continue from the last finished chunk). (d) Before pushing to the
+    template, pull its newer files into the channel; `template_sync.py` keeps the template's version of any file that is newer there
+    or only there, and lists it. (e) Ask before spending voice budget on re-recording; posted reels keep their audio.
+
+41. **Music palette and re-scoring.** `series.json → score_styles` is a palette of named sounds; each reel's `score.style` picks one to fit
+    its story, and styles rotate across reels (add the ones the owner loves). `score_defaults` sets the music level (gain/duck). When the
+    owner changes the sound, re-score the UNRELEASED reels in posting order, one at a time (score → pick → audio → render → check → upload),
+    tracked in `studio/series/<id>/RESCORE.md`; leave posted reels and running A/B tests alone; check the ElevenLabs limit before each one.
+    When the owner names ONE sound for all unreleased reels, that overrides the palette for those reels: do exactly that.
+    Music prompts carry moods only, never names, reel ids or dates (the music API's copyright filter rejects them); `score.file`
+    in script.json is the file the mixer uses. Two ~95 s takes cost ~2.4k ElevenLabs credits.
+42. **The owner's "For you" page.** Everything only the owner can do is on one page (`/for-you`, badge in the menu): reels to approve before
+    their slot, failed posts, connection problems, Claude waiting on a choice, a low voice budget (all derived live), plus Claude's asks:
+    `python3 scripts/status.py ask "<what to do>" --key <id> --detail "<why/where>" --link /page --reel <ID> --pri 1|2|3 --due YYYY-MM-DD`
+    (re-asking the same key updates it; `status.py asked <key>` closes it). NEVER add an ask for an approval: a reel in review is listed
+    automatically and clears the moment the owner approves it (status.py refuses approve asks; lesson Nov 28 2026). Ask for the rest
+    (pick a look, connect something, top up credits) there as well as in chat.
+43. **Spend credits where they are heard (owner, Nov 28 2026).** Voices: `series.json → voice_takes` sets takes per line (default 1,
+    hook 2, reveal shots 2, śloka/proof 3); `narration api` follows it (`api N` forces N). Music: a LIBRARY, composed once per style
+    (`scripts/music_lib.py compose <style>`), fitted to each reel (`music_lib.py use <ID> [style]`: least-used track that is long enough,
+    faded at the end, or extended by a crossfaded repeat; 0 credits). Compose a reel-specific score only when the owner asks for one.
