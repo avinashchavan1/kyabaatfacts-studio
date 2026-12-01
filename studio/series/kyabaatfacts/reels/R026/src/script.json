@@ -1,0 +1,240 @@
+{
+ "reel": "R026",
+ "title": "Japan mein train 20 second jaldi gayi - aur company ne maafi maangi!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "NPR · JR Central",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "NPR · JR Central",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Ajeeb Duniya",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "On 14 Nov 2017 a Tsukuba Express train left Minami-Nagareyama station (near Tokyo) at 9:44:20 instead of the scheduled 9:44:40",
+   "ref": "NPR; NZ Herald",
+   "sources": [
+    "https://www.npr.org/sections/thetwo-way/2017/11/16/564558279/after-tokyo-commuter-train-leaves-20-seconds-early-company-apologizes",
+    "https://nzherald.co.nz/world/train-company-apologises-for-early-departure-by-20-seconds/ZSLMVENY2YYSHWS4VLENGZJF34"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The operator said: 'We deeply apologise for the severe inconvenience imposed upon our customers'",
+   "ref": "NPR; SBS",
+   "sources": [
+    "https://www.npr.org/sections/thetwo-way/2017/11/16/564558279/after-tokyo-commuter-train-leaves-20-seconds-early-company-apologizes",
+    "https://www.sbs.com.au/news/article/japan-railway-deeply-sorry-after-train-leaves-20-seconds-early/0060ly2gu"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "No one missed the train; the next northbound train was 4 minutes later",
+   "ref": "NPR",
+   "sources": [
+    "https://www.npr.org/sections/thetwo-way/2017/11/16/564558279/after-tokyo-commuter-train-leaves-20-seconds-early-company-apologizes"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The conductor had not properly checked the timetable",
+   "ref": "NPR; The Week",
+   "sources": [
+    "https://www.npr.org/sections/thetwo-way/2017/11/16/564558279/after-tokyo-commuter-train-leaves-20-seconds-early-company-apologizes",
+    "https://theweek.com/japan/89783/japanese-rail-operator-deeply-sorry-as-train-leaves-20-seconds-early"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Tokaido Shinkansen average delay was 1.6 minutes per train in FY2023, including delays from natural disasters",
+   "ref": "JR Central",
+   "sources": [
+    "https://global.jr-central.co.jp/en/company/about_shinkansen",
+    "https://global.jr-central.co.jp/en/company/ir/annualreport/_pdf/annualreport2024-13.pdf"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "जापान में एक ट्रेन बीस सेकंड जल्दी निकल गई... और कंपनी ने माफ़ी माँगी! हाँ, देर से नहीं... जल्दी!",
+   "en": "In Japan a train left 20 seconds early... and the company apologised! Yes, not late... early!",
+   "units": [
+    "[excited] जापान में एक ट्रेन बीस सेकंड जल्दी निकल गई... और कंपनी ने माफ़ी माँगी!",
+    "[curious] हाँ, देर से नहीं... जल्दी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "20 SECOND JALDI GAYI...",
+     null
+    ],
+    [
+     "AUR MAAFI MAANGI!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "NPR",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "चौदह नवंबर दो हज़ार सत्रह, टोक्यो के पास का एक स्टेशन... ट्रेन को नौ बजकर चवालीस मिनट चालीस सेकंड पे निकलना था... पर वो बीस सेकंड पहले ही चल दी!",
+   "en": "14 November 2017, a station near Tokyo... the train was due to leave at 9:44 and 40 seconds... but it left 20 seconds early!",
+   "units": [
+    "[curious] चौदह नवंबर दो हज़ार सत्रह, टोक्यो के पास का एक स्टेशन...",
+    "[serious] ट्रेन को नौ बजकर चवालीस मिनट चालीस सेकंड पे निकलना था... पर वो बीस सेकंड पहले ही चल दी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NPR · NZ Herald"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "कंपनी ने लिखा: यात्रियों को हुई भारी असुविधा के लिए हमें गहरा खेद है! जबकि किसी की ट्रेन छूटी भी नहीं थी, और अगली ट्रेन चार मिनट में आनी थी!",
+   "en": "The company wrote: we deeply apologise for the severe inconvenience to our customers! Even though nobody missed the train, and the next one was due in four minutes!",
+   "units": [
+    "[amazed] कंपनी ने लिखा: यात्रियों को हुई भारी असुविधा के लिए हमें गहरा खेद है!",
+    "[playfully] जबकि किसी की ट्रेन छूटी भी नहीं थी, और अगली ट्रेन चार मिनट में आनी थी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NPR · SBS"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "ग़लती किसकी? कंडक्टर ने टाइम-टेबल ठीक से नहीं देखा था. बीस सेकंड की चूक... और पूरी कंपनी की माफ़ी! क्या बात है!",
+   "en": "Whose mistake? The conductor hadn't checked the timetable properly. A 20-second slip... and an apology from the whole company! Kya baat hai!",
+   "units": [
+    "[curious] ग़लती किसकी? कंडक्टर ने टाइम-टेबल ठीक से नहीं देखा था.",
+    "[amazed] बीस सेकंड की चूक... और पूरी कंपनी की माफ़ी!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NPR",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और वहाँ की बुलेट ट्रेन? टोकाइडो शिंकानसेन पे औसत देरी, एक ट्रेन पे सिर्फ़ डेढ़ मिनट के आसपास... वो भी तूफ़ान और भूकंप मिलाकर!",
+   "en": "And their bullet train? On the Tokaido Shinkansen the average delay is only about a minute and a half per train... even counting storms and earthquakes!",
+   "units": [
+    "[curious] और वहाँ की बुलेट ट्रेन?",
+    "[amazed] टोकाइडो शिंकानसेन पे औसत देरी, एक ट्रेन पे सिर्फ़ डेढ़ मिनट के आसपास... वो भी तूफ़ान और भूकंप मिलाकर!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "JR Central (FY2023: 1.6 min, incl. natural disasters)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई बोले, बस पाँच मिनट में आ रहा हूँ... बोलना: जापान में बीस सेकंड पे भी माफ़ी मिलती है!",
+   "en": "So next time someone says 'coming in five minutes'... say: in Japan, even 20 seconds gets an apology!",
+   "units": [
+    "[playfully] तो अगली बार कोई बोले, बस पाँच मिनट में आ रहा हूँ...",
+    "[excited] बोलना: जापान में बीस सेकंड पे भी माफ़ी मिलती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] जापान में एक ट्रेन बीस सेकंड जल्दी निकल गई... और कंपनी ने माफ़ी माँगी!",
+   "en": "A Japanese train left 20 seconds early, and the company apologised!",
+   "card": [
+    "20 SECOND JALDI GAYI...",
+    "AUR MAAFI MAANGI!"
+   ]
+  },
+  {
+   "hi": "[playfully] हमारे यहाँ ट्रेन घंटों लेट... और जापान में बीस सेकंड जल्दी पे माफ़ी!",
+   "en": "Here trains run hours late; in Japan, 20 seconds early gets an apology!",
+   "card": [
+    "20 SECOND JALDI",
+    "= MAAFI!"
+   ]
+  },
+  {
+   "hi": "[amazed] एक ट्रेन के बीस सेकंड जल्दी निकलने पे, पूरी कंपनी को माफ़ी माँगनी पड़ी!",
+   "en": "20 seconds early, and the whole company apologised!",
+   "card": [
+    "SIRF 20 SECOND!",
+    "POORI COMPANY KI MAAFI"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.5s",
+  "hook": "20 SECOND JALDI GAYI",
+  "stamp": "AUR MAAFI!",
+  "line": "Japan's train apology",
+  "badge": "AJEEB DUNIYA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Quirky, precise, playful underscore for a funny Japan punctuality story: ticking clock percussion and koto plucks over a light bouncy beat, a comic 'oops' brass stab when the train leaves 20 seconds early around 12 seconds, a mock-serious bow moment for the apology, a bright delighted swell at the 'whole company apologised for 20 seconds' reveal around 30 seconds, then a speedy bullet-train whoosh into a cheerful ending. No vocals."
+ },
+ "avoid": [
+  "the 9:43:40 outlier time",
+  "the unverified '0.9 minute' Shinkansen figure",
+  "logos on trains",
+  "faces of passengers/staff"
+ ],
+ "verify_note": "14 Nov 2017 Tsukuba Express left Minami-Nagareyama 20 s early (9:44:20 vs 9:44:40); 'deeply apologise...'; nobody missed it, next train 4 min; conductor didn't check timetable; Tokaido Shinkansen avg delay 1.6 min/train FY2023 incl. natural disasters (JR Central).",
+ "caption": "Japan mein ek train 20 second JALDI nikal gayi... aur company ne maafi maangi! 🚆🙇\n\n⏱️ 14 Nov 2017, Tokyo ke paas: train ko 9:44:40 pe nikalna tha, nikal gayi 9:44:20 pe. Kisi ki train nahi chhuti, agli train 4 minute mein thi, phir bhi: 'gehra khed hai'! Aur wahan ki bullet train ki average deri? Bas ~1.6 minute, toofan-bhookamp mila ke.\n\nSources: NPR, SBS, JR Central.\n\nComment karo: tumhari train sabse zyada kitni late hui? 👇",
+ "youtube_title": "Train 20 Second Jaldi Gayi... Aur Maafi Maangi! 🚆 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhari train sabse zyada kitni late? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AjeebDuniya",
+  "#Japan",
+  "#Train",
+  "#Facts",
+  "#HindiFacts"
+ ],
+ "media": []
+}
