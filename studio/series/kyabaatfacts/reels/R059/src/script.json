@@ -1,0 +1,218 @@
+{
+ "reel": "R059",
+ "title": "Rongte kyun khade hote hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "NIH · Harvard Gazette · Cell (2020) · Harvard Stem Cell Institute",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "NIH · Harvard Gazette · Cell (2020) · Harvard Stem Cell Inst",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Sharir Ka Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Goosebumps happen when the arrector pili muscle at each hair contracts, triggered by sympathetic nerves (e.g. cold)",
+   "ref": "NIH; Harvard",
+   "sources": [
+    "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+    "https://news.harvard.edu/gazette/?p=309236"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Goosebumps may help thick-furred animals keep warm; humans don't seem to benefit much",
+   "ref": "Harvard Gazette",
+   "sources": [
+    "https://news.harvard.edu/gazette/?p=309236"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A 2020 Cell study (Hsu lab, Harvard; in mice) found the sympathetic nerve, with the muscle, also activates hair follicle stem cells to regrow hair",
+   "ref": "Cell (2020); Harvard; NIH",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/32679029/",
+    "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Removing the muscle caused the nerve connection to the stem cells to be lost",
+   "ref": "Harvard Stem Cell Institute",
+   "sources": [
+    "https://www.hsci.harvard.edu/goosebumps-hair-follicle-stem-cells"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "रोंगटे खड़े होना, बेकार नहीं है! वैज्ञानिकों ने पाया, इसका रिश्ता बाल उगने से है!",
+   "en": "Goosebumps aren't useless! Scientists found they're linked to hair growth!",
+   "units": [
+    "[excited] रोंगटे खड़े होना, बेकार नहीं है!",
+    "[amazed] वैज्ञानिकों ने पाया, इसका रिश्ता बाल उगने से है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "RONGTE KYUN KHADE?",
+     null
+    ],
+    [
+     "BAALON SE RISHTA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "हर बाल के पास एक छोटी सी मांसपेशी होती है. ठंड लगे या डर लगे, तो एक नस उसे सिग्नल देती है... मांसपेशी सिकुड़ती है, और बाल खड़ा!",
+   "en": "Next to every hair there's a tiny muscle. When you're cold or scared, a nerve signals it... the muscle tightens and the hair stands up!",
+   "units": [
+    "[curious] हर बाल के पास एक छोटी सी मांसपेशी होती है.",
+    "[playfully] ठंड लगे या डर लगे, तो एक नस उसे सिग्नल देती है... मांसपेशी सिकुड़ती है, और बाल खड़ा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NIH · Harvard"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "घने बालों वाले जानवरों के लिए ये काम का है... फूले हुए बाल गर्मी रोकते हैं. पर हमारे बाल इतने कम हैं, कि हमें ख़ास फ़ायदा नहीं.",
+   "en": "For furry animals this helps: fluffed-up fur traps warmth. But we have so little hair that it barely helps us.",
+   "units": [
+    "[curious] घने बालों वाले जानवरों के लिए ये काम का है... फूले हुए बाल गर्मी रोकते हैं.",
+    "[playfully] पर हमारे बाल इतने कम हैं, कि हमें ख़ास फ़ायदा नहीं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Harvard Gazette"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर दो हज़ार बीस में, हार्वर्ड के वैज्ञानिकों ने चूहों पे स्टडी में पाया... कि वही नस और मांसपेशी, नए बाल उगाने वाले स्टेम सेल्स को भी जगाती हैं! क्या बात है!",
+   "en": "But in 2020, Harvard scientists found, in mice, that the same nerve and muscle also wake up the stem cells that grow new hair! Kya baat hai!",
+   "units": [
+    "[curious] पर दो हज़ार बीस में, हार्वर्ड के वैज्ञानिकों ने चूहों पे स्टडी में पाया...",
+    "[amazed] कि वही नस और मांसपेशी, नए बाल उगाने वाले स्टेम सेल्स को भी जगाती हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Cell (2020) · Harvard · NIH",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "जब मांसपेशी हटाई गई, तो नस का उन स्टेम सेल्स से कनेक्शन टूट गया. यानी रोंगटे वाली टीम, दो काम करती है!",
+   "en": "When the muscle was removed, the nerve lost its connection to those stem cells. So the goosebump team does two jobs!",
+   "units": [
+    "[serious] जब मांसपेशी हटाई गई, तो नस का उन स्टेम सेल्स से कनेक्शन टूट गया.",
+    "[excited] यानी रोंगटे वाली टीम, दो काम करती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Harvard Stem Cell Institute"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार रोंगटे खड़े हों... याद रखना, तुम्हारे बालों की हेल्पर टीम काम पे है!",
+   "en": "So next time you get goosebumps... remember, it's your hair's helper team at work!",
+   "units": [
+    "[playfully] तो अगली बार रोंगटे खड़े हों...",
+    "[excited] याद रखना, तुम्हारे बालों की हेल्पर टीम काम पे है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] रोंगटे खड़े होना बेकार नहीं है! इसका रिश्ता बाल उगने से है!",
+   "en": "Goosebumps are linked to hair growth!",
+   "card": [
+    "RONGTE KYUN KHADE?",
+    "BAALON SE RISHTA!"
+   ]
+  },
+  {
+   "hi": "[curious] रोंगटे खड़े होते ही, असल में क्या होता है?",
+   "en": "What actually happens when you get goosebumps?",
+   "card": [
+    "RONGTE KHADE?",
+    "ANDAR KYA HOTA HAI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "RONGTE KYUN KHADE?",
+  "stamp": "BAALON SE RISHTA!",
+  "line": "What goosebumps are for",
+  "badge": "SHARIR KA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Shivery, intriguing body-science underscore: tremolo strings and icy chimes for the cold-and-fear setup, a curious pulse, a warm surprising lift at the 'stem cells that grow hair' reveal around 30 seconds, light and fun for the loop. No vocals."
+ },
+ "avoid": [
+  "baldness cure claims",
+  "presenting the mouse study as proven in humans"
+ ],
+ "verify_note": "Arrector pili + sympathetic nerve (NIH, Harvard); fur-warmth framing (Harvard Gazette); 2020 Cell mouse study: nerve+muscle activate follicle stem cells; muscle removal → nerve lost (PubMed, HSCI).",
+ "caption": "Rongte khade hona bekaar nahi hai! Iska rishta baal ugne se hai 😨💇\n\nHar baal ke paas ek chhoti maanspeshi hoti hai. Thand ya darr mein ek nas use signal deti hai aur baal khada ho jaata hai. Ghane baalon wale jaanwaron ko isse garmi milti hai, humein khaas nahi. Par 2020 mein Harvard ki chuhon par study mein paaya gaya ki wahi nas aur maanspeshi naye baal ugaane wale stem cells ko bhi jagaati hain!\n\nSources: Cell (2020), Harvard, NIH.\n\nComment karo: tumhare rongte kis gaane pe khade hote hain? 👇",
+ "youtube_title": "Rongte Kyun Khade Hote Hain? Baalon Se Rishta! 😨 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kis gaane pe rongte khade hote hain? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SharirKaSach",
+  "#Goosebumps",
+  "#Body",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}

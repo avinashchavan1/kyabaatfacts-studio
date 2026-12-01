@@ -52,7 +52,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R056 | Meghalaya ke zinda pul - roots se bane bridge | Desh Ke Ajoobe | from L01 |
 | R057 | Goldfish ki memory 3 second? Myth! | Myth or Fact? | **prepared** (photos TODO: goldfish) |
 | R058 | GPS ko sahi chalne ke liye Einstein ki theory chahiye! | Tech Ka Jaadu | **prepared** (no photos: none openly licensed found) |
-| R059 | Rongte kyun khade hote hain? | Sharir Ka Sach | todo |
+| R059 | Rongte kyun khade hote hain? | Sharir Ka Sach | **prepared** (photos TODO: bumps) |
 | R060 | Kalinga ki jung ne Ashoka ko kaise badal diya | Itihaas Ke Raaz | todo |
 | R061 | Statue of Unity: 182 meter - duniya ki sabse oonchi murti | Duniya Ke Record | todo |
 | R062 | Barf paani pe kyun tairti hai? | Aisa Kyun? | todo |
