@@ -31,7 +31,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R035 | Agar suraj achanak bujh jaaye toh? 8 minute tak pata hi nahi chalega | Agar Aisa Ho Toh? | **prepared** (art done) |
 | R036 | Sharks are older than trees | Jaanwaron Ki Duniya | **prepared** (photos TODO: shark, fossil) |
 | R037 | Howrah Bridge: ek bhi nut-bolt nahi! | Desh Ke Ajoobe | **prepared** (photos TODO, priority: bridge, rivets) |
-| R038 | Brihadeeswarar ki parchhai zameen pe nahi padti? | Myth or Fact? | todo |
+| R038 | Brihadeeswarar ki parchhai zameen pe nahi padti? | Myth or Fact? | **prepared** (photos TODO: temple, shadow; find newspaper original) |
 | R039 | QR code thoda phat jaaye phir bhi scan kyun ho jaata hai? | Tech Ka Jaadu | todo |
 | R040 | Khud ko gudgudi kyun nahi kar sakte? | Sharir Ka Sach | todo |
 | R041 | Lothal: duniya ka sabse purana dockyard Gujarat mein | Itihaas Ke Raaz | todo |

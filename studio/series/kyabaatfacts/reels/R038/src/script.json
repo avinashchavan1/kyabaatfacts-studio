@@ -1,0 +1,230 @@
+{
+ "reel": "R038",
+ "title": "Brihadeeswarar ki parchhai zameen pe nahi padti?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "UNESCO · Heritage University of Kerala journal · Big Temple Shadow article (Scribd copy)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "UNESCO · Heritage University of Kerala journal · Big Temple ",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Myth or Fact?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Brihadeeswarar temple (Thanjavur) was built by Rajaraja Chola I and completed in 1010 CE; it is a UNESCO World Heritage Site (Great Living Chola Temples)",
+   "ref": "UNESCO; Business Today",
+   "sources": [
+    "https://whc.unesco.org/en/list/250",
+    "https://www.businesstoday.in/visualstories/news/sacred-secrets-why-brihadeeswarar-temples-tower-casts-no-shadow-228733-27-04-2025"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The vimana (tower) is about 66 m (216 ft) tall",
+   "ref": "Heritage University of Kerala journal; travel sources",
+   "sources": [
+    "https://www.heritageuniversityofkerala.com/JournalPDF/Volume10/24.pdf",
+    "https://thrillingtravel.in/2018/09/brihadeeswarar-temple-thanjavur-tanjore.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Photographs show the vimana's shadow falling on the ground; the 'no shadow' story is a long-repeated myth",
+   "ref": "Big Temple Shadow article (Scribd copy); Myths and facts of Rajarajecharam (blog with photos)",
+   "sources": [
+    "https://www.scribd.com/doc/59723532/Big-Temple-Shadow",
+    "https://veludharan.blogspot.com/2015/10/myths-and-facts-of-rajarajecharam.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The shadow is hard to see: short at midday, falling on the tower's broad base, and hidden by trees",
+   "ref": "Heritage University of Kerala journal; Thrilling Travel",
+   "sources": [
+    "https://www.heritageuniversityofkerala.com/JournalPDF/Volume10/24.pdf",
+    "https://thrillingtravel.in/2018/09/brihadeeswarar-temple-thanjavur-tanjore.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कहते हैं, तंजावुर के बृहदीश्वर मंदिर के शिखर की परछाईं, ज़मीन पे पड़ती ही नहीं! सच है या मिथ? चलो देखते हैं!",
+   "en": "They say the shadow of Thanjavur's Brihadeeswarar temple tower never falls on the ground! Truth or myth? Let's see!",
+   "units": [
+    "[curious] कहते हैं, तंजावुर के बृहदीश्वर मंदिर के शिखर की परछाईं, ज़मीन पे पड़ती ही नहीं!",
+    "[excited] सच है या मिथ? चलो देखते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "PARCHHAAI NAHI PADTI?",
+     null
+    ],
+    [
+     "SACH YA MYTH?",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये मंदिर राजराज चोल ने बनवाया, और ये सन दस सौ दस में पूरा हुआ... इसका शिखर करीब छियासठ मीटर ऊँचा है! आज ये यूनेस्को विश्व धरोहर है.",
+   "en": "Rajaraja Chola built this temple, and it was completed in 1010... its tower is about 66 metres tall! Today it's a UNESCO World Heritage Site.",
+   "units": [
+    "[serious] ये मंदिर राजराज चोल ने बनवाया, और ये सन दस सौ दस में पूरा हुआ...",
+    "[amazed] इसका शिखर करीब छियासठ मीटर ऊँचा है! आज ये यूनेस्को विश्व धरोहर है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "UNESCO · Business Today"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "अब विज्ञान का सीधा नियम: धूप में खड़ी हर ठोस चीज़ की परछाईं बनती है... तो इतना बड़ा शिखर, इससे कैसे बच सकता है?",
+   "en": "Now a simple rule of science: every solid object standing in sunlight casts a shadow... so how could such a huge tower escape it?",
+   "units": [
+    "[curious] अब विज्ञान का सीधा नियम: धूप में खड़ी हर ठोस चीज़ की परछाईं बनती है...",
+    "[serious] तो इतना बड़ा शिखर, इससे कैसे बच सकता है?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और तस्वीरों में साफ़ दिखता है... शिखर की परछाईं ज़मीन पे पड़ती है! दोपहर में वो छोटी होती है, नीचे के चौड़े हिस्से पे गिरती है, और आसपास के पेड़ उसे छुपा देते हैं! क्या बात है!",
+   "en": "And photos clearly show it... the tower's shadow does fall on the ground! At midday it's short, falls on the broad base, and the trees around hide it! Kya baat hai!",
+   "units": [
+    "[curious] और तस्वीरों में साफ़ दिखता है... शिखर की परछाईं ज़मीन पे पड़ती है!",
+    "[amazed] दोपहर में वो छोटी होती है, नीचे के चौड़े हिस्से पे गिरती है, और आसपास के पेड़ उसे छुपा देते हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Myth-and-facts photo articles (see research)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "यानी परछाईं ग़ायब नहीं होती... बस छुप जाती है. पर इस मंदिर का असली कमाल? ये हज़ार साल से भी ज़्यादा से, शान से खड़ा है!",
+   "en": "So the shadow doesn't vanish... it just hides. But the temple's real wonder? It has stood proudly for more than a thousand years!",
+   "units": [
+    "[curious] यानी परछाईं ग़ायब नहीं होती... बस छुप जाती है.",
+    "[playfully] पर इस मंदिर का असली कमाल? ये हज़ार साल से भी ज़्यादा से, शान से खड़ा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "UNESCO"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई बोले, इस मंदिर की परछाईं नहीं पड़ती... बोलना: पड़ती है भाई, बस शाम को जाकर देखो!",
+   "en": "So next time someone says this temple casts no shadow... say: it does, bro, just go and see in the evening!",
+   "units": [
+    "[playfully] तो अगली बार कोई बोले, इस मंदिर की परछाईं नहीं पड़ती...",
+    "[excited] बोलना: पड़ती है भाई, बस शाम को जाकर देखो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[curious] कहते हैं, तंजावुर के बृहदीश्वर मंदिर के शिखर की परछाईं, ज़मीन पे पड़ती ही नहीं!",
+   "en": "They say this temple's tower casts no shadow on the ground!",
+   "card": [
+    "PARCHHAAI NAHI PADTI?",
+    "SACH YA MYTH?"
+   ]
+  },
+  {
+   "hi": "[excited] हज़ार साल पुराना मंदिर, और उसकी परछाईं का रहस्य... आज खुलेगा!",
+   "en": "A thousand-year-old temple and its shadow mystery, solved!",
+   "card": [
+    "1000 SAAL PURANA MANDIR",
+    "PARCHHAAI KA RAAZ!"
+   ]
+  },
+  {
+   "hi": "[playfully] इस मंदिर की परछाईं नहीं पड़ती? पड़ती है... बस छुप जाती है!",
+   "en": "No shadow? There is one, it just hides!",
+   "card": [
+    "PARCHHAAI NAHI?",
+    "CHHUP JAATI HAI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "PARCHHAAI NAHI PADTI?",
+  "stamp": "SACH YA MYTH?",
+  "line": "The Brihadeeswarar shadow myth",
+  "badge": "MYTH OR FACT?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Majestic Tamil-temple-flavoured myth-check underscore: nadaswaram and mridangam over warm strings, curious and respectful under the question, a grand swell for the Chola history, a thoughtful 'science' motif, a bright revealing swell at 'the shadow does fall, trees hide it' around 30 seconds, ending proud of the temple. No vocals."
+ },
+ "avoid": [
+  "mocking belief or the temple",
+  "the 80-tonne capstone figure",
+  "claiming exact noon-shadow geometry measurements"
+ ],
+ "verify_note": "MYTH: the vimana does cast a shadow (photo articles); at midday it's short, on the broad base, hidden by trees. Temple by Rajaraja Chola I, completed 1010, UNESCO; tower ~66 m. Find a newspaper original / an open shadow photo before recording.",
+ "caption": "Kehte hain Thanjavur ke Brihadeeswarar mandir ki parchhaai zameen pe nahi padti. Sach ya myth? 🛕\n\n☀️ Vigyaan ka niyam: dhoop mein khadi har thos cheez ki parchhaai banti hai. Aur tasveeron mein dikhta hai ki shikhar ki parchhaai zameen pe padti hai! Dopahar mein wo chhoti hoti hai, neeche ke chaude hisse pe girti hai, aur ped use chhupa dete hain. Mandir ka asli kamaal? 1010 se shaan se khada hai! (Rajaraja Chola, UNESCO World Heritage.)\n\nSources: UNESCO, photo myth-check articles, Heritage University of Kerala.\n\nComment karo: Brihadeeswarar mandir dekha hai? 👇",
+ "youtube_title": "Brihadeeswarar Ki Parchhaai Nahi Padti? Myth! 🛕 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Brihadeeswarar mandir dekha hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#MythOrFact",
+  "#Brihadeeswarar",
+  "#Thanjavur",
+  "#Temple",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}
