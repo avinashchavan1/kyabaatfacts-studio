@@ -41,7 +41,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R045 | Mangal laal kyun hai? Us par zang lagi hai! | Antriksh | **prepared** (art done) |
 | R046 | Ek desh jahan saal mein 13 mahine: Ethiopia | Ajeeb Duniya | **prepared** (photos TODO: adey) |
 | R047 | 'Rupee' ka matlab kya hai? Chaandi! | Shabdon Ki Kahani | **prepared** (photos TODO: coin) |
-| R048 | Chai India mein popular kaise hui? | Khaane Ka Itihaas | todo |
+| R048 | Chai India mein popular kaise hui? Ek ad campaign se! | Khaane Ka Itihaas | **prepared** (photos TODO: garden, chai) |
 | R049 | Har aankh mein ek andha dhabba hai - aur tumhe dikhta nahi! | Dimaag Ka Khel | todo |
 | R050 | Tumhari har doosri saans samundar ki den hai | Samundar Ke Raaz | todo |
 | R051 | Gandhi ji ki photo notes pe kab aayi? | Paise Ki Kahani | todo |
