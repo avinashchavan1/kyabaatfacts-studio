@@ -104,7 +104,7 @@ Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwa
 | R075 | Saand laal rang se bhadakta hai? | M | Myth or Fact? |  | Turn 4 · Myth |
 | R076 | Wi-Fi ka 'Fi' kisi cheez ka short form nahi hai! | R | Tech Ka Jaadu |  | Turn 4 |
 | R077 | Paani mein ungliyan sikud kyun jaati hain? | R | Sharir Ka Sach |  | Turn 4 · grip theory = hypothesis, say so |
-| R078 | Sher Shah Suri: the man who gave us the 'Rupiya' | R | Itihaas Ke Raaz |  | Turn 4 |
+| R078 | Sher Shah Suri: 5 saal ka raja, sadiyon ki virasat | R | Itihaas Ke Raaz |  | Turn 4 |
 | R079 | Mariana Trench mein Everest daal do, phir bhi upar 2 km paani! | R | Duniya Ke Record |  | Turn 4 |
 | R080 | Machhar kuch logon ko zyada kyun kaatte hain? | R | Aisa Kyun? |  | Turn 4 |
 | R081 | Duniya ka pehla paper money - China | R | Kisne Banaya? |  | Turn 4 |

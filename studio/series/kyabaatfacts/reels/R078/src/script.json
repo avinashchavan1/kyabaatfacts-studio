@@ -1,0 +1,227 @@
+{
+ "reel": "R078",
+ "title": "Sher Shah Suri: 5 saal ka raja, sadiyon ki virasat",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Britannica · Banglapedia · India Post (postal history) · RBI",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Britannica · Banglapedia · India Post (postal history) · RBI",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Itihaas Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Sher Shah Suri ruled c. 1540-1545; he defeated Humayun twice and captured Delhi; died at Kalinjar on 22 May 1545; tomb at Sasaram",
+   "ref": "Britannica",
+   "sources": [
+    "https://www.britannica.com/biography/Sher-Shah-of-Sur"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "He restored and extended an ancient road, called Sadak-e-Azam, today's Grand Trunk Road",
+   "ref": "Banglapedia; Dawn",
+   "sources": [
+    "https://en.banglapedia.org/index.php/Grand_Trunk_Road",
+    "https://www.dawn.com/news/596994"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Sarais at regular intervals served travellers and as dak-chowkis where post horses were kept ready for carrying news",
+   "ref": "India Post (postal history); Banglapedia",
+   "sources": [
+    "https://Indiapost.gov.in/Documents/PostalHistory/POSTAL_SYSTEM_DURING_MUGHAL_PERIOD_1504-30.pdf",
+    "https://en.banglapedia.org/index.php/Sher_Shah"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "His silver Rupiya (178 grains) was the precursor of the modern rupee",
+   "ref": "RBI",
+   "sources": [
+    "https://rbi.org.in/commonman/english/Currency/Scripts/Mughal.aspx"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "सिर्फ़ करीब पाँच साल राज किया... पर आज भी हम उनकी सँवारी सड़क पे चलते हैं, और उनके दिए नाम वाला पैसा ख़र्च करते हैं!",
+   "en": "He ruled for only about 5 years... yet we still travel on his road and spend money named by him!",
+   "units": [
+    "[excited] सिर्फ़ करीब पाँच साल राज किया...",
+    "[amazed] पर आज भी हम उनकी सँवारी सड़क पे चलते हैं, और उनके दिए नाम वाला पैसा ख़र्च करते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SIRF 5 SAAL KA RAJA",
+     null
+    ],
+    [
+     "AAJ TAK VIRAASAT!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "शेरशाह सूरी, एक अफ़ग़ान शासक... उन्होंने मुग़ल बादशाह हुमायूँ को दो बार हराया, और पंद्रह सौ चालीस में दिल्ली पे क़ब्ज़ा किया.",
+   "en": "Sher Shah Suri, an Afghan ruler, defeated the Mughal emperor Humayun twice and took Delhi in 1540.",
+   "units": [
+    "[curious] शेरशाह सूरी, एक अफ़ग़ान शासक...",
+    "[serious] उन्होंने मुग़ल बादशाह हुमायूँ को दो बार हराया, और पंद्रह सौ चालीस में दिल्ली पे क़ब्ज़ा किया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "उन्होंने एक बहुत पुरानी सड़क को फिर से बनाया और आगे बढ़ाया... नाम दिया, 'सड़क-ए-आज़म'. आज हम उसे जानते हैं, ग्रैंड ट्रंक रोड के नाम से!",
+   "en": "He rebuilt and extended an ancient road and called it 'Sadak-e-Azam'... today we know it as the Grand Trunk Road!",
+   "units": [
+    "[curious] उन्होंने एक बहुत पुरानी सड़क को फिर से बनाया और आगे बढ़ाया... नाम दिया, 'सड़क-ए-आज़म'.",
+    "[excited] आज हम उसे जानते हैं, ग्रैंड ट्रंक रोड के नाम से!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Banglapedia · Dawn"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "सड़क के किनारे, थोड़ी-थोड़ी दूरी पे सराय... मुसाफ़िरों के लिए ठिकाना. और वहाँ घोड़े तैयार रहते, ताकि ख़बर एक सराय से अगली तक दौड़ती रहे! क्या बात है!",
+   "en": "Along it, sarais at regular intervals: shelter for travellers, and horses kept ready so news could race from one sarai to the next! Kya baat hai!",
+   "units": [
+    "[curious] सड़क के किनारे, थोड़ी-थोड़ी दूरी पे सराय... मुसाफ़िरों के लिए ठिकाना.",
+    "[amazed] और वहाँ घोड़े तैयार रहते, ताकि ख़बर एक सराय से अगली तक दौड़ती रहे!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "India Post (postal history) · Banglapedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और उनका चाँदी का 'रुपिया', आज के रुपये का पूर्वज बना. ये सब, करीब पाँच साल में... पंद्रह सौ पैंतालीस में कालिंजर में उनकी मौत हो गई.",
+   "en": "And his silver 'Rupiya' became the forerunner of today's rupee. All this in about five years: he died at Kalinjar in 1545.",
+   "units": [
+    "[curious] और उनका चाँदी का 'रुपिया', आज के रुपये का पूर्वज बना.",
+    "[serious] ये सब, करीब पाँच साल में... पंद्रह सौ पैंतालीस में कालिंजर में उनकी मौत हो गई."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "RBI · Britannica"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार GT रोड पे सफ़र करो... याद करना उस राजा को, जिसने इसे पाँच साल में सँवारा!",
+   "en": "So next time you travel on the GT Road... remember the king who shaped it in just five years!",
+   "units": [
+    "[playfully] तो अगली बार GT रोड पे सफ़र करो...",
+    "[excited] याद करना उस राजा को, जिसने इसे पाँच साल में सँवारा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] सिर्फ़ पाँच साल राज किया... पर आज भी हम उनकी सड़क पे चलते हैं!",
+   "en": "Ruled 5 years; we still use his road!",
+   "card": [
+    "SIRF 5 SAAL KA RAJA",
+    "AAJ TAK VIRAASAT!"
+   ]
+  },
+  {
+   "hi": "[curious] ग्रैंड ट्रंक रोड को सँवारने वाला राजा, सिर्फ़ पाँच साल रहा!",
+   "en": "The king who shaped the GT Road ruled just 5 years!",
+   "card": [
+    "GT ROAD KA RAJA",
+    "SIRF 5 SAAL!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SIRF 5 SAAL KA RAJA",
+  "stamp": "AAJ TAK VIRAASAT!",
+  "line": "Sher Shah Suri and the GT Road",
+  "badge": "ITIHAAS KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Epic, galloping medieval India underscore: driving dhol and nagara drums, a heroic shehnai theme, hoofbeat rhythms for the horse post, a soaring lift at the 'news raced from sarai to sarai' reveal around 30 seconds, then a reflective close and proud loop. No vocals."
+ },
+ "avoid": [
+  "'he built the GT Road from scratch'",
+  "unsourced sarai/horse counts"
+ ],
+ "verify_note": "Reign, Humayun, death 1545, tomb (Britannica); Sadak-e-Azam restored/extended (Banglapedia, Dawn); sarais + dak horses (India Post, Banglapedia); rupiya (RBI).",
+ "caption": "Sirf ~5 saal raaj kiya, par aaj bhi hum unki sanwaari sadak pe chalte hain! 👑🛣️\n\nSher Shah Suri ne Humayun ko do baar haraaya aur 1540 mein Dilli li. Unhone ek bahut puraani sadak ko phir se banaaya aur badhaaya: 'Sadak-e-Azam', aaj ki Grand Trunk Road! Kinaare har kuch doori pe sarai, jahaan ghode taiyaar rehte aur khabar daudti rehti. Unka chaandi ka 'Rupiya' aaj ke rupee ka poorvaj bana. Aur yeh sab ~5 saal mein: 1545 mein Kalinjar mein unki maut ho gayi.\n\nSources: Britannica, Banglapedia, Dawn, India Post, RBI.\n\nComment karo: GT Road pe kabhi safar kiya? 👇",
+ "youtube_title": "Sirf 5 Saal Ka Raja, Aaj Tak Uski Sadak! Sher Shah Suri 👑 | Kya Baat Facts #Shorts",
+ "comment_prompt": "GT Road pe safar kiya? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ItihaasKeRaaz",
+  "#SherShahSuri",
+  "#GTRoad",
+  "#History",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_coin.jpg",
+   "what": "Silver rupiya of Sher Shah Suri (cropped to one face) (reused from R047)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=10561733",
+   "license": "CC BY-SA 3.0",
+   "credit": "Drnsreedhar at English Wikipedia / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
+}
