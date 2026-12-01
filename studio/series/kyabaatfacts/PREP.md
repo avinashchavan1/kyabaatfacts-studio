@@ -18,7 +18,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | **prepared** (photos TODO: hills, knup) |
 | R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | **prepared** (photos TODO: onion, cells) |
 | R024 | ₹ symbol kisne banaya? | Kisne Banaya? | **prepared** (no photos: the sign is drawn) |
-| R025 | Chandrayaan-3: India first at the Moon's south pole | Antriksh | todo |
+| R025 | Chandrayaan-3: India first at the Moon's south pole | Antriksh | **prepared** (art done) |
 | R026 | Japan mein train 20 second jaldi gayi - aur company ne maafi maangi! | Ajeeb Duniya | todo |
 | R027 | Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd | Shabdon Ki Kahani | todo |
 | R028 | Samosa India ka nahi, Central Asia se aaya | Khaane Ka Itihaas | todo |

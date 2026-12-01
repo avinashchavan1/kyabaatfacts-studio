@@ -1,0 +1,248 @@
+{
+ "reel": "R025",
+ "title": "Chandrayaan-3: India first at the Moon's south pole",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "ISRO · NASA · Nature India",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "ISRO · NASA · Nature India",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Antriksh",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Chandrayaan-3's Vikram lander soft-landed on 23 August 2023, the first spacecraft to land near the lunar south pole",
+   "ref": "ISRO; Live Science",
+   "sources": [
+    "https://www.isro.gov.in/NSPD2024/",
+    "https://www.livescience.com/space/the-moon/india-lands-on-moon-chandrayaan-3-becomes-worlds-1st-spacecraft-to-land-near-lunar-south-pole"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Some craters near the lunar south pole never receive sunlight; temperatures go down to about -248 °C, and they are believed to hold water ice",
+   "ref": "NASA",
+   "sources": [
+    "https://solarsystem.nasa.gov/news/907/moons-south-pole-in-nasas-landing-sites",
+    "https://nssdc.gsfc.nasa.gov/planetary/ice/ice_moon.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Days before, Russia's Luna-25, bound for the same region, crashed on the Moon",
+   "ref": "Nature India",
+   "sources": [
+    "https://www.nature.com/articles/d44151-023-00116-x"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Vikram lander deployed the Pragyan rover; India became the fourth country (after the US, USSR/Russia and China) to soft-land on the Moon",
+   "ref": "ISRO; Live Science",
+   "sources": [
+    "https://www.isro.gov.in/NSPD2024/",
+    "https://www.livescience.com/space/the-moon/india-lands-on-moon-chandrayaan-3-becomes-worlds-1st-spacecraft-to-land-near-lunar-south-pole"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The landing site was named Shiv Shakti Point and 23 August was declared National Space Day",
+   "ref": "ISRO; PM India",
+   "sources": [
+    "https://www.isro.gov.in/NSPD2024/",
+    "https://www.pmindia.gov.in/?p=16262005"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तेईस अगस्त दो हज़ार तेईस... भारत चाँद के दक्षिणी ध्रुव के पास उतरने वाला दुनिया का पहला देश बना! पर वहाँ उतरना इतना ख़ास क्यों था?",
+   "en": "23 August 2023... India became the first country to land near the Moon's south pole! But why was landing there so special?",
+   "units": [
+    "[excited] तेईस अगस्त दो हज़ार तेईस... भारत चाँद के दक्षिणी ध्रुव के पास उतरने वाला दुनिया का पहला देश बना!",
+    "[curious] पर वहाँ उतरना इतना ख़ास क्यों था?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "CHAAND KA SOUTH POLE",
+     null
+    ],
+    [
+     "BHARAT PEHLA!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "ISRO · Live Science",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "वहाँ के कुछ गहरे गड्ढों में कभी धूप पहुँचती ही नहीं... तापमान माइनस दो सौ अड़तालीस डिग्री तक! वैज्ञानिक मानते हैं, वहाँ बर्फ़ के रूप में पानी छुपा हो सकता है!",
+   "en": "Some deep craters there never get sunlight... temperatures as low as minus 248 degrees! Scientists believe water may be hidden there as ice!",
+   "units": [
+    "[curious] वहाँ के कुछ गहरे गड्ढों में कभी धूप पहुँचती ही नहीं... तापमान माइनस दो सौ अड़तालीस डिग्री तक!",
+    "[amazed] वैज्ञानिक मानते हैं, वहाँ बर्फ़ के रूप में पानी छुपा हो सकता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और वहाँ उतरना आसान नहीं था... कुछ ही दिन पहले, रूस का लूना-पच्चीस उसी इलाक़े की ओर जाते हुए क्रैश हो गया था!",
+   "en": "And landing there wasn't easy... just days earlier, Russia's Luna-25, headed for the same region, had crashed!",
+   "units": [
+    "[serious] और वहाँ उतरना आसान नहीं था...",
+    "[dramatically] कुछ ही दिन पहले, रूस का लूना-पच्चीस उसी इलाक़े की ओर जाते हुए क्रैश हो गया था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Nature India"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर भारत का विक्रम लैंडर आराम से उतरा, और उसमें से प्रज्ञान रोवर बाहर निकला! अमेरिका, रूस और चीन के बाद, भारत चाँद पे सॉफ़्ट लैंडिंग करने वाला चौथा देश बना! क्या बात है!",
+   "en": "But India's Vikram lander touched down gently, and the Pragyan rover rolled out! After the US, Russia and China, India became the fourth country to soft-land on the Moon! Kya baat hai!",
+   "units": [
+    "[excited] पर भारत का विक्रम लैंडर आराम से उतरा, और उसमें से प्रज्ञान रोवर बाहर निकला!",
+    "[amazed] अमेरिका, रूस और चीन के बाद, भारत चाँद पे सॉफ़्ट लैंडिंग करने वाला चौथा देश बना!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "ISRO · Live Science",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "उतरने की जगह का नाम रखा गया, शिव शक्ति पॉइंट... और तेईस अगस्त अब है, भारत का राष्ट्रीय अंतरिक्ष दिवस!",
+   "en": "The landing spot was named Shiv Shakti Point... and 23 August is now India's National Space Day!",
+   "units": [
+    "[curious] उतरने की जगह का नाम रखा गया, शिव शक्ति पॉइंट...",
+    "[serious] और तेईस अगस्त अब है, भारत का राष्ट्रीय अंतरिक्ष दिवस!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "ISRO · PM India"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार चाँद देखो... याद रखना, उसके दक्षिणी ध्रुव के पास सबसे पहले भारत पहुँचा था!",
+   "en": "So next time you look at the Moon... remember, India got near its south pole first!",
+   "units": [
+    "[playfully] तो अगली बार चाँद देखो...",
+    "[excited] याद रखना, उसके दक्षिणी ध्रुव के पास सबसे पहले भारत पहुँचा था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] भारत चाँद के दक्षिणी ध्रुव के पास उतरने वाला दुनिया का पहला देश बना!",
+   "en": "India was the first to land near the Moon's south pole!",
+   "card": [
+    "CHAAND KA SOUTH POLE",
+    "BHARAT PEHLA!"
+   ]
+  },
+  {
+   "hi": "[amazed] चाँद पर ऐसे गड्ढे हैं जहाँ अरबों साल से धूप नहीं पहुँची... और भारत वहीं के पास उतरा!",
+   "en": "Craters with no sunlight for ages, and India landed nearby!",
+   "card": [
+    "JAHAN DHOOP NAHI PAHUNCHTI",
+    "WAHAN BHARAT!"
+   ]
+  },
+  {
+   "hi": "[dramatically] रूस का यान क्रैश हुआ... और कुछ दिन बाद भारत वहीं उतर गया!",
+   "en": "Russia's craft crashed, days later India landed!",
+   "card": [
+    "RUSSIA CRASH...",
+    "BHARAT UTRA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "4.0s",
+  "hook": "CHAAND KA SOUTH POLE",
+  "stamp": "BHARAT PEHLA!",
+  "line": "India first near the Moon's south pole",
+  "badge": "ANTRIKSH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Epic, proud space underscore: shimmering synth pads and a soft heartbeat pulse under the hook, cold mysterious textures for the dark icy craters, tense ticking and low drums for the risky landing after Luna-25's crash around 20 seconds, a soaring triumphant orchestral swell with a hint of shehnai at the touchdown and 'fourth country' reveal around 30 seconds, ending proud and warm. No vocals."
+ },
+ "avoid": [
+  "'landed AT the south pole' (it's near)",
+  "claiming water was found by Chandrayaan-3",
+  "amounts of ice"
+ ],
+ "verify_note": "23 Aug 2023 Vikram landed near the lunar south pole (first); PSR craters to -248 °C believed to hold ice (NASA); Luna-25 crashed days earlier; Pragyan rover; 4th country to soft-land; Shiv Shakti Point; National Space Day.",
+ "caption": "23 August 2023: Bharat chaand ke dakshini dhruv ke paas utarne wala duniya ka pehla desh bana! 🌕🇮🇳\n\n🧊 Wahan ke kuch gaddhon mein kabhi dhoop nahi pahunchti (-248°C tak), aur scientists maante hain wahan barf ke roop mein paani ho sakta hai. Kuch din pehle Russia ka Luna-25 crash hua tha, par Vikram aaram se utra aur Pragyan bahar nikla. Bharat soft landing karne wala 4tha desh bana!\n\nSources: ISRO, NASA, Nature, Live Science.\nPhoto: NASA/LRO (public domain).\n\nComment karo: landing live dekhi thi? 👇",
+ "youtube_title": "Chandrayaan-3: Chaand Ke South Pole Pe Bharat Pehla! 🌕 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Landing live dekhi thi? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#Antriksh",
+  "#Chandrayaan3",
+  "#ISRO",
+  "#Moon",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_sp.jpg",
+   "what": "The lunar south pole, LRO Wide Angle Camera mosaic (caption text cropped off)",
+   "source": "https://images.nasa.gov/details/PIA13523",
+   "license": "Public domain (NASA)",
+   "credit": "NASA / LRO (Arizona State University)",
+   "shot": 2
+  }
+ ]
+}
