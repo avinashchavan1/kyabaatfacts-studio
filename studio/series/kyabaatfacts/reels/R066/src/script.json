@@ -1,0 +1,211 @@
+{
+ "reel": "R066",
+ "title": "Namaste ka asli matlab kya hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Kripalu · Art of Living · VOA",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Kripalu · Art of Living · VOA",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Shabdon Ki Kahani",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Namaste is Sanskrit: namah (bow) + te (to you), 'bow to you'",
+   "ref": "Kripalu; Yoga Journal",
+   "sources": [
+    "https://kripalu.org/resources/sanskrit-greetings-what-we-re-saying-when-we-say-namaste",
+    "https://www.yogajournal.com/practice/beginners/the-meaning-of-namaste"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The folded-hands gesture is Anjali Mudra; 'anj' means to honour or celebrate; the gesture can replace the spoken word",
+   "ref": "Art of Living; Kripalu",
+   "sources": [
+    "https://www.artofliving.org/in-en/yoga/yoga-poses/anjali-mudra",
+    "https://kripalu.org/resources/sanskrit-greetings-what-we-re-saying-when-we-say-namaste"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In March 2020, amid COVID-19, leaders such as Prince Charles (9 Mar) and Donald Trump with Irish PM Leo Varadkar (12 Mar) greeted with namaste instead of handshakes",
+   "ref": "VOA; PBS NewsHour",
+   "sources": [
+    "https://www.voanews.com/science-health/coronavirus-outbreak/will-indias-namaste-greeting-go-global-amid-coronavirus",
+    "https://www.pbs.org/newshour/world/watch-trump-and-irish-prime-minister-address-coronavirus-outbreak-concerns"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "नमस्ते का मतलब, सिर्फ़ 'हेलो' नहीं है... इसका असली मतलब है, 'आपको प्रणाम... मैं आपके आगे झुकता हूँ'!",
+   "en": "Namaste doesn't just mean 'hello'... it literally means 'I bow to you'!",
+   "units": [
+    "[excited] नमस्ते का मतलब, सिर्फ़ 'हेलो' नहीं है...",
+    "[amazed] इसका असली मतलब है, 'आपको प्रणाम... मैं आपके आगे झुकता हूँ'!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "NAMASTE = HELLO?",
+     null
+    ],
+    [
+     "NAHI: 'AAPKO PRANAAM!'",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये संस्कृत है: 'नमः' यानी झुकना, प्रणाम... और 'ते' यानी आपको. नमः प्लस ते... नमस्ते! आपको प्रणाम!",
+   "en": "It's Sanskrit: 'namah' means a bow, and 'te' means to you. Namaste: a bow to you!",
+   "units": [
+    "[curious] ये संस्कृत है: 'नमः' यानी झुकना, प्रणाम... और 'ते' यानी आपको.",
+    "[playfully] नमः प्लस ते... नमस्ते! आपको प्रणाम!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Kripalu (Sanskrit greetings) · Yoga Journal"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और हाथ जोड़ने वाले इशारे का भी नाम है: अंजलि मुद्रा. 'अंज' यानी सम्मान करना!",
+   "en": "And the folded-hands gesture has a name too: Anjali Mudra. 'Anj' means to honour.",
+   "units": [
+    "[curious] और हाथ जोड़ने वाले इशारे का भी नाम है: अंजलि मुद्रा.",
+    "[excited] 'अंज' यानी सम्मान करना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Art of Living · Kripalu"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "दो हज़ार बीस में कोरोना फैला, तो दुनिया के बड़े नेता हाथ मिलाने की जगह, नमस्ते करने लगे... प्रिंस चार्ल्स, और ट्रंप, आयरलैंड के प्रधानमंत्री के साथ! क्या बात है!",
+   "en": "In 2020, when coronavirus spread, world leaders stopped shaking hands and started doing namaste: Prince Charles, and Trump with Ireland's PM! Kya baat hai!",
+   "units": [
+    "[curious] दो हज़ार बीस में कोरोना फैला, तो दुनिया के बड़े नेता हाथ मिलाने की जगह, नमस्ते करने लगे...",
+    "[amazed] प्रिंस चार्ल्स, और ट्रंप, आयरलैंड के प्रधानमंत्री के साथ!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "VOA · PBS NewsHour",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ना छूना, ना कुछ बोलना ज़रूरी... बस हाथ जोड़ो, और सम्मान हो गया!",
+   "en": "No touching, not even words needed: just fold your hands, and respect is shown.",
+   "units": [
+    "[playfully] ना छूना, ना कुछ बोलना ज़रूरी...",
+    "[excited] बस हाथ जोड़ो, और सम्मान हो गया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Kripalu"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार नमस्ते करो... याद रखना, तुम कह रहे हो, 'आपको प्रणाम'!",
+   "en": "So next time you say namaste... remember, you're saying 'I bow to you'!",
+   "units": [
+    "[playfully] तो अगली बार नमस्ते करो...",
+    "[excited] याद रखना, तुम कह रहे हो, 'आपको प्रणाम'!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] नमस्ते का मतलब, सिर्फ़ 'हेलो' नहीं है!",
+   "en": "Namaste doesn't just mean 'hello'!",
+   "card": [
+    "NAMASTE = HELLO?",
+    "NAHI: 'AAPKO PRANAAM!'"
+   ]
+  },
+  {
+   "hi": "[amazed] दो हज़ार बीस में, पूरी दुनिया ने नमस्ते सीख लिया!",
+   "en": "In 2020 the whole world learned namaste!",
+   "card": [
+    "2020 MEIN DUNIYA NE",
+    "NAMASTE SEEKHA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "NAMASTE = HELLO?",
+  "stamp": "AAPKO PRANAAM!",
+  "line": "What namaste really means",
+  "badge": "SHABDON KI KAHANI",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Warm, graceful Indian underscore: soft tanpura drone, gentle santoor and bansuri, a calm respectful pulse, a bright global lift with light hand percussion at the 'world leaders did namaste' reveal around 30 seconds, warm for the loop. No vocals."
+ },
+ "avoid": [
+  "health/pressure-point claims",
+  "photos of leaders (identifiable people)"
+ ],
+ "verify_note": "namah + te = bow to you (Kripalu, Yoga Journal); Anjali Mudra, anj = honour (Art of Living, Kripalu); March 2020 leaders' namaste (VOA, PBS).",
+ "caption": "Namaste ka matlab sirf 'hello' nahi, iska asli matlab hai 'aapko pranaam'! 🙏\n\nSanskrit mein 'namah' yaani jhukna, aur 'te' yaani aapko. Haath jodne ke ishaare ka naam hai Anjali Mudra ('anj' = sammaan). Aur 2020 mein corona aaya toh Prince Charles aur Trump jaise neta bhi haath milaane ki jagah namaste karne lage!\n\nSources: Kripalu, Yoga Journal, Art of Living, VOA, PBS NewsHour.\n\nComment karo: tum kaise greet karte ho? 👇",
+ "youtube_title": "Namaste Ka Asli Matlab Kya Hai? 🙏 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tum kaise greet karte ho? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ShabdonKiKahani",
+  "#Namaste",
+  "#Sanskrit",
+  "#Culture",
+  "#HindiFacts"
+ ],
+ "media": []
+}

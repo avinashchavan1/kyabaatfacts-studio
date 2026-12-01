@@ -59,7 +59,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R063 | Snakes & Ladders aur Ludo - dono India ke khel! | Kisne Banaya? | **prepared** (photos TODO: board, court) |
 | R064 | Space station pe din mein 16 baar suraj ugta hai | Antriksh | **prepared** (art done) |
 | R065 | Nepal ka jhanda chaukor kyun nahi? | Ajeeb Duniya | **prepared** (no photos: flag drawn) |
-| R066 | Namaste ke peeche ka reason | Shabdon Ki Kahani | todo |
+| R066 | Namaste ka asli matlab kya hai? | Shabdon Ki Kahani | **prepared** (photos TODO: hands) |
 | R067 | Jalebi ka safar: Persia se Bharat | Khaane Ka Itihaas | todo |
 | R068 | Dimaag khud dard mehsoos nahi karta | Dimaag Ka Khel | todo |
 | R069 | Duniya ka sabse bada jharna samundar ke andar hai! | Samundar Ke Raaz | todo |
