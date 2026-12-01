@@ -215,5 +215,14 @@
   "#Words",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_coin.jpg",
+   "what": "Silver rupiya of Sher Shah Suri (cropped to one face)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=10561733",
+   "license": "CC BY-SA 3.0",
+   "credit": "Drnsreedhar at English Wikipedia / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }

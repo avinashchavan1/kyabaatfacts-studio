@@ -14,7 +14,7 @@ const VIS = {
   4: { bg: 'yellow', hero: { emoji: '🚂', anim: 'fly' }, labels: [{ text: '1930s · TEA CAMPAIGN', at: 0.2, until: 's2', fill: KB.Y }],
        list: { items: ['STATION PE MUFT CHAI', 'BANANE KE POSTER', 'CHAI VANS'], at: 's2', gap: 1.0, y: 380 },
        stamp: { text: 'LAT LAG GAYI!', at: 's3-0.5', y: 560, size: 80 }, kya: 's3' },
-  5: { bg: 'yellow', proof: { key: 'chai', at: 's2', len: 4.0, label: 'APNI WALI CHAI', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  5: { bg: 'yellow', proof: { key: 'chai', at: 's2', len: 4.0, label: 'APNI WALI CHAI', credit: 'Navaneethpp · Wikimedia · CC BY 4.0', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '🥛', anim: 'bob' }, labels: [{ text: 'INDIAN STYLE', at: 0.2, until: 's2', fill: KB.Y }] },
   6: { bg: 'yellow', hero: { emoji: '☕', anim: 'bob' }, labels: [{ text: 'CUTTING CHAI...', at: 0.2, until: 's2' }],
        stamp: { text: 'AD CAMPAIGN KA KAMAAL!', at: 's2+0.3', size: 66 } },

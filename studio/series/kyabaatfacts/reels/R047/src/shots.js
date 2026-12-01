@@ -10,7 +10,7 @@ const VIS = {
   2: { bg: 'yellow', hero: { emoji: '📜', anim: 'bob' }, labels: [{ text: 'SANSKRIT: RUPYA', at: 0.2, until: 's2', fill: KB.Y }],
        list: { items: ['RUPYA = SIKKA BANI CHAANDI', 'ROOP = SHAKAL, CHHAAP'], at: 's2+0.2', gap: 1.4, y: 520 } },
   3: { bg: 'yellow', hero: { emoji: '👑', anim: 'bob' }, labels: [{ text: 'SHER SHAH SURI · 1540s', at: 0.2, until: 's2', fill: KB.Y }],
-       proof: { key: 'coin', at: 0.5, len: 's2-0.5', label: 'ASLI · SHER SHAH KA RUPIYA', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+       proof: { key: 'coin', at: 0.5, len: 's2-0.5', label: 'ASLI · SHER SHAH KA RUPIYA', credit: 'Drnsreedhar at English Wikipedia · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.5], zoom: 1.3 },
        counter: { to: 178, unit: 'GRAIN · ~11.6 G', at: 's2+0.3', dur: 1.2, y: 600, col: KB.RED } },
   4: { bg: 'yellow', hero: { emoji: '🏛️', anim: 'pulse' }, labels: [{ text: 'RBI: AAJ KE RUPEE KA POORVAJ', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: '~500 SAAL PURAANA NAAM!', at: 's2+0.2', y: 560, size: 66 }, kya: 's3' },

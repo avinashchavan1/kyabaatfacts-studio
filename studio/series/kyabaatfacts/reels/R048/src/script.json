@@ -214,5 +214,14 @@
   "#History",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_chai.jpg",
+   "what": "A glass of Indian chai",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=175906401",
+   "license": "CC BY 4.0",
+   "credit": "Navaneethpp / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
 }
