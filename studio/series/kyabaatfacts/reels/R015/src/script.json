@@ -1,0 +1,301 @@
+{
+ "reel": "R015",
+ "title": "Agar dharti ghoomna band kar de toh?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "DRAFT — sources checked by web search",
+ "source": "Esri ArcUser · Astronomy.com · Space.com · Smithsonian · Keele University · NASA JPL",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Esri · Astronomy · Smithsonian · NASA JPL",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Agar Aisa Ho Toh?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Earth's surface at the equator moves about 1,670 km/h because of the spin",
+   "ref": "Astronomy.com; Maptive",
+   "verified": true,
+   "sources": [
+    "https://www.astronomy.com/science/what-happens-if-earth-stops-rotating/",
+    "https://www.maptive.com/what-would-happen-if-the-earth-stopped-rotating/"
+   ]
+  },
+  {
+   "claim": "If Earth stopped suddenly, the air keeps moving: winds over ~1,600 km/h at the equator, huge ocean surges",
+   "ref": "Astronomy.com; Smithsonian Ask an Explainer; Space.com",
+   "verified": true,
+   "sources": [
+    "https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/",
+    "https://howthingsfly.si.edu/ask-an-explainer/if-earth-stopped-rotating-its-axis-what-would-happen",
+    "https://www.space.com/what-would-happen-if-earth-stopped-spinning"
+   ]
+  },
+  {
+   "claim": "The strongest measured storm winds are about 345 km/h (Hurricane Patricia, 2015), so 1,600 km/h is over 4 times that",
+   "ref": "NHC / NPR",
+   "verified": true,
+   "sources": [
+    "https://www.npr.org/sections/thetwo-way/2015/10/23/451173922/chart-by-any-measure-hurricane-patricia-is-a-monster",
+    "https://www.nhc.noaa.gov/news/20160204_pa_PatriciaTCRAnnouncement.pdf"
+   ]
+  },
+  {
+   "claim": "You would not fly off into space: gravity keeps you on the ground",
+   "ref": "Space.com",
+   "verified": true,
+   "sources": [
+    "https://www.space.com/what-would-happen-if-earth-stopped-spinning"
+   ]
+  },
+  {
+   "claim": "With no spin, one day-night would last about a year: ~6 months of daylight and ~6 months of darkness",
+   "ref": "Keele University; Universe Today; BBC Science Focus",
+   "verified": true,
+   "sources": [
+    "https://www.keele.ac.uk/about/news/2022/january/keele-comment/earth-stop-spinning.php",
+    "https://www.universetoday.com/26623/what-would-happen-if-the-earth-stopped-spinning/",
+    "https://www.sciencefocus.com/planet-earth/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/"
+   ]
+  },
+  {
+   "claim": "Esri GIS model: the ocean bulge at the equator would move to the poles, leaving two polar oceans and one land belt around the equator",
+   "ref": "Esri ArcUser (W. Fraczek)",
+   "verified": true,
+   "sources": [
+    "https://www.esri.com/news/arcuser/0610/nospin.html",
+    "https://legacy.geog.ucsb.edu/what-would-happen-if-the-earth-stopped-spinning/"
+   ]
+  },
+  {
+   "claim": "It won't happen: Earth's spin slows only slightly, the day gets ~1.7 milliseconds longer per century",
+   "ref": "NASA JPL; Sky at Night; Discover",
+   "verified": true,
+   "sources": [
+    "https://www.jpl.nasa.gov/news/earths-rotation-slows-down/",
+    "https://www.skyatnightmagazine.com/news/earth-spin-slowing-down",
+    "https://discovermagazine.com/planet-earth/what-would-happen-if-the-earth-stopped-spinning"
+   ]
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "धरती घंटे के सोलह सौ सत्तर किलोमीटर की रफ़्तार से घूम रही है... और हम सब उसके साथ! अब सोचो, अगर ये अचानक रुक जाए... तो?",
+   "en": "Earth spins at 1,670 km an hour... and we all spin with it! Now imagine it suddenly stops... then what?",
+   "units": [
+    "[excited] धरती घंटे के सोलह सौ सत्तर किलोमीटर की रफ़्तार से घूम रही है... और हम सब उसके साथ!",
+    "[curious] अब सोचो, अगर ये अचानक रुक जाए... तो?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "DHARTI: 1,670 KM/H",
+     null
+    ],
+    [
+     "ACHANAK RUK GAYI TOH?",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0,
+   "cite": "Speed at the equator: Astronomy.com"
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "धरती रुक जाएगी... पर हवा नहीं रुकेगी! हवा सोलह सौ किलोमीटर प्रति घंटे से भी तेज़ आगे भागती रहेगी... सबसे तेज़ तूफ़ान से भी चार गुना से ज़्यादा!",
+   "en": "Earth stops... but the air doesn't! It keeps rushing on at over 1,600 km an hour... more than 4 times the strongest storm ever!",
+   "units": [
+    "[serious] धरती रुक जाएगी... पर हवा नहीं रुकेगी!",
+    "[amazed] हवा सोलह सौ किलोमीटर प्रति घंटे से भी तेज़ आगे भागती रहेगी... सबसे तेज़ तूफ़ान से भी चार गुना से ज़्यादा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Astronomy.com · Smithsonian · NHC (Patricia, 345 km/h)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "समंदर भी उछल पड़ेगा... बड़ी-बड़ी लहरें! पर हाँ, तुम अंतरिक्ष में नहीं उड़ोगे. ग्रैविटी तुम्हें ज़मीन पे पकड़ के रखेगी.",
+   "en": "The oceans would surge too... giant waves! But no, you won't fly off into space. Gravity keeps you on the ground.",
+   "units": [
+    "[dramatically] समंदर भी उछल पड़ेगा... बड़ी-बड़ी लहरें!",
+    "[playfully] पर हाँ, तुम अंतरिक्ष में नहीं उड़ोगे. ग्रैविटी तुम्हें ज़मीन पे पकड़ के रखेगी."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Space.com"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और दिन? एक दिन पूरे एक साल का! छह महीने रोशनी... छह महीने अँधेरा! क्या बात है!",
+   "en": "And the day? One day would last a whole year! Six months of light... six months of dark! Kya baat hai!",
+   "units": [
+    "[curious] और दिन?",
+    "[amazed] एक दिन पूरे एक साल का! छह महीने रोशनी... छह महीने अँधेरा!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Keele University · Universe Today · BBC Science Focus",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और धीरे-धीरे, समंदर का पानी भूमध्य रेखा से खिसक के ध्रुवों की तरफ़ चला जाएगा! बीच में बचेगी... ज़मीन की एक बड़ी पट्टी, जो पूरी धरती को घेर लेगी!",
+   "en": "And slowly, the ocean water would slide away from the equator to the poles! What's left in the middle... one huge belt of land around the whole Earth!",
+   "units": [
+    "[curious] और धीरे-धीरे, समंदर का पानी भूमध्य रेखा से खिसक के ध्रुवों की तरफ़ चला जाएगा!",
+    "[amazed] बीच में बचेगी... ज़मीन की एक बड़ी पट्टी, जो पूरी धरती को घेर लेगी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Esri GIS model (W. Fraczek)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "अच्छी ख़बर? धरती रुकने वाली नहीं. हर सौ साल में दिन बस दो मिलीसेकंड से भी कम लंबा होता है. तो अगली बार कोई बोले, काश दुनिया रुक जाए... बोलना: रुकी, तो हवा उड़ा ले जाएगी!",
+   "en": "Good news? Earth isn't stopping. Every 100 years the day grows by less than 2 milliseconds. So next time someone says 'I wish the world would stop'... say: if it did, the wind would blow us away!",
+   "units": [
+    "[relieved] अच्छी ख़बर? धरती रुकने वाली नहीं. हर सौ साल में दिन बस दो मिलीसेकंड से भी कम लंबा होता है.",
+    "[playfully] तो अगली बार कोई बोले, काश दुनिया रुक जाए... बोलना: रुकी, तो हवा उड़ा ले जाएगी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA JPL · Sky at Night (~1.7 ms per century)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] धरती घंटे के सोलह सौ सत्तर किलोमीटर की रफ़्तार से घूम रही है... और हम सब उसके साथ! / [curious] अब सोचो, अगर ये अचानक रुक जाए... तो?",
+   "en": "Earth spins at 1,670 km/h and we spin with it. What if it suddenly stopped?",
+   "card": [
+    "DHARTI: 1,670 KM/H",
+    "ACHANAK RUK GAYI TOH?"
+   ],
+   "score": 48,
+   "why": "weak · weakest: stakes (0 tension marker(s) - nothing is at stake in this line)"
+  },
+  {
+   "hi": "[serious] अगर धरती एक सेकंड के लिए भी रुक जाए... तो हवा सोलह सौ किलोमीटर प्रति घंटे से बहेगी!",
+   "en": "If Earth stopped, the wind would blow at 1,600 km/h!",
+   "card": [
+    "DHARTI RUKI",
+    "HAWA: 1,600 KM/H!"
+   ],
+   "score": 43,
+   "why": "weak · weakest: stakes (0 tension marker(s) - nothing is at stake in this line)"
+  },
+  {
+   "hi": "[amazed] एक दिन... पूरे एक साल का! अगर धरती घूमना बंद कर दे.",
+   "en": "One day lasting a whole year, if Earth stopped spinning.",
+   "card": [
+    "1 DIN = 1 SAAL?",
+    "AGAR DHARTI RUK JAAYE"
+   ],
+   "score": 39,
+   "why": "weak · weakest: stakes (0 tension marker(s) - nothing is at stake in this line)"
+  }
+ ],
+ "thumbnail": {
+  "frame": "5.0s",
+  "hook": "DHARTI RUK GAYI TOH?",
+  "stamp": "1,600 KM/H HAWA!",
+  "line": "What if Earth stopped spinning",
+  "badge": "AGAR AISA HO TOH?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 65,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Epic but playful cinematic science underscore for a 'what if Earth stopped spinning' short: low pulsing synths and a ticking clock under the hook, a sudden whoosh and rising wind-like strings with big drums as the winds and waves hit around 8-25 seconds, a hushed airy pad then a bright magical swell at the 'one day lasts a year' reveal around 30 seconds, wonder and warmth for the land-belt image, then a light bouncy groove for the funny ending. No vocals."
+ },
+ "avoid": [
+  "magnetic field claims (speculative)",
+  "exact flood maps by city",
+  "'everyone dies instantly' drama",
+  "an exact wind figure beyond '1,600 se zyada'"
+ ],
+ "verify_note": "Thought experiment. Equator spin ~1,670 km/h; sudden stop → winds >1,600 km/h (sources 1,600-1,770); no flying off; day ≈ year (6 months light/dark); Esri model: oceans to poles, land belt at equator; real slowdown ~1.7 ms/century.",
+ "caption": "Dharti 1,670 km/h se ghoom rahi hai. Agar achanak ruk jaaye toh? 🌍\n\n🌪️ Hawa 1,600 km/h se zyada tez chalti rahegi, samundar uchhal padega... par tum space mein nahi udoge! Aur ek din poore ek saal ka: 6 mahine roshni, 6 mahine andhera. Dheere-dheere samundar poles ki taraf chala jaayega aur beech mein zameen ki ek patti bachegi. (Ye ek thought experiment hai: dharti rukne wali nahi.)\n\nSources: Esri, Astronomy.com, Space.com, Smithsonian, Keele University, NASA JPL.\nPhotos: NASA (ISS, Apollo 17, JPL-Caltech), public domain.\n\nComment karo: tum 6 mahine din wali side pe rehna chahoge ya raat wali? 👇",
+ "youtube_title": "Agar Dharti Ghoomna Band Kar De Toh? 🌍 | Kya Baat Facts #Shorts",
+ "comment_prompt": "6 mahine din wali side ya raat wali? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AgarAisaHoToh",
+  "#WhatIf",
+  "#Earth",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_storm.jpg",
+   "what": "Eye of Hurricane Michael photographed from the International Space Station, 10 Oct 2018",
+   "source": "https://images.nasa.gov/details/iss057e023121",
+   "license": "Public domain (NASA)",
+   "credit": "NASA",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_wave.jpg",
+   "what": "High seas from the research vessel during NASA's S-MODE campaign (cropped to the waves only, no ship or people)",
+   "source": "https://images.nasa.gov/details/PIA25522",
+   "license": "Public domain (NASA/JPL-Caltech)",
+   "credit": "NASA/JPL-Caltech",
+   "shot": 3
+  },
+  {
+   "file": "src/proof_sun.jpg",
+   "what": "The day-night line (terminator) seen from the ISS, 17 Apr 2019 (cropped, no spacecraft markings)",
+   "source": "https://images.nasa.gov/details/iss059e025207",
+   "license": "Public domain (NASA)",
+   "credit": "NASA",
+   "shot": 4
+  },
+  {
+   "file": "src/proof_earth.jpg",
+   "what": "The Blue Marble, Apollo 17, 7 Dec 1972",
+   "source": "https://images.nasa.gov/details/as17-148-22727",
+   "license": "Public domain (NASA)",
+   "credit": "NASA / Apollo 17",
+   "shot": 5
+  }
+ ]
+}
