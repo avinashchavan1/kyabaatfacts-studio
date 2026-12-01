@@ -72,7 +72,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R076 | Wi-Fi ka 'Fi' kisi cheez ka short form nahi hai! | Tech Ka Jaadu | **prepared** (no photos: logos are trademarks) |
 | R077 | Paani mein ungliyan sikud kyun jaati hain? | Sharir Ka Sach | **prepared** (photos TODO: fingers) |
 | R078 | Sher Shah Suri: 5 saal ka raja, sadiyon ki virasat | Itihaas Ke Raaz | **prepared** (photos TODO: tomb) |
-| R079 | Mariana Trench mein Everest daal do, phir bhi upar 2 km paani! | Duniya Ke Record | todo |
+| R079 | Mariana Trench mein Everest daal do, phir bhi upar 2 km paani! | Duniya Ke Record | **prepared** (photos TODO: trieste) |
 | R080 | Machhar kuch logon ko zyada kyun kaatte hain? | Aisa Kyun? | todo |
 | R081 | Duniya ka pehla paper money - China | Kisne Banaya? | todo |
 | R082 | Aryabhata ne 1,500 saal pehle bataya ki dharti ghoomti hai | Antriksh | todo |

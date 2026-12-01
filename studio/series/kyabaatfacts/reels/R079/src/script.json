@@ -1,0 +1,224 @@
+{
+ "reel": "R079",
+ "title": "Mariana Trench mein Everest daal do, phir bhi upar 2 km paani!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "NOAA NCEI · Britannica · Calculation · UCL · US Navy History",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "NOAA NCEI · Britannica · Calculation · UCL · US Navy History",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Duniya Ke Record",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The Challenger Deep in the Mariana Trench (western Pacific) is the deepest known point on Earth, about 10,935 m (surveys range ~10,900-11,000 m)",
+   "ref": "NOAA NCEI; Live Science",
+   "sources": [
+    "https://www.ncei.noaa.gov/node/239",
+    "https://www.livescience.com/how-deep-is-the-mariana-trench"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Mount Everest is 8,849 m tall (2020 survey)",
+   "ref": "Britannica",
+   "sources": [
+    "https://www.britannica.com/place/Mount-Everest"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "10,935 − 8,849 ≈ 2,086 m of water would remain above Everest's peak",
+   "ref": "Calculation",
+   "sources": [],
+   "verified": true
+  },
+  {
+   "claim": "Pressure at the bottom is about 1,000 times sea-level pressure (>8 tons per square inch)",
+   "ref": "UCL",
+   "sources": [
+    "https://www.ucl.ac.uk/culture-online/case-studies/2021/apr/how-much-pressure-builds-deepest-point-ocean"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "On 23 January 1960, Jacques Piccard and Don Walsh reached the bottom in the bathyscaphe Trieste",
+   "ref": "US Navy History; Earth Magazine",
+   "sources": [
+    "https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-041/h-041-6.html",
+    "https://www.earthmagazine.org/article/benchmarks-january-23-1960-humans-reach-deepest-point-earth/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "माउंट एवरेस्ट को, समुंदर की सबसे गहरी जगह में डाल दो... फिर भी उसकी चोटी के ऊपर, दो किलोमीटर से ज़्यादा पानी होगा!",
+   "en": "Drop Mount Everest into the deepest part of the ocean... and there'd still be over 2 km of water above its peak!",
+   "units": [
+    "[excited] माउंट एवरेस्ट को, समुंदर की सबसे गहरी जगह में डाल दो...",
+    "[amazed] फिर भी उसकी चोटी के ऊपर, दो किलोमीटर से ज़्यादा पानी होगा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "EVEREST SAMUNDAR MEIN?",
+     null
+    ],
+    [
+     "UPAR 2 KM PAANI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "धरती की सबसे गहरी जगह है, चैलेंजर डीप... प्रशांत महासागर की मारियाना ट्रेंच में.",
+   "en": "The deepest point on Earth is the Challenger Deep, in the Mariana Trench of the Pacific Ocean.",
+   "units": [
+    "[curious] धरती की सबसे गहरी जगह है, चैलेंजर डीप...",
+    "[playfully] प्रशांत महासागर की मारियाना ट्रेंच में."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA NCEI · Live Science"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "ये करीब दस हज़ार नौ सौ पैंतीस मीटर गहरी है. और माउंट एवरेस्ट, आठ हज़ार आठ सौ उनचास मीटर ऊँचा.",
+   "en": "It's about 10,935 metres deep. Mount Everest is 8,849 metres tall.",
+   "units": [
+    "[curious] ये करीब दस हज़ार नौ सौ पैंतीस मीटर गहरी है.",
+    "[serious] और माउंट एवरेस्ट, आठ हज़ार आठ सौ उनचास मीटर ऊँचा."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA NCEI · Britannica"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "तो एवरेस्ट अंदर डालने के बाद भी, ऊपर करीब दो किलोमीटर पानी बचेगा! और वहाँ का दबाव, हमारे ऊपर के दबाव से करीब हज़ार गुना! क्या बात है!",
+   "en": "So even with Everest inside, about 2 km of water would remain above! And the pressure down there is about 1,000 times what we feel! Kya baat hai!",
+   "units": [
+    "[curious] तो एवरेस्ट अंदर डालने के बाद भी, ऊपर करीब दो किलोमीटर पानी बचेगा!",
+    "[amazed] और वहाँ का दबाव, हमारे ऊपर के दबाव से करीब हज़ार गुना!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Calculation · UCL",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "फिर भी, इंसान वहाँ पहुँच चुका है! उन्नीस सौ साठ में, जैक पिकार्ड और डॉन वॉल्श, ट्रिएस्ट नाम की पनडुब्बी में, तल तक गए!",
+   "en": "Yet humans have been there! In 1960, Jacques Piccard and Don Walsh reached the bottom in the submersible Trieste.",
+   "units": [
+    "[curious] फिर भी, इंसान वहाँ पहुँच चुका है!",
+    "[excited] उन्नीस सौ साठ में, जैक पिकार्ड और डॉन वॉल्श, ट्रिएस्ट नाम की पनडुब्बी में, तल तक गए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "US Navy History · Earth Magazine"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो समुंदर का सबसे गहरा कोना... दुनिया के सबसे ऊँचे पहाड़ से भी गहरा है!",
+   "en": "So the ocean's deepest spot is deeper than the world's tallest mountain is tall!",
+   "units": [
+    "[playfully] तो समुंदर का सबसे गहरा कोना...",
+    "[excited] दुनिया के सबसे ऊँचे पहाड़ से भी गहरा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एवरेस्ट को समुंदर में डाल दो, फिर भी ऊपर दो किलोमीटर पानी!",
+   "en": "Drop Everest in the ocean: still 2 km of water above!",
+   "card": [
+    "EVEREST SAMUNDAR MEIN?",
+    "UPAR 2 KM PAANI!"
+   ]
+  },
+  {
+   "hi": "[amazed] समुंदर का एक कोना, एवरेस्ट की ऊँचाई से भी ज़्यादा गहरा है!",
+   "en": "One ocean spot is deeper than Everest is tall!",
+   "card": [
+    "EVEREST SE",
+    "ZYAADA GEHRA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "EVEREST SAMUNDAR MEIN?",
+  "stamp": "UPAR 2 KM PAANI!",
+  "line": "Deeper than Everest is tall",
+  "badge": "DUNIYA KE RECORD",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Deep, descending ocean underscore: a slow sinking bass line, sonar pings and creaking hull textures, rising tension as the depths stack up, a massive awe-filled swell at the '2 km of water above Everest' reveal around 30 seconds, adventurous for the loop. No vocals."
+ },
+ "avoid": [
+  "a single 'exact' depth (surveys vary)",
+  "photos with identifiable crew"
+ ],
+ "verify_note": "Challenger Deep ~10,935 m (NOAA NCEI, Live Science); Everest 8,849 m (Britannica); ~2,086 m remainder (calc); ~1,000× pressure (UCL); Trieste 1960 (US Navy, Earth Magazine).",
+ "caption": "Mount Everest ko samundar ki sabse gehri jagah mein daal do, phir bhi chhoti ke upar 2 km se zyada paani hoga! 🏔️🌊\n\nChallenger Deep (Mariana Trench, Prashant Mahasaagar) ~10,935 m gehri hai, aur Everest 8,849 m ooncha: toh ~2,086 m paani bachega! Wahaan dabaav hamaare upar ke dabaav se ~1,000 guna hai. Phir bhi 1960 mein Jacques Piccard aur Don Walsh Trieste pandubbi mein tal tak gaye!\n\nSources: NOAA NCEI, Live Science, Britannica, UCL, US Navy History.\n\nComment karo: tum samundar ki gehraai mein jaana chahoge? 👇",
+ "youtube_title": "Everest Ko Samundar Mein Daalo, Phir Bhi 2 KM Paani Upar! 🌊 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Samundar ki gehraai mein jaoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DuniyaKeRecord",
+  "#MarianaTrench",
+  "#Ocean",
+  "#Everest",
+  "#HindiFacts"
+ ],
+ "media": []
+}
