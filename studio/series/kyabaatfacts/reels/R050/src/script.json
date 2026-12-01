@@ -1,0 +1,229 @@
+{
+ "reel": "R050",
+ "title": "Tumhari har doosri saans samundar ki den hai",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "NOAA Ocean Service · NOAA",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "NOAA Ocean Service · NOAA",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Samundar Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Scientists estimate roughly half of the oxygen production on Earth comes from the ocean (estimates vary, 50-80%)",
+   "ref": "NOAA Ocean Service; WHOI",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+    "https://www.whoi.edu/know-your-ocean/did-you-know/does-the-ocean-produce-oxygen"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Most of it comes from phytoplankton, drifting microscopic plants and algae; blooms are visible from space",
+   "ref": "NOAA; NASA Earth Observatory",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+    "https://images.nasa.gov/details/GSFC_20171208_Archive_e001969"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Prochlorococcus is the smallest photosynthetic organism on Earth and thought to be the most abundant photosynthesizer",
+   "ref": "NOAA; Smithsonian Ocean",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/ocean-oxygen.html",
+    "https://ocean.si.edu/ocean-life/plankton/every-breath-you-take-thank-ocean"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Roughly the same amount of ocean-made oxygen is consumed by marine life",
+   "ref": "NOAA Ocean Service",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/ocean-oxygen.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुम्हारी हर दूसरी साँस, समुंदर की देन है! पेड़ों की नहीं... समुंदर की!",
+   "en": "Every second breath you take is a gift from the ocean! Not the trees... the ocean!",
+   "units": [
+    "[excited] तुम्हारी हर दूसरी साँस, समुंदर की देन है!",
+    "[amazed] पेड़ों की नहीं... समुंदर की!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "HAR DOOSRI SAANS",
+     null
+    ],
+    [
+     "SAMUNDAR KI DEN!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "अमेरिका की समुंदर एजेंसी NOAA के मुताबिक... धरती पे जितनी ऑक्सीजन बनती है, उसका लगभग आधा हिस्सा समुंदर से आता है.",
+   "en": "According to NOAA, roughly half of all the oxygen made on Earth comes from the ocean.",
+   "units": [
+    "[curious] अमेरिका की समुंदर एजेंसी NOAA के मुताबिक...",
+    "[serious] धरती पे जितनी ऑक्सीजन बनती है, उसका लगभग आधा हिस्सा समुंदर से आता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA Ocean Service"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "बनाता कौन है? छोटे-छोटे तैरते पौधे, फ़ाइटोप्लैंकटन... इतने छोटे कि आँख से दिखते भी नहीं. पर इनके झुंड इतने बड़े, कि space से दिख जाते हैं!",
+   "en": "Who makes it? Tiny floating plants called phytoplankton, too small to see. Their blooms are so big they show up from space!",
+   "units": [
+    "[curious] बनाता कौन है? छोटे-छोटे तैरते पौधे, फ़ाइटोप्लैंकटन... इतने छोटे कि आँख से दिखते भी नहीं.",
+    "[amazed] पर इनके झुंड इतने बड़े, कि space से दिख जाते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA · NASA Earth Observatory"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और इनमें से एक, प्रोक्लोरोकॉकस... धरती का सबसे छोटा, धूप से खाना बनाने वाला जीव है... और सबसे ज़्यादा गिनती वालों में से एक! क्या बात है!",
+   "en": "And one of them, Prochlorococcus, is the smallest photosynthetic living thing on Earth... and also one of the most numerous! Kya baat hai!",
+   "units": [
+    "[curious] और इनमें से एक, प्रोक्लोरोकॉकस...",
+    "[amazed] धरती का सबसे छोटा, धूप से खाना बनाने वाला जीव है... और सबसे ज़्यादा गिनती वालों में से एक!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NOAA · Smithsonian Ocean",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "एक सच्ची बात: समुंदर के जीव भी उसमें से काफ़ी ऑक्सीजन इस्तेमाल कर लेते हैं. पर बनाने में, समुंदर का हिस्सा लगभग आधा है!",
+   "en": "One honest point: ocean life also uses up a lot of that oxygen. But in making it, the ocean's share is about half!",
+   "units": [
+    "[serious] एक सच्ची बात: समुंदर के जीव भी उसमें से काफ़ी ऑक्सीजन इस्तेमाल कर लेते हैं.",
+    "[excited] पर बनाने में, समुंदर का हिस्सा लगभग आधा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA Ocean Service"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार गहरी साँस लो... तो समुंदर को भी थैंक यू बोलना!",
+   "en": "So next time you take a deep breath... say thanks to the ocean too!",
+   "units": [
+    "[playfully] तो अगली बार गहरी साँस लो...",
+    "[excited] तो समुंदर को भी थैंक यू बोलना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तुम्हारी हर दूसरी साँस, समुंदर की देन है!",
+   "en": "Every second breath comes from the ocean!",
+   "card": [
+    "HAR DOOSRI SAANS",
+    "SAMUNDAR KI DEN!"
+   ]
+  },
+  {
+   "hi": "[amazed] धरती की आधी ऑक्सीजन... पेड़ नहीं, समुंदर बनाता है!",
+   "en": "Half of Earth's oxygen: the ocean, not trees!",
+   "card": [
+    "AADHI OXYGEN",
+    "SAMUNDAR SE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "HAR DOOSRI SAANS",
+  "stamp": "SAMUNDAR KI DEN!",
+  "line": "Half of Earth's oxygen comes from the ocean",
+  "badge": "SAMUNDAR KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Flowing, oceanic wonder underscore: soft wave-like synth swells, gentle marimba ripples and airy breaths, curious build through the plankton part, a shimmering uplifting lift at the 'smallest yet most numerous' reveal around 30 seconds, warm and grateful for the loop. No vocals."
+ },
+ "avoid": [
+  "'trees don't matter'",
+  "Prochlorococcus 20% figure (disputed)",
+  "net vs gross confusion: say 'banta hai' (production)"
+ ],
+ "verify_note": "~half of oxygen production from the ocean (NOAA; estimates 50–80%); phytoplankton; Prochlorococcus smallest + most abundant (NOAA, Smithsonian); marine life consumes about as much (NOAA).",
+ "caption": "Tumhari har doosri saans samundar ki den hai! Pedon ki nahi, samundar ki 🌊🫁\n\nNOAA ke mutabik dharti pe jitni oxygen banti hai, uska lagbhag aadha samundar se aata hai. Banate hain chhote-chhote tairte paudhe, phytoplankton, jinke jhund space se dikhte hain! Inmein Prochlorococcus duniya ka sabse chhota photosynthesis karne wala jeev hai. (Sachchi baat: samundar ke jeev bhi kaafi oxygen istemaal kar lete hain.)\n\nSources: NOAA, WHOI, Smithsonian Ocean, NASA.\nPhoto: NASA (public domain).\n\nComment karo: aakhri baar samundar kab dekha? 👇",
+ "youtube_title": "Tumhari Har Doosri Saans Samundar Ki Den Hai! 🌊 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Aakhri baar samundar kab dekha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SamundarKeRaaz",
+  "#Ocean",
+  "#Oxygen",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_bloom.jpg",
+   "what": "Phytoplankton bloom in the Barents Sea, 31 Aug 2010 (detail)",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001969",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 3
+  }
+ ]
+}
