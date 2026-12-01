@@ -71,7 +71,7 @@ Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwa
 | R042 | Chenab Bridge: duniya ka sabse ooncha railway bridge | R | Duniya Ke Record |  | Turn 2 |
 | R043 | Aasmaan neela aur sunset naarangi kyun? | R | Aisa Kyun? |  | Turn 2 |
 | R044 | Shatranj ka janm India mein - Chaturanga | R | Kisne Banaya? |  | Turn 2 |
-| R045 | Suraj ki roshni humein 8 minute purani milti hai | R | Antriksh |  | Turn 2 |
+| R045 | Mangal laal kyun hai? Us par zang lagi hai! | R | Antriksh |  | Turn 2 · replaces a repeat of R035 (8-minute sunlight) |
 | R046 | Ek desh jahan saal mein 13 mahine: Ethiopia | R | Ajeeb Duniya |  | Turn 2 |
 | R047 | 'Rupee' ka matlab kya hai? | R | Shabdon Ki Kahani |  | Turn 2 |
 | R048 | Chai India mein popular kaise hui? | R | Khaane Ka Itihaas |  | Turn 2 |
