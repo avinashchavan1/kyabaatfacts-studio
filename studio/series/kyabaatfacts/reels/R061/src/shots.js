@@ -7,7 +7,7 @@ const PHOTOS = { statue: 'proof_statue.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sky', hero: { emoji: '🇮🇳', anim: 'pulse' }, hero2: { emoji: '🗽', at: 's2+1.2', anim: 'bob' }, card: true },
-  2: { bg: 'sky', proof: { key: 'statue', at: 0.4, len: 's2+1', label: 'ASLI · STATUE OF UNITY, GUJARAT', credit: '', focus: [0.5, 0.35], zoom: 1.3 },
+  2: { bg: 'sky', proof: { key: 'statue', at: 0.4, len: 's2+1', label: 'ASLI · STATUE OF UNITY, GUJARAT', credit: 'Veera.sj · Wikimedia · CC0', focus: [0.5, 0.35], zoom: 1.3 },
        hero: { emoji: '🇮🇳', anim: 'bob' }, big: { text: '31 OCT 2018', at: 's2+1', y: 520, size: 96, col: KB.RED } },
   3: { bg: 'sky', hero: { emoji: '📏', anim: 'pulse' },
        compare: { a: ['STATUE OF UNITY', 182], b: ['STATUE OF LIBERTY', 93], unit: 'm', at: 0.6, y: 430 } },

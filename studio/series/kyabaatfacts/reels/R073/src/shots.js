@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'sky', hero: { emoji: '🐘', anim: 'bob' }, hero2: { emoji: '🪞', at: 's2', anim: 'pulse' }, card: true },
   2: { bg: 'sky', hero: { emoji: '🐕', anim: 'shake' }, labels: [{ text: 'BAHUT KAM JAANWAR', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: "'YEH KAUN HAI?'", at: 's2+0.2', y: 560, size: 84 } },
-  3: { bg: 'sky', proof: { key: 'elephant', at: 0.4, len: 's2', label: 'ASLI · ASIAN ELEPHANT', credit: '', focus: [0.5, 0.45], zoom: 1.3 },
+  3: { bg: 'sky', proof: { key: 'elephant', at: 0.4, len: 's2', label: 'ASLI · ASIAN ELEPHANT', credit: 'Yathin S Krishnappa · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.45], zoom: 1.3 },
        hero: { emoji: '🪞', anim: 'pulse' }, big: { text: '2.5 METER UNCHA AAINA', at: 's2', y: 470, size: 70, col: KB.Y, stroke: 10 } },
   4: { bg: 'sky', hero: { emoji: '🐘', anim: 'bob' }, labels: [{ text: "SIR PE NISHAAN · 'HAPPY'", at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'APNA NISHAAN CHHUA!', at: 's2+0.3', y: 560, size: 80 }, kya: 's3' },

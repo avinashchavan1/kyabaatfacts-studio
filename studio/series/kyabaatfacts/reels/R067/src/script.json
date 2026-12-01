@@ -206,5 +206,14 @@
   "#IndianFood",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_jalebi.jpg",
+   "what": "Fresh jalebis",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=3503578",
+   "license": "Public domain",
+   "credit": "Haroldandkumar at English Wikipedia / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
 }

@@ -216,5 +216,14 @@
   "#History",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_board.jpg",
+   "what": "A Gyan Chaupar board (Ashmolean Museum) (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=199221694",
+   "license": "Public domain",
+   "credit": "Unknown authorUnknown author / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }

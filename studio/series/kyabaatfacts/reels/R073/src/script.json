@@ -214,5 +214,14 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_elephant.jpg",
+   "what": "An Asian elephant, Bandipur",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=24916395",
+   "license": "CC BY-SA 3.0",
+   "credit": "Yathin S Krishnappa / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }

@@ -41,7 +41,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R045 | Mangal laal kyun hai? Us par zang lagi hai! | Antriksh | **prepared** (art done) |
 | R046 | Ek desh jahan saal mein 13 mahine: Ethiopia | Ajeeb Duniya | **prepared** (photos TODO: adey) |
 | R047 | 'Rupee' ka matlab kya hai? Chaandi! | Shabdon Ki Kahani | **prepared** (art done) |
-| R048 | Chai India mein popular kaise hui? Ek ad campaign se! | Khaane Ka Itihaas | **prepared** (photos TODO: garden) |
+| R048 | Chai India mein popular kaise hui? Ek ad campaign se! | Khaane Ka Itihaas | **prepared** (art done) |
 | R049 | Har aankh mein ek andha dhabba hai - aur tumhe dikhta nahi! | Dimaag Ka Khel | **prepared** (no photos: drawn X-and-dot test card) |
 | R050 | Tumhari har doosri saans samundar ki den hai | Samundar Ke Raaz | **prepared** (art done) |
 | R051 | Gandhi ji ki photo notes pe kab aayi? | Paise Ki Kahani | **prepared** (no photos: drawn note; real notes and the 1946 photo break the photo rules) |
@@ -54,19 +54,19 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R058 | GPS ko sahi chalne ke liye Einstein ki theory chahiye! | Tech Ka Jaadu | **prepared** (no photos: none openly licensed found) |
 | R059 | Rongte kyun khade hote hain? | Sharir Ka Sach | **prepared** (photos TODO: bumps) |
 | R060 | Kalinga ki jung ne Ashoka ko kaise badal diya | Itihaas Ke Raaz | **prepared** (photos TODO: capital) |
-| R061 | Statue of Unity: 182 meter - duniya ki sabse oonchi murti | Duniya Ke Record | **prepared** (photos TODO: statue) |
+| R061 | Statue of Unity: 182 meter - duniya ki sabse oonchi murti | Duniya Ke Record | **prepared** (art done) |
 | R062 | Barf paani pe kyun tairti hai? | Aisa Kyun? | **prepared** (art done) |
-| R063 | Snakes & Ladders aur Ludo - dono India ke khel! | Kisne Banaya? | **prepared** (photos TODO: board, court) |
+| R063 | Snakes & Ladders aur Ludo - dono India ke khel! | Kisne Banaya? | **prepared** (photos TODO: court) |
 | R064 | Space station pe din mein 16 baar suraj ugta hai | Antriksh | **prepared** (art done) |
 | R065 | Nepal ka jhanda chaukor kyun nahi? | Ajeeb Duniya | **prepared** (no photos: flag drawn) |
 | R066 | Namaste ka asli matlab kya hai? | Shabdon Ki Kahani | **prepared** (photos TODO: hands) |
-| R067 | Jalebi ka safar: Persia se Bharat | Khaane Ka Itihaas | **prepared** (photos TODO: jalebi) |
+| R067 | Jalebi ka safar: Persia se Bharat | Khaane Ka Itihaas | **prepared** (art done) |
 | R068 | Dimaag khud dard mehsoos nahi karta | Dimaag Ka Khel | **prepared** (no photos: surgery photos show people) |
 | R069 | Duniya ka sabse bada jharna samundar ke andar hai! | Samundar Ke Raaz | **prepared** (no photos: invisible underwater) |
 | R070 | Shatranj ke 64 khaane aur chawal ke daane | Numbers Ka Jaadu | **prepared** (no photos: the maths is the visual) |
 | R071 | Anandibai Joshi: Bharat ki pehli mahila doctors mein se ek | Bharat Ka Pehla | **prepared** (no photos: portraits show a person) |
 | R072 | Agar chand gayab ho jaaye toh? | Agar Aisa Ho Toh? | **prepared** (art done) |
-| R073 | Haathi aaine mein khud ko pehchaan lete hain | Jaanwaron Ki Duniya | **prepared** (photos TODO: elephant) |
+| R073 | Haathi aaine mein khud ko pehchaan lete hain | Jaanwaron Ki Duniya | **prepared** (art done) |
 | R074 | Ladakh ki Magnetic Hill: gaadi upar kyun chadhti hai? | Desh Ke Ajoobe | **prepared** (no photos: viewpoint has signage) |
 | R075 | Saand laal rang se bhadakta hai? Myth! | Myth or Fact? | **prepared** (no photos: bullfight photos show people) |
 | R076 | Wi-Fi ka 'Fi' kisi cheez ka short form nahi hai! | Tech Ka Jaadu | **prepared** (no photos: logos are trademarks) |

@@ -223,5 +223,14 @@
   "#India",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_statue.jpg",
+   "what": "The Statue of Unity, Gujarat",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=108079445",
+   "license": "CC0",
+   "credit": "Veera.sj / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

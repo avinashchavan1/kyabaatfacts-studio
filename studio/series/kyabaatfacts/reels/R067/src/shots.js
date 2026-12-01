@@ -22,7 +22,7 @@ const VIS = {
        stamp: { text: "'KITAB AL-TABIKH'", at: 's2+0.1', y: 560, size: 78 } },
   4: { bg: 'yellow', hero: { emoji: '🪔', anim: 'pulse' }, big: { text: '~1450 · BHARAT', at: 0.4, until: 's2', y: 520, size: 96, col: KB.RED },
        stamp: { text: 'DAAWAT MEIN JALEBI!', at: 's2+0.3', y: 560, size: 78 }, kya: 's3' },
-  5: { bg: 'yellow', proof: { key: 'jalebi', at: 0.4, len: 's2+1', label: 'ASLI · GARMA-GARAM JALEBI', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  5: { bg: 'yellow', proof: { key: 'jalebi', at: 0.4, len: 's2+1', label: 'ASLI · GARMA-GARAM JALEBI', credit: 'Haroldandkumar at English Wikipedia · Wikimedia · Public domain', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '🎉', anim: 'pulse' }, stamp: { text: 'POORI DESI!', at: 's2+1', y: 560, size: 90 } },
   6: { bg: 'yellow', draw: (c, u, t) => r67Jalebi(c, u, t), labels: [{ text: 'AGLI BAAR JALEBI KHAAO...', at: 0.2, until: 's2' }],
        stamp: { text: '1000 SAAL KA SAFAR!', at: 's2+0.3' } },

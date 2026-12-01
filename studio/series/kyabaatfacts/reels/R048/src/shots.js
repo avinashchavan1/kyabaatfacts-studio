@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'yellow', hero: { emoji: '☕', anim: 'bob' }, hero2: { emoji: '🤷', at: 's2', anim: 'shake' }, card: true },
   2: { bg: 'sky', hero: { emoji: '🌿', anim: 'bob' }, labels: [{ text: 'ASSAM KE JUNGLE', at: 0.2, until: 's2', fill: KB.Y }],
        big: { text: '1823', at: 's2+0.2', y: 600, size: 120, col: KB.RED } },
-  3: { bg: 'sky', proof: { key: 'garden', at: 0.4, len: 's2', label: 'ASLI · ASSAM KA CHAI BAAGAN', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  3: { bg: 'sky', proof: { key: 'garden', at: 0.4, len: 's2', label: 'ASLI · ASSAM KA CHAI BAAGAN', credit: 'Bidyut Gogoi · Wikimedia · CC BY 2.0', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '🚢', anim: 'fly' }, counter: { to: 90, unit: '% FASAL VIDESH!', at: 's2+0.2', dur: 1.2, y: 620, col: KB.RED } },
   4: { bg: 'yellow', hero: { emoji: '🚂', anim: 'fly' }, labels: [{ text: '1930s · TEA CAMPAIGN', at: 0.2, until: 's2', fill: KB.Y }],
        list: { items: ['STATION PE MUFT CHAI', 'BANANE KE POSTER', 'CHAI VANS'], at: 's2', gap: 1.0, y: 380 },

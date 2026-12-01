@@ -222,6 +222,14 @@
    "license": "CC BY 4.0",
    "credit": "Navaneethpp / Wikimedia Commons",
    "shot": 5
+  },
+  {
+   "file": "src/proof_garden.jpg",
+   "what": "A tea garden in Assam",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=117301550",
+   "license": "CC BY 2.0",
+   "credit": "Bidyut Gogoi / Wikimedia Commons",
+   "shot": 3
   }
  ]
 }
