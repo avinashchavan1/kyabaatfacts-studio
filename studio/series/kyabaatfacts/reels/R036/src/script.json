@@ -1,0 +1,240 @@
+{
+ "reel": "R036",
+ "title": "Sharks are older than trees",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Live Science · ScienceBlog · Discover Wildlife",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Live Science · ScienceBlog · Discover Wildlife",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Jaanwaron Ki Duniya",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The oldest shark-like scales are about 450 million years old (Late Ordovician; debated), and the earliest undisputed shark scales about 420 million years old",
+   "ref": "Live Science; Discover Wildlife (NHM curator)",
+   "sources": [
+    "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees",
+    "https://www.discoverwildlife.com/prehistoric-life/are-sharks-older-than-trees"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The earliest trees (e.g. Archaeopteris, fossil forests in New York state) date to about 385-390 million years ago",
+   "ref": "Live Science; EarthDate",
+   "sources": [
+    "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees",
+    "https://www.earthdate.org/files/000/003/914/EarthDate_377_C.pdf"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "When sharks first appeared, land plants were only small mosses and liverworts a few centimetres tall",
+   "ref": "ScienceBlog; Live Science",
+   "sources": [
+    "https://scienceblog.com/d-sharks-have-existed-for-roughly-450-million-years-and-for-the-first-60-million-of-them-there-wasnt-a-single-tree-anywhere-on-the-planet-just-mosses-and-liverworts-a-few-centimetres-tall/",
+    "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Sharks survived several mass extinctions (sources say four or five), including the one that ended the dinosaurs",
+   "ref": "Discover Wildlife; Smithsonian",
+   "sources": [
+    "https://www.discoverwildlife.com/prehistoric-life/what-was-the-first-ever-shark",
+    "https://www.smithsonianmag.com/legacy_blog/respect-sharks-are-older-than-trees/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Modern shark groups appeared about 195 million years ago (Jurassic)",
+   "ref": "Live Science",
+   "sources": [
+    "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "शार्क, पेड़ों से भी पुरानी हैं! हाँ, धरती पे पहला पेड़ उगने से पहले, समुंदर में शार्क तैर रही थीं!",
+   "en": "Sharks are older than trees! Yes, before the first tree grew on Earth, sharks were swimming in the sea!",
+   "units": [
+    "[excited] शार्क, पेड़ों से भी पुरानी हैं!",
+    "[curious] हाँ, धरती पे पहला पेड़ उगने से पहले, समुंदर में शार्क तैर रही थीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SHARK PEDON SE PURANI!",
+     null
+    ],
+    [
+     "SACH MEIN!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Live Science · Discover Wildlife",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "शार्क जैसे जीवों के सबसे पुराने निशान, करीब पैंतालीस करोड़ साल पुराने हैं... और बिना किसी शक वाले, शार्क के छोटे-छोटे छिलके, करीब बयालीस करोड़ साल पुराने!",
+   "en": "The oldest traces of shark-like animals are about 450 million years old... and undisputed shark scales are about 420 million years old!",
+   "units": [
+    "[curious] शार्क जैसे जीवों के सबसे पुराने निशान, करीब पैंतालीस करोड़ साल पुराने हैं...",
+    "[serious] और बिना किसी शक वाले, शार्क के छोटे-छोटे छिलके, करीब बयालीस करोड़ साल पुराने!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science · Natural History Museum (via Discover Wildlife)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और पहला पेड़? करीब अड़तीस-उनतालीस करोड़ साल पहले! अमेरिका में मिले, पत्थर बन चुके एक पुराने जंगल से ये पता चला!",
+   "en": "And the first tree? About 385 to 390 million years ago! We know from an ancient fossil forest found in the US!",
+   "units": [
+    "[curious] और पहला पेड़?",
+    "[amazed] करीब अड़तीस-उनतालीस करोड़ साल पहले! अमेरिका में मिले, पत्थर बन चुके एक पुराने जंगल से ये पता चला!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science · EarthDate"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "यानी शार्क, पेड़ों से करोड़ों साल पहले से हैं... तब ज़मीन पे बस छोटी-छोटी काई जैसे पौधे थे, कुछ सेंटीमीटर ऊँचे! क्या बात है!",
+   "en": "So sharks have been around tens of millions of years longer than trees... back then the land had only tiny moss-like plants, a few centimetres tall! Kya baat hai!",
+   "units": [
+    "[curious] यानी शार्क, पेड़ों से करोड़ों साल पहले से हैं...",
+    "[amazed] तब ज़मीन पे बस छोटी-छोटी काई जैसे पौधे थे, कुछ सेंटीमीटर ऊँचे!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "ScienceBlog · Live Science",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और इतने करोड़ सालों में, धरती पे कई बार भारी विनाश हुआ... डायनासोर ख़त्म हो गए, पर शार्क बच गईं!",
+   "en": "And over those hundreds of millions of years, Earth went through several mass extinctions... the dinosaurs died out, but sharks survived!",
+   "units": [
+    "[curious] और इतने करोड़ सालों में, धरती पे कई बार भारी विनाश हुआ...",
+    "[amazed] डायनासोर ख़त्म हो गए, पर शार्क बच गईं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Discover Wildlife · Smithsonian"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "हाँ, आज वाली शार्क की नस्लें बाद में आईं, करीब साढ़े उन्नीस करोड़ साल पहले. पर अगली बार कोई पेड़ को सबसे पुराना बोले... बोलना: शार्क उससे भी पुरानी है!",
+   "en": "Yes, today's shark groups came later, about 195 million years ago. But next time someone calls trees ancient... say: sharks are even older!",
+   "units": [
+    "[serious] हाँ, आज वाली शार्क की नस्लें बाद में आईं, करीब साढ़े उन्नीस करोड़ साल पहले.",
+    "[playfully] पर अगली बार कोई पेड़ को सबसे पुराना बोले... बोलना: शार्क उससे भी पुरानी है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] शार्क, पेड़ों से भी पुरानी हैं!",
+   "en": "Sharks are older than trees!",
+   "card": [
+    "SHARK PEDON SE PURANI!",
+    "SACH MEIN!"
+   ]
+  },
+  {
+   "hi": "[amazed] जब धरती पे एक भी पेड़ नहीं था... तब भी समुंदर में शार्क थीं!",
+   "en": "When there wasn't a single tree on Earth, there were sharks!",
+   "card": [
+    "EK BHI PED NAHI THA...",
+    "SHARK THI!"
+   ]
+  },
+  {
+   "hi": "[dramatically] डायनासोर ख़त्म हो गए... पर शार्क आज भी तैर रही हैं!",
+   "en": "Dinosaurs died out, sharks still swim!",
+   "card": [
+    "DINOSAUR GAYE",
+    "SHARK BACHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SHARK PEDON SE PURANI!",
+  "stamp": "SACH MEIN!",
+  "line": "Sharks are older than trees",
+  "badge": "JAANWARON KI DUNIYA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Deep, ancient, adventurous ocean underscore: low cello drones and slow tribal drums like a gliding shark, a sense of vast deep time, a primeval forest texture for the first trees, a big awe-filled swell at the 'only tiny moss on land back then' reveal around 30 seconds, a dramatic hit for the extinctions, ending bold and fun. No vocals."
+ },
+ "avoid": [
+  "'sharks are 450 million years old' as certain",
+  "'today's sharks are older than trees' (modern groups are younger)",
+  "an exact mass-extinction count"
+ ],
+ "verify_note": "Shark lineage: shark-like scales ~450 Ma (debated), undisputed ~420 Ma; first trees ~385-390 Ma; only small mosses then; survived several mass extinctions; modern sharks ~195 Ma.",
+ "caption": "Shark pedon se bhi purani hai! 🦈🌳\n\n🌊 Shark jaise jeevon ke sabse puraane nishaan ~45 crore saal puraane (aur bina shak waale ~42 crore). Pehla ped? ~38-39 crore saal pehle! Tab zameen pe bas chhoti-chhoti kaai thi. Kai mahavinaash aaye, dinosaur khatam ho gaye, par shark bach gayi. (Haan, aaj ki shark ki nasl ~19.5 crore saal purani hai.)\n\nSources: Live Science, Discover Wildlife, EarthDate, Smithsonian.\n\nComment karo: tumhara favourite samundari jaanwar? 👇",
+ "youtube_title": "Shark Pedon Se Bhi Purani Hai! 🦈 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Favourite samundari jaanwar? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#JaanwaronKiDuniya",
+  "#Sharks",
+  "#Animals",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}

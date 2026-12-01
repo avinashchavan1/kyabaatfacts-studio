@@ -29,7 +29,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R033 | Sirf 23 log, aur 50% chance ki do ka birthday same! | Numbers Ka Jaadu | **prepared** (no photos: maths diagram) |
 | R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | **prepared** (photos TODO: csmt, steam) |
 | R035 | Agar suraj achanak bujh jaaye toh? 8 minute tak pata hi nahi chalega | Agar Aisa Ho Toh? | **prepared** (art done) |
-| R036 | Sharks are older than trees | Jaanwaron Ki Duniya | todo |
+| R036 | Sharks are older than trees | Jaanwaron Ki Duniya | **prepared** (photos TODO: shark, fossil) |
 | R037 | Howrah Bridge: ek bhi nut-bolt nahi! | Desh Ke Ajoobe | todo |
 | R038 | Brihadeeswarar ki parchhai zameen pe nahi padti? | Myth or Fact? | todo |
 | R039 | QR code thoda phat jaaye phir bhi scan kyun ho jaata hai? | Tech Ka Jaadu | todo |
