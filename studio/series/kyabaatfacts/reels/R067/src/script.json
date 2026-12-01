@@ -1,0 +1,210 @@
+{
+ "reel": "R067",
+ "title": "Jalebi ka safar: Persia se Bharat",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Hobson-Jobson · The Better India · Live History India (P.K. Gode)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Hobson-Jobson · The Better India · Live History India (P.K. ",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Khaane Ka Itihaas",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "'Jalebi' derives from Arabic zulabiya / Persian zolbiya (Hobson-Jobson; K.T. Achaya)",
+   "ref": "Hobson-Jobson; K.T. Achaya (via Live History India)",
+   "sources": [
+    "https://www.livehistoryindia.com/story/history-in-a-dish/jalebi-the-swirls-of-history/",
+    "https://en.wikipedia.org/wiki/Jalebi"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The earliest known zalabiya recipe is in the 10th-century Arabic cookbook Kitab al-Tabikh by Ibn Sayyar al-Warraq",
+   "ref": "The Better India; Wikipedia",
+   "sources": [
+    "https://thebetterindia.com/229721/jalebi-food-history-origin-persia-indian-desserts-recipe-say143",
+    "https://en.wikipedia.org/wiki/Jalebi"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Jain text Priyamkarnrpakatha by Jinasura (c. 1450 CE) mentions jalebi at a rich merchant's dinner (identified by P.K. Gode)",
+   "ref": "Live History India (P.K. Gode)",
+   "sources": [
+    "https://www.livehistoryindia.com/story/history-in-a-dish/jalebi-the-swirls-of-history/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "हमारी फ़ेवरेट जलेबी... असल में पश्चिम एशिया से आई है!",
+   "en": "Our favourite jalebi... originally came from West Asia!",
+   "units": [
+    "[excited] हमारी फ़ेवरेट जलेबी...",
+    "[amazed] असल में पश्चिम एशिया से आई है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "JALEBI KAHAN SE AAYI?",
+     null
+    ],
+    [
+     "PASHCHIM ASIA SE!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "इसका नाम आया है अरबी शब्द 'ज़ुलाबिया'... या फ़ारसी 'ज़ोलबिया' से!",
+   "en": "Its name comes from the Arabic word 'zulabiya', or the Persian 'zolbiya'.",
+   "units": [
+    "[curious] इसका नाम आया है अरबी शब्द 'ज़ुलाबिया'...",
+    "[playfully] या फ़ारसी 'ज़ोलबिया' से!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Hobson-Jobson (1903) · K.T. Achaya"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "ज़लाबिया की रेसिपी, दसवीं सदी की एक अरबी कुकबुक में मिलती है... 'किताब अल-तबीख़'!",
+   "en": "A recipe for zalabiya appears in an Arabic cookbook from the 10th century, the 'Kitab al-Tabikh'!",
+   "units": [
+    "[curious] ज़लाबिया की रेसिपी, दसवीं सदी की एक अरबी कुकबुक में मिलती है...",
+    "[excited] 'किताब अल-तबीख़'!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Kitab al-Tabikh (Ibn Sayyar al-Warraq) via The Better India"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और भारत में, करीब चौदह सौ पचास में, एक जैन ग्रंथ में... एक अमीर व्यापारी की दावत में जलेबी परोसी गई! क्या बात है!",
+   "en": "And in India, around 1450, a Jain text describes jalebi being served at a rich merchant's feast! Kya baat hai!",
+   "units": [
+    "[curious] और भारत में, करीब चौदह सौ पचास में, एक जैन ग्रंथ में...",
+    "[amazed] एक अमीर व्यापारी की दावत में जलेबी परोसी गई!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Priyamkarnrpakatha (Jinasura) via Live History India · P.K. Gode",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पाँच सौ साल में, ये पूरी तरह भारतीय बन गई... गली की दुकान से त्योहारों तक, कुरकुरी और चाशनी से भरी!",
+   "en": "Over 500 years it became completely Indian: from street stalls to festivals, crispy and full of syrup!",
+   "units": [
+    "[playfully] पाँच सौ साल में, ये पूरी तरह भारतीय बन गई...",
+    "[excited] गली की दुकान से त्योहारों तक, कुरकुरी और चाशनी से भरी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live History India"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार गरम जलेबी खाओ... याद रखना, वो हज़ार साल का सफ़र करके आई है!",
+   "en": "So next time you eat a hot jalebi... remember, it travelled a thousand years to reach you!",
+   "units": [
+    "[playfully] तो अगली बार गरम जलेबी खाओ...",
+    "[excited] याद रखना, वो हज़ार साल का सफ़र करके आई है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] हमारी फ़ेवरेट जलेबी, असल में पश्चिम एशिया से आई है!",
+   "en": "Jalebi came from West Asia!",
+   "card": [
+    "JALEBI KAHAN SE AAYI?",
+    "PASHCHIM ASIA SE!"
+   ]
+  },
+  {
+   "hi": "[amazed] जलेबी की रेसिपी, हज़ार साल से भी पुरानी है!",
+   "en": "The jalebi recipe is over 1,000 years old!",
+   "card": [
+    "JALEBI KI RECIPE",
+    "1000 SAAL PURAANI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "JALEBI KAHAN SE AAYI?",
+  "stamp": "PASHCHIM ASIA SE!",
+  "line": "The thousand-year journey of jalebi",
+  "badge": "KHAANE KA ITIHAAS",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Sweet, festive journey underscore: oud and santoor trading phrases like a Silk Road caravan, swirling melodic runs, a joyful dhol lift at the '1450 merchant's feast' reveal around 30 seconds, celebratory for the loop. No vocals."
+ },
+ "avoid": [
+  "'jalebi is not Indian' framing (it's Indian now)",
+  "unsourced old Sanskrit names"
+ ],
+ "verify_note": "Name from Arabic/Persian (Hobson-Jobson, Achaya); 10th-c. Kitab al-Tabikh recipe (The Better India); c.1450 Jain text mention (Live History India / P.K. Gode).",
+ "caption": "Hamari favourite jalebi asal mein Pashchim Asia se aayi hai! 🍥\n\nNaam aaya Arabi 'zulabiya' ya Faarsi 'zolbiya' se. Iski recipe 10vi sadi ki ek Arabi cookbook 'Kitab al-Tabikh' mein milti hai! Aur Bharat mein ~1450 ke ek Jain granth mein ek ameer vyaapaari ki daawat mein jalebi parosi gayi. 500 saal mein yeh poori desi ban gayi!\n\nSources: Live History India (P.K. Gode, K.T. Achaya), The Better India, Hobson-Jobson.\n\nComment karo: jalebi ke saath kya: rabdi, dahi ya fafda? 👇",
+ "youtube_title": "Jalebi Ka 1000 Saal Ka Safar! 🍥 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Jalebi ke saath kya? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KhaaneKaItihaas",
+  "#Jalebi",
+  "#FoodHistory",
+  "#IndianFood",
+  "#HindiFacts"
+ ],
+ "media": []
+}
