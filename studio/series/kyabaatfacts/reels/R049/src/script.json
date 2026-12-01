@@ -1,0 +1,219 @@
+{
+ "reel": "R049",
+ "title": "Har aankh mein ek andha dhabba hai, aur tumhe dikhta nahi!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Britannica · York University",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Britannica · York University",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Dimaag Ka Khel",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The optic disc, where the optic nerve leaves the eye, has no photoreceptors (rods or cones), creating a blind spot in each eye",
+   "ref": "Britannica; Athabasca University",
+   "sources": [
+    "https://www.britannica.com/science/blind-spot",
+    "https://psych.athabascau.ca/html/Psych289/Biotutorials/14/disk.shtml"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "We don't notice it because the two eyes' visual fields overlap and the brain fills in the missing part",
+   "ref": "Britannica",
+   "sources": [
+    "https://www.britannica.com/science/blind-spot"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Test: close the left eye, fix the right eye on an X with a dot to its right, change the distance and the dot disappears (right eye's blind spot lies right of centre)",
+   "ref": "York University; Athabasca University",
+   "sources": [
+    "https://www.yorku.ca/eye/blndspot.htm",
+    "https://psych.athabascau.ca/html/Psych289/Biotutorials/14/disk.shtml"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Everyone has a blind spot in each eye; it is normal",
+   "ref": "Britannica",
+   "sources": [
+    "https://www.britannica.com/science/blind-spot"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुम्हारी हर आँख में एक जगह है, जहाँ तुम्हें कुछ नहीं दिखता... और तुम्हें पता भी नहीं चलता!",
+   "en": "In each of your eyes there's a spot where you can't see anything... and you don't even notice!",
+   "units": [
+    "[excited] तुम्हारी हर आँख में एक जगह है, जहाँ तुम्हें कुछ नहीं दिखता...",
+    "[amazed] और तुम्हें पता भी नहीं चलता!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "HAR AANKH MEIN",
+     null
+    ],
+    [
+     "EK ANDHA DHABBA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "आँख के पीछे जहाँ से नस दिमाग़ की तरफ़ जाती है... वहाँ रोशनी पकड़ने वाले cells होते ही नहीं. इसे कहते हैं, ब्लाइंड स्पॉट.",
+   "en": "Where the nerve leaves the back of the eye for the brain, there are no light-sensing cells at all. That's the blind spot.",
+   "units": [
+    "[curious] आँख के पीछे जहाँ से नस दिमाग़ की तरफ़ जाती है...",
+    "[serious] वहाँ रोशनी पकड़ने वाले cells होते ही नहीं. इसे कहते हैं, ब्लाइंड स्पॉट."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Athabasca University"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "तो पता क्यों नहीं चलता? दोनों आँखें एक-दूसरे की कमी पूरी करती हैं... और दिमाग़ उस खाली जगह को, आसपास की तस्वीर से भर देता है!",
+   "en": "So why don't we notice? Both eyes cover for each other... and the brain fills the gap with what's around it!",
+   "units": [
+    "[curious] तो पता क्यों नहीं चलता?",
+    "[amazed] दोनों आँखें एक-दूसरे की कमी पूरी करती हैं... और दिमाग़ उस खाली जगह को, आसपास की तस्वीर से भर देता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "अभी ट्राई करो! बाईं आँख बंद करो, दाईं आँख से X को घूरो... और फ़ोन को धीरे-धीरे पास लाओ... एक जगह पे, डॉट ग़ायब हो जाएगा! क्या बात है!",
+   "en": "Try it now! Close your left eye, stare at the X with your right eye... and slowly bring the phone closer. At one point, the dot vanishes! Kya baat hai!",
+   "units": [
+    "[excited] अभी ट्राई करो! बाईं आँख बंद करो, दाईं आँख से X को घूरो...",
+    "[playfully] और फ़ोन को धीरे-धीरे पास लाओ... एक जगह पे, डॉट ग़ायब हो जाएगा!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "York University · Athabasca University (Mariotte test)",
+   "min": 11,
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "घबराओ मत, ये बिल्कुल नॉर्मल है. हर इंसान की दोनों आँखों में होता है!",
+   "en": "Don't worry, it's completely normal. Everyone has one in both eyes!",
+   "units": [
+    "[playfully] घबराओ मत, ये बिल्कुल नॉर्मल है.",
+    "[excited] हर इंसान की दोनों आँखों में होता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो याद रखना... तुम जो देखते हो, उसका थोड़ा हिस्सा, दिमाग़ बस बना रहा है!",
+   "en": "So remember... a small part of what you see, your brain is just making up!",
+   "units": [
+    "[playfully] तो याद रखना...",
+    "[excited] तुम जो देखते हो, उसका थोड़ा हिस्सा, दिमाग़ बस बना रहा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तुम्हारी हर आँख में एक जगह है, जहाँ तुम्हें कुछ नहीं दिखता!",
+   "en": "Each eye has a spot where you see nothing!",
+   "card": [
+    "HAR AANKH MEIN",
+    "EK ANDHA DHABBA!"
+   ]
+  },
+  {
+   "hi": "[playfully] ये डॉट अभी ग़ायब होने वाला है... ट्राई करो!",
+   "en": "This dot is about to vanish. Try it!",
+   "card": [
+    "YEH DOT",
+    "GAYAB HOGA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "HAR AANKH MEIN",
+  "stamp": "ANDHA DHABBA!",
+  "line": "Find your blind spot",
+  "badge": "DIMAAG KA KHEL",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Mysterious, playful brain-teaser underscore: plucky pizzicato, soft synth bubbles and a ticking clock, suspense through the explanation, a hushed pause during the test then a sparkly 'aha' lift when the dot vanishes around 35 seconds, light and fun for the loop. No vocals."
+ },
+ "avoid": [
+  "medical advice",
+  "claiming the blind spot is a defect"
+ ],
+ "verify_note": "Optic disc has no photoreceptors; fields overlap + brain fills in (Britannica); left eye closed + right eye on X → dot on the right vanishes (York U, Athabasca).",
+ "caption": "Tumhari har aankh mein ek andha dhabba hai, aur tumhe pata bhi nahi chalta! 👁️\n\nAankh ke peechhe jahan se nas dimaag tak jaati hai, wahan roshni pakadne wale cells hi nahi hote. Dono aankhein ek doosre ki kami poori karti hain, aur dimaag khaali jagah ko aaspaas ki tasveer se bhar deta hai.\n\n👉 Test: baayin aankh band karo, daayin aankh se X ko ghooro, phone dheere-dheere paas laao: dot gayab!\n\nSources: Britannica, York University, Athabasca University.\n\nComment karo: dot gayab hua? 👇",
+ "youtube_title": "Tumhari Aankh Mein Ek Andha Dhabba Hai! Abhi Test Karo 👁️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Dot gayab hua? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DimaagKaKhel",
+  "#BlindSpot",
+  "#Eyes",
+  "#Brain",
+  "#HindiFacts"
+ ],
+ "media": []
+}
