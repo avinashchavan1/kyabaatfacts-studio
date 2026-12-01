@@ -1,0 +1,239 @@
+{
+ "reel": "R023",
+ "title": "Pyaaz kaatne pe aansu kyun aate hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Live Science · Library of Congress",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Live Science · Library of Congress",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Aisa Kyun?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Cutting an onion breaks its cells; the enzyme alliinase breaks down sulfur compounds into 1-propenylsulfenic acid",
+   "ref": "Live Science; Library of Congress",
+   "sources": [
+    "https://www.livescience.com/why-slicing-onions-makes-you-cry",
+    "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A second enzyme, lachrymatory-factor synthase, converts it into syn-propanethial-S-oxide, a volatile gas (the 'lachrymatory factor')",
+   "ref": "Library of Congress; Smithsonian",
+   "sources": [
+    "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
+    "https://www.smithsonianmag.com/smart-news/researchers-finally-figure-out-onion-enzyme-makes-you-cry-180964325/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The gas reaches the eyes and irritates them, and tears are produced to flush the irritant",
+   "ref": "Live Science; Healthline",
+   "sources": [
+    "https://www.livescience.com/32299-why-does-slicing-onions-make-me-cry.html",
+    "https://www.healthline.com/health/why-do-onions-make-you-cry"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Studies from Japan showed that lachrymatory-factor synthase, a previously undiscovered enzyme, is the culprit",
+   "ref": "Library of Congress",
+   "sources": [
+    "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A sharp knife damages fewer cells (less irritant) and goggles protect the eyes",
+   "ref": "Live Science; Poison Control",
+   "sources": [
+    "https://www.livescience.com/why-slicing-onions-makes-you-cry",
+    "https://www.poison.org/articles/why-do-onions-make-you-cry"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "प्याज़ काटते ही आँसू? असल में प्याज़ तुम पे एक केमिकल गैस छोड़ता है! सुनो, ये होता कैसे है.",
+   "en": "Tears when you cut onions? The onion is actually releasing a chemical gas at you! Here's how it works.",
+   "units": [
+    "[excited] प्याज़ काटते ही आँसू? असल में प्याज़ तुम पे एक केमिकल गैस छोड़ता है!",
+    "[curious] सुनो, ये होता कैसे है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "PYAAZ KA 'GAS HAMLA'",
+     null
+    ],
+    [
+     "SACH MEIN!",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "प्याज़ की कोशिकाओं में सल्फ़र वाले केमिकल चुपचाप रखे होते हैं... चाकू चलते ही कोशिकाएँ फटती हैं, और एक एंज़ाइम उन्हें तोड़ने लगता है.",
+   "en": "Onion cells quietly store sulfur chemicals... the moment the knife cuts, the cells burst and an enzyme starts breaking them down.",
+   "units": [
+    "[curious] प्याज़ की कोशिकाओं में सल्फ़र वाले केमिकल चुपचाप रखे होते हैं...",
+    "[serious] चाकू चलते ही कोशिकाएँ फटती हैं, और एक एंज़ाइम उन्हें तोड़ने लगता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Library of Congress · Live Science"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "फिर दूसरा एंज़ाइम उसे एक उड़ने वाली गैस में बदल देता है... नाम ज़रा भारी है: प्रोपेनथियल एस-ऑक्साइड!",
+   "en": "Then a second enzyme turns it into a gas that floats in the air... its name is a mouthful: propanethial S-oxide!",
+   "units": [
+    "[amazed] फिर दूसरा एंज़ाइम उसे एक उड़ने वाली गैस में बदल देता है...",
+    "[curious] नाम ज़रा भारी है: प्रोपेनथियल एस-ऑक्साइड!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Library of Congress · Smithsonian"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "ये गैस हवा में उड़के तुम्हारी आँखों तक पहुँचती है... और आँखें जलन से बचने के लिए आँसू बहा देती हैं! क्या बात है!",
+   "en": "The gas drifts up to your eyes... and your eyes pour out tears to wash away the sting! Kya baat hai!",
+   "units": [
+    "[curious] ये गैस हवा में उड़के तुम्हारी आँखों तक पहुँचती है...",
+    "[amazed] और आँखें जलन से बचने के लिए आँसू बहा देती हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Live Science · Healthline",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और वो दूसरा एंज़ाइम? उसे जापान के वैज्ञानिकों ने खोजा था! उससे पहले, उसका किसी को पता ही नहीं था.",
+   "en": "And that second enzyme? Scientists in Japan discovered it! Before that, nobody even knew it existed.",
+   "units": [
+    "[curious] और वो दूसरा एंज़ाइम? उसे जापान के वैज्ञानिकों ने खोजा था!",
+    "[playfully] उससे पहले, उसका किसी को पता ही नहीं था."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Library of Congress"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "बचना है? तेज़ चाकू लो, कम कोशिकाएँ फटेंगी... या चश्मा पहन लो! और अगली बार आँसू आएँ, तो बोलना: ये प्याज़ का केमिकल हमला है!",
+   "en": "Want to avoid it? Use a sharp knife, fewer cells burst... or wear goggles! And next time the tears come, say: this is the onion's chemical attack!",
+   "units": [
+    "[playfully] बचना है? तेज़ चाकू लो, कम कोशिकाएँ फटेंगी... या चश्मा पहन लो!",
+    "[excited] और अगली बार आँसू आएँ, तो बोलना: ये प्याज़ का केमिकल हमला है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science · Poison Control"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] प्याज़ काटते ही आँसू? असल में प्याज़ तुम पे एक केमिकल गैस छोड़ता है!",
+   "en": "The onion releases a chemical gas at you!",
+   "card": [
+    "PYAAZ KA 'GAS HAMLA'",
+    "SACH MEIN!"
+   ]
+  },
+  {
+   "hi": "[curious] प्याज़ के आँसुओं के पीछे एक एंज़ाइम है... जिसे सालों तक कोई जानता ही नहीं था!",
+   "en": "An enzyme nobody knew about makes you cry!",
+   "card": [
+    "EK CHHUPA ENZYME",
+    "AANSU KA RAAZ!"
+   ]
+  },
+  {
+   "hi": "[playfully] प्याज़ काटते वक़्त रोना बंद करना है? पहले जानो क्यों रोते हो!",
+   "en": "Stop crying over onions: first know why!",
+   "card": [
+    "PYAAZ = AANSU",
+    "KYUN?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.5s",
+  "hook": "PYAAZ KA GAS HAMLA!",
+  "stamp": "AANSU KYUN?",
+  "line": "Why onions make you cry",
+  "badge": "AISA KYUN?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Playful kitchen-science underscore: bouncy pizzicato, light tabla and quirky chopping-sound percussion, a sneaky 'secret chemical' motif with low clarinet, a whooshing rise as the gas floats up around 20 seconds, a bright sparkly swell at the 'tears wash it away' reveal around 30 seconds, then a cheeky upbeat ending. No vocals."
+ },
+ "avoid": [
+  "'chill the onion' tip",
+  "a year for the discovery",
+  "'tear gas' as literal (it's an irritant, not the same chemical)"
+ ],
+ "verify_note": "Cut cells → alliinase → sulfenic acid → LF synthase → syn-propanethial-S-oxide (volatile) → eye irritation → tears; LF synthase found by Japanese researchers; sharp knife, goggles help.",
+ "caption": "Pyaaz kaatte hi aansu kyun? Kyunki pyaaz tum pe ek kemikal gas chhodta hai! 🧅😭\n\n🔪 Chaaku chalte hi koshikayein phatti hain, ek enzyme sulfur waale kemikal todta hai, doosra enzyme use udne waali gas (propanethial S-oxide) bana deta hai. Gas aankhon tak pahunchti hai aur aankhein aansu se use dho deti hain. Tez chaaku ya chashma = kam aansu!\n\nSources: Library of Congress, Live Science, Smithsonian, Healthline.\n\nComment karo: pyaaz kaatne ka tumhara jugaad kya hai? 👇",
+ "youtube_title": "Pyaaz Kaatne Pe Aansu Kyun Aate Hain? 🧅😭 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Pyaaz kaatne ka jugaad? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AisaKyun",
+  "#Onion",
+  "#Science",
+  "#Kitchen",
+  "#HindiFacts"
+ ],
+ "media": []
+}

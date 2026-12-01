@@ -16,7 +16,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (photos TODO: soda, pig) |
 | R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | **prepared** (photos TODO: golconda, replica, tower) |
 | R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | **prepared** (photos TODO: hills, knup) |
-| R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | todo |
+| R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | **prepared** (photos TODO: onion, cells) |
 | R024 | ₹ symbol kisne banaya? | Kisne Banaya? | todo |
 | R025 | Chandrayaan-3: India first at the Moon's south pole | Antriksh | todo |
 | R026 | Japan mein train 20 second jaldi gayi - aur company ne maafi maangi! | Ajeeb Duniya | todo |
