@@ -1,0 +1,230 @@
+{
+ "reel": "R033",
+ "title": "Sirf 23 log, aur 50% chance ki do ka birthday same!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Birthday problem) · Science Buddies",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Birthday problem) · Science Buddies",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Numbers Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "With 23 people, the probability that at least two share a birthday is about 50.7%",
+   "ref": "Wikipedia (Birthday problem); Harvey Mudd Math Fun Facts",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Birthday_problem",
+    "https://math.hmc.edu/funfacts/?p=206"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The surprise comes from comparing every person with every other person, not just with one birthday",
+   "ref": "Science Buddies; Scientific American",
+   "sources": [
+    "https://www.sciencebuddies.org/stem-activities/the-birthday-paradox",
+    "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "23 people form 253 pairs (22+21+...+1)",
+   "ref": "Science Buddies; Scientific American",
+   "sources": [
+    "https://www.sciencebuddies.org/stem-activities/the-birthday-paradox",
+    "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "With 70 people the probability is about 99.9%",
+   "ref": "Wikipedia (Birthday problem); GeeksforGeeks",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Birthday_problem",
+    "https://www.geeksforgeeks.org/?p=132935"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "किसी कमरे में सिर्फ़ तेईस लोग हों... तो पचास प्रतिशत चांस है कि दो लोगों का बर्थडे एक ही दिन हो! पर साल में तो तीन सौ पैंसठ दिन होते हैं?",
+   "en": "Put just 23 people in a room... and there's a 50% chance two of them share a birthday! But there are 365 days in a year?",
+   "units": [
+    "[excited] किसी कमरे में सिर्फ़ तेईस लोग हों... तो पचास प्रतिशत चांस है कि दो लोगों का बर्थडे एक ही दिन हो!",
+    "[curious] पर साल में तो तीन सौ पैंसठ दिन होते हैं?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SIRF 23 LOG...",
+     null
+    ],
+    [
+     "50% CHANCE: SAME BIRTHDAY!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Wikipedia (Birthday problem) · Scientific American",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ट्रिक ये है: सिर्फ़ तुम्हारे बर्थडे से मिलान नहीं हो रहा... हर इंसान का, हर दूसरे इंसान से मिलान हो रहा है!",
+   "en": "Here's the trick: it's not just your birthday being matched... every person is being compared with every other person!",
+   "units": [
+    "[curious] ट्रिक ये है: सिर्फ़ तुम्हारे बर्थडे से मिलान नहीं हो रहा...",
+    "[amazed] हर इंसान का, हर दूसरे इंसान से मिलान हो रहा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Science Buddies"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "तो तेईस लोगों में कितनी जोड़ियाँ बनती हैं? पूरी दो सौ तिरेपन!",
+   "en": "So how many pairs do 23 people make? A full 253!",
+   "units": [
+    "[curious] तो तेईस लोगों में कितनी जोड़ियाँ बनती हैं?",
+    "[amazed] पूरी दो सौ तिरेपन!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Science Buddies · Scientific American"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "इतनी सारी जोड़ियों में, कहीं न कहीं मैच होना आसान है... सटीक हिसाब लगाओ, तो चांस है पचास दशमलव सात प्रतिशत! क्या बात है!",
+   "en": "With so many pairs, a match somewhere is easy... do the exact maths and the chance is 50.7 percent! Kya baat hai!",
+   "units": [
+    "[curious] इतनी सारी जोड़ियों में, कहीं न कहीं मैच होना आसान है...",
+    "[amazed] सटीक हिसाब लगाओ, तो चांस है पचास दशमलव सात प्रतिशत!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Birthday problem)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और कमरे में सत्तर लोग हों तो? चांस हो जाता है, निन्यानवे दशमलव नौ प्रतिशत! लगभग पक्का!",
+   "en": "And if there are 70 people in the room? The chance becomes 99.9 percent! Almost certain!",
+   "units": [
+    "[curious] और कमरे में सत्तर लोग हों तो?",
+    "[amazed] चांस हो जाता है, निन्यानवे दशमलव नौ प्रतिशत! लगभग पक्का!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Birthday problem)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली क्लास या शादी में, तेईस लोग गिनो... और चेक करो, किसी दो का बर्थडे एक निकलता है या नहीं!",
+   "en": "So at your next class or wedding, count 23 people... and check whether two of them share a birthday!",
+   "units": [
+    "[playfully] तो अगली क्लास या शादी में, तेईस लोग गिनो...",
+    "[excited] और चेक करो, किसी दो का बर्थडे एक निकलता है या नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] किसी कमरे में सिर्फ़ तेईस लोग हों... तो पचास प्रतिशत चांस है कि दो का बर्थडे एक ही दिन हो!",
+   "en": "Just 23 people: 50% chance two share a birthday!",
+   "card": [
+    "SIRF 23 LOG...",
+    "50% CHANCE: SAME BIRTHDAY!"
+   ]
+  },
+  {
+   "hi": "[amazed] सत्तर लोगों की पार्टी में, दो का बर्थडे एक होना लगभग पक्का है!",
+   "en": "At a party of 70, a shared birthday is almost certain!",
+   "card": [
+    "70 LOG KI PARTY",
+    "SAME BIRTHDAY: PAKKA!"
+   ]
+  },
+  {
+   "hi": "[curious] तीन सौ पैंसठ दिन... पर बर्थडे मैच के लिए सिर्फ़ तेईस लोग काफ़ी? कैसे?",
+   "en": "365 days, but 23 people are enough? How?",
+   "card": [
+    "365 DIN...",
+    "SIRF 23 LOG KAAFI?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SIRF 23 LOG",
+  "stamp": "50% SAME BIRTHDAY!",
+  "line": "The birthday paradox",
+  "badge": "NUMBERS KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Playful, puzzle-like maths underscore: ticking pizzicato and celesta, a curious 'hmm?' motif under the question, a cascading arpeggio that builds as the 253 lines draw in, a bright party-like swell at the '50.7 percent' reveal around 30 seconds, then a festive, bouncy ending. No vocals."
+ },
+ "avoid": [
+  "betting/gambling framing",
+  "the 50.05% approximation as the exact figure"
+ ],
+ "verify_note": "23 people → 50.7% chance of a shared birthday (exact); 253 pairs; 70 people → 99.9%; assumes 365 equally likely days.",
+ "caption": "Kamre mein sirf 23 log hon... toh 50% chance hai ki do ka birthday ek hi din ho! 🎂\n\n🔢 Trick: sirf tumhara birthday nahi, har insaan ka har doosre se milaan hota hai. 23 logon mein 253 jodiyan banti hain! Sateek hisaab: 50.7%. Aur 70 log hon toh 99.9%: lagbhag pakka! (Maan ke chalte hain ki saal ke 365 din barabar hain.)\n\nSources: Wikipedia (Birthday problem), Scientific American, Science Buddies, Harvey Mudd College.\n\nComment karo: tumhari class mein kisi ka birthday tumhare saath match hua? 👇",
+ "youtube_title": "Sirf 23 Log, 50% Chance Same Birthday! 🎂 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kisi ka birthday tumhare saath match hua? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#NumbersKaJaadu",
+  "#Maths",
+  "#BirthdayParadox",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
