@@ -27,7 +27,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R031 | Samundar ki zameen ka 70% hissa ab tak naapa hi nahi gaya | Samundar Ke Raaz | **prepared** (photos TODO: ship) |
 | R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | Paise Ki Kahani | **prepared** (photos TODO: cotton) |
 | R033 | Sirf 23 log, aur 50% chance ki do ka birthday same! | Numbers Ka Jaadu | **prepared** (no photos: maths diagram) |
-| R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | todo |
+| R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | **prepared** (photos TODO: csmt, steam) |
 | R035 | Agar suraj achanak bujh jaaye toh? 8 minute tak pata hi nahi chalega | Agar Aisa Ho Toh? | todo |
 | R036 | Sharks are older than trees | Jaanwaron Ki Duniya | todo |
 | R037 | Howrah Bridge: ek bhi nut-bolt nahi! | Desh Ke Ajoobe | todo |

@@ -1,0 +1,232 @@
+{
+ "reel": "R034",
+ "title": "Bharat ki pehli train: 1853, Bombay se Thane",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Free Press Journal · Wikipedia (Bori Bunder) · Tribune · The Quint",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Free Press Journal · Wikipedia (Bori Bunder) · Tribune · The",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Bharat Ka Pehla",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "India's first passenger train ran on 16 April 1853 from Bori Bunder (Bombay) to Thane, about 34 km",
+   "ref": "Free Press Journal; The Quint; All India Radio",
+   "sources": [
+    "https://www.freepressjournal.in/mumbai/on-this-day-indias-1st-passenger-train-ran-between-mumbai-thane-in-1853-marking-birth-of-railways",
+    "https://www.thequint.com/voices/blogs/165-yrs-later-heres-a-look-back-at-indias-first-passenger-train",
+    "https://www.newsonair.gov.in/railway-minister-ashwini-vaishnaw-commemorates-173rd-anniversary-of-indias-first-passenger-train/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Bori Bunder station was later rebuilt as Victoria Terminus (now Chhatrapati Shivaji Maharaj Terminus)",
+   "ref": "Wikipedia (Bori Bunder)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bori_Bunder_railway_station"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "About 400 passengers travelled; the train was hauled by three steam locomotives named Sahib, Sultan and Sindh",
+   "ref": "Tribune; The Quint",
+   "sources": [
+    "https://www.tribuneindia.com/news/anniversary/first-train-in-india-mumbai-to-thane/",
+    "https://www.thequint.com/voices/blogs/165-yrs-later-heres-a-look-back-at-indias-first-passenger-train"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It was operated by the Great Indian Peninsula Railway; earlier experimental lines existed (e.g. near Chennai, 1836) but this was the first passenger train",
+   "ref": "The Quint; Gulf News",
+   "sources": [
+    "https://www.thequint.com/voices/blogs/165-yrs-later-heres-a-look-back-at-indias-first-passenger-train",
+    "https://gulfnews.com/amp/story/world%2Fasia%2Findia%2Findian-railways-celebrates-165th-birthday-1.2206434"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "सोलह अप्रैल अठारह सौ तिरेपन... भारत की पहली पैसेंजर ट्रेन चली! कहाँ से कहाँ? बम्बई से ठाणे!",
+   "en": "16 April 1853... India's first passenger train ran! From where to where? Bombay to Thane!",
+   "units": [
+    "[excited] सोलह अप्रैल अठारह सौ तिरेपन... भारत की पहली पैसेंजर ट्रेन चली!",
+    "[curious] कहाँ से कहाँ? बम्बई से ठाणे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "1853 · BHARAT KI PEHLI TRAIN",
+     null
+    ],
+    [
+     "BOMBAY → THANE!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Free Press Journal · The Quint · All India Radio",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ट्रेन चली बोरी बंदर से... जहाँ आज छत्रपति शिवाजी महाराज टर्मिनस है. और ठाणे तक का सफ़र था, करीब चौंतीस किलोमीटर!",
+   "en": "It started from Bori Bunder... where Chhatrapati Shivaji Maharaj Terminus stands today. And the trip to Thane was about 34 kilometres!",
+   "units": [
+    "[curious] ट्रेन चली बोरी बंदर से... जहाँ आज छत्रपति शिवाजी महाराज टर्मिनस है.",
+    "[amazed] और ठाणे तक का सफ़र था, करीब चौंतीस किलोमीटर!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "The Quint · Wikipedia (Bori Bunder)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "उसमें सवार थे, करीब चार सौ लोग... और उसे खींच रहे थे, तीन भाप के इंजन!",
+   "en": "About 400 people were on board... and three steam engines were pulling it!",
+   "units": [
+    "[curious] उसमें सवार थे, करीब चार सौ लोग...",
+    "[excited] और उसे खींच रहे थे, तीन भाप के इंजन!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "The Quint · Tribune"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और उन तीन इंजनों के नाम? साहिब, सुल्तान, और सिंध! क्या बात है!",
+   "en": "And the names of those three engines? Sahib, Sultan and Sindh! Kya baat hai!",
+   "units": [
+    "[curious] और उन तीन इंजनों के नाम?",
+    "[amazed] साहिब, सुल्तान, और सिंध!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Tribune · Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ये ट्रेन ग्रेट इंडियन पेनिनसुला रेलवे ने चलाई थी. वैसे पटरियों पे प्रयोग इससे पहले भी हुए थे... पर यात्रियों वाली पहली ट्रेन यही थी!",
+   "en": "The train was run by the Great Indian Peninsula Railway. Track experiments had happened before... but this was the first train for passengers!",
+   "units": [
+    "[serious] ये ट्रेन ग्रेट इंडियन पेनिनसुला रेलवे ने चलाई थी.",
+    "[curious] वैसे पटरियों पे प्रयोग इससे पहले भी हुए थे... पर यात्रियों वाली पहली ट्रेन यही थी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "The Quint · Gulf News"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार ट्रेन में बैठो... याद रखना, ये सफ़र साहिब, सुल्तान और सिंध से शुरू हुआ था!",
+   "en": "So next time you board a train... remember, this journey began with Sahib, Sultan and Sindh!",
+   "units": [
+    "[playfully] तो अगली बार ट्रेन में बैठो...",
+    "[excited] याद रखना, ये सफ़र साहिब, सुल्तान और सिंध से शुरू हुआ था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] सोलह अप्रैल अठारह सौ तिरेपन... भारत की पहली पैसेंजर ट्रेन चली!",
+   "en": "16 April 1853: India's first passenger train!",
+   "card": [
+    "1853 · BHARAT KI PEHLI TRAIN",
+    "BOMBAY → THANE!"
+   ]
+  },
+  {
+   "hi": "[amazed] भारत की पहली ट्रेन के इंजनों के नाम थे... साहिब, सुल्तान और सिंध!",
+   "en": "India's first train's engines: Sahib, Sultan and Sindh!",
+   "card": [
+    "PEHLI TRAIN KE ENGINE",
+    "SAHIB · SULTAN · SINDH!"
+   ]
+  },
+  {
+   "hi": "[curious] भारत की पहली ट्रेन बस चौंतीस किलोमीटर चली थी... कहाँ से कहाँ?",
+   "en": "India's first train ran just 34 km. Where?",
+   "card": [
+    "SIRF 34 KM",
+    "PEHLI TRAIN!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "BHARAT KI PEHLI TRAIN",
+  "stamp": "1853!",
+  "line": "India's first passenger train",
+  "badge": "BHARAT KA PEHLA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Nostalgic, chugging railway underscore with Indian colour: a steam-train rhythm on brushed snare and dholak, harmonium and strings, a rising whistle-like flourish as the train sets off, a proud swell at the 'Sahib, Sultan and Sindh' reveal around 30 seconds, ending warm and patriotic. No vocals."
+ },
+ "avoid": [
+  "the carriage count",
+  "the exact departure time",
+  "'India's first railway' (it's the first passenger train)",
+  "photos with crowds"
+ ],
+ "verify_note": "16 Apr 1853, Bori Bunder (now CSMT) → Thane, ~34 km, ~400 passengers, 3 steam locos Sahib, Sultan, Sindh, GIPR; first passenger train (earlier experimental lines).",
+ "caption": "16 April 1853: Bharat ki pehli passenger train chali, Bombay se Thane! 🚂\n\n🏛️ Bori Bunder (aaj ka CSMT) se Thane, karib 34 km. Sawaar the lagbhag 400 log, aur kheench rahe the 3 bhaap ke engine: Sahib, Sultan aur Sindh! Chalaayi thi Great Indian Peninsula Railway ne.\n\nSources: Free Press Journal, The Quint, Tribune, All India Radio.\n\nComment karo: tumhara sabse lamba train safar kaunsa tha? 👇",
+ "youtube_title": "Bharat Ki Pehli Train: 1853 Bombay Se Thane! 🚂 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse lamba train safar? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#BharatKaPehla",
+  "#IndianRailways",
+  "#History",
+  "#Mumbai",
+  "#HindiFacts"
+ ],
+ "media": []
+}
