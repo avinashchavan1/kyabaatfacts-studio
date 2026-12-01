@@ -1,0 +1,228 @@
+{
+ "reel": "R062",
+ "title": "Barf paani pe kyun tairti hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Live Science · LibreTexts Chemistry",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Live Science · LibreTexts Chemistry",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Aisa Kyun?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Most substances are denser as solids; water is unusual: ice is less dense than liquid water",
+   "ref": "Live Science",
+   "sources": [
+    "https://www.livescience.com/chemistry/why-does-ice-float"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In ice, hydrogen bonds hold each molecule to four neighbours in an open hexagonal lattice; liquid water's bonds constantly break and re-form, packing molecules closer",
+   "ref": "LibreTexts Chemistry; Penn State",
+   "sources": [
+    "https://chem.libretexts.org/Courses/University_of_North_Texas/UNT%3A_CHEM_1410_-_General_Chemistry_for_Science_Majors_I/Text/08%3A_Properties_of_Organic_Compounds/8.12%3A_Ice_and_Water",
+    "https://courses.ems.psu.edu/matse81/node/2119"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Ice is about 9% less dense than water (~917 vs ~1,000 kg/m³)",
+   "ref": "Live Science; WorldAtlas",
+   "sources": [
+    "https://www.livescience.com/chemistry/why-does-ice-float",
+    "https://www.worldatlas.com/articles/why-does-ice-float.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Water is densest at about 4 °C; lakes freeze from the top with liquid water beneath",
+   "ref": "Live Science; WorldAtlas",
+   "sources": [
+    "https://www.livescience.com/chemistry/why-does-ice-float",
+    "https://www.worldatlas.com/articles/why-does-ice-float.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "लगभग हर चीज़ ठोस बनके भारी हो जाती है... पर पानी उल्टा करता है! इसीलिए बर्फ़ तैरती है!",
+   "en": "Almost everything gets heavier when it turns solid... but water does the opposite! That's why ice floats!",
+   "units": [
+    "[excited] लगभग हर चीज़ ठोस बनके भारी हो जाती है...",
+    "[amazed] पर पानी उल्टा करता है! इसीलिए बर्फ़ तैरती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "BARF KYUN TAIRTI HAI?",
+     null
+    ],
+    [
+     "PAANI ULTA HAI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "पानी के अणु, हाइड्रोजन बॉन्ड से एक-दूसरे का हाथ पकड़ते हैं. तरल पानी में ये हाथ बार-बार छूटते हैं, और अणु पास-पास भीड़ में रहते हैं.",
+   "en": "Water molecules hold hands through hydrogen bonds. In liquid water these bonds keep breaking and the molecules stay packed close.",
+   "units": [
+    "[curious] पानी के अणु, हाइड्रोजन बॉन्ड से एक-दूसरे का हाथ पकड़ते हैं.",
+    "[playfully] तरल पानी में ये हाथ बार-बार छूटते हैं, और अणु पास-पास भीड़ में रहते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science · LibreTexts Chemistry"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पर जमते वक़्त, हर अणु चार और अणुओं का हाथ पक्का पकड़ लेता है... और बनता है एक खुला, मधुमक्खी के छत्ते जैसा जाल, जिसमें बीच में खाली जगह!",
+   "en": "But when water freezes, each molecule locks hands with four others, in an open honeycomb pattern with empty space inside.",
+   "units": [
+    "[curious] पर जमते वक़्त, हर अणु चार और अणुओं का हाथ पक्का पकड़ लेता है...",
+    "[amazed] और बनता है एक खुला, मधुमक्खी के छत्ते जैसा जाल, जिसमें बीच में खाली जगह!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "LibreTexts Chemistry · Penn State"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "तो बर्फ़, उतने ही पानी से करीब नौ प्रतिशत हल्की होती है... और तैरने लगती है! क्या बात है!",
+   "en": "So ice is about 9 percent lighter than the same amount of water... and it floats! Kya baat hai!",
+   "units": [
+    "[curious] तो बर्फ़, उतने ही पानी से करीब नौ प्रतिशत हल्की होती है...",
+    "[amazed] और तैरने लगती है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Live Science · WorldAtlas",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इसीलिए झीलें ऊपर से जमती हैं, और बर्फ़ के नीचे पानी बना रहता है. पानी असल में सबसे भारी होता है, करीब चार डिग्री पे!",
+   "en": "That's why lakes freeze from the top, and liquid water stays underneath the ice. Water is actually densest at about 4 degrees!",
+   "units": [
+    "[serious] इसीलिए झीलें ऊपर से जमती हैं, और बर्फ़ के नीचे पानी बना रहता है.",
+    "[excited] पानी असल में सबसे भारी होता है, करीब चार डिग्री पे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science · WorldAtlas"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार गिलास में बर्फ़ तैरती दिखे... याद रखना, पानी वो बाग़ी है जो नियम तोड़ता है!",
+   "en": "So next time ice floats in your glass... remember, water is the rebel that breaks the rule!",
+   "units": [
+    "[playfully] तो अगली बार गिलास में बर्फ़ तैरती दिखे...",
+    "[excited] याद रखना, पानी वो बाग़ी है जो नियम तोड़ता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] लगभग हर चीज़ ठोस बनके भारी हो जाती है... पर पानी उल्टा करता है!",
+   "en": "Water does the opposite of almost everything!",
+   "card": [
+    "BARF KYUN TAIRTI HAI?",
+    "PAANI ULTA HAI!"
+   ]
+  },
+  {
+   "hi": "[curious] बर्फ़ पानी से ही बनती है... फिर उसपे तैरती क्यों है?",
+   "en": "Ice is made of water, so why does it float?",
+   "card": [
+    "PAANI SE BANI...",
+    "PHIR TAIRTI KYUN?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "BARF KYUN TAIRTI HAI?",
+  "stamp": "PAANI ULTA HAI!",
+  "line": "Why ice floats on water",
+  "badge": "AISA KYUN?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Cool, crystalline science underscore: glassy chimes and ice-clink percussion, a gentle curious pulse, a sparkling lift at the '9 percent lighter, it floats' reveal around 30 seconds, playful for the loop. No vocals."
+ },
+ "avoid": [
+  "'ice is lighter because of air bubbles'",
+  "unsourced fish-survival line"
+ ],
+ "verify_note": "Ice ~9% less dense (Live Science, WorldAtlas); open H-bond lattice (LibreTexts, Penn State); densest ~4 °C, lakes freeze from top (Live Science, WorldAtlas).",
+ "caption": "Lagbhag har cheez thos bankar bhaari ho jaati hai, par paani ulta karta hai! Isiliye barf tairti hai 🧊💧\n\nPaani ke anu hydrogen bond se haath pakadte hain. Jamte waqt har anu chaar aur ka haath pakka pakad leta hai aur banta hai madhumakkhi ke chhatte jaisa khula jaal, beech mein khaali jagah! Isliye barf ~9% halki hoti hai. Isiliye jheelein upar se jamti hain, aur paani ~4°C pe sabse bhaari hota hai.\n\nSources: Live Science, LibreTexts Chemistry, Penn State, WorldAtlas.\nPhoto: NASA (public domain).\n\nComment karo: aur kaun sa 'aisa kyun?' jaanna hai? 👇",
+ "youtube_title": "Barf Paani Pe Kyun Tairti Hai? Paani Ulta Hai! 🧊 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Agla 'aisa kyun?' 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AisaKyun",
+  "#Ice",
+  "#Water",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_berg.jpg",
+   "what": "Icebergs floating near the Thurston Island calving front, Antarctica (Operation IceBridge)",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000909",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 4
+  }
+ ]
+}

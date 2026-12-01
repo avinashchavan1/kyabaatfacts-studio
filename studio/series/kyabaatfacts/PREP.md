@@ -55,7 +55,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R059 | Rongte kyun khade hote hain? | Sharir Ka Sach | **prepared** (photos TODO: bumps) |
 | R060 | Kalinga ki jung ne Ashoka ko kaise badal diya | Itihaas Ke Raaz | **prepared** (photos TODO: edict, capital) |
 | R061 | Statue of Unity: 182 meter - duniya ki sabse oonchi murti | Duniya Ke Record | **prepared** (photos TODO: statue) |
-| R062 | Barf paani pe kyun tairti hai? | Aisa Kyun? | todo |
+| R062 | Barf paani pe kyun tairti hai? | Aisa Kyun? | **prepared** (art done) |
 | R063 | Snakes & Ladders aur Ludo - dono India ke khel! | Kisne Banaya? | todo |
 | R064 | Space station pe din mein 16 baar suraj ugta hai | Antriksh | todo |
 | R065 | Nepal ka jhanda chaukor kyun nahi? | Ajeeb Duniya | todo |
