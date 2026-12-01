@@ -1,0 +1,234 @@
+{
+ "reel": "R064",
+ "title": "Space station pe din mein 16 baar suraj ugta hai",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "NASA · NASA JSC (orbit tutorial) · NASA Earth Observatory",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "NASA · NASA JSC (orbit tutorial) · NASA Earth Observatory",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Antriksh",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The ISS orbits roughly 400 km up at about 28,000 km/h (17,500 mph)",
+   "ref": "NASA",
+   "sources": [
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "https://svs.gsfc.nasa.gov/cgi-bin/details.cgi?aid=10766"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Each orbit takes about 90-93 minutes; 15.5-15.9 orbits a day",
+   "ref": "NASA JSC (orbit tutorial)",
+   "sources": [
+    "https://eol.jsc.nasa.gov/Tools/orbitTutorial.htm"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The crew sees 15 or 16 sunrises and sunsets every day",
+   "ref": "NASA Earth Observatory",
+   "sources": [
+    "https://science.nasa.gov/earth/earth-observatory/sunrise-to-sunset-aboard-the-space-station-44425"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Sunita Williams stayed on the ISS for about nine months in 2024-25",
+   "ref": "NASA; Business Today",
+   "sources": [
+    "https://www.businesstoday.in/visualstories/money/a-full-orbit-every-90-minutes-sunita-williams-is-seeing-16-sunrises-and-sunsets-each-day-at-the-iss-184549-06-11-2024"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "स्पेस स्टेशन पे, सूरज दिन में एक बार नहीं... करीब सोलह बार उगता है!",
+   "en": "On the space station, the Sun doesn't rise once a day... it rises about 16 times!",
+   "units": [
+    "[excited] स्पेस स्टेशन पे, सूरज दिन में एक बार नहीं...",
+    "[amazed] करीब सोलह बार उगता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "DIN MEIN 16 BAAR",
+     null
+    ],
+    [
+     "SURAJ UGTA HAI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "इंटरनेशनल स्पेस स्टेशन, हमसे करीब चार सौ किलोमीटर ऊपर घूमता है... अट्ठाईस हज़ार किलोमीटर प्रति घंटे की रफ़्तार से!",
+   "en": "The International Space Station flies about 400 km above us, at about 28,000 km per hour!",
+   "units": [
+    "[curious] इंटरनेशनल स्पेस स्टेशन, हमसे करीब चार सौ किलोमीटर ऊपर घूमता है...",
+    "[amazed] अट्ठाईस हज़ार किलोमीटर प्रति घंटे की रफ़्तार से!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "इतना तेज़, कि पूरी धरती का एक चक्कर, बस करीब नब्बे मिनट में... दिन में पंद्रह-सोलह चक्कर!",
+   "en": "So fast that it goes around the whole Earth in about 90 minutes... 15 to 16 times a day!",
+   "units": [
+    "[curious] इतना तेज़, कि पूरी धरती का एक चक्कर, बस करीब नब्बे मिनट में...",
+    "[excited] दिन में पंद्रह-सोलह चक्कर!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA JSC (orbit tutorial)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "हर चक्कर में, एक सूर्योदय और एक सूर्यास्त. यानी लगभग हर पैंतालीस मिनट में दिन... फिर रात! क्या बात है!",
+   "en": "Every lap brings one sunrise and one sunset. So roughly every 45 minutes, day... then night! Kya baat hai!",
+   "units": [
+    "[curious] हर चक्कर में, एक सूर्योदय और एक सूर्यास्त.",
+    "[amazed] यानी लगभग हर पैंतालीस मिनट में दिन... फिर रात!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NASA Earth Observatory",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "एस्ट्रोनॉट सुनीता विलियम्स, दो हज़ार चौबीस-पच्चीस में, करीब नौ महीने वहाँ रहीं... यानी हज़ारों सूर्योदय!",
+   "en": "Astronaut Sunita Williams spent about nine months up there in 2024-25... that's thousands of sunrises!",
+   "units": [
+    "[curious] एस्ट्रोनॉट सुनीता विलियम्स, दो हज़ार चौबीस-पच्चीस में, करीब नौ महीने वहाँ रहीं...",
+    "[excited] यानी हज़ारों सूर्योदय!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA · Business Today"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो जब तुम एक सूर्योदय देखते हो... वहाँ ऊपर, कई बार हो चुका होता है!",
+   "en": "So when you see one sunrise... up there, they've already seen several!",
+   "units": [
+    "[playfully] तो जब तुम एक सूर्योदय देखते हो...",
+    "[excited] वहाँ ऊपर, कई बार हो चुका होता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] स्पेस स्टेशन पे, सूरज दिन में करीब सोलह बार उगता है!",
+   "en": "The Sun rises ~16 times a day on the ISS!",
+   "card": [
+    "DIN MEIN 16 BAAR",
+    "SURAJ UGTA HAI!"
+   ]
+  },
+  {
+   "hi": "[amazed] वहाँ हर पैंतालीस मिनट में, दिन से रात हो जाती है!",
+   "en": "Day turns to night every 45 minutes up there!",
+   "card": [
+    "HAR 45 MINUTE",
+    "DIN → RAAT!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "DIN MEIN 16 BAAR",
+  "stamp": "SURAJ UGTA HAI!",
+  "line": "16 sunrises a day on the ISS",
+  "badge": "ANTRIKSH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Fast, shimmering orbital underscore: a quick looping synth arpeggio like spinning around the planet, airy pads that brighten and dim like day and night, a radiant sunrise swell at the 'every 45 minutes day then night' reveal around 30 seconds, uplifting for the loop. No vocals."
+ },
+ "avoid": [
+  "an exact '16' as fixed (it's 15–16)",
+  "unverified sleep-schedule details"
+ ],
+ "verify_note": "~400 km, ~28,000 km/h (NASA); 90–93 min, 15.5–15.9 orbits/day (NASA JSC); 15–16 sunrises (NASA Earth Observatory); Sunita Williams ~9 months 2024–25 (Business Today).",
+ "caption": "Space station pe suraj din mein ek nahi, karib 16 baar ugta hai! 🌅🛰️\n\nISS ~400 km upar ~28,000 km/ghanta ki raftaar se ghoomta hai, aur dharti ka ek chakkar bas ~90 minute mein! Din mein 15-16 chakkar, har chakkar mein ek sunrise aur ek sunset. Sunita Williams 2024-25 mein ~9 mahine wahan rahin, yaani hazaaron sunrise!\n\nSources: NASA, NASA JSC, NASA Earth Observatory, Business Today.\nPhotos: NASA (public domain).\n\nComment karo: tumne aakhri sunrise kab dekha tha? 👇",
+ "youtube_title": "Space Station Pe Din Mein 16 Baar Suraj Ugta Hai! 🌅 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Aakhri sunrise kab dekha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#Antriksh",
+  "#ISS",
+  "#Space",
+  "#NASA",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_station.jpg",
+   "what": "The ISS photographed by the Expedition 56 crew, Oct 2018",
+   "source": "https://images.nasa.gov/details/iss056e201248",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_sunrise.jpg",
+   "what": "An orbital sunrise above Namibia, seen from the ISS",
+   "source": "https://images.nasa.gov/details/iss072e487315",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 4
+  }
+ ]
+}
