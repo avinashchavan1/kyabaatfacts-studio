@@ -22,7 +22,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R026 | Japan mein train 20 second jaldi gayi - aur company ne maafi maangi! | Ajeeb Duniya | **prepared** (photos TODO: train) |
 | R027 | Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd | Shabdon Ki Kahani | **prepared** (no photos: word cards) |
 | R028 | Samosa India ka nahi, Central Asia se aaya | Khaane Ka Itihaas | **prepared** (photos TODO: sambusa) |
-| R029 | Kela ek berry hai, strawberry nahi! | Science Wala Sach | todo |
+| R029 | Kela ek berry hai, strawberry nahi! | Science Wala Sach | **prepared** (photos TODO: straw, banana) |
 | R030 | Dimaag sharir ki 20% energy kha jaata hai | Dimaag Ka Khel | todo |
 | R031 | Samundar ka 80% se zyada hissa ab tak dekha hi nahi gaya | Samundar Ke Raaz | todo |
 | R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | Paise Ki Kahani | todo |

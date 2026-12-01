@@ -1,0 +1,229 @@
+{
+ "reel": "R029",
+ "title": "Kela ek berry hai, strawberry nahi!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Britannica",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Britannica",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Science Wala Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "In botany a berry is a simple fleshy fruit derived from a single ovary of a flower, usually with many seeds; the banana is a berry",
+   "ref": "Britannica",
+   "sources": [
+    "https://www.britannica.com/science/fruit-plant-reproductive-body",
+    "https://www.livescience.com/57477-why-are-bananas-considered-berries.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Grapes, oranges and tomatoes are also berries in the botanical sense",
+   "ref": "Britannica",
+   "sources": [
+    "https://www.britannica.com/print/article/62712"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Strawberries are not true berries: the outside 'seeds' are achenes, each a small fruit (about 200 per strawberry)",
+   "ref": "Britannica; Science Notes",
+   "sources": [
+    "https://www.britannica.com/print/article/62712",
+    "https://sciencenotes.org/is-a-strawberry-a-berry-why-the-answer-is-surprisingly-no/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The red flesh of a strawberry develops from the flower's receptacle (an accessory fruit)",
+   "ref": "Britannica; Live Science",
+   "sources": [
+    "https://www.britannica.com/science/fruit-plant-reproductive-body",
+    "https://www.livescience.com/57477-why-are-bananas-considered-berries.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "केला एक बेरी है... और स्ट्रॉबेरी, बेरी है ही नहीं! नाम में बेरी, पर असल में नहीं? सुनो.",
+   "en": "A banana is a berry... and a strawberry isn't a berry at all! 'Berry' in the name, but not really? Listen.",
+   "units": [
+    "[excited] केला एक बेरी है... और स्ट्रॉबेरी, बेरी है ही नहीं!",
+    "[curious] नाम में बेरी, पर असल में नहीं? सुनो."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "KELA = BERRY!",
+     null
+    ],
+    [
+     "STRAWBERRY = NAHI!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Britannica",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "विज्ञान में बेरी वो गूदेदार फल है, जो फूल के एक ही अंडाशय से बने, और जिसके बीज अंदर हों. केला बिल्कुल ऐसा ही है!",
+   "en": "In botany, a berry is a fleshy fruit made from a single ovary of a flower, with its seeds inside. A banana fits exactly!",
+   "units": [
+    "[curious] विज्ञान में बेरी वो गूदेदार फल है, जो फूल के एक ही अंडाशय से बने, और जिसके बीज अंदर हों.",
+    "[amazed] केला बिल्कुल ऐसा ही है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और इस हिसाब से अंगूर, संतरा, और टमाटर भी... बेरी हैं! हाँ, टमाटर भी!",
+   "en": "And by that definition, grapes, oranges and even tomatoes... are berries! Yes, tomatoes too!",
+   "units": [
+    "[amazed] और इस हिसाब से अंगूर, संतरा, और टमाटर भी... बेरी हैं!",
+    "[playfully] हाँ, टमाटर भी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "अब स्ट्रॉबेरी के बाहर वाले छोटे-छोटे 'बीज' देखो... वो बीज नहीं, हर एक अपने आप में एक छोटा सा फल है! एक स्ट्रॉबेरी पे करीब दो सौ! क्या बात है!",
+   "en": "Now look at the tiny 'seeds' on the outside of a strawberry... they're not seeds, each one is a tiny fruit of its own! About 200 on one strawberry! Kya baat hai!",
+   "units": [
+    "[curious] अब स्ट्रॉबेरी के बाहर वाले छोटे-छोटे 'बीज' देखो...",
+    "[amazed] वो बीज नहीं, हर एक अपने आप में एक छोटा सा फल है! एक स्ट्रॉबेरी पे करीब दो सौ!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Science Notes",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और जो लाल गूदा तुम खाते हो? वो फूल का फूला हुआ निचला हिस्सा है. इसलिए स्ट्रॉबेरी, असली बेरी नहीं कहलाती.",
+   "en": "And the red flesh you eat? That's the swollen base of the flower. That's why a strawberry isn't a true berry.",
+   "units": [
+    "[curious] और जो लाल गूदा तुम खाते हो? वो फूल का फूला हुआ निचला हिस्सा है.",
+    "[serious] इसलिए स्ट्रॉबेरी, असली बेरी नहीं कहलाती."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Live Science"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई केला खाए... बोलना: वाह, बेरी खा रहे हो!",
+   "en": "So next time someone eats a banana... say: wow, eating a berry!",
+   "units": [
+    "[playfully] तो अगली बार कोई केला खाए...",
+    "[excited] बोलना: वाह, बेरी खा रहे हो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] केला एक बेरी है... और स्ट्रॉबेरी, बेरी है ही नहीं!",
+   "en": "A banana is a berry, a strawberry isn't!",
+   "card": [
+    "KELA = BERRY!",
+    "STRAWBERRY = NAHI!"
+   ]
+  },
+  {
+   "hi": "[amazed] स्ट्रॉबेरी के बाहर वाले 'बीज' असल में बीज नहीं, छोटे-छोटे फल हैं!",
+   "en": "Strawberry 'seeds' are actually tiny fruits!",
+   "card": [
+    "STRAWBERRY KE BEEJ?",
+    "CHHOTE FAL HAIN!"
+   ]
+  },
+  {
+   "hi": "[playfully] टमाटर, अंगूर, केला... सब बेरी हैं! पर स्ट्रॉबेरी नहीं!",
+   "en": "Tomato, grape, banana: all berries! Not strawberry!",
+   "card": [
+    "TAMATAR = BERRY",
+    "STRAWBERRY = NAHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "KELA = BERRY!",
+  "stamp": "STRAWBERRY = NAHI!",
+  "line": "A banana is a berry, a strawberry isn't",
+  "badge": "SCIENCE WALA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Cheeky, bright, fruity science underscore: bouncy marimba and ukulele with playful pizzicato, a little comic sting at 'tomatoes too!', a sparkly wondrous swell at the 'each seed is a tiny fruit' reveal around 30 seconds, then a happy skipping ending. No vocals."
+ },
+ "avoid": [
+  "an exact achene count (it's an average)",
+  "calling a banana 'not a fruit'"
+ ],
+ "verify_note": "Berry = fleshy fruit from a single ovary, seeds inside: banana, grape, orange, tomato (Britannica). Strawberry = aggregate/accessory fruit: ~200 achenes (each a fruit) on a swollen receptacle.",
+ "caption": "Kela ek berry hai... aur strawberry berry hai hi nahi! 🍌🍓\n\n🌸 Science mein berry woh goodedaar fal hai jo phool ke ek hi andashay se bane aur beej andar hon. Kela, angoor, santra, tamatar: sab berry! Aur strawberry ke bahar ke 'beej'? Har ek ek chhota fal hai, karib 200! Laal gooda toh phool ka phoola hua hissa hai.\n\nSources: Britannica, Live Science, Science Notes.\n\nComment karo: tamatar berry hai, ye pata tha? 👇",
+ "youtube_title": "Kela Berry Hai, Strawberry Nahi! 🍌🍓 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tamatar berry hai, pata tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ScienceWalaSach",
+  "#Banana",
+  "#Strawberry",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
