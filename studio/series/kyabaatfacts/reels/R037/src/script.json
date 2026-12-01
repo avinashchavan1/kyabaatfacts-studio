@@ -1,0 +1,230 @@
+{
+ "reel": "R037",
+ "title": "Howrah Bridge: ek bhi nut-bolt nahi!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Howrah Bridge) · Wikipedia · Holidify",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Howrah Bridge) · Wikipedia · Holidify",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The Howrah Bridge (Rabindra Setu) has no nuts and bolts; the whole structure is riveted",
+   "ref": "Wikipedia (Howrah Bridge); The Quint",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Howrah_Bridge",
+    "https://www.thequint.com/news/india/kolkata-news-howrah-bridge-turns-75-here-is-how-it-was-made"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "About 26,000-26,500 tonnes of steel were used, of which about 23,000 tonnes of high-tensile alloy steel (Tiscrom) were supplied by Tata Steel",
+   "ref": "Wikipedia; The Quint",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Howrah_Bridge",
+    "https://www.thequint.com/news/india/kolkata-news-howrah-bridge-turns-75-here-is-how-it-was-made"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Because of World War II only about 3,000 tonnes of steel came from England",
+   "ref": "Wikipedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Howrah_Bridge"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It opened to the public on 3 February 1943 and was then the third-longest cantilever bridge in the world",
+   "ref": "Holidify; Wikipedia",
+   "sources": [
+    "https://www.holidify.com/pages/history-of-howrah-bridge-687.html",
+    "https://en.wikipedia.org/wiki/Howrah_Bridge"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कोलकाता का हावड़ा ब्रिज... इसमें एक भी नट-बोल्ट नहीं है! तो ये टिका कैसे है?",
+   "en": "Kolkata's Howrah Bridge... doesn't have a single nut or bolt! So how does it stand?",
+   "units": [
+    "[excited] कोलकाता का हावड़ा ब्रिज... इसमें एक भी नट-बोल्ट नहीं है!",
+    "[curious] तो ये टिका कैसे है?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "HOWRAH BRIDGE",
+     null
+    ],
+    [
+     "EK BHI NUT-BOLT NAHI!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Kolkata Port Trust (via Wikipedia) · The Quint",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "पूरा पुल, रिवेट से जोड़ा गया है... यानी धातु की मोटी कीलें, जो हर जोड़ को हमेशा के लिए पक्का कर देती हैं.",
+   "en": "The whole bridge is held together with rivets... thick metal pins that lock every joint for good.",
+   "units": [
+    "[curious] पूरा पुल, रिवेट से जोड़ा गया है...",
+    "[serious] यानी धातु की मोटी कीलें, जो हर जोड़ को हमेशा के लिए पक्का कर देती हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Howrah Bridge)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और इसमें लगा, करीब छब्बीस हज़ार टन स्टील... जिसमें से करीब तेईस हज़ार टन, भारत की टाटा स्टील ने बनाया!",
+   "en": "And about 26,000 tonnes of steel went into it... of which about 23,000 tonnes were made by India's Tata Steel!",
+   "units": [
+    "[curious] और इसमें लगा, करीब छब्बीस हज़ार टन स्टील...",
+    "[amazed] जिसमें से करीब तेईस हज़ार टन, भारत की टाटा स्टील ने बनाया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · The Quint"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "क्यों? दूसरा विश्व युद्ध चल रहा था... इंग्लैंड का स्टील युद्ध में लग गया! वहाँ से आया बस तीन हज़ार टन! क्या बात है!",
+   "en": "Why? World War Two was on... England's steel went to the war! Only 3,000 tonnes came from there! Kya baat hai!",
+   "units": [
+    "[curious] क्यों? दूसरा विश्व युद्ध चल रहा था... इंग्लैंड का स्टील युद्ध में लग गया!",
+    "[amazed] वहाँ से आया बस तीन हज़ार टन!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तीन फ़रवरी उन्नीस सौ तैंतालीस को, ये आम लोगों के लिए खुला... तब ये दुनिया का तीसरा सबसे लंबा कैंटिलीवर पुल था!",
+   "en": "On 3 February 1943 it opened to the public... at the time, it was the third-longest cantilever bridge in the world!",
+   "units": [
+    "[curious] तीन फ़रवरी उन्नीस सौ तैंतालीस को, ये आम लोगों के लिए खुला...",
+    "[serious] तब ये दुनिया का तीसरा सबसे लंबा कैंटिलीवर पुल था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Holidify · Wikipedia"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार हावड़ा ब्रिज देखो... याद रखना, एक भी नट-बोल्ट नहीं... सिर्फ़ रिवेट!",
+   "en": "So next time you see the Howrah Bridge... remember: not one nut or bolt... only rivets!",
+   "units": [
+    "[playfully] तो अगली बार हावड़ा ब्रिज देखो...",
+    "[excited] याद रखना, एक भी नट-बोल्ट नहीं... सिर्फ़ रिवेट!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] कोलकाता का हावड़ा ब्रिज... इसमें एक भी नट-बोल्ट नहीं है!",
+   "en": "Howrah Bridge doesn't have a single nut or bolt!",
+   "card": [
+    "HOWRAH BRIDGE",
+    "EK BHI NUT-BOLT NAHI!"
+   ]
+  },
+  {
+   "hi": "[amazed] हावड़ा ब्रिज का ज़्यादातर स्टील, भारत में बना... क्योंकि अंग्रेज़ों का स्टील युद्ध में चला गया!",
+   "en": "Most of Howrah Bridge's steel was made in India, because Britain's went to war!",
+   "card": [
+    "HOWRAH BRIDGE KA STEEL",
+    "MADE IN INDIA!"
+   ]
+  },
+  {
+   "hi": "[curious] छब्बीस हज़ार टन स्टील... और एक भी नट-बोल्ट नहीं! कैसे?",
+   "en": "26,000 tonnes of steel and not one nut or bolt!",
+   "card": [
+    "26,000 TON STEEL",
+    "0 NUT-BOLT!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "HOWRAH BRIDGE",
+  "stamp": "EK BHI NUT-BOLT NAHI!",
+  "line": "No nuts, no bolts, only rivets",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Grand, industrial, proud underscore with Bengali colour: metallic anvil-like percussion and steady marching strings, a hint of ektara and flute, wartime tension for the WWII steel shortage, a big proud swell at 'only 3,000 tonnes came from England' around 30 seconds, ending warm with a Kolkata riverside feel. No vocals."
+ },
+ "avoid": [
+  "'third-longest' without 'at the time'",
+  "unverified daily traffic figures",
+  "logos of vehicles in photos"
+ ],
+ "verify_note": "No nuts/bolts, fully riveted; ~26,000 t steel, ~23,000 t Tiscrom by Tata Steel (WWII: ~3,000 t from England); opened 3 Feb 1943; third-longest cantilever then.",
+ "caption": "Kolkata ke Howrah Bridge mein ek bhi nut-bolt nahi hai! 🌉\n\n🔩 Poora pul rivet se joda gaya hai. Laga ~26,000 ton steel, jisme se ~23,000 ton Bharat ki Tata Steel ne banaaya, kyunki doosre vishwa yuddh mein England ka steel yuddh mein lag gaya tha. 3 Feb 1943 ko khula, tab duniya ka teesra sabse lamba cantilever pul tha!\n\nSources: Wikipedia (Howrah Bridge), The Quint, Holidify.\n\nComment karo: Howrah Bridge dekha hai? 👇",
+ "youtube_title": "Howrah Bridge: Ek Bhi Nut-Bolt Nahi! 🌉 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Howrah Bridge dekha hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#HowrahBridge",
+  "#Kolkata",
+  "#India",
+  "#HindiFacts"
+ ],
+ "media": []
+}
