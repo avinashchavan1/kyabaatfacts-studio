@@ -15,7 +15,7 @@ const VIS = {
        stamp: { text: 'GALTI PATTHAR PE LIKHWAAI!', at: 's2+0.3', y: 560, size: 62 }, kya: 's3' },
   5: { bg: 'night', hero: { emoji: '☸️', anim: 'pulse' }, labels: [{ text: "'DHAMMA' = ACHHA VYAVHAAR", at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'POORE DESH MEIN SANDESH!', at: 's2+0.3', y: 560, size: 64 } },
-  6: { bg: 'night', proof: { key: 'capital', at: 0.4, len: 's2', label: 'ASLI · SARNATH KA SHER-STAMBH', credit: 'Skirti.codes · Wikimedia · CC BY 4.0', focus: [0.5, 0.4], zoom: 1.3 },
+  6: { bg: 'night', proof: { key: 'capital', at: 0.4, len: 's2', label: 'ASLI · SARNATH KA SHER-STAMBH', credit: '', focus: [0.5, 0.4], zoom: 1.3 },
        hero: { emoji: '🦁', anim: 'pulse' }, labels: [{ text: 'BHARAT KA RASHTRIYA CHINH', at: 0.2, until: 's2', fill: KB.Y }], stamp: { text: 'PACHHTAAYE RAJA KI NISHAANI', at: 's2+0.3', size: 58 } },
   7: { cta: true },
 };
