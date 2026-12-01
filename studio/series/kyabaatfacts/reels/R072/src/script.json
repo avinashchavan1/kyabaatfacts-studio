@@ -1,0 +1,220 @@
+{
+ "reel": "R072",
+ "title": "Agar chand gayab ho jaaye toh?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Space.com",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Space.com",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Agar Aisa Ho Toh?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Without the Moon, nights would be much darker",
+   "ref": "Space.com; Astronomy magazine",
+   "sources": [
+    "https://space.com/what-would-happen-if-the-moon-disappeared",
+    "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Moon is the main driver of tides; without it tides would be reduced but persist due to the Sun",
+   "ref": "Space.com; AIP Inside Science",
+   "sources": [
+    "https://space.com/what-would-happen-if-the-moon-disappeared",
+    "https://www.aip.org/inside-science/what-would-happen-if-there-were-no-moon"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Moon stabilises Earth's ~23.5° axial tilt; without it the tilt could wobble significantly over long timescales, affecting seasons and climate (hotter summers, harsher winters, possibly ice ages)",
+   "ref": "Space.com; Astronomy magazine",
+   "sources": [
+    "https://space.com/what-would-happen-if-the-moon-disappeared",
+    "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "अगर आज रात चाँद अचानक ग़ायब हो जाए... तो बात सिर्फ़ सुंदर नज़ारे की नहीं, पूरी धरती बदल जाएगी!",
+   "en": "What if the Moon suddenly disappeared tonight? It's not just about losing a pretty view... the whole Earth would change!",
+   "units": [
+    "[excited] अगर आज रात चाँद अचानक ग़ायब हो जाए...",
+    "[amazed] तो बात सिर्फ़ सुंदर नज़ारे की नहीं, पूरी धरती बदल जाएगी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "AGAR CHAAND GAAYAB?",
+     null
+    ],
+    [
+     "DHARTI BADAL JAAYE!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "पहली बात, रातें बहुत ज़्यादा अँधेरी हो जाएँगी. ना चाँदनी, बस तारे!",
+   "en": "First, nights would be much darker. No moonlight, only stars.",
+   "units": [
+    "[curious] पहली बात, रातें बहुत ज़्यादा अँधेरी हो जाएँगी.",
+    "[playfully] ना चाँदनी, बस तारे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Space.com · Astronomy magazine"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "समुंदर में ज्वार-भाटा, ज़्यादातर चाँद की वजह से आता है. उसके बिना, लहरें बहुत छोटी हो जाएँगी... बस सूरज का खिंचाव बचेगा.",
+   "en": "The Moon is the main driver of ocean tides. Without it, tides would become much smaller: only the Sun's pull would remain.",
+   "units": [
+    "[curious] समुंदर में ज्वार-भाटा, ज़्यादातर चाँद की वजह से आता है.",
+    "[serious] उसके बिना, लहरें बहुत छोटी हो जाएँगी... बस सूरज का खिंचाव बचेगा."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Space.com · AIP Inside Science"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और सबसे बड़ा असर: चाँद, धरती के झुकाव को स्थिर रखता है. उसके बिना, लंबे समय में झुकाव बहुत डगमगा सकता है... और मौसम पागल हो सकते हैं! क्या बात है!",
+   "en": "And the biggest effect: the Moon keeps Earth's tilt steady. Without it, over a long time, the tilt could wobble a lot... and seasons could go crazy! Kya baat hai!",
+   "units": [
+    "[curious] और सबसे बड़ा असर: चाँद, धरती के झुकाव को स्थिर रखता है.",
+    "[amazed] उसके बिना, लंबे समय में झुकाव बहुत डगमगा सकता है... और मौसम पागल हो सकते हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Space.com · Astronomy magazine",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ज़्यादा गरम गर्मियाँ, ज़्यादा कड़ी सर्दियाँ... कुछ जगहों पे शायद हिमयुग भी. पर घबराओ मत, चाँद कहीं नहीं जा रहा!",
+   "en": "Hotter summers, harsher winters, maybe even ice ages in some regions. Don't worry, the Moon is going nowhere!",
+   "units": [
+    "[serious] ज़्यादा गरम गर्मियाँ, ज़्यादा कड़ी सर्दियाँ... कुछ जगहों पे शायद हिमयुग भी.",
+    "[playfully] पर घबराओ मत, चाँद कहीं नहीं जा रहा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Space.com"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार चाँद देखो... थैंक यू बोलना, वो चुपचाप धरती को संभाले बैठा है!",
+   "en": "So next time you see the Moon... say thanks, it's quietly holding the Earth steady!",
+   "units": [
+    "[playfully] तो अगली बार चाँद देखो...",
+    "[excited] थैंक यू बोलना, वो चुपचाप धरती को संभाले बैठा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] अगर आज रात चाँद अचानक ग़ायब हो जाए, तो क्या होगा?",
+   "en": "What if the Moon vanished tonight?",
+   "card": [
+    "AGAR CHAAND GAAYAB?",
+    "DHARTI BADAL JAAYE!"
+   ]
+  },
+  {
+   "hi": "[amazed] चाँद चुपचाप, धरती के मौसमों को संभाले बैठा है!",
+   "en": "The Moon quietly keeps our seasons steady!",
+   "card": [
+    "CHAAND SAMBHAALE",
+    "HAMAARE MAUSAM!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "AGAR CHAAND GAAYAB?",
+  "stamp": "DHARTI BADAL JAAYE!",
+  "line": "What if the Moon disappeared",
+  "badge": "AGAR AISA HO TOH?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Mysterious, dramatic what-if underscore: hushed night-time pads and a slow tidal swell, uneasy wobbling strings as the tilt idea builds, a big dramatic hit at the 'seasons could go crazy' reveal around 30 seconds, then reassuring and warm for the loop. No vocals."
+ },
+ "avoid": [
+  "'Earth would fly off' or instant-disaster exaggerations",
+  "presenting long-term tilt changes as immediate"
+ ],
+ "verify_note": "Darker nights; reduced (not zero) tides; tilt stabilisation and long-term seasonal swings (Space.com, Astronomy, AIP Inside Science).",
+ "caption": "Agar chaand achaanak gaayab ho jaaye toh? Sirf sundar nazaara nahi, poori dharti badal jaayegi! 🌕🌍\n\nRaatein bahut andheri. Jwaar-bhaata zyaadatar chaand ki wajah se hota hai, toh lehrein kaafi chhoti (bas suraj ka khinchaav bachega). Aur sabse bada: chaand dharti ke ~23.5° jhukaav ko sthir rakhta hai; uske bina lambe samay mein jhukaav dagmaga sakta hai aur mausam paagal ho sakte hain!\n\nSources: Space.com, Astronomy magazine, AIP Inside Science.\nPhoto: NASA (public domain).\n\nComment karo: chaand ke bina sabse zyada kya miss karoge? 👇",
+ "youtube_title": "Agar Chaand Gaayab Ho Jaaye Toh? 🌕 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Chaand ke bina kya miss karoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AgarAisaHoToh",
+  "#Moon",
+  "#Space",
+  "#WhatIf",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_moon.jpg",
+   "what": "Full Moon photographed from Apollo 11, July 1969",
+   "source": "https://images.nasa.gov/details/as11-44-6667",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 6
+  }
+ ]
+}
