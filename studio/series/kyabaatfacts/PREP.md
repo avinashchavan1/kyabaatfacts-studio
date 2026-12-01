@@ -14,7 +14,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R018 | Bijli ek jagah do baar nahi girti? | Myth or Fact? | **prepared** (art done) |
 | R019 | UPI payment 2 second mein kaise pahunch jaata hai? | Tech Ka Jaadu | **prepared** (art done) |
 | R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (photos TODO: soda, pig) |
-| R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | todo |
+| R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | **prepared** (photos TODO: golconda, replica, tower) |
 | R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | todo |
 | R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | todo |
 | R024 | ₹ symbol kisne banaya? | Kisne Banaya? | todo |

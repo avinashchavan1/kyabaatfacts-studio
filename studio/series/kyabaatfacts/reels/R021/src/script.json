@@ -1,0 +1,252 @@
+{
+ "reel": "R021",
+ "title": "Kohinoor: India se London tak ka safar",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Smithsonian · Britannica · World History Encyclopedia · Treaty of Lahore 1849 via World History Encyclopedia · GIA · Historic Royal Palaces",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Smithsonian · Britannica · World History Encyclopedia · Trea",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Itihaas Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The Kohinoor's exact origin is uncertain; it is believed to come from the Golconda region mines (today's Telangana/Andhra Pradesh)",
+   "ref": "Smithsonian; Indian Culture (Govt of India)",
+   "sources": [
+    "https://www.smithsonianmag.com/history/true-story-koh-i-noor-diamondand-why-british-wont-give-it-back-180964660",
+    "https://www.indianculture.gov.in/stories/koh-i-noor"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 1739 Nadir Shah took the diamond from Delhi; he is said to have named it Koh-i-noor ('mountain of light') on seeing it",
+   "ref": "Britannica; World History Encyclopedia",
+   "sources": [
+    "https://www.britannica.com/topic/Koh-i-noor",
+    "https://www.worldhistory.org/Koh-i-Noor"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It passed to the Afghan ruler Ahmad Shah Durrani (1751) and later to Maharaja Ranjit Singh, who took possession of it in 1813 in Lahore",
+   "ref": "World History Encyclopedia; Smithsonian",
+   "sources": [
+    "https://www.worldhistory.org/Koh-i-Noor",
+    "https://www.smithsonianmag.com/history/true-story-koh-i-noor-diamondand-why-british-wont-give-it-back-180964660"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "After the British annexed Punjab in 1849, Article III of the Treaty of Lahore said the Koh-i-Noor 'shall be surrendered by the Maharajah of Lahore to the Queen of England'",
+   "ref": "Treaty of Lahore 1849 via World History Encyclopedia; Smithsonian",
+   "sources": [
+    "https://www.worldhistory.org/Koh-i-Noor",
+    "https://www.smithsonianmag.com/history/true-story-koh-i-noor-diamondand-why-british-wont-give-it-back-180964660"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 1852 it was recut on Prince Albert's suggestion, from about 186 (old) carats to 105.6 carats, roughly halving its size",
+   "ref": "GIA; Smithsonian; Britannica",
+   "sources": [
+    "https://4cs.gia.edu/en-us/blog/famous-diamonds-kohinoor/",
+    "https://www.smithsonianmag.com/history/true-story-koh-i-noor-diamondand-why-british-wont-give-it-back-180964660",
+    "https://www.britannica.com/topic/Koh-i-noor"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It is part of the British Crown Jewels kept at the Tower of London; India, Pakistan, Afghanistan and Iran have claimed it",
+   "ref": "Historic Royal Palaces; Smithsonian",
+   "sources": [
+    "https://www.hrp.org.uk/media/1374/teach059_symbolsofpower_keycharacters.pdf",
+    "https://www.smithsonianmag.com/history/true-story-koh-i-noor-diamondand-why-british-wont-give-it-back-180964660"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "दुनिया का सबसे मशहूर हीरा, कोहिनूर... आज लंदन में है! पर ये भारत से वहाँ पहुँचा कैसे?",
+   "en": "The world's most famous diamond, the Kohinoor... is in London today! But how did it get there from India?",
+   "units": [
+    "[excited] दुनिया का सबसे मशहूर हीरा, कोहिनूर... आज लंदन में है!",
+    "[curious] पर ये भारत से वहाँ पहुँचा कैसे?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "KOHINOOR",
+     null
+    ],
+    [
+     "LONDON KAISE PAHUNCHA?",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये हीरा असल में कहाँ से निकला, ये पक्का किसी को नहीं पता... माना जाता है, गोलकुंडा की खदानों से, जो आज के तेलंगाना और आंध्र में हैं.",
+   "en": "Where exactly it was mined, nobody knows for sure... it's believed to be the Golconda mines, in today's Telangana and Andhra.",
+   "units": [
+    "[curious] ये हीरा असल में कहाँ से निकला, ये पक्का किसी को नहीं पता...",
+    "[serious] माना जाता है, गोलकुंडा की खदानों से, जो आज के तेलंगाना और आंध्र में हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Smithsonian · Indian Culture (Govt of India)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "सत्रह सौ उनतालीस में, ईरान का बादशाह नादिर शाह दिल्ली लूट के इसे ले गया... कहते हैं, इसे देखते ही उसने कहा, कोह-ए-नूर! यानी, रोशनी का पहाड़!",
+   "en": "In 1739, the Persian ruler Nadir Shah looted Delhi and took it away... they say on seeing it he cried 'Koh-i-noor!', meaning mountain of light!",
+   "units": [
+    "[dramatically] सत्रह सौ उनतालीस में, ईरान का बादशाह नादिर शाह दिल्ली लूट के इसे ले गया...",
+    "[amazed] कहते हैं, इसे देखते ही उसने कहा, कोह-ए-नूर! यानी, रोशनी का पहाड़!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · World History Encyclopedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "फिर ये अफ़ग़ान शासकों के पास गया... और अठारह सौ तेरह में, लाहौर में महाराजा रणजीत सिंह के पास आया.",
+   "en": "Then it went to the Afghan rulers... and in 1813 it came to Maharaja Ranjit Singh in Lahore.",
+   "units": [
+    "[curious] फिर ये अफ़ग़ान शासकों के पास गया...",
+    "[serious] और अठारह सौ तेरह में, लाहौर में महाराजा रणजीत सिंह के पास आया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "World History Encyclopedia · Smithsonian"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "अठारह सौ उनचास में अंग्रेज़ों ने पंजाब पे क़ब्ज़ा किया, और संधि में साफ़ लिखा: कोहिनूर इंग्लैंड की रानी को सौंपा जाएगा! फिर इसे दोबारा कटवाया गया... और ये लगभग आधा रह गया! क्या बात है!",
+   "en": "In 1849 the British annexed Punjab, and the treaty said it plainly: the Kohinoor shall be surrendered to the Queen of England! Then it was recut... and it shrank to about half! Kya baat hai!",
+   "units": [
+    "[serious] अठारह सौ उनचास में अंग्रेज़ों ने पंजाब पे क़ब्ज़ा किया, और संधि में साफ़ लिखा: कोहिनूर इंग्लैंड की रानी को सौंपा जाएगा!",
+    "[amazed] फिर इसे दोबारा कटवाया गया... और ये लगभग आधा रह गया!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Treaty of Lahore 1849 (Art. III) · Smithsonian · GIA",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "आज ये ब्रिटेन के शाही ताज के गहनों के साथ, लंदन के टावर में रखा है... और भारत समेत कई देश कहते हैं: ये हमारा है!",
+   "en": "Today it sits with the British Crown Jewels in the Tower of London... and several countries, India included, say: it's ours!",
+   "units": [
+    "[curious] आज ये ब्रिटेन के शाही ताज के गहनों के साथ, लंदन के टावर में रखा है...",
+    "[excited] और भारत समेत कई देश कहते हैं: ये हमारा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Historic Royal Palaces · Smithsonian"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] दुनिया का सबसे मशहूर हीरा, कोहिनूर... आज लंदन में है!",
+   "en": "The world's most famous diamond is in London today!",
+   "card": [
+    "KOHINOOR",
+    "LONDON KAISE PAHUNCHA?"
+   ]
+  },
+  {
+   "hi": "[amazed] कोहिनूर को अंग्रेज़ों ने दोबारा कटवाया... और ये आधा रह गया!",
+   "en": "The British recut the Kohinoor and it shrank to half!",
+   "card": [
+    "KOHINOOR",
+    "AADHA KAAT DIYA!"
+   ]
+  },
+  {
+   "hi": "[serious] एक संधि में साफ़ लिखा था: कोहिनूर रानी को सौंपा जाएगा!",
+   "en": "A treaty literally said: the Kohinoor goes to the Queen!",
+   "card": [
+    "1849 KI SANDHI",
+    "KOHINOOR RANI KO!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "4.0s",
+  "hook": "KOHINOOR LONDON KAISE PAHUNCHA?",
+  "stamp": "AADHA KAAT DIYA!",
+  "line": "The Kohinoor's journey",
+  "badge": "ITIHAAS KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Regal, dramatic historical underscore with Indian and Persian colours: santoor and sarangi over low strings, a mysterious opening, war drums and a darker turn at Nadir Shah's looting of Delhi around 12 seconds, a stately Punjabi-flavoured section for Ranjit Singh, a tense build into the 1849 treaty and a big emotional swell at the 'cut to half' reveal around 40 seconds, ending on a proud, slightly wistful note. No vocals."
+ },
+ "avoid": [
+  "stating the origin mine as certain",
+  "the Nadir Shah naming as fact (it's 'said')",
+  "the 1839 typo",
+  "naming a 'curse' legend",
+  "photos of royals or visitors"
+ ],
+ "verify_note": "Origin uncertain (believed Golconda); 1739 Nadir Shah from Delhi (naming is legend); Afghan rulers; 1813 Ranjit Singh; 1849 Treaty of Lahore Art. III → Queen; 1852 recut 186 → 105.6 ct; Crown Jewels, Tower of London; claimed by India, Pakistan, Afghanistan, Iran.",
+ "caption": "Duniya ka sabse mashhoor heera, Kohinoor... aaj London mein hai. Par wahan pahuncha kaise? 💎\n\n⚔️ 1739 mein Nadir Shah Delhi se le gaya (kehte hain naam bhi usi ne diya: 'roshni ka pahaad'). Phir Afghan shasak, phir 1813 mein Maharaja Ranjit Singh. 1849 mein angrezon ne Punjab le liya, aur sandhi mein likha: Kohinoor Rani ko saunpa jaayega. Phir dobara kaata gaya: 186 se 105.6 carat!\n\nSources: Britannica, Smithsonian, World History Encyclopedia, GIA, Historic Royal Palaces.\n\nComment karo: Kohinoor wapas aana chahiye? 👇",
+ "youtube_title": "Kohinoor India Se London Kaise Pahuncha? 💎 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kohinoor wapas aana chahiye? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ItihaasKeRaaz",
+  "#Kohinoor",
+  "#History",
+  "#India",
+  "#HindiFacts"
+ ],
+ "media": []
+}
