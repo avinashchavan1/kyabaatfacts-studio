@@ -62,7 +62,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R066 | Namaste ka asli matlab kya hai? | Shabdon Ki Kahani | **prepared** (photos TODO: hands) |
 | R067 | Jalebi ka safar: Persia se Bharat | Khaane Ka Itihaas | **prepared** (photos TODO: jalebi) |
 | R068 | Dimaag khud dard mehsoos nahi karta | Dimaag Ka Khel | **prepared** (no photos: surgery photos show people) |
-| R069 | Duniya ka sabse bada jharna samundar ke andar hai! | Samundar Ke Raaz | todo |
+| R069 | Duniya ka sabse bada jharna samundar ke andar hai! | Samundar Ke Raaz | **prepared** (no photos: invisible underwater) |
 | R070 | Shatranj ke 64 khaane aur chawal ke daane | Numbers Ka Jaadu | todo |
 | R071 | Anandibai Joshi: Bharat ki pehli mahila doctors mein se ek | Bharat Ka Pehla | todo |
 | R072 | Agar chand gayab ho jaaye toh? | Agar Aisa Ho Toh? | todo |

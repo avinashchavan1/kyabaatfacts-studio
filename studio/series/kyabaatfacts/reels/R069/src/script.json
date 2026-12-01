@@ -1,0 +1,217 @@
+{
+ "reel": "R069",
+ "title": "Duniya ka sabse bada jharna samundar ke andar hai!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "NOAA Ocean Service · NOAA · Guinness World Records",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "NOAA Ocean Service · NOAA · Guinness World Records",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Samundar Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The world's largest waterfall is in the ocean beneath the Denmark Strait (between Greenland and Iceland)",
+   "ref": "NOAA Ocean Service",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/largest-waterfall.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It forms where cold, dense water from the north flows under warmer, lighter water and sinks down the slope",
+   "ref": "NOAA; Live Science",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/largest-waterfall.html",
+    "https://www.livescience.com/planet-earth/rivers-oceans/denmark-strait-cataract-the-worlds-largest-waterfall-hidden-underwater-and-unlike-any-other-on-land"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It drops about 11,500 ft (~3,505 m); Angel Falls drops 3,212 ft (979 m)",
+   "ref": "NOAA Ocean Service",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/largest-waterfall.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It carries around 5 million m³ of water per second; Guinness lists it as the largest waterfall",
+   "ref": "Guinness World Records",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/116231-largest-waterfall-current"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "दुनिया का सबसे बड़ा झरना, ज़मीन पे नहीं... समुंदर के अंदर छुपा है!",
+   "en": "The world's biggest waterfall isn't on land... it's hidden under the ocean!",
+   "units": [
+    "[excited] दुनिया का सबसे बड़ा झरना, ज़मीन पे नहीं...",
+    "[amazed] समुंदर के अंदर छुपा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SABSE BADA JHARNA",
+     null
+    ],
+    [
+     "SAMUNDAR KE ANDAR!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है ग्रीनलैंड और आइसलैंड के बीच, डेनमार्क स्ट्रेट में. नाम है, डेनमार्क स्ट्रेट कैटरैक्ट!",
+   "en": "It's in the Denmark Strait, between Greenland and Iceland. It's called the Denmark Strait cataract.",
+   "units": [
+    "[curious] ये है ग्रीनलैंड और आइसलैंड के बीच, डेनमार्क स्ट्रेट में.",
+    "[playfully] नाम है, डेनमार्क स्ट्रेट कैटरैक्ट!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA Ocean Service"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पानी के अंदर झरना कैसे? उत्तर का बर्फ़ीला, भारी पानी... हल्के, गरम पानी के नीचे फिसलकर, गहराई में गिरता है!",
+   "en": "How can there be a waterfall in water? Ice-cold, heavy water from the north sinks under the warmer, lighter water... and pours down to the deep.",
+   "units": [
+    "[curious] पानी के अंदर झरना कैसे? उत्तर का बर्फ़ीला, भारी पानी...",
+    "[amazed] हल्के, गरम पानी के नीचे फिसलकर, गहराई में गिरता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA · Live Science"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "ये गिरता है करीब साढ़े तीन हज़ार मीटर! ज़मीन का सबसे ऊँचा झरना, एंजल फ़ॉल्स, बस नौ सौ उनासी मीटर. यानी तीन गुना से भी ऊँचा! क्या बात है!",
+   "en": "It falls about 3,500 metres! Angel Falls, the tallest on land, is just 979 metres. More than three times taller! Kya baat hai!",
+   "units": [
+    "[curious] ये गिरता है करीब साढ़े तीन हज़ार मीटर! ज़मीन का सबसे ऊँचा झरना, एंजल फ़ॉल्स, बस नौ सौ उनासी मीटर.",
+    "[amazed] यानी तीन गुना से भी ऊँचा!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NOAA Ocean Service",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और हर सेकंड, लाखों-करोड़ों लीटर... करीब पचास लाख घन मीटर पानी! गिनीज़ इसे धरती का सबसे बड़ा झरना मानता है!",
+   "en": "And it carries millions of cubic metres of water every second. Guinness calls it the largest waterfall on Earth!",
+   "units": [
+    "[curious] और हर सेकंड, लाखों-करोड़ों लीटर... करीब पचास लाख घन मीटर पानी!",
+    "[excited] गिनीज़ इसे धरती का सबसे बड़ा झरना मानता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Guinness World Records"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो धरती का सबसे बड़ा झरना... वो है, जिसे किसी ने देखा ही नहीं!",
+   "en": "So the biggest waterfall on Earth... is one no one has ever seen!",
+   "units": [
+    "[playfully] तो धरती का सबसे बड़ा झरना...",
+    "[excited] वो है, जिसे किसी ने देखा ही नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] दुनिया का सबसे बड़ा झरना, समुंदर के अंदर छुपा है!",
+   "en": "The world's biggest waterfall is under the sea!",
+   "card": [
+    "SABSE BADA JHARNA",
+    "SAMUNDAR KE ANDAR!"
+   ]
+  },
+  {
+   "hi": "[amazed] एक झरना, जो एंजल फ़ॉल्स से तीन गुना ऊँचा है... और किसी ने देखा नहीं!",
+   "en": "A waterfall 3× Angel Falls that no one has seen!",
+   "card": [
+    "ANGEL FALLS SE",
+    "3 GUNA UNCHA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SABSE BADA JHARNA",
+  "stamp": "SAMUNDAR KE ANDAR!",
+  "line": "The waterfall hidden under the sea",
+  "badge": "SAMUNDAR KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Deep, cinematic ocean underscore: low rumbling cellos and sub-bass like heavy water falling, slow sonar pings, building mystery, a huge awe-filled swell at the 'three times taller than Angel Falls' reveal around 30 seconds, wondrous for the loop. No vocals."
+ },
+ "avoid": [
+  "claiming it looks like a land waterfall",
+  "unsourced 3.2 million figure"
+ ],
+ "verify_note": "Denmark Strait cataract, ~3,505 m drop vs Angel Falls 979 m, cold dense water sinking (NOAA, Live Science); ~5 million m³/s and 'largest waterfall' (Guinness).",
+ "caption": "Duniya ka sabse bada jharna zameen pe nahi, samundar ke andar hai! 🌊\n\nGreenland aur Iceland ke beech, Denmark Strait mein, uttar ka barfeela bhaari paani halke garam paani ke neeche phisalkar gehraai mein girta hai. Yeh ~3,500 m girta hai, jabki zameen ka sabse ooncha jharna Angel Falls bas 979 m! Aur har second ~50 laakh ghan meter paani!\n\nSources: NOAA Ocean Service, Live Science, Guinness World Records.\n\nComment karo: tumne sabse bada jharna kaun sa dekha hai? 👇",
+ "youtube_title": "Duniya Ka Sabse Bada Jharna Samundar Ke Andar Hai! 🌊 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse bada jharna kaun sa dekha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SamundarKeRaaz",
+  "#Ocean",
+  "#Waterfall",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
