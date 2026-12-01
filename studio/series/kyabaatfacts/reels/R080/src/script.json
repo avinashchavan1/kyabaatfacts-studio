@@ -1,0 +1,221 @@
+{
+ "reel": "R080",
+ "title": "Machhar kuch logon ko zyada kyun kaatte hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Rockefeller University · Cell (De Obaldia et al., 2022) · Cell (2022)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Rockefeller University · Cell (De Obaldia et al., 2022) · Ce",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Aisa Kyun?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "A 2022 Cell study (Vosshall lab, Rockefeller University) tested Aedes aegypti attraction to volunteers' skin odour and found exceptionally attractive and unattractive people",
+   "ref": "Rockefeller University; Cell (2022)",
+   "sources": [
+    "https://www.rockefeller.edu/news/33019-why-mosquitoes-bite-some-people-more/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10069481"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The most attractive people had much higher levels of skin carboxylic acids",
+   "ref": "Cell (De Obaldia et al., 2022); NIH",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10069481",
+    "https://nih.gov/news-events/nih-research-matters/skin-compounds-associated-attractiveness-mosquitoes"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Attractiveness differences were stable over several years",
+   "ref": "Cell (2022); NIH",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10069481",
+    "https://nih.gov/news-events/nih-research-matters/skin-compounds-associated-attractiveness-mosquitoes"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Skin bacteria produce carboxylic acids from sebum; the study showed association, not causation",
+   "ref": "Rockefeller University; NIH",
+   "sources": [
+    "https://www.rockefeller.edu/news/33019-why-mosquitoes-bite-some-people-more/",
+    "https://nih.gov/news-events/nih-research-matters/skin-compounds-associated-attractiveness-mosquitoes"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "मच्छर तुम्हें बाक़ी सबसे ज़्यादा काटते हैं? ये तुम्हारा वहम नहीं... वजह हो सकती है, तुम्हारी खाल की ख़ुशबू!",
+   "en": "Do mosquitoes bite you more than everyone else? You're not imagining it... your skin's smell might be the reason!",
+   "units": [
+    "[excited] मच्छर तुम्हें बाक़ी सबसे ज़्यादा काटते हैं? ये तुम्हारा वहम नहीं...",
+    "[amazed] वजह हो सकती है, तुम्हारी खाल की ख़ुशबू!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "MACHHAR TUMHE HI KYUN?",
+     null
+    ],
+    [
+     "KHAAL KI KHUSHBOO!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "दो हज़ार बाईस में, रॉकफ़ेलर यूनिवर्सिटी के वैज्ञानिकों ने टेस्ट किया... कि मच्छर, अलग-अलग लोगों की खाल की गंध की तरफ़ कितना खिंचते हैं.",
+   "en": "In 2022, scientists at Rockefeller University tested how strongly mosquitoes were drawn to different people's skin odour.",
+   "units": [
+    "[curious] दो हज़ार बाईस में, रॉकफ़ेलर यूनिवर्सिटी के वैज्ञानिकों ने टेस्ट किया...",
+    "[playfully] कि मच्छर, अलग-अलग लोगों की खाल की गंध की तरफ़ कितना खिंचते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Rockefeller University · Cell (2022)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "जो लोग सबसे बड़े 'मच्छर मैग्नेट' थे... उनकी खाल पे, कार्बॉक्सिलिक एसिड नाम की चीज़ें, बहुत ज़्यादा थीं!",
+   "en": "The most 'mosquito-magnet' people had much higher levels of carboxylic acids on their skin.",
+   "units": [
+    "[curious] जो लोग सबसे बड़े 'मच्छर मैग्नेट' थे...",
+    "[excited] उनकी खाल पे, कार्बॉक्सिलिक एसिड नाम की चीज़ें, बहुत ज़्यादा थीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Cell (De Obaldia et al., 2022) · NIH"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और ट्विस्ट: ये फ़र्क़ सालों तक वैसा ही रहा! यानी अगर तुम मच्छर मैग्नेट हो... तो हमेशा रहोगे! क्या बात है!",
+   "en": "And the twist: these differences stayed the same for years! If you're a mosquito magnet... you stay one! Kya baat hai!",
+   "units": [
+    "[curious] और ट्विस्ट: ये फ़र्क़ सालों तक वैसा ही रहा!",
+    "[amazed] यानी अगर तुम मच्छर मैग्नेट हो... तो हमेशा रहोगे!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Cell (2022) · NIH",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ये एसिड बनाते हैं, खाल के अच्छे बैक्टीरिया, जो खाल का नैचुरल तेल खाते हैं. वैज्ञानिक कहते हैं, ये एक रिश्ता है... पक्का कारण अभी साबित नहीं.",
+   "en": "Those acids come from friendly skin bacteria feeding on the skin's natural oil. Scientists say it's a link, not yet proof of cause.",
+   "units": [
+    "[curious] ये एसिड बनाते हैं, खाल के अच्छे बैक्टीरिया, जो खाल का नैचुरल तेल खाते हैं.",
+    "[serious] वैज्ञानिक कहते हैं, ये एक रिश्ता है... पक्का कारण अभी साबित नहीं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Rockefeller University · NIH"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगर मच्छर तुमसे प्यार करते हैं... तो तुम्हारी ग़लती नहीं, तुम्हारी खाल की केमिस्ट्री है!",
+   "en": "So if mosquitoes love you... it's not your fault, it's your skin's chemistry!",
+   "units": [
+    "[playfully] तो अगर मच्छर तुमसे प्यार करते हैं...",
+    "[excited] तो तुम्हारी ग़लती नहीं, तुम्हारी खाल की केमिस्ट्री है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] मच्छर तुम्हें बाक़ी सबसे ज़्यादा काटते हैं? ये तुम्हारा वहम नहीं!",
+   "en": "Mosquitoes really do bite you more!",
+   "card": [
+    "MACHHAR TUMHE HI KYUN?",
+    "KHAAL KI KHUSHBOO!"
+   ]
+  },
+  {
+   "hi": "[amazed] अगर तुम मच्छर मैग्नेट हो, तो सालों तक रहोगे!",
+   "en": "Once a mosquito magnet, always one!",
+   "card": [
+    "MACHHAR MAGNET?",
+    "SAALON TAK!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "MACHHAR TUMHE HI KYUN?",
+  "stamp": "KHAAL KI KHUSHBOO!",
+  "line": "Why some people are mosquito magnets",
+  "badge": "AISA KYUN?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Buzzy, comedic science underscore: whining synth buzzes, pizzicato strings and lab-bubble blips, a curious investigative groove, a funny bright lift at the 'you stay a mosquito magnet for years' reveal around 30 seconds, playful for the loop. No vocals."
+ },
+ "avoid": [
+  "blood-type claims",
+  "stating carboxylic acids are proven to cause bites",
+  "repellent product advice"
+ ],
+ "verify_note": "Rockefeller/Cell 2022: carboxylic acids enriched in attractive people, stable for years, bacterial origin, association not causation (Rockefeller, Cell via PMC, NIH).",
+ "caption": "Machhar tumhe baaki sabse zyada kaatte hain? Yeh vaham nahi, wajah ho sakti hai tumhari khaal ki khushboo! 🦟👃\n\n2022 mein Rockefeller University ki study mein sabse bade 'machhar magnet' logon ki khaal pe carboxylic acids bahut zyada mile. Aur yeh farq saalon tak waisa hi raha! Yeh acids khaal ke achhe bacteria banaate hain. (Vaigyanik kehte hain: yeh rishta hai, pakka kaaran abhi saabit nahi.)\n\nSources: Rockefeller University, Cell (2022), NIH.\n\nComment karo: tum 'machhar magnet' ho? 🙋👇",
+ "youtube_title": "Machhar Tumhe Hi Kyun Kaatte Hain? 🦟 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tum machhar magnet ho? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AisaKyun",
+  "#Mosquito",
+  "#Science",
+  "#Health",
+  "#HindiFacts"
+ ],
+ "media": []
+}
