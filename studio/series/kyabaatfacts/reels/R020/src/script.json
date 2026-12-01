@@ -1,0 +1,240 @@
+{
+ "reel": "R020",
+ "title": "Hichki kyun aati hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Guinness World Records · Mayo Clinic",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Guinness World Records · Mayo Clinic",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Sharir Ka Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Charles Osborne (USA) holds the Guinness record for the longest attack of hiccups: about 68 years, 1922 to 1990; estimated ~430 million hiccups",
+   "ref": "Guinness World Records; Smithsonian Magazine",
+   "sources": [
+    "https://guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups",
+    "https://www.smithsonianmag.com/history/the-curious-case-of-charles-osborne-who-hiccuped-for-68-years-straight-180980232/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Hiccups are involuntary spasms (contractions) of the diaphragm, the muscle below the lungs used for breathing",
+   "ref": "Mayo Clinic",
+   "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613",
+    "https://medlineplus.gov/ency/article/003068.htm"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Each spasm makes the vocal cords close briefly, producing the 'hic' sound; the diaphragm tightening causes a rush of air into the lungs",
+   "ref": "Mayo Clinic; HealthLink BC",
+   "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613",
+    "https://www.healthlinkbc.ca/healthwise/hiccups-1"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Common triggers: eating too much, carbonated drinks, swallowing air, sudden temperature changes, excitement or emotional stress, too much alcohol",
+   "ref": "Mayo Clinic",
+   "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "See a doctor if hiccups last more than 48 hours",
+   "ref": "Mayo Clinic",
+   "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/hiccups/symptoms-causes/syc-20352613"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एक आदमी को अड़सठ साल तक लगातार हिचकी आती रही! पर हिचकी आती क्यों है?",
+   "en": "One man had hiccups non-stop for 68 years! But why do hiccups happen?",
+   "units": [
+    "[excited] एक आदमी को अड़सठ साल तक लगातार हिचकी आती रही!",
+    "[curious] पर हिचकी आती क्यों है?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "68 SAAL TAK HICHKI!",
+     null
+    ],
+    [
+     "AATI KYUN HAI?",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Guinness World Records",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "तुम्हारे फेफड़ों के ठीक नीचे एक बड़ी सी मांसपेशी है... डायफ्राम. हर साँस में यही ऊपर-नीचे होती है.",
+   "en": "Right below your lungs there's a big muscle... the diaphragm. It moves up and down with every breath.",
+   "units": [
+    "[curious] तुम्हारे फेफड़ों के ठीक नीचे एक बड़ी सी मांसपेशी है... डायफ्राम.",
+    "[serious] हर साँस में यही ऊपर-नीचे होती है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Mayo Clinic"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "जब ये अचानक झटके से सिकुड़ती है, तो हवा तेज़ी से अंदर खिंचती है... और गले में आवाज़ की डोरियाँ झट से बंद हो जाती हैं. यही आवाज़ है... हिक!",
+   "en": "When it suddenly jerks and tightens, air rushes in... and the vocal cords in your throat snap shut. That's the sound... hic!",
+   "units": [
+    "[amazed] जब ये अचानक झटके से सिकुड़ती है, तो हवा तेज़ी से अंदर खिंचती है...",
+    "[excited] और गले में आवाज़ की डोरियाँ झट से बंद हो जाती हैं. यही आवाज़ है... हिक!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Mayo Clinic · HealthLink BC"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और ये झटका आता क्यों है? बहुत ज़्यादा खाना, कोल्ड ड्रिंक, हवा निगलना, अचानक ठंडा-गरम, या बहुत एक्साइटमेंट... बस इतना काफ़ी है!",
+   "en": "And why does it jerk? Eating too much, fizzy drinks, swallowing air, a sudden hot-cold change, or lots of excitement... that's enough!",
+   "units": [
+    "[curious] और ये झटका आता क्यों है?",
+    "[playfully] बहुत ज़्यादा खाना, कोल्ड ड्रिंक, हवा निगलना, अचानक ठंडा-गरम, या बहुत एक्साइटमेंट... बस इतना काफ़ी है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Mayo Clinic"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और वो आदमी? चार्ल्स ऑसबॉर्न... उन्नीस सौ बाईस से उन्नीस सौ नब्बे तक, हिचकी रुकी ही नहीं! अंदाज़न तैंतालीस करोड़ हिचकियाँ! क्या बात है!",
+   "en": "And that man? Charles Osborne... from 1922 to 1990, his hiccups never stopped! An estimated 430 million hiccups! Kya baat hai!",
+   "units": [
+    "[curious] और वो आदमी? चार्ल्स ऑसबॉर्न... उन्नीस सौ बाईस से उन्नीस सौ नब्बे तक, हिचकी रुकी ही नहीं!",
+    "[amazed] अंदाज़न तैंतालीस करोड़ हिचकियाँ!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Guinness World Records · Smithsonian",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "हाँ, अगर हिचकी अड़तालीस घंटे से ज़्यादा रहे, तो डॉक्टर को ज़रूर दिखाना. और अगली बार हिचकी आए, तो याद रखना... किसी ने अड़सठ साल झेली थी!",
+   "en": "And if hiccups last more than 48 hours, do see a doctor. And next time you get hiccups, remember... someone put up with them for 68 years!",
+   "units": [
+    "[serious] हाँ, अगर हिचकी अड़तालीस घंटे से ज़्यादा रहे, तो डॉक्टर को ज़रूर दिखाना.",
+    "[playfully] और अगली बार हिचकी आए, तो याद रखना... किसी ने अड़सठ साल झेली थी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Mayo Clinic"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक आदमी को अड़सठ साल तक लगातार हिचकी आती रही!",
+   "en": "One man had hiccups for 68 straight years!",
+   "card": [
+    "68 SAAL TAK HICHKI!",
+    "AATI KYUN HAI?"
+   ]
+  },
+  {
+   "hi": "[curious] हिचकी में 'हिक' की आवाज़ असल में तुम्हारे गले का दरवाज़ा बंद होने की है!",
+   "en": "The 'hic' is your throat's door slamming shut!",
+   "card": [
+    "'HIC' KI AAWAZ?",
+    "GALE KA DARWAZA!"
+   ]
+  },
+  {
+   "hi": "[amazed] तैंतालीस करोड़ हिचकियाँ... एक ही आदमी को!",
+   "en": "430 million hiccups, one man!",
+   "card": [
+    "43 CRORE HICHKIYAN",
+    "EK AADMI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.5s",
+  "hook": "HICHKI KYUN AATI HAI?",
+  "stamp": "68 SAAL TAK!",
+  "line": "Why we hiccup",
+  "badge": "SHARIR KA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Quirky, bouncy body-science underscore: playful bassoon and pizzicato with little hiccup-like percussive pops (woodblock and bubbly synth plinks), curious and light under the explanation, a comic stop-start rhythm around the 'hic!' moment at ~20 seconds, a bright wondrous swell at the '68 years, 430 million hiccups' reveal around 35 seconds, then a cheerful bouncy ending. No vocals."
+ },
+ "avoid": [
+  "alcohol as a trigger in narration",
+  "an exact hiccup count (estimate only)",
+  "photos of Osborne",
+  "anatomy plates with printed labels"
+ ],
+ "verify_note": "Hiccup = diaphragm spasm + vocal cords snap shut (hic); triggers: big meals, fizzy drinks, swallowed air, temperature change, excitement; >48 h → doctor; Osborne 1922-1990 (~68 yrs, ~43 crore hiccups, estimate).",
+ "caption": "Ek aadmi ko 68 saal tak hichki aati rahi! Par hichki aati kyun hai? 😮\n\n🫁 Fefdon ke neeche ki muscle, diaphragm, achanak jhatke se sikudti hai: hawa tezi se andar aati hai aur awaaz ki doriyan jhat se band. Yahi hai 'hic'! Zyada khana, cold drink, hawa nigalna, thanda-garam... jhatka shuru. 48 ghante se zyada rahe toh doctor ko dikhao.\n\nSources: Mayo Clinic, MedlinePlus, Guinness World Records, Smithsonian.\n\nComment karo: tumhari hichki ka desi ilaaj kya hai? 👇",
+ "youtube_title": "Hichki Kyun Aati Hai? 68 Saal Ki Hichki! 😮 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Hichki ka desi ilaaj kya hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SharirKaSach",
+  "#Hiccups",
+  "#HumanBody",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}

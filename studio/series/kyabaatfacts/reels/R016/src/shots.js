@@ -13,7 +13,7 @@ const VIS = {
                 notes: [{ x: 0.52, y: 0.3, r: 0.1, at: 0.9, text: 'AMERICAN CROW', tx: 0.5, ty: 0.85 }] } },
   3: { bg: 'yellow', hero: { emoji: ['🐦‍⬛', '😱'], anim: 'shake' }, labels: [{ text: 'MASK WALE PE HAMLA!', at: 0.2, fill: KB.Y }],
        stamp: { text: 'DOOSRA MASK? IGNORE!', at: 's2+0.1', y: 640, size: 70 } },
-  4: { bg: 'night', hero: { emoji: '📅', anim: 'pulse' }, counter: { to: 7, unit: 'SAAL BAAD BHI', at: 0.4, dur: 1.2, col: KB.Y },
+  4: { bg: 'night', hero: { emoji: '⏳', anim: 'pulse' }, counter: { to: 7, unit: 'SAAL BAAD BHI', at: 0.4, dur: 1.2, col: KB.Y },
        stamp: { text: 'TAB PAIDA BHI NAHI HUE THE!', at: 's2+0.1', y: 470, size: 62 }, kya: 's3' },
   5: { bg: 'sky', proof: { key: 'eye', at: 0.3, len: 's2', label: 'YE SAB YAAD RAKHTA HAI', credit: 'Ianaré Sévi · Wikimedia · CC BY-SA 3.0', focus: [0.66, 0.25], zoom: 1.6,
        notes: [{ x: 0.665, y: 0.22, r: 0.07, at: 0.9, text: 'TEZ YAADDASHT!', tx: 0.4, ty: 0.85 }] },
