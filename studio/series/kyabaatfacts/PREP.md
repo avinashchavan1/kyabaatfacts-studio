@@ -37,7 +37,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R041 | Lothal: duniya ka sabse purana dockyard Gujarat mein | Itihaas Ke Raaz | **prepared** (photos TODO: dock, lothal) |
 | R042 | Chenab Bridge: duniya ka sabse ooncha railway bridge | Duniya Ke Record | **prepared** (photos TODO, priority: chenab) |
 | R043 | Aasmaan neela aur sunset naarangi kyun? | Aisa Kyun? | **prepared** (art done) |
-| R044 | Shatranj ka janm India mein - Chaturanga | Kisne Banaya? | todo |
+| R044 | Shatranj ka janm India mein - Chaturanga | Kisne Banaya? | **prepared** (photos TODO: chess) |
 | R045 | Suraj ki roshni humein 8 minute purani milti hai | Antriksh | todo |
 | R046 | Ek desh jahan saal mein 13 mahine: Ethiopia | Ajeeb Duniya | todo |
 | R047 | 'Rupee' ka matlab kya hai? | Shabdon Ki Kahani | todo |

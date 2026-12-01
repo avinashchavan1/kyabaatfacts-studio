@@ -1,0 +1,239 @@
+{
+ "reel": "R044",
+ "title": "Shatranj ka janm India mein - Chaturanga",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Britannica · World History Encyclopedia",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Britannica · World History Encyclopedia",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Kisne Banaya?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Chess first appeared in India around the 6th century CE as chaturanga (earliest clear references from north India)",
+   "ref": "Britannica; World History Encyclopedia",
+   "sources": [
+    "https://www.britannica.com/question/Where-did-chess-originate",
+    "https://www.worldhistory.org/article/2793/the-history-of-chess/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Chaturanga refers to the four divisions of an ancient army: infantry, cavalry, elephants and chariots",
+   "ref": "World History Encyclopedia; Britannica",
+   "sources": [
+    "https://www.worldhistory.org/article/2793/the-history-of-chess/",
+    "https://www.britannica.com/topic/chess/History"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Indian elephant piece later became the bishop",
+   "ref": "Britannica",
+   "sources": [
+    "https://www.britannica.com/topic/chess/History"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It became shatranj in Persia and reached Europe via Persia, the Byzantine Empire and the Arab world (including through Spain)",
+   "ref": "Britannica; World History Encyclopedia",
+   "sources": [
+    "https://www.britannica.com/topic/chess/History",
+    "https://www.worldhistory.org/article/2793/the-history-of-chess/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The origin is debated (Britannica calls it unclear; some argue for Persia), but the earliest clear references are Indian",
+   "ref": "Britannica; World History Encyclopedia",
+   "sources": [
+    "https://www.britannica.com/topic/chess/History",
+    "https://www.worldhistory.org/article/2793/the-history-of-chess/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "शतरंज, भारत में पैदा हुआ था! तब नाम था... चतुरंग. और इस नाम में ही, इसका राज़ छुपा है!",
+   "en": "Chess was born in India! Back then it was called... chaturanga. And the name holds its secret!",
+   "units": [
+    "[excited] शतरंज, भारत में पैदा हुआ था! तब नाम था... चतुरंग.",
+    "[curious] और इस नाम में ही, इसका राज़ छुपा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SHATRANJ KA JANM",
+     null
+    ],
+    [
+     "BHARAT MEIN!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Britannica",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "करीब छठी सदी में, उत्तर भारत में ये खेल खेला जाने लगा... चतुरंग यानी, सेना के चार अंग!",
+   "en": "Around the 6th century, this game was being played in north India... chaturanga means the four divisions of an army!",
+   "units": [
+    "[curious] करीब छठी सदी में, उत्तर भारत में ये खेल खेला जाने लगा...",
+    "[serious] चतुरंग यानी, सेना के चार अंग!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · World History Encyclopedia"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पैदल सेना, घुड़सवार, हाथी, और रथ! और मज़े की बात? चतुरंग का हाथी, आगे चलकर आज का बिशप बन गया!",
+   "en": "Infantry, cavalry, elephants and chariots! And the fun part? Chaturanga's elephant later became today's bishop!",
+   "units": [
+    "[amazed] पैदल सेना, घुड़सवार, हाथी, और रथ!",
+    "[curious] और मज़े की बात? चतुरंग का हाथी, आगे चलकर आज का बिशप बन गया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "फिर ये खेल ईरान पहुँचा, और नाम बना, शतरंज... और वहाँ से अरब, स्पेन होते हुए... पूरी दुनिया में! क्या बात है!",
+   "en": "Then the game reached Persia and became 'shatranj'... and from there, through the Arab world and Spain... the whole world! Kya baat hai!",
+   "units": [
+    "[curious] फिर ये खेल ईरान पहुँचा, और नाम बना, शतरंज...",
+    "[amazed] और वहाँ से अरब, स्पेन होते हुए... पूरी दुनिया में!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Britannica · World History Encyclopedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "हाँ, कुछ इतिहासकार इसकी शुरुआत पे बहस भी करते हैं... पर सबसे पुराने साफ़ ज़िक्र, भारत से ही मिलते हैं.",
+   "en": "Yes, some historians do debate its origin... but the earliest clear references come from India.",
+   "units": [
+    "[serious] हाँ, कुछ इतिहासकार इसकी शुरुआत पे बहस भी करते हैं...",
+    "[curious] पर सबसे पुराने साफ़ ज़िक्र, भारत से ही मिलते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · World History Encyclopedia"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार शतरंज खेलो... याद रखना, ये खेल हमारे यहाँ से पूरी दुनिया में गया!",
+   "en": "So next time you play chess... remember, this game went from here to the whole world!",
+   "units": [
+    "[playfully] तो अगली बार शतरंज खेलो...",
+    "[excited] याद रखना, ये खेल हमारे यहाँ से पूरी दुनिया में गया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] शतरंज, भारत में पैदा हुआ था! तब नाम था... चतुरंग.",
+   "en": "Chess was born in India as chaturanga!",
+   "card": [
+    "SHATRANJ KA JANM",
+    "BHARAT MEIN!"
+   ]
+  },
+  {
+   "hi": "[amazed] शतरंज का बिशप, कभी भारत का हाथी हुआ करता था!",
+   "en": "Chess's bishop was once an Indian elephant!",
+   "card": [
+    "BISHOP?",
+    "PEHLE HAATHI THA!"
+   ]
+  },
+  {
+   "hi": "[curious] पूरी दुनिया जो खेल खेलती है... वो भारत की सेना से बना!",
+   "en": "The game the world plays was modelled on an Indian army!",
+   "card": [
+    "SHATRANJ = SENA",
+    "BHARAT KI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SHATRANJ KA JANM",
+  "stamp": "BHARAT MEIN!",
+  "line": "Chess began in India as chaturanga",
+  "badge": "KISNE BANAYA?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Regal, strategic, ancient-Indian underscore: veena and tabla with a thoughtful chess-clock tick, a marching army motif for the four divisions, a journeying feel with Persian and Arabic colours as it travels west, a grand swell at 'to the whole world' around 30 seconds, ending proud. No vocals."
+ },
+ "avoid": [
+  "claiming the origin is undisputed",
+  "Hindi piece-name mappings",
+  "a specific inventor legend"
+ ],
+ "verify_note": "Chess appeared in India ~6th c. CE as chaturanga (4 army divisions); elephant → bishop; → shatranj in Persia → Arab world/Spain → Europe; origin debated, earliest clear refs Indian (Britannica).",
+ "caption": "Shatranj Bharat mein paida hua tha! Tab naam tha: Chaturanga. ♟️\n\n📜 ~6thi sadi mein uttar Bharat mein khela jaane laga. Chaturanga = sena ke 4 ang: paidal, ghudsawaar, haathi aur rath! Aur chaturanga ka haathi aage chal ke aaj ka bishop bana. Phir Iran mein bana 'shatranj', aur wahan se Arab, Spain hote hue poori duniya mein! (Shuruaat pe kuch itihaskaaron mein bahas hai, par sabse puraane zikr Bharat se hain.)\n\nSources: Britannica, World History Encyclopedia.\n\nComment karo: tumhe shatranj aata hai? ♟️👇",
+ "youtube_title": "Shatranj Ka Janm India Mein! Chaturanga ♟️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhe shatranj aata hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KisneBanaya",
+  "#Chess",
+  "#Chaturanga",
+  "#India",
+  "#HindiFacts"
+ ],
+ "media": []
+}
