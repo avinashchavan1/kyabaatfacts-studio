@@ -354,3 +354,88 @@ function FX_UI(c, sh, u, t, i, TL) {
     kbBurst(c, 540, 820, u, at + 0.05, 14, 420, [KB.RED, KB.W, KB.INK], 3);
   };
 }
+
+// ---- kbAuto: data-driven reels (27 Nov 2026: prepare the whole plan ahead) ----
+// A reel's shots.js describes each shot's visuals and kbAuto draws them with the brand + motion kit:
+//   const VIS = { 1: { bg, hero, hero2, card, counter, labels, stamp, big, list, compare, proof, kya }, ... };  const SHOTS = kbAuto(VIS);
+// Times: a number (seconds into the shot) or 's2' / 's2+0.4' / 's3-0.2' (sentence 2/3 start ± s) or 'end-1' (seconds before the shot ends).
+//   bg: 'yellow' | 'night' | 'sky' | 'sea' | 'space'           hero: '🐦' (emoji in a sticker) or ['🚆','💨'] (row); { emoji, y, size, anim: 'bob'|'spin'|'pulse'|'shake'|'fly' }
+//   hero2: { emoji, at }  swaps the hero at a time             card: true → the shot's `card` lines (hook) at the top
+//   counter: { from, to, unit, at, dur, y }                    labels: [{ text, at, until, y, fill }]   stamp: { text, at, y, col, size }
+//   big: { text, at, y, size, col }                            list: { items: [..], at, gap, y }        compare: { a: [label, value], b: [label, value], at, unit }
+//   proof: { key, at, len, label, credit, focus, zoom, notes } (photo files: const PHOTOS = { key: 'file.jpg' })   kya: 's3' → "Kya baat hai!" at that time
+function kbT(v, sh, u0 = 0) {
+  if (v === undefined || v === null) return u0;
+  if (typeof v === 'number') return v;
+  const m = String(v).match(/^(s(\d)|end)\s*([+-]\s*[\d.]+)?$/); if (!m) return u0;
+  const off = m[3] ? parseFloat(m[3].replace(/\s/g, '')) : 0;
+  if (m[1] === 'end') return sh.dur + off;
+  const n = +m[2], st = sentenceStarts(sh, Math.max(n, (sh.sent || []).length || 1)); return (st[n - 1] ?? 0) + off;
+}
+function kbBg(ctx, t, bg) {
+  if (bg === 'night') return kbNight(ctx, t);
+  if (bg === 'sky') return kbNight(ctx, t, '#3A6FB0', '#8FBBE8');
+  if (bg === 'sea') return kbNight(ctx, t, '#0B3D6E', '#2E86DE');
+  if (bg === 'space') { kbNight(ctx, t, '#05060f', '#141236'); ctx.fillStyle = 'rgba(255,255,255,0.8)'; for (let i = 0; i < 70; i++) { const x = (i * 211) % 1080, y = (i * 389) % 1920, r = 1 + (i % 3); ctx.globalAlpha = 0.4 + 0.6 * Math.abs(Math.sin(t * 1.5 + i)); ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); } ctx.globalAlpha = 1; return; }
+  return kbYellow(ctx, t);
+}
+// an emoji as a sticker: white disc, ink rim, drop shadow; s = scale (0..), rot
+function kbSticker(c, emoji, x, y, R, s = 1, rot = 0, disc = true) {
+  if (s <= 0) return; c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s);
+  if (disc) { c.fillStyle = KB.INK; c.beginPath(); c.arc(14, 18, R, 0, Math.PI * 2); c.fill();
+    c.fillStyle = KB.W; c.strokeStyle = KB.INK; c.lineWidth = 12; c.beginPath(); c.arc(0, 0, R, 0, Math.PI * 2); c.fill(); c.stroke(); }
+  c.font = `${Math.round(R * 1.25)}px "Noto Color Emoji"`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(emoji, 0, R * 0.06);
+  c.restore();
+}
+function kbHero(ctx, h, u, t, sh, from = 0.05) {
+  if (!h) return;
+  const o = typeof h === 'string' || Array.isArray(h) ? { emoji: h } : h, list = Array.isArray(o.emoji) ? o.emoji : [o.emoji];
+  const y0 = o.y ?? 1020, R = o.size ?? (list.length > 1 ? 170 : 260), s = backOut(map(u, kbT(o.at, sh, from), kbT(o.at, sh, from) + 0.45));
+  list.forEach((e, i) => {
+    const x = list.length === 1 ? 540 : 540 + (i - (list.length - 1) / 2) * (R * 2.3);
+    let y = y0, rot = 0, k = s;
+    const a = o.anim ?? 'bob';
+    if (a === 'bob') y += Math.sin(t * 2.2 + i) * 14;
+    if (a === 'spin') rot = t * 1.6;
+    if (a === 'pulse') k *= 1 + 0.06 * Math.sin(t * 6 + i);
+    if (a === 'shake') { rot = Math.sin(t * 24 + i) * 0.08; }
+    if (a === 'fly') { y += Math.sin(t * 3 + i) * 30; rot = Math.sin(t * 1.5) * 0.12; }
+    kbSticker(ctx, e, x, y, R, k, rot + kbWiggle(t + i, 0.03, 2.4), o.disc !== false);
+  });
+}
+function kbAuto(VIS) {
+  const S = {};
+  for (const id of Object.keys(VIS)) {
+    const v = VIS[id];
+    S[id] = function (ctx, u, p, sh, t, post) {
+      if (sh.cta || v.cta) return endCard(ctx, u, p, sh, t, post);
+      kbBg(ctx, t, v.bg);
+      const swapAt = v.hero2 ? kbT(v.hero2.at, sh) : Infinity;
+      if (u < swapAt) kbHero(ctx, v.hero, u, t, sh); else kbHero(ctx, { ...(typeof v.hero === 'object' && !Array.isArray(v.hero) ? v.hero : {}), ...v.hero2, at: swapAt }, u, t, sh, swapAt);
+      if (v.draw) v.draw(ctx, u, t, sh);                           // optional custom art under the UI
+      post.ui = c => {
+        kbBadge(c, CAT.label, CAT.col, ease(u, 0, 0.3));
+        if (v.card) (sh.card || []).forEach(([s, col], i) => { const st = sentenceStarts(sh, 2), q = i ? ease(u, st[1] - 0.05, st[1] + 0.3) : 1; if (q > 0) textFit(c, s, 540, 430 + i * 120 + (1 - q) * 22, { size: 86, weight: 900, color: col || KB.W, alpha: q, stroke: 14, shadow: 0 }, 980); });
+        for (const L of v.labels ?? []) { const a = kbT(L.at, sh, 0.2), b = kbT(L.until, sh, 1e9); if (u >= a && u < b) kbLabel(c, L.text, L.y ?? 430, u, a, { size: L.size ?? 54, fill: L.fill ?? KB.W }); }
+        if (v.counter) { const C = v.counter, a = kbT(C.at, sh, 0.4), d = C.dur ?? 1.4, n = Math.round((C.from ?? 0) + ((C.to) - (C.from ?? 0)) * easeOut(map(u, a, a + d)));
+          const land = u > a + d ? 1 + 0.12 * Math.max(0, 1 - (u - a - d) / 0.3) : 1;
+          c.save(); c.translate(540, C.y ?? 690); c.scale(land, land); text(c, `${n.toLocaleString('en-IN')}${C.unit ? ' ' + C.unit : ''}`, 0, 0, { size: C.size ?? 96, weight: 900, color: C.col ?? KB.INK, stroke: 0, shadow: 0 }); c.restore();
+          kbBurst(c, 540, (C.y ?? 690) - 20, u, a + d, 10, 240, [KB.Y, KB.W, KB.RED], 2); }
+        if (v.big) for (const B of [].concat(v.big)) { const a = kbT(B.at, sh, 0.3), q = kbPop(u, a); if (q > 0 && u < kbT(B.until, sh, 1e9)) { c.save(); c.translate(540, B.y ?? 690); c.scale(q, q); text(c, B.text, 0, 0, { size: B.size ?? 80, weight: 900, color: B.col ?? KB.INK, stroke: B.stroke ?? 0, shadow: 0 }); c.restore(); } }
+        if (v.list) { const Lt = v.list, a0 = kbT(Lt.at, sh, 0.5); Lt.items.forEach((it, i) => { const a = Lt.times ? kbT(Lt.times[i], sh) : a0 + i * (Lt.gap ?? 0.9), q = kbPop(u, a); if (q > 0) { c.save(); c.translate(540, (Lt.y ?? 600) + i * 96); c.scale(q, q); kbPanel(c, -360, -40, 720, 80, KB.W, 40, 8); textFit(c, it, 0, 16, { size: 44, weight: 900, color: KB.INK, shadow: 0 }, 680); c.restore(); kbBurst(c, 860, (Lt.y ?? 600) + i * 96, u, a, 6, 90, [KB.Y, KB.RED], i); } }); }
+        if (v.compare) { const Cm = v.compare, a = kbT(Cm.at, sh, 0.5), k = easeOut(map(u, a, a + 1.2)), mx = Math.max(Cm.a[1], Cm.b[1]);
+          [[Cm.a, KB.W], [Cm.b, KB.RED]].forEach(([[lab, val], col], i) => { const y = (Cm.y ?? 620) + i * 150, w = 640 * (val / mx) * k;
+            text(c, lab, 220, y - 34, { size: 40, weight: 900, color: KB.INK, align: 'left', stroke: 0, shadow: 0 });
+            c.fillStyle = KB.INK; c.fillRect(224, y - 6, w, 60); c.fillStyle = col; c.strokeStyle = KB.INK; c.lineWidth = 8; c.fillRect(220, y - 10, w, 60); c.strokeRect(220, y - 10, w, 60);
+            if (k > 0.95) text(c, `${val.toLocaleString('en-IN')}${Cm.unit ? ' ' + Cm.unit : ''}`, 220 + w + 20, y + 32, { size: 40, weight: 900, color: KB.INK, align: 'left', stroke: 0, shadow: 0 }); }); }
+        if (v.stamp) for (const St of [].concat(v.stamp)) { const a = kbT(St.at, sh, 0.5); if (u >= a && u < kbT(St.until, sh, 1e9)) { kbStamp(c, St.text, 540, St.y ?? 470, u, a, St.col ?? KB.RED, St.size ?? 84, St.rot ?? -0.1); kbBurst(c, 540, St.y ?? 470, u, a + 0.1, 12, 300, [KB.Y, KB.W, KB.RED], +id); } }
+        if (v.proof) for (const P of [].concat(v.proof)) { const a = kbT(P.at, sh, 0.6), len = P.len !== undefined ? kbT(P.len, sh) : 4.2;
+          kbProof(c, P.key, u, a, Math.max(3.6, typeof P.len === 'string' ? len - a : len), P.label ?? 'ASLI PHOTO', P.credit ?? '', P.rot ?? -0.03, { focus: P.focus ?? [0.5, 0.5], zoomTo: P.zoom ?? 1.35, notes: P.notes ?? [] }); }
+        if (v.ui) v.ui(c, u, t, sh);
+        if (v.kya) kbKyaBaat(c, u, t, kbT(v.kya, sh));
+      };
+    };
+  }
+  return S;
+}
+function kbAutoScenes() { return Promise.all(Object.entries(typeof PHOTOS !== 'undefined' ? PHOTOS : {}).map(([k, f]) => kbLoadImg(k, f))); }

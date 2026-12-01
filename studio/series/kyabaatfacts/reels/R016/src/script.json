@@ -1,0 +1,253 @@
+{
+ "reel": "R016",
+ "title": "Kauwe tumhara chehra yaad rakhte hain",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "University of Washington · Cornell Lab · National Wildlife Federation (2013) · National Wildlife Federation (2020) · KUOW (2015)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "University of Washington · Cornell Lab · National Wildlife F",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Jaanwaron Ki Duniya",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "In 2006 University of Washington researchers wore a scary ('caveman') mask while catching and banding crows in Seattle, then released them",
+   "ref": "University of Washington; Cornell Lab of Ornithology",
+   "sources": [
+    "https://www.washington.edu/news/2012/09/10/crows-react-to-threats-in-human-like-way/",
+    "https://www.allaboutbirds.org/news/?p=177"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Afterwards crows scolded and mobbed people wearing that mask and paid much less attention to a different mask",
+   "ref": "Cornell Lab; UBC summary",
+   "sources": [
+    "https://www.allaboutbirds.org/news/?p=177",
+    "https://blogs.ubc.ca/hssref/2008/08/27/holy-crow/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "About seven years after the study began, crows still harangued the mask",
+   "ref": "National Wildlife Federation (2013)",
+   "sources": [
+    "https://nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Most of the crows scolding the mask years later weren't born at the time of the first study, suggesting crows pass the information on",
+   "ref": "National Wildlife Federation (2020)",
+   "sources": [
+    "https://nwf.org/Magazines/National-Wildlife/2020/June-July/Conservation/Crow-Smarts"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Crows still recognised the mask when it was worn upside down",
+   "ref": "KUOW (2015)",
+   "sources": [
+    "https://www.kuow.org/news/2015-10-06/dont-be-alarmed-were-researching-crows"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कौवे तुम्हारा चेहरा याद रख सकते हैं... और सालों तक नहीं भूलते! यकीन नहीं? तो सुनो ये असली एक्सपेरिमेंट.",
+   "en": "Crows can remember your face... and they don't forget for years! Don't believe it? Hear this real experiment.",
+   "units": [
+    "[excited] कौवे तुम्हारा चेहरा याद रख सकते हैं... और सालों तक नहीं भूलते!",
+    "[curious] यकीन नहीं? तो सुनो ये असली एक्सपेरिमेंट."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "KAUWE CHEHRA YAAD RAKHTE HAIN",
+     null
+    ],
+    [
+     "SAALON TAK!",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "दो हज़ार छह में, अमेरिका की एक यूनिवर्सिटी के रिसर्चर्स ने एक डरावना मास्क पहना... और उसी मास्क में कुछ कौवों को पकड़ा, उनके पैर पे छल्ला लगाया, और छोड़ दिया.",
+   "en": "In 2006, researchers at a US university put on a scary mask... caught a few crows wearing it, put a band on their legs, and let them go.",
+   "units": [
+    "[curious] दो हज़ार छह में, अमेरिका की एक यूनिवर्सिटी के रिसर्चर्स ने एक डरावना मास्क पहना...",
+    "[serious] और उसी मास्क में कुछ कौवों को पकड़ा, उनके पैर पे छल्ला लगाया, और छोड़ दिया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "University of Washington (J. Marzluff) · Cornell Lab"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "बाद में जो भी वो मास्क पहन के निकलता... कौवे उसके पीछे पड़ जाते! चिल्लाते, झपटते! और दूसरा मास्क? उसपे ध्यान तक नहीं.",
+   "en": "Later, whoever walked out in that mask... the crows went after them! Screaming, swooping! And a different mask? They barely noticed.",
+   "units": [
+    "[amazed] बाद में जो भी वो मास्क पहन के निकलता... कौवे उसके पीछे पड़ जाते! चिल्लाते, झपटते!",
+    "[playfully] और दूसरा मास्क? उसपे ध्यान तक नहीं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Cornell Lab of Ornithology · UBC summary of the study"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और सुनो... सात साल बाद भी, कौवे उस मास्क को देखते ही शोर मचा रहे थे! ऐसे कौवे भी, जो उस वक़्त पैदा भी नहीं हुए थे! क्या बात है!",
+   "en": "And listen... seven years later, crows still made a racket the moment they saw that mask! Even crows that weren't even born back then! Kya baat hai!",
+   "units": [
+    "[curious] और सुनो... सात साल बाद भी, कौवे उस मास्क को देखते ही शोर मचा रहे थे!",
+    "[amazed] ऐसे कौवे भी, जो उस वक़्त पैदा भी नहीं हुए थे!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "University of Washington · National Wildlife Federation",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "रिसर्चर्स का मानना है, कौवे आपस में बता देते हैं कि कौन ख़तरनाक है! और मास्क उल्टा पहनो, तो भी पहचान लेते हैं!",
+   "en": "Researchers think crows tell each other who's dangerous! And wear the mask upside down? They still recognise it!",
+   "units": [
+    "[curious] रिसर्चर्स का मानना है, कौवे आपस में बता देते हैं कि कौन ख़तरनाक है!",
+    "[amazed] और मास्क उल्टा पहनो, तो भी पहचान लेते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "National Wildlife Federation · KUOW"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार किसी कौवे को परेशान करने से पहले, सोच लेना... वो तुम्हारा चेहरा याद रखेगा... सालों तक!",
+   "en": "So next time, before you bother a crow, think twice... it'll remember your face... for years!",
+   "units": [
+    "[playfully] तो अगली बार किसी कौवे को परेशान करने से पहले, सोच लेना...",
+    "[excited] वो तुम्हारा चेहरा याद रखेगा... सालों तक!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] कौवे तुम्हारा चेहरा याद रख सकते हैं... और सालों तक नहीं भूलते!",
+   "en": "Crows can remember your face, for years!",
+   "card": [
+    "KAUWE CHEHRA YAAD RAKHTE HAIN",
+    "SAALON TAK!"
+   ]
+  },
+  {
+   "hi": "[serious] अगर तुमने किसी कौवे को परेशान किया... तो वो सात साल बाद भी याद रखेगा!",
+   "en": "Bother a crow and it remembers you 7 years later!",
+   "card": [
+    "KAUWE KO PARESHAN KIYA?",
+    "7 SAAL TAK YAAD!"
+   ]
+  },
+  {
+   "hi": "[amazed] कौवों ने एक मास्क को इतना याद रखा... कि उनके बच्चे भी उसपे चिल्लाने लगे!",
+   "en": "Crows remembered a mask so well that their young screamed at it too!",
+   "card": [
+    "EK MASK...",
+    "KAUWON KI DUSHMANI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "4.0s",
+  "hook": "KAUWE CHEHRA YAAD RAKHTE HAIN",
+  "stamp": "SAALON TAK!",
+  "line": "Crows remember faces for years",
+  "badge": "JAANWARON KI DUNIYA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Mischievous, slightly spooky-fun underscore for an animal-intelligence short about crows remembering faces: plucky pizzicato strings, woodblock ticks and soft crow-like woodwind flutters, a sneaky detective feel under the experiment, rising tension when the crows attack the mask around 15 seconds, a bright magical swell at the 'seven years later, even crows not yet born' reveal around 30 seconds, then a playful bouncy groove for the ending. No vocals."
+ },
+ "avoid": [
+  "naming the politician mask",
+  "exact number of crows",
+  "'crows talk' as fact (say researchers think)"
+ ],
+ "verify_note": "UW 2006 mask study: crows mob the 'dangerous' mask, ignore another; still at it ~7 yrs later; crows not born then join in (info passed on, researchers' view); upside-down mask still recognised.",
+ "caption": "Kauwe tumhara chehra yaad rakhte hain, aur saalon tak nahi bhoolte! 🐦‍⬛\n\n🎭 2006 mein University of Washington ke researchers ne ek darawna mask pehen ke kuch kauwe pakde. Baad mein jo bhi wo mask pehenta, kauwe uske peeche pad jaate. 7 saal baad bhi! Aur aise kauwe bhi jo tab paida bhi nahi hue the.\n\nSources: University of Washington, Cornell Lab of Ornithology, National Wildlife Federation, KUOW.\nPhotos: Charles J. Sharp (CC BY-SA 4.0), Ianaré Sévi (CC BY-SA 3.0), Wikimedia Commons.\n\nComment karo: kabhi kisi kauwe ne tumhara peecha kiya hai? 👇",
+ "youtube_title": "Kauwe Tumhara Chehra Yaad Rakhte Hain! 🐦‍⬛ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kabhi kauwe ne peecha kiya? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#JaanwaronKiDuniya",
+  "#Crows",
+  "#Animals",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_crow.jpg",
+   "what": "American crow in Banff National Park",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=199054028",
+   "license": "CC BY-SA 4.0",
+   "credit": "Charles J. Sharp / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_eye.jpg",
+   "what": "Northwestern crow in profile, near Whittier, Alaska",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=7480958",
+   "license": "CC BY-SA 3.0",
+   "credit": "Ianaré Sévi / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
+}

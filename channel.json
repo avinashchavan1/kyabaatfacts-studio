@@ -345,5 +345,14 @@
    "highlight": "PEHLA"
   }
  ],
- "category_rotation": "fair: every category gets one reel per turn before any repeats; Autopilot gives each posting day to the checked reel whose category has waited longest (PLAN.md → Fair rotation)"
+ "category_rotation": "fair: every category gets one reel per turn before any repeats; Autopilot gives each posting day to the checked reel whose category has waited longest (PLAN.md → Fair rotation)",
+ "prep": {
+  "cta_units": [
+   "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+  ],
+  "source_title": [
+   "KYA BAAT",
+   "FACTS"
+  ]
+ }
 }
