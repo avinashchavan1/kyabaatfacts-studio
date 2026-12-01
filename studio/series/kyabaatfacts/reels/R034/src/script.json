@@ -228,14 +228,5 @@
   "#Mumbai",
   "#HindiFacts"
  ],
- "media": [
-  {
-   "file": "src/proof_steam.jpg",
-   "what": "A preserved steam locomotive at the National Rail Museum, New Delhi",
-   "source": "https://commons.wikimedia.org/w/index.php?curid=82762724",
-   "license": "CC0",
-   "credit": "Gryffindor / Wikimedia Commons",
-   "shot": 3
-  }
- ]
+ "media": []
 }

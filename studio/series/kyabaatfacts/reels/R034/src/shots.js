@@ -12,7 +12,7 @@ const VIS = {
        counter: { to: 34, unit: 'KM TAK', at: 's2+0.2', dur: 1.2, col: KB.Y, y: 640 } },
   3: { bg: 'yellow', hero: { emoji: '👥', anim: 'pulse' }, counter: { to: 400, unit: 'LOG', at: 0.6, dur: 1.2, until: 's2', y: 640 },
        hero2: { emoji: ['🚂', '🚂', '🚂'], at: 's2', anim: 'bob' }, stamp: { text: '3 BHAAP KE ENGINE!', at: 's2+0.3', y: 560, size: 72 },
-       proof: { key: 'steam', at: 'end-3.9', len: 3.7, label: 'ASLI BHAAP KA ENGINE (MUSEUM)', credit: 'Gryffindor · Wikimedia · CC0', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'steam', at: 'end-3.9', len: 3.7, label: 'ASLI BHAAP KA ENGINE (MUSEUM)', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
   4: { bg: 'night', hero: { emoji: '🚂', anim: 'pulse' }, labels: [{ text: 'ENGINES KE NAAM?', at: 0.2, until: 's2' }],
        list: { items: ['SAHIB', 'SULTAN', 'SINDH'], at: 's2', gap: 0.7, y: 400 }, kya: 's3' },
   5: { bg: 'sky', hero: { emoji: '🛤️', anim: 'bob' }, labels: [{ text: 'GREAT INDIAN PENINSULA RAILWAY', at: 0.2, until: 's2', size: 46 }],
