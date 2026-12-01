@@ -236,5 +236,14 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_shark.jpg",
+   "what": "Great white shark underwater, Guadalupe Island",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=75534460",
+   "license": "CC BY-SA 4.0",
+   "credit": "Sharkcrew / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

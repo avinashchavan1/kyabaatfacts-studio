@@ -226,5 +226,14 @@
   "#India",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_bridge.jpg",
+   "what": "Howrah Bridge, Kolkata",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=36723990",
+   "license": "CC BY-SA 3.0",
+   "credit": "Bernard Gagnon / Wikimedia Commons",
+   "shot": 1
+  }
+ ]
 }

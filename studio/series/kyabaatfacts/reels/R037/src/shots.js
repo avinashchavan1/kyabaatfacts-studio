@@ -7,7 +7,7 @@ const PHOTOS = { bridge: 'proof_bridge.jpg', rivets: 'proof_rivets.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sky', hero: { emoji: '🌉', anim: 'bob' }, card: true,
-       proof: { key: 'bridge', at: 's2+0.2', len: 's2+4.2', label: 'ASLI HOWRAH BRIDGE', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'bridge', at: 's2+0.2', len: 's2+4.2', label: 'ASLI HOWRAH BRIDGE', credit: 'Bernard Gagnon · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.5], zoom: 1.3 } },
   2: { bg: 'yellow', hero: { emoji: ['🚫', '🔩'], anim: 'shake' }, labels: [{ text: 'NUT-BOLT NAHI · RIVET!', at: 0.2, fill: KB.Y }],
        proof: { key: 'rivets', at: 's2', len: 4.0, label: 'ASLI RIVETS', credit: '', focus: [0.5, 0.5], zoom: 1.5,
                 notes: [{ x: 0.5, y: 0.5, r: 0.08, at: 1.0, text: 'YE HAI RIVET', tx: 0.5, ty: 0.12 }] } },

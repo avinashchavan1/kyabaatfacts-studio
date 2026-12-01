@@ -1,0 +1,237 @@
+{
+ "reel": "R043",
+ "title": "Aasmaan neela aur sunset naarangi kyun?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "NASA Space Place · Scientific American",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "NASA Space Place · Scientific American",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Aisa Kyun?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Sunlight contains all colours; air molecules scatter it in all directions",
+   "ref": "NASA Space Place; NOAA SciJinks",
+   "sources": [
+    "https://spaceplace.nasa.gov/blue-sky/",
+    "https://scijinks.gov/about/k-12-education/atmosphere/why-the-sky-blue"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Blue light, with shorter waves, is scattered more than other colours, so the sky looks blue (Rayleigh scattering)",
+   "ref": "NASA Space Place; Royal Museums Greenwich",
+   "sources": [
+    "https://spaceplace.nasa.gov/blue-sky/",
+    "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "At sunset light travels further through the atmosphere; blue is scattered out of the beam and red/orange light reaches us",
+   "ref": "NASA Space Place; NOAA",
+   "sources": [
+    "https://spaceplace.nasa.gov/blue-sky/",
+    "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The sky isn't violet because less violet light enters the atmosphere and our eyes are more sensitive to blue",
+   "ref": "Scientific American",
+   "sources": [
+    "https://www.scientificamerican.com/article/why-is-the-sky-blue"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "आसमान नीला क्यों है? और शाम को अचानक नारंगी क्यों हो जाता है? दोनों का जवाब... एक ही है!",
+   "en": "Why is the sky blue? And why does it suddenly turn orange in the evening? Both have the same answer!",
+   "units": [
+    "[excited] आसमान नीला क्यों है? और शाम को अचानक नारंगी क्यों हो जाता है?",
+    "[curious] दोनों का जवाब... एक ही है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "AASMAAN NEELA KYUN?",
+     null
+    ],
+    [
+     "SHAAM KO NAARANGI?",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "सूरज की सफ़ेद रोशनी में असल में सारे रंग छुपे होते हैं... और हवा के छोटे-छोटे कण, इन रंगों को चारों तरफ़ बिखेर देते हैं.",
+   "en": "The Sun's white light actually hides all the colours... and the tiny particles of air scatter those colours in every direction.",
+   "units": [
+    "[curious] सूरज की सफ़ेद रोशनी में असल में सारे रंग छुपे होते हैं...",
+    "[serious] और हवा के छोटे-छोटे कण, इन रंगों को चारों तरफ़ बिखेर देते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA Space Place · NOAA SciJinks"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "नीली रोशनी की लहरें छोटी होती हैं, इसलिए वो सबसे ज़्यादा बिखरती है... और पूरा आसमान नीला दिखता है! इसे कहते हैं, रेले स्कैटरिंग.",
+   "en": "Blue light has short waves, so it scatters the most... and the whole sky looks blue! It's called Rayleigh scattering.",
+   "units": [
+    "[amazed] नीली रोशनी की लहरें छोटी होती हैं, इसलिए वो सबसे ज़्यादा बिखरती है...",
+    "[excited] और पूरा आसमान नीला दिखता है! इसे कहते हैं, रेले स्कैटरिंग."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA Space Place · Royal Museums Greenwich"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और शाम को? सूरज नीचे होता है, तो रोशनी को हवा में ज़्यादा लंबा सफ़र करना पड़ता है... रास्ते में नीली रोशनी बिखर जाती है, और हम तक बचती है बस लाल-नारंगी! क्या बात है!",
+   "en": "And in the evening? The Sun is low, so its light has to travel much farther through the air... the blue gets scattered away on the way, and only red and orange reach us! Kya baat hai!",
+   "units": [
+    "[curious] और शाम को? सूरज नीचे होता है, तो रोशनी को हवा में ज़्यादा लंबा सफ़र करना पड़ता है...",
+    "[amazed] रास्ते में नीली रोशनी बिखर जाती है, और हम तक बचती है बस लाल-नारंगी!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NASA Space Place · NOAA",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तो आसमान बैंगनी क्यों नहीं? बैंगनी तो और भी ज़्यादा बिखरती है! क्योंकि सूरज से बैंगनी रोशनी कम आती है, और हमारी आँखें नीले को ज़्यादा अच्छे से पकड़ती हैं.",
+   "en": "So why isn't the sky violet? Violet scatters even more! Because less violet light comes from the Sun, and our eyes pick up blue better.",
+   "units": [
+    "[curious] तो आसमान बैंगनी क्यों नहीं? बैंगनी तो और भी ज़्यादा बिखरती है!",
+    "[serious] क्योंकि सूरज से बैंगनी रोशनी कम आती है, और हमारी आँखें नीले को ज़्यादा अच्छे से पकड़ती हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Scientific American"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार नीला आसमान देखो... याद रखना, वो पूरे आसमान में बिखरी हुई धूप है!",
+   "en": "So next time you look at the blue sky... remember, that's sunlight scattered across the whole sky!",
+   "units": [
+    "[playfully] तो अगली बार नीला आसमान देखो...",
+    "[excited] याद रखना, वो पूरे आसमान में बिखरी हुई धूप है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] आसमान नीला क्यों है? और शाम को अचानक नारंगी क्यों हो जाता है?",
+   "en": "Why is the sky blue, and why orange at sunset?",
+   "card": [
+    "AASMAAN NEELA KYUN?",
+    "SHAAM KO NAARANGI?"
+   ]
+  },
+  {
+   "hi": "[curious] आसमान असल में बैंगनी होना चाहिए था... फिर नीला क्यों है?",
+   "en": "The sky should be violet. So why is it blue?",
+   "card": [
+    "AASMAAN BAINGANI?",
+    "NAHI, NEELA! KYUN?"
+   ]
+  },
+  {
+   "hi": "[amazed] नीला आसमान, असल में पूरे आसमान में बिखरी हुई धूप है!",
+   "en": "The blue sky is sunlight scattered everywhere!",
+   "card": [
+    "NEELA AASMAAN =",
+    "BIKHRI DHOOP!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "AASMAAN NEELA KYUN?",
+  "stamp": "SHAAM KO NAARANGI?",
+  "line": "Why the sky is blue and sunsets are orange",
+  "badge": "AISA KYUN?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Dreamy, airy, colourful science underscore: soft shimmering synths and celesta like scattered light, a gentle flowing pulse, a warm golden swell at the 'only red and orange reach us' sunset reveal around 30 seconds, ending calm and wonder-filled. No vocals."
+ },
+ "avoid": [
+  "'the sky reflects the ocean' myth",
+  "overly technical wavelength numbers"
+ ],
+ "verify_note": "Sunlight contains all colours; air scatters short (blue) waves most → blue sky (Rayleigh); at sunset light crosses more air, blue scattered out → red/orange; not violet: less violet from the Sun + eyes favour blue.",
+ "caption": "Aasmaan neela kyun? Aur shaam ko naarangi kyun? Dono ka jawaab ek hi hai! ☀️🌇\n\n🌈 Suraj ki safed roshni mein saare rang hote hain, aur hawa ke chhote kan unhe bikherte hain. Neeli lehrein chhoti hoti hain, sabse zyada bikharti hain: aasmaan neela! Shaam ko roshni ka safar lamba, neela raaste mein bikhar jaata hai, bachta hai laal-naarangi. (Baingani kyun nahi? Suraj se kam aati hai, aur aankhein neela zyada pakadti hain.)\n\nSources: NASA Space Place, NOAA, Royal Museums Greenwich, Scientific American.\nPhoto: NASA (public domain).\n\nComment karo: tumhaare shehar ka best sunset spot? 👇",
+ "youtube_title": "Aasmaan Neela, Sunset Naarangi Kyun? ☀️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Shehar ka best sunset spot? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AisaKyun",
+  "#Sky",
+  "#Science",
+  "#Sunset",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_limb.jpg",
+   "what": "The Sun over Earth's limb from the ISS, 11 Jun 2011",
+   "source": "https://images.nasa.gov/details/iss028e007274",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 4
+  }
+ ]
+}

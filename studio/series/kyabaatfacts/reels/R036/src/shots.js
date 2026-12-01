@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'sea', hero: { emoji: '🦈', anim: 'fly' }, hero2: { emoji: '🌳', at: 's2', anim: 'bob' }, card: true },
   2: { bg: 'sea', hero: { emoji: '🦈', anim: 'fly' }, counter: { to: 45, unit: 'CRORE SAAL!', at: 0.6, dur: 1.3, col: KB.Y, until: 's2' },
        stamp: { text: 'PAKKA: ~42 CRORE SAAL', at: 's2+0.3', y: 560, size: 66 },
-       proof: { key: 'shark', at: 'end-3.8', len: 3.6, label: 'ASLI SHARK', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'shark', at: 'end-3.8', len: 3.6, label: 'ASLI SHARK', credit: 'Sharkcrew · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.3 } },
   3: { bg: 'yellow', hero: { emoji: '🌲', anim: 'bob' }, labels: [{ text: 'PEHLA PED KAB?', at: 0.2, until: 's2' }],
        big: { text: '~38-39 CRORE SAAL', at: 's2', y: 640, size: 84, col: KB.INK },
        proof: { key: 'fossil', at: 'end-3.8', len: 3.6, label: 'ASLI FOSSIL', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
