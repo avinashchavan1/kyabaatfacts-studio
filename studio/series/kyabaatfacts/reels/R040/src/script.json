@@ -1,0 +1,229 @@
+{
+ "reel": "R040",
+ "title": "Khud ko gudgudi kyun nahi kar sakte?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Blakemore, Wolpert & Frith (1998, Nature Neuroscience) · PubMed (Why can't you tickle yourself?) · Blakemore et al. · Blakemore, Wolpert & Frith (1998)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Blakemore, Wolpert & Frith (1998, Nature Neuroscience) · Pub",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Sharir Ka Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The cerebellum acts as a forward model, predicting the sensory consequences of our own movements",
+   "ref": "Blakemore, Wolpert & Frith (1998, Nature Neuroscience); PubMed",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/11435916/",
+    "https://web.math.princeton.edu/~sswang/autism/blakemore_frith98_NN.pdf"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "This prediction attenuates (dampens) the response to self-produced touch, so self-tickling feels weaker",
+   "ref": "PubMed (Why can't you tickle yourself?); Britannica",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/10943682/",
+    "https://WWW.Britannica.com/story/why-cant-you-tickle-yourself"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In a robot experiment, adding a delay between a person's movement and the resulting touch made it feel more ticklish; longer delays felt more ticklish",
+   "ref": "Blakemore et al.; ABC News; EU Horizon magazine",
+   "sources": [
+    "https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf",
+    "https://abcnews.go.com/Health/story?id=117038",
+    "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/science-tickling-why-brain-wont-let-us-tickle-ourselves"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "fMRI showed touch-related brain regions were less active during self-tickling than when tickled by someone else",
+   "ref": "Blakemore, Wolpert & Frith (1998)",
+   "sources": [
+    "https://web.math.princeton.edu/~sswang/autism/blakemore_frith98_NN.pdf"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कोई और गुदगुदी करे तो हँसी रुकती नहीं... पर ख़ुद को करो, तो कुछ नहीं होता! ऐसा क्यों?",
+   "en": "When someone else tickles you, you can't stop laughing... but tickle yourself, and nothing happens! Why?",
+   "units": [
+    "[excited] कोई और गुदगुदी करे तो हँसी रुकती नहीं... पर ख़ुद को करो, तो कुछ नहीं होता!",
+    "[curious] ऐसा क्यों?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "KHUD KO GUDGUDI?",
+     null
+    ],
+    [
+     "NAHI HOTI!",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "तुम्हारे दिमाग़ के पिछले हिस्से में एक भाग है, सेरिबेलम... ये हर हरकत से पहले अंदाज़ा लगा लेता है, कि तुम्हें क्या महसूस होने वाला है.",
+   "en": "At the back of your brain there's a part called the cerebellum... before every movement, it predicts what you're about to feel.",
+   "units": [
+    "[curious] तुम्हारे दिमाग़ के पिछले हिस्से में एक भाग है, सेरिबेलम...",
+    "[serious] ये हर हरकत से पहले अंदाज़ा लगा लेता है, कि तुम्हें क्या महसूस होने वाला है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Blakemore, Wolpert & Frith (Nature Neuroscience, 1998)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "जब तुम ख़ुद को छूते हो, दिमाग़ पहले से जानता है... तो वो उस एहसास को धीमा कर देता है! कोई सरप्राइज़ ही नहीं!",
+   "en": "When you touch yourself, the brain already knows... so it turns that feeling down! No surprise at all!",
+   "units": [
+    "[amazed] जब तुम ख़ुद को छूते हो, दिमाग़ पहले से जानता है...",
+    "[playfully] तो वो उस एहसास को धीमा कर देता है! कोई सरप्राइज़ ही नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "PubMed · Britannica"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "यूसीएल के वैज्ञानिकों ने एक रोबोट से टेस्ट किया: लोग रोबोट से ख़ुद को गुदगुदी करते, पर रोबोट ज़रा देर से छूता... और जितनी ज़्यादा देरी, उतनी ज़्यादा गुदगुदी लगी! क्या बात है!",
+   "en": "UCL scientists tested it with a robot: people tickled themselves through a robot, but the robot touched them a little late... and the longer the delay, the more ticklish it felt! Kya baat hai!",
+   "units": [
+    "[curious] यूसीएल के वैज्ञानिकों ने एक रोबोट से टेस्ट किया: लोग रोबोट से ख़ुद को गुदगुदी करते, पर रोबोट ज़रा देर से छूता...",
+    "[amazed] और जितनी ज़्यादा देरी, उतनी ज़्यादा गुदगुदी लगी!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Blakemore et al. (UCL) · ABC News",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "दिमाग़ के स्कैन में भी यही दिखा... ख़ुद गुदगुदी करते वक़्त, छूने का एहसास समझने वाले हिस्से कम एक्टिव थे!",
+   "en": "Brain scans showed the same... when people tickled themselves, the touch-sensing areas were less active!",
+   "units": [
+    "[curious] दिमाग़ के स्कैन में भी यही दिखा...",
+    "[serious] ख़ुद गुदगुदी करते वक़्त, छूने का एहसास समझने वाले हिस्से कम एक्टिव थे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Blakemore, Wolpert & Frith (1998)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई गुदगुदी करे... बोलना: मेरा दिमाग़ तुम्हारा अंदाज़ा नहीं लगा पाता, इसलिए हँसी आ रही है!",
+   "en": "So next time someone tickles you... say: my brain can't predict you, that's why I'm laughing!",
+   "units": [
+    "[playfully] तो अगली बार कोई गुदगुदी करे...",
+    "[excited] बोलना: मेरा दिमाग़ तुम्हारा अंदाज़ा नहीं लगा पाता, इसलिए हँसी आ रही है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] कोई और गुदगुदी करे तो हँसी रुकती नहीं... पर ख़ुद को करो, तो कुछ नहीं होता!",
+   "en": "Others can tickle you, you can't tickle yourself!",
+   "card": [
+    "KHUD KO GUDGUDI?",
+    "NAHI HOTI!"
+   ]
+  },
+  {
+   "hi": "[amazed] एक रोबोट की मदद से, लोग ख़ुद को गुदगुदी कर पाए!",
+   "en": "With a robot, people could tickle themselves!",
+   "card": [
+    "ROBOT SE",
+    "KHUD KO GUDGUDI!"
+   ]
+  },
+  {
+   "hi": "[curious] तुम्हारा दिमाग़ तुम्हारी अपनी गुदगुदी को चुपचाप बंद कर देता है!",
+   "en": "Your brain quietly switches off your own tickles!",
+   "card": [
+    "DIMAAG NE",
+    "GUDGUDI BAND KI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "KHUD KO GUDGUDI?",
+  "stamp": "NAHI HOTI!",
+  "line": "Why you can't tickle yourself",
+  "badge": "SHARIR KA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Giggly, light, curious underscore: playful pizzicato and xylophone with little 'giggle' woodwind trills, a clever 'brain predicting' ticking motif, a bouncy robotic beep pattern for the UCL robot test, a bright laughing swell at the 'longer delay, more ticklish' reveal around 30 seconds, ending cheeky. No vocals."
+ },
+ "avoid": [
+  "exact effect sizes",
+  "claiming no one can ever tickle themselves (some people with certain conditions can)"
+ ],
+ "verify_note": "Cerebellum predicts self-produced touch and dampens it (Blakemore, Wolpert & Frith 1998); robot delay → more ticklish (longer delay, more); fMRI: less activity when self-tickling.",
+ "caption": "Koi aur gudgudi kare toh hansi nahi rukti... par khud ko karo toh kuch nahi! Kyun? 🤣\n\n🧠 Dimaag ka cerebellum har harkat se pehle andaaza laga leta hai ki kya mehsoos hoga, aur khud ke chhoone ka ehsaas dheema kar deta hai. UCL ke robot test mein: robot jitni der se chhoota, utni zyada gudgudi! Brain scan mein bhi khud ki gudgudi pe touch waale hisse kam active the.\n\nSources: Blakemore, Wolpert & Frith (Nature Neuroscience 1998), PubMed, Britannica, ABC News.\n\nComment karo: tumhe sabse zyada gudgudi kahan hoti hai? 👇",
+ "youtube_title": "Khud Ko Gudgudi Kyun Nahi Kar Sakte? 🤣 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse zyada gudgudi kahan hoti hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SharirKaSach",
+  "#Brain",
+  "#Tickle",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}

@@ -33,7 +33,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R037 | Howrah Bridge: ek bhi nut-bolt nahi! | Desh Ke Ajoobe | **prepared** (photos TODO, priority: bridge, rivets) |
 | R038 | Brihadeeswarar ki parchhai zameen pe nahi padti? | Myth or Fact? | **prepared** (photos TODO: temple, shadow; find newspaper original) |
 | R039 | QR code thoda phat jaaye phir bhi scan kyun ho jaata hai? | Tech Ka Jaadu | **prepared** (own QR demo, tested) |
-| R040 | Khud ko gudgudi kyun nahi kar sakte? | Sharir Ka Sach | todo |
+| R040 | Khud ko gudgudi kyun nahi kar sakte? | Sharir Ka Sach | **prepared** (no photos: illustrated) |
 | R041 | Lothal: duniya ka sabse purana dockyard Gujarat mein | Itihaas Ke Raaz | todo |
 | R042 | Chenab Bridge: duniya ka sabse ooncha railway bridge | Duniya Ke Record | todo |
 | R043 | Aasmaan neela aur sunset naarangi kyun? | Aisa Kyun? | todo |
