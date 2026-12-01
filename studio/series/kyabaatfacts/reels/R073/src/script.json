@@ -1,0 +1,218 @@
+{
+ "reel": "R073",
+ "title": "Haathi aaine mein khud ko pehchaan lete hain",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "PNAS (Plotnik, de Waal & Reiss, 2006) · Nature News · PNAS · PNAS (2006)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "PNAS (Plotnik, de Waal & Reiss, 2006) · Nature News · PNAS ·",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Jaanwaron Ki Duniya",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Mirror self-recognition is exceedingly rare in the animal kingdom",
+   "ref": "PNAS (Plotnik, de Waal & Reiss, 2006)",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 2006, researchers tested three female Asian elephants at the Bronx Zoo with a 2.5 m × 2.5 m elephant-proof mirror",
+   "ref": "Nature News; PNAS",
+   "sources": [
+    "https://www.nature.com/news/2006/061030/full/news061030-2.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In the mark test (visible mark on one side of the head), the elephant Happy repeatedly touched the visible mark; she passed (the other two did not pass the mark test)",
+   "ref": "PNAS; National Geographic",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/",
+    "https://www.nationalgeographic.com/science/article/elephants-recognise-themselves-in-mirror"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "MSR is known in great apes and dolphins; the authors suggest convergent evolution linked to complex sociality and cooperation",
+   "ref": "PNAS (2006)",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1636577/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एक हाथी ने आईने में देखा... और समझ गया, 'ये तो मैं हूँ!'",
+   "en": "An elephant looked in a mirror... and realised: 'That's me!'",
+   "units": [
+    "[excited] एक हाथी ने आईने में देखा...",
+    "[amazed] और समझ गया, 'ये तो मैं हूँ!'"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "HAATHI + AAINA",
+     null
+    ],
+    [
+     "'YEH TO MAIN HOON!'",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "आईने में ख़ुद को पहचानना, जानवरों में बहुत कम होता है. ज़्यादातर जानवर सोचते हैं, ये कोई दूसरा जानवर है!",
+   "en": "Recognising yourself in a mirror is very rare in the animal kingdom. Most animals think it's another animal.",
+   "units": [
+    "[curious] आईने में ख़ुद को पहचानना, जानवरों में बहुत कम होता है.",
+    "[playfully] ज़्यादातर जानवर सोचते हैं, ये कोई दूसरा जानवर है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "PNAS (Plotnik, de Waal & Reiss, 2006)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "दो हज़ार छह में, वैज्ञानिकों ने न्यूयॉर्क के ब्रॉन्क्स ज़ू में... तीन एशियाई हाथियों के सामने, ढाई मीटर ऊँचा, हाथी-प्रूफ़ आईना रख दिया!",
+   "en": "In 2006, scientists put a giant, elephant-proof mirror, 2.5 metres tall, in front of three Asian elephants at the Bronx Zoo.",
+   "units": [
+    "[curious] दो हज़ार छह में, वैज्ञानिकों ने न्यूयॉर्क के ब्रॉन्क्स ज़ू में...",
+    "[excited] तीन एशियाई हाथियों के सामने, ढाई मीटर ऊँचा, हाथी-प्रूफ़ आईना रख दिया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Nature News · PNAS"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "फिर एक हाथी के सिर पे, एक तरफ़ निशान लगाया. 'हैप्पी' नाम की हथिनी ने आईने में देखा... और अपनी सूँड़ से, अपने ही सिर का निशान बार-बार छूने लगी! क्या बात है!",
+   "en": "Then they put a mark on one side of an elephant's head. Happy the elephant looked in the mirror... and kept touching the mark on her own head with her trunk! Kya baat hai!",
+   "units": [
+    "[curious] फिर एक हाथी के सिर पे, एक तरफ़ निशान लगाया. 'हैप्पी' नाम की हथिनी ने आईने में देखा...",
+    "[amazed] और अपनी सूँड़ से, अपने ही सिर का निशान बार-बार छूने लगी!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "PNAS · National Geographic",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ये टेस्ट बहुत कम जानवर पास करते हैं, जैसे बड़े बंदर और डॉल्फ़िन. वैज्ञानिक मानते हैं, इसका रिश्ता मिल-जुलकर रहने से है.",
+   "en": "Only a few animals have passed this test, like great apes and dolphins. Scientists think it's linked to living in close, cooperative groups.",
+   "units": [
+    "[serious] ये टेस्ट बहुत कम जानवर पास करते हैं, जैसे बड़े बंदर और डॉल्फ़िन.",
+    "[curious] वैज्ञानिक मानते हैं, इसका रिश्ता मिल-जुलकर रहने से है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "PNAS (2006)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार आईना देखो... याद रखना, हाथी भी ख़ुद को पहचान लेता है!",
+   "en": "So next time you look in the mirror... remember, an elephant can recognise herself too!",
+   "units": [
+    "[playfully] तो अगली बार आईना देखो...",
+    "[excited] याद रखना, हाथी भी ख़ुद को पहचान लेता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक हाथी ने आईने में देखा... और समझ गया, 'ये तो मैं हूँ!'",
+   "en": "An elephant saw itself and knew: that's me!",
+   "card": [
+    "HAATHI + AAINA",
+    "'YEH TO MAIN HOON!'"
+   ]
+  },
+  {
+   "hi": "[curious] कुत्ता आईने में भौंकता है... पर हाथी? ख़ुद को पहचान लेता है!",
+   "en": "Dogs bark at mirrors; elephants recognise themselves!",
+   "card": [
+    "AAINE MEIN",
+    "KHUD KO PEHCHAANA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "HAATHI + AAINA",
+  "stamp": "'YEH TO MAIN HOON!'",
+  "line": "Elephants recognise themselves",
+  "badge": "JAANWARON KI DUNIYA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Warm, gentle wildlife underscore: soft low brass like elephant footsteps, curious marimba and a shimmering mirror chime, a heartwarming lift at the 'Happy touched her own mark' reveal around 30 seconds, tender and playful for the loop. No vocals."
+ },
+ "avoid": [
+  "'all elephants pass the mirror test'",
+  "zoo photos with people/signage"
+ ],
+ "verify_note": "PNAS 2006 Bronx Zoo study; 2.5 m mirror (Nature); Happy passed mark test (PNAS, NatGeo); rarity and sociality link (PNAS).",
+ "caption": "Ek haathi ne aaine mein dekha aur samajh gaya: 'yeh to main hoon!' 🐘🪞\n\n2006 mein vaigyanikon ne New York ke Bronx Zoo mein teen Asian haathiyon ke saamne 2.5 m ooncha haathi-proof aaina rakha. Phir 'Happy' naam ki hathini ke sir pe ek nishaan lagaaya, aur woh aaine mein dekhkar apni soond se apne hi sir ka nishaan baar-baar chhoone lagi! Yeh test bahut kam jaanwar paas karte hain.\n\nSources: PNAS (Plotnik, de Waal & Reiss, 2006), Nature, National Geographic.\n\nComment karo: tumhara pet aaine mein kya karta hai? 👇",
+ "youtube_title": "Haathi Aaine Mein Khud Ko Pehchaan Leta Hai! 🐘 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Pet aaine mein kya karta hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#JaanwaronKiDuniya",
+  "#Elephant",
+  "#Animals",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
