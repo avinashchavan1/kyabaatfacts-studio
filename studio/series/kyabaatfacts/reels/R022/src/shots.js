@@ -11,7 +11,7 @@ const VIS = {
        labels: [{ text: 'WMO RECORD', at: 0.2, until: 's2' }], hero2: { emoji: '🏢', at: 's2', anim: 'bob' }, stamp: { text: '4 MANZIL DOOB JAAYE!', at: 's2+0.4', y: 560, size: 70 } },
   3: { bg: 'sea', hero: { emoji: ['🌊', '💨', '⛰️'], anim: 'bob' }, labels: [{ text: 'BAY OF BENGAL KI NAM HAWA', at: 0.2, until: 's2', size: 46 }],
        stamp: { text: 'PAHAAD SE TAKRAAYI → BAARISH!', at: 's2+0.3', y: 560, size: 56 },
-       proof: { key: 'hills', at: 'end-4.2', len: 4.0, label: 'ASLI PHOTO · KHASI HILLS', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'hills', at: 'end-4.2', len: 4.0, label: 'ASLI PHOTO · KHASI HILLS', credit: 'Rajesh Dutta · Wikimedia · CC BY 2.0', focus: [0.5, 0.5], zoom: 1.3 } },
   4: { bg: 'night', hero: { emoji: '⛈️', anim: 'shake' }, labels: [{ text: '17 JUNE 2022', at: 0.2, until: 's2', fill: KB.Y }],
        counter: { to: 1003, unit: 'MM · 24 GHANTE', at: 's2', dur: 1.3, col: KB.Y }, kya: 's3' },
   5: { bg: 'yellow', hero: { emoji: '🛡️', anim: 'bob' }, labels: [{ text: 'CHHAATA NAHI · KNUP!', at: 0.2, fill: KB.Y }],

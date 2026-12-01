@@ -233,5 +233,14 @@
   "#HumanBody",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_brain.jpg",
+   "what": "Anatomical model of the human brain (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=142150326",
+   "license": "CC0",
+   "credit": "Edeh Sophia / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

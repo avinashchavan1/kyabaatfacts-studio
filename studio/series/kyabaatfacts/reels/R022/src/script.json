@@ -244,5 +244,14 @@
   "#Rain",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_hills.jpg",
+   "what": "Clouds over the hills of Meghalaya (Laitmawsiang)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=33466845",
+   "license": "CC BY 2.0",
+   "credit": "Rajesh Dutta / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }

@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'yellow', hero: { emoji: '🧠', anim: 'pulse' }, card: true },
   2: { bg: 'sky', hero: { emoji: '⚖️', anim: 'bob' }, labels: [{ text: '70 KG INSAAN → ~1.4 KG DIMAAG', at: 0.2, until: 's2', size: 46 }],
        compare: { a: ['VAZAN', 2], b: ['ENERGY', 20], unit: '%', at: 's2', y: 600 },
-       proof: { key: 'brain', at: 'end-3.9', len: 3.7, label: 'ASLI DIMAAG', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'brain', at: 'end-3.9', len: 3.7, label: 'ASLI DIMAAG', credit: 'Edeh Sophia · Wikimedia · CC0', focus: [0.5, 0.5], zoom: 1.3 } },
   3: { bg: 'night', hero: { emoji: '⚡', anim: 'shake' }, labels: [{ text: 'ENERGY KAHAN JAATI HAI?', at: 0.2, until: 's2' }],
        stamp: { text: 'ARABON NEURON · SIGNAL!', at: 's2+0.2', y: 520, size: 64 },
        proof: { key: 'neurons', at: 's2+1.2', len: 3.8, label: 'ASLI NEURONS · MICROSCOPE SE', credit: '', focus: [0.5, 0.5], zoom: 1.4 } },

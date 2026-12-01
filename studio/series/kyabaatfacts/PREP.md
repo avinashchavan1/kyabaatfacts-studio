@@ -15,7 +15,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R019 | UPI payment 2 second mein kaise pahunch jaata hai? | Tech Ka Jaadu | **prepared** (art done) |
 | R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (photos TODO: soda, pig) |
 | R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | **prepared** (photos TODO: replica) |
-| R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | **prepared** (photos TODO: hills, knup) |
+| R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | **prepared** (photos TODO: knup) |
 | R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | **prepared** (photos TODO: onion) |
 | R024 | ₹ symbol kisne banaya? | Kisne Banaya? | **prepared** (no photos: the sign is drawn) |
 | R025 | Chandrayaan-3: India first at the Moon's south pole | Antriksh | **prepared** (art done) |
@@ -23,14 +23,14 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R027 | Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd | Shabdon Ki Kahani | **prepared** (no photos: word cards) |
 | R028 | Samosa India ka nahi, Central Asia se aaya | Khaane Ka Itihaas | **prepared** (photos TODO: sambusa) |
 | R029 | Kela ek berry hai, strawberry nahi! | Science Wala Sach | **prepared** (art done) |
-| R030 | Dimaag sharir ki 20% energy kha jaata hai | Dimaag Ka Khel | **prepared** (photos TODO: neurons, brain) |
+| R030 | Dimaag sharir ki 20% energy kha jaata hai | Dimaag Ka Khel | **prepared** (photos TODO: neurons) |
 | R031 | Samundar ki zameen ka 70% hissa ab tak naapa hi nahi gaya | Samundar Ke Raaz | **prepared** (photos TODO: ship) |
 | R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | Paise Ki Kahani | **prepared** (photos TODO: cotton) |
 | R033 | Sirf 23 log, aur 50% chance ki do ka birthday same! | Numbers Ka Jaadu | **prepared** (no photos: maths diagram) |
 | R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | **prepared** (photos TODO: csmt, steam) |
 | R035 | Agar suraj achanak bujh jaaye toh? 8 minute tak pata hi nahi chalega | Agar Aisa Ho Toh? | **prepared** (art done) |
-| R036 | Sharks are older than trees | Jaanwaron Ki Duniya | **prepared** (photos TODO: shark, fossil) |
-| R037 | Howrah Bridge: ek bhi nut-bolt nahi! | Desh Ke Ajoobe | **prepared** (photos TODO, priority: bridge, rivets) |
+| R036 | Sharks are older than trees | Jaanwaron Ki Duniya | **prepared** (photos TODO: fossil) |
+| R037 | Howrah Bridge: ek bhi nut-bolt nahi! | Desh Ke Ajoobe | **prepared** (photos TODO: rivets) |
 | R038 | Brihadeeswarar ki parchhai zameen pe nahi padti? | Myth or Fact? | **prepared** (photos TODO: temple, shadow; find newspaper original) |
 | R039 | QR code thoda phat jaaye phir bhi scan kyun ho jaata hai? | Tech Ka Jaadu | **prepared** (own QR demo, tested) |
 | R040 | Khud ko gudgudi kyun nahi kar sakte? | Sharir Ka Sach | **prepared** (no photos: illustrated) |
