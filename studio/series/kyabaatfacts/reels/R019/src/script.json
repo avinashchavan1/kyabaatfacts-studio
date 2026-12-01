@@ -1,0 +1,247 @@
+{
+ "reel": "R019",
+ "title": "UPI payment 2 second mein kaise pahunch jaata hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Razorpay · M2P Fintech · NPCI data via StartupTalky · NPCI data via Inc42 · Outlook Business",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Razorpay · M2P Fintech · NPCI data via StartupTalky · NPCI d",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Tech Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "In a UPI payment the payer's app sends the request to NPCI's central switch, which routes it between the payer's bank and the payee's bank (four-party model with NPCI in the middle)",
+   "ref": "Razorpay; Stripe; M2P Fintech",
+   "sources": [
+    "https://razorpay.com/blog/what-is-upi-and-how-it-works/",
+    "https://stripe.com/en-ch/resources/more/unified-payments-interface-upi",
+    "https://m2pfintech.com/blog/npci-mapper-switch-and-psp-decoding-the-upi-transaction-journey/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The switch resolves the payee's UPI ID (VPA) to their account/bank, asks the payer's bank to debit and the payee's bank to credit, then confirms back",
+   "ref": "M2P Fintech; Razorpay",
+   "sources": [
+    "https://m2pfintech.com/blog/npci-mapper-switch-and-psp-decoding-the-upi-transaction-journey/",
+    "https://razorpay.com/learn/upi/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In September 2026 average daily UPI transactions crossed 800 million for the first time",
+   "ref": "NPCI data via StartupTalky",
+   "sources": [
+    "https://startuptalky.com/india-upi-transactions-september-2026/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "August 2026: record 24.51 billion UPI transactions in one month (₹29.82 lakh crore)",
+   "ref": "NPCI data via Inc42; Free Press Journal",
+   "sources": [
+    "https://inc42.com/buzz/upi-transactions-rise-4-mom-to-record-24-51-bn-in-august/",
+    "https://www.freepressjournal.in/india/upi-transactions-hit-record-2451-billion-in-august-festive-demand-drives-growth"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "UPI completed 10 years in 2026 (launched 2016)",
+   "ref": "Outlook Business",
+   "sources": [
+    "https://www.outlookbusiness.com/news/upi-completes-10-years-clocks-nearly-13000-fold-rise-in-transaction-volume"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुमने स्कैन किया, पिन डाला... और पैसे कुछ ही सेकंड में दूसरे बैंक में! पर ये होता कैसे है?",
+   "en": "You scan, enter your PIN... and the money lands in another bank in seconds! But how does that happen?",
+   "units": [
+    "[excited] तुमने स्कैन किया, पिन डाला... और पैसे कुछ ही सेकंड में दूसरे बैंक में!",
+    "[curious] पर ये होता कैसे है?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SCAN... PIN... DONE!",
+     null
+    ],
+    [
+     "KUCH HI SECOND MEIN!",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "पिन डालते ही, तुम्हारा ऐप एक मैसेज भेजता है... सीधे एनपीसीआई के पास. ये यूपीआई का बीच वाला दिमाग़ है, जिसे स्विच कहते हैं.",
+   "en": "The moment you enter your PIN, your app sends a message... straight to NPCI. That's UPI's brain in the middle, called the switch.",
+   "units": [
+    "[curious] पिन डालते ही, तुम्हारा ऐप एक मैसेज भेजता है... सीधे एनपीसीआई के पास.",
+    "[serious] ये यूपीआई का बीच वाला दिमाग़ है, जिसे स्विच कहते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NPCI · Razorpay · Stripe (how UPI works)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "स्विच पता लगाता है कि सामने वाले का खाता किस बैंक में है... फिर तुम्हारे बैंक से कहता है, पैसे काटो... और उनके बैंक से कहता है, जोड़ दो!",
+   "en": "The switch finds out which bank the other person's account is in... then tells your bank: debit the money... and tells their bank: credit it!",
+   "units": [
+    "[curious] स्विच पता लगाता है कि सामने वाले का खाता किस बैंक में है...",
+    "[excited] फिर तुम्हारे बैंक से कहता है, पैसे काटो... और उनके बैंक से कहता है, जोड़ दो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Razorpay · Stripe · M2P (UPI transaction flow)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और जानते हो, ये कितनी बार होता है? भारत में, एक दिन में अस्सी करोड़ से ज़्यादा बार! क्या बात है!",
+   "en": "And do you know how often this happens? In India, more than 800 million times a day! Kya baat hai!",
+   "units": [
+    "[curious] और जानते हो, ये कितनी बार होता है?",
+    "[amazed] भारत में, एक दिन में अस्सी करोड़ से ज़्यादा बार!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NPCI data, Sept 2026",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "अगस्त दो हज़ार छब्बीस में तो, एक ही महीने में दो हज़ार चार सौ करोड़ से ज़्यादा पेमेंट हुए! और ये सब शुरू हुआ था सिर्फ़ दस साल पहले, दो हज़ार सोलह में.",
+   "en": "In August 2026, more than 24 billion payments happened in a single month! And it all started just ten years ago, in 2016.",
+   "units": [
+    "[curious] अगस्त दो हज़ार छब्बीस में तो, एक ही महीने में दो हज़ार चार सौ करोड़ से ज़्यादा पेमेंट हुए!",
+    "[playfully] और ये सब शुरू हुआ था सिर्फ़ दस साल पहले, दो हज़ार सोलह में."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NPCI data via Inc42 · Outlook Business"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार चाय के दस रुपये भी यूपीआई से दो... याद रखना, वो पैसे बैंक-बैंक घूम के आए हैं... कुछ ही सेकंड में!",
+   "en": "So next time you pay ten rupees for chai by UPI... remember, that money went bank to bank... in just seconds!",
+   "units": [
+    "[playfully] तो अगली बार चाय के दस रुपये भी यूपीआई से दो...",
+    "[excited] याद रखना, वो पैसे बैंक-बैंक घूम के आए हैं... कुछ ही सेकंड में!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तुमने स्कैन किया, पिन डाला... और पैसे कुछ ही सेकंड में दूसरे बैंक में!",
+   "en": "Scan, PIN, and the money is in another bank in seconds!",
+   "card": [
+    "SCAN... PIN... DONE!",
+    "KUCH HI SECOND MEIN!"
+   ]
+  },
+  {
+   "hi": "[amazed] भारत में एक दिन में अस्सी करोड़ से ज़्यादा यूपीआई पेमेंट होते हैं!",
+   "en": "India makes over 800 million UPI payments a day!",
+   "card": [
+    "EK DIN MEIN",
+    "80 CRORE UPI!"
+   ]
+  },
+  {
+   "hi": "[curious] तुम्हारे दस रुपये चाय वाले तक कैसे पहुँचते हैं? बैंक-बैंक घूम के!",
+   "en": "How do your ten rupees reach the chai seller? Bank to bank!",
+   "card": [
+    "₹10 KI CHAI",
+    "KAISE PAHUNCHE?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "4.0s",
+  "hook": "UPI KAISE KAAM KARTA HAI?",
+  "stamp": "80 CRORE/DIN!",
+  "line": "How a UPI payment travels in seconds",
+  "badge": "TECH KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Sleek, fast techy underscore for a 'how UPI works' explainer: crisp electronic clicks and a light four-on-the-floor pulse, data-blip arpeggios as the message travels through the switch around 10-25 seconds, a bright rising synth swell at the '800 million times a day' reveal around 30 seconds, then a cheerful, bouncy Indian-tinged groove (light tabla and synth) for the chai ending. No vocals."
+ },
+ "avoid": [
+  "an exact '2 seconds' in narration",
+  "naming NPCI's mapper vs PSP details (sources differ)",
+  "calling the photo NPCI's data centre"
+ ],
+ "verify_note": "UPI: app → NPCI switch → payer bank debit + payee bank credit → confirmation. Sept 2026 > 80 crore/day; Aug 2026 record 2,451 crore in a month; launched 2016. Re-check the latest NPCI month before recording.",
+ "caption": "UPI payment kuch hi second mein kaise pahunch jaata hai? 📱⚡\n\n🔀 PIN daalte hi tumhara app NPCI ke 'switch' ko message bhejta hai. Switch dhoondhta hai saamne wale ka bank, tumhare bank se paise katwata hai aur unke bank mein judwata hai. Aur ye ek din mein 80 crore se zyada baar hota hai!\n\nSources: NPCI data, Razorpay, Stripe, Inc42.\nPhoto: PiDatacenters (CC BY-SA 4.0), Wikimedia Commons.\n\nComment karo: tumhara sabse chhota UPI payment kitne ka tha? 👇",
+ "youtube_title": "UPI Payment Kuch Second Mein Kaise? 📱⚡ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse chhota UPI payment kitne ka tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#TechKaJaadu",
+  "#UPI",
+  "#Technology",
+  "#India",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_dc.jpg",
+   "what": "Server racks at a data centre in Amaravati, India (generic illustration of where payment systems run; not NPCI's)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=120800147",
+   "license": "CC BY-SA 4.0",
+   "credit": "PiDatacenters / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
+}

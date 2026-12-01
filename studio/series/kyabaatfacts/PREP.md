@@ -12,7 +12,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R016 | Kauwe tumhara chehra yaad rakhte hain | Jaanwaron Ki Duniya | **prepared** (art done) |
 | R017 | Chand Baori: 13 manzil neeche, 3,500 seedhiyan | Desh Ke Ajoobe | from L01 |
 | R018 | Bijli ek jagah do baar nahi girti? | Myth or Fact? | **prepared** (art done) |
-| R019 | UPI payment 2 second mein kaise pahunch jaata hai? | Tech Ka Jaadu | todo |
+| R019 | UPI payment 2 second mein kaise pahunch jaata hai? | Tech Ka Jaadu | **prepared** (art done) |
 | R020 | Hichki kyun aati hai? | Sharir Ka Sach | todo |
 | R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | todo |
 | R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | todo |
