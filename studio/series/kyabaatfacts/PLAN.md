@@ -57,7 +57,7 @@ Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwa
 | R028 | Samosa India ka nahi, Central Asia se aaya | R | Khaane Ka Itihaas |  | Turn 1 |
 | R029 | Kela ek berry hai, strawberry nahi! | R | Science Wala Sach |  | Turn 1 |
 | R030 | Dimaag sharir ki 20% energy kha jaata hai | R | Dimaag Ka Khel |  | Turn 1 |
-| R031 | Samundar ka 80% se zyada hissa ab tak dekha hi nahi gaya | R | Samundar Ke Raaz |  | Turn 1 · NOAA |
+| R031 | Samundar ki zameen ka 70% hissa ab tak naapa hi nahi gaya | R | Samundar Ke Raaz |  | Turn 1 · Seabed 2030 (27.3% mapped, Jun 2025); the old "80%" figure is outdated |
 | R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | R | Paise Ki Kahani |  | Turn 1 |
 | R033 | Sirf 23 log, aur 50% chance ki do ka birthday same! | R | Numbers Ka Jaadu |  | Turn 1 · birthday paradox - show the maths simply |
 | R034 | Bharat ki pehli train: 1853, Bombay se Thane | R | Bharat Ka Pehla |  | Turn 1 |

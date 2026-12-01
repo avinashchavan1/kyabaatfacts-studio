@@ -24,7 +24,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R028 | Samosa India ka nahi, Central Asia se aaya | Khaane Ka Itihaas | **prepared** (photos TODO: sambusa) |
 | R029 | Kela ek berry hai, strawberry nahi! | Science Wala Sach | **prepared** (art done) |
 | R030 | Dimaag sharir ki 20% energy kha jaata hai | Dimaag Ka Khel | **prepared** (photos TODO: neurons, brain) |
-| R031 | Samundar ka 80% se zyada hissa ab tak dekha hi nahi gaya | Samundar Ke Raaz | todo |
+| R031 | Samundar ki zameen ka 70% hissa ab tak naapa hi nahi gaya | Samundar Ke Raaz | **prepared** (photos TODO: ship) |
 | R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | Paise Ki Kahani | todo |
 | R033 | Sirf 23 log, aur 50% chance ki do ka birthday same! | Numbers Ka Jaadu | todo |
 | R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | todo |
