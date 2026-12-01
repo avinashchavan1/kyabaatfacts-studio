@@ -1,0 +1,211 @@
+{
+ "reel": "R057",
+ "title": "Goldfish ki memory 3 second? Myth!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Live Science (Culum Brown, Macquarie University) · BBC Wildlife (Discover Wildlife) · Live Science",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Live Science (Culum Brown, Macquarie University) · BBC Wildl",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Myth or Fact?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The '3-second memory' figure varies in popular telling (2, 3, 10 seconds) but is a myth; fish memory researchers say goldfish have reasonably good memories, known since the 1950s-60s",
+   "ref": "Live Science (Culum Brown, Macquarie University)",
+   "sources": [
+    "https://livescience.com/goldfish-memory.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In University of Plymouth experiments, goldfish learned to push a lever for food, and learned to push it at the right time when it worked only one hour a day",
+   "ref": "BBC Wildlife (Discover Wildlife); ScienceBlog",
+   "sources": [
+    "https://www.discoverwildlife.com/animal-facts/fish/goldfish-memory",
+    "https://scienceblog.com/m-goldfish-memory-myth-months-levers-colours/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Goldfish can retain learned behaviour for months",
+   "ref": "Live Science; BBC Wildlife",
+   "sources": [
+    "https://livescience.com/goldfish-memory.html",
+    "https://www.discoverwildlife.com/animal-facts/fish/goldfish-memory"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "गोल्डफ़िश को बस तीन सेकंड याद रहता है? बिल्कुल ग़लत! उसकी याददाश्त, महीनों तक चलती है!",
+   "en": "Goldfish only remember things for 3 seconds? Totally wrong! Their memory lasts for months!",
+   "units": [
+    "[excited] गोल्डफ़िश को बस तीन सेकंड याद रहता है? बिल्कुल ग़लत!",
+    "[amazed] उसकी याददाश्त, महीनों तक चलती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "GOLDFISH: 3 SECOND?",
+     null
+    ],
+    [
+     "MYTH! MAHINON TAK!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये myth हर जगह है... कहीं तीन सेकंड, कहीं दो, कहीं दस. पर हमेशा, 'बहुत कम'!",
+   "en": "This myth is everywhere: sometimes 3 seconds, sometimes 2, sometimes 10. But it's always 'short'.",
+   "units": [
+    "[playfully] ये myth हर जगह है... कहीं तीन सेकंड, कहीं दो, कहीं दस.",
+    "[curious] पर हमेशा, 'बहुत कम'!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science (Culum Brown, Macquarie University)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "एक एक्सपेरिमेंट में, गोल्डफ़िश ने सीखा... कि एक लीवर दबाओ, तो खाना मिलता है!",
+   "en": "In one experiment, goldfish learned to push a lever to get food.",
+   "units": [
+    "[curious] एक एक्सपेरिमेंट में, गोल्डफ़िश ने सीखा...",
+    "[excited] कि एक लीवर दबाओ, तो खाना मिलता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "University of Plymouth (via BBC Wildlife)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "फिर लीवर को दिन में बस एक घंटे के लिए चालू रखा गया... और मछलियों ने सीख लिया, कि ठीक उसी घंटे दबाना है! क्या बात है!",
+   "en": "Then the lever was set to work for just one hour a day... and the fish learned to press it at exactly that hour! Kya baat hai!",
+   "units": [
+    "[curious] फिर लीवर को दिन में बस एक घंटे के लिए चालू रखा गया...",
+    "[amazed] और मछलियों ने सीख लिया, कि ठीक उसी घंटे दबाना है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "University of Plymouth (via BBC Wildlife, ScienceBlog)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "वैज्ञानिक कहते हैं, गोल्डफ़िश सीखी हुई चीज़ें महीनों तक याद रख सकती है. और ये बात, उन्नीस सौ पचास-साठ के दशक से पता है!",
+   "en": "Scientists say goldfish can remember learned things for months. And we've known about their good memory since the 1950s and 60s!",
+   "units": [
+    "[serious] वैज्ञानिक कहते हैं, गोल्डफ़िश सीखी हुई चीज़ें महीनों तक याद रख सकती है.",
+    "[playfully] और ये बात, उन्नीस सौ पचास-साठ के दशक से पता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science (Culum Brown) · BBC Wildlife"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई कहे, 'गोल्डफ़िश जैसी याददाश्त'... बोलना, गोल्डफ़िश तो महीनों याद रखती है!",
+   "en": "So next time someone says 'goldfish memory'... tell them, a goldfish remembers longer than they think!",
+   "units": [
+    "[playfully] तो अगली बार कोई कहे, 'गोल्डफ़िश जैसी याददाश्त'...",
+    "[excited] बोलना, गोल्डफ़िश तो महीनों याद रखती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] गोल्डफ़िश को बस तीन सेकंड याद रहता है? बिल्कुल ग़लत!",
+   "en": "Goldfish 3-second memory? Wrong!",
+   "card": [
+    "GOLDFISH: 3 SECOND?",
+    "MYTH!"
+   ]
+  },
+  {
+   "hi": "[amazed] गोल्डफ़िश को घड़ी देखना भी आता है... लगभग!",
+   "en": "Goldfish can almost tell the time!",
+   "card": [
+    "GOLDFISH KO",
+    "TIME PATA HAI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "GOLDFISH: 3 SECOND?",
+  "stamp": "MYTH!",
+  "line": "Goldfish memory lasts months",
+  "badge": "MYTH OR FACT?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Bubbly, cheeky myth-busting underscore: underwater-sounding plucks and bubble pops, a ticking clock motif for the '3 seconds' setup, a bright triumphant 'busted' lift at the 'same hour every day' reveal around 30 seconds, playful for the loop. No vocals."
+ },
+ "avoid": [
+  "a specific study year (sources differ)",
+  "the 5-month sound study (not goldfish)"
+ ],
+ "verify_note": "Myth; lever + one-hour-a-day timing (Plymouth via BBC Wildlife, ScienceBlog); months-long retention, known since '50s-'60s (Live Science, Culum Brown).",
+ "caption": "Goldfish ko bas 3 second yaad rehta hai? Bilkul galat! Uski yaaddaasht mahinon tak chalti hai 🐠🧠\n\nEk experiment mein goldfish ne lever dabaa ke khaana lena seekha. Phir lever din mein bas ek ghante chaalu rakha gaya, aur machhliyon ne theek usi ghante dabaana seekh liya! Vaigyanik 1950s-60s se jaante hain ki goldfish ki yaaddaasht achhi hoti hai.\n\nSources: Live Science, BBC Wildlife, ScienceBlog (University of Plymouth).\n\nComment karo: aur kaun sa myth bust karein? 👇",
+ "youtube_title": "Goldfish Ki Memory 3 Second? MYTH! 🐠 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Agla myth kaun sa? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#MythOrFact",
+  "#Goldfish",
+  "#Animals",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}
