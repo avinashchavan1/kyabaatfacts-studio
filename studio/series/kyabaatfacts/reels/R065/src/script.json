@@ -1,0 +1,219 @@
+{
+ "reel": "R065",
+ "title": "Nepal ka jhanda chaukor kyun nahi?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Britannica · Constitution of Nepal, Schedule 1 · Flags of the World",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Britannica · Constitution of Nepal, Schedule 1 · Flags of th",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Ajeeb Duniya",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Nepal is the only country with a non-rectangular national flag: two stacked triangular pennants, crimson with a blue border",
+   "ref": "Britannica",
+   "sources": [
+    "https://britannica.com/topic/flag-of-Nepal"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The upper pennant has a white moon, the lower a white sun; before 1962 both had faces",
+   "ref": "Britannica; Flags of the World",
+   "sources": [
+    "https://britannica.com/topic/flag-of-Nepal",
+    "https://crwflags.com/fotw/FLAGS/np.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Schedule 1 of Nepal's constitution sets out the flag's geometric construction (ruler and compass, 24 steps)",
+   "ref": "Constitution of Nepal, Schedule 1; Flags of the World",
+   "sources": [
+    "https://nepallaws.com/?p=38031",
+    "https://crwflags.com/fotw/flags/np-law.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The shape combines two single pennants; the current flag was adopted on 16 December 1962",
+   "ref": "Flags of the World; Britannica",
+   "sources": [
+    "https://crwflags.com/fotw/FLAGS/np.html",
+    "https://britannica.com/topic/flag-of-Nepal"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "हर देश का झंडा चौकोर है... सिर्फ़ एक को छोड़कर... नेपाल!",
+   "en": "Every country's national flag is a rectangle... except one: Nepal!",
+   "units": [
+    "[excited] हर देश का झंडा चौकोर है...",
+    "[amazed] सिर्फ़ एक को छोड़कर... नेपाल!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SAB JHANDE CHAUKOR...",
+     null
+    ],
+    [
+     "NEPAL KA NAHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "नेपाल का झंडा, दो त्रिकोण हैं, एक के ऊपर एक. गहरा लाल रंग, और नीला बॉर्डर!",
+   "en": "Nepal's flag is two triangles stacked one above the other: crimson, with a blue border.",
+   "units": [
+    "[curious] नेपाल का झंडा, दो त्रिकोण हैं, एक के ऊपर एक.",
+    "[playfully] गहरा लाल रंग, और नीला बॉर्डर!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "ऊपर वाले त्रिकोण में सफ़ेद चाँद, नीचे वाले में सफ़ेद सूरज. और उन्नीस सौ बासठ से पहले, दोनों के चेहरे भी थे!",
+   "en": "The top triangle has a white moon, the bottom one a white sun. And before 1962, both even had faces!",
+   "units": [
+    "[curious] ऊपर वाले त्रिकोण में सफ़ेद चाँद, नीचे वाले में सफ़ेद सूरज.",
+    "[amazed] और उन्नीस सौ बासठ से पहले, दोनों के चेहरे भी थे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Flags of the World"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और सबसे मज़ेदार: नेपाल के संविधान में ख़ुद लिखा है, कि झंडा कैसे बनाना है... रूलर और कम्पास से, चौबीस स्टेप्स में! क्या बात है!",
+   "en": "And here's the best part: Nepal's constitution itself explains how to draw the flag, with ruler and compass, in 24 steps! Kya baat hai!",
+   "units": [
+    "[curious] और सबसे मज़ेदार: नेपाल के संविधान में ख़ुद लिखा है, कि झंडा कैसे बनाना है...",
+    "[amazed] रूलर और कम्पास से, चौबीस स्टेप्स में!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Constitution of Nepal, Schedule 1 · Flags of the World",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ये आकार, दो पुरानी तिकोनी झंडियों को जोड़कर बना है. आज वाला रूप, सोलह दिसंबर उन्नीस सौ बासठ को अपनाया गया.",
+   "en": "The shape comes from two old pennants joined together. Today's version was adopted on 16 December 1962.",
+   "units": [
+    "[curious] ये आकार, दो पुरानी तिकोनी झंडियों को जोड़कर बना है.",
+    "[serious] आज वाला रूप, सोलह दिसंबर उन्नीस सौ बासठ को अपनाया गया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Flags of the World · Britannica"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार दुनिया के झंडे देखो... सिर्फ़ एक चौकोर नहीं होगा... नेपाल का!",
+   "en": "So next time you see the world's flags... only one won't be a rectangle: Nepal's!",
+   "units": [
+    "[playfully] तो अगली बार दुनिया के झंडे देखो...",
+    "[excited] सिर्फ़ एक चौकोर नहीं होगा... नेपाल का!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] हर देश का झंडा चौकोर है... सिर्फ़ एक को छोड़कर, नेपाल!",
+   "en": "Every flag is a rectangle, except Nepal's!",
+   "card": [
+    "SAB JHANDE CHAUKOR...",
+    "NEPAL KA NAHI!"
+   ]
+  },
+  {
+   "hi": "[amazed] एक देश के संविधान में, झंडा बनाने के चौबीस स्टेप्स लिखे हैं!",
+   "en": "A constitution with 24 steps to draw the flag!",
+   "card": [
+    "JHANDA BANAO",
+    "24 STEPS MEIN!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SAB JHANDE CHAUKOR...",
+  "stamp": "NEPAL KA NAHI!",
+  "line": "The world's only non-rectangular flag",
+  "badge": "AJEEB DUNIYA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Bright, curious Himalayan-flavoured underscore: plucked strings, light singing-bowl shimmer and a bouncy madal-style drum, a clever 'aha' lift at the '24 steps in the constitution' reveal around 30 seconds, cheerful for the loop. No vocals."
+ },
+ "avoid": [
+  "unsourced symbolism (Himalayas, Hindu/Buddhist, 'as long as sun and moon')",
+  "claiming the drawn flag is the exact constitutional geometry"
+ ],
+ "verify_note": "Only non-rectangular flag, two pennants, moon/sun, faces before 1962, adopted 16 Dec 1962 (Britannica, FOTW); constitutional 24-step construction (Constitution Schedule 1, FOTW).",
+ "caption": "Har desh ka jhanda chaukor hai, sirf ek ko chhod ke: Nepal! 🇳🇵\n\nNepal ka jhanda do trikon hai, ek ke upar ek: gehra laal, neela border, upar chaand aur neeche suraj (1962 se pehle dono ke chehre bhi the!). Aur sabse mazedaar: Nepal ke samvidhaan mein khud likha hai jhanda kaise banana hai, ruler aur compass se, 24 steps mein!\n\nSources: Britannica, Constitution of Nepal (Schedule 1), Flags of the World.\n\nComment karo: tumhe kaun sa jhanda sabse sundar lagta hai? 👇",
+ "youtube_title": "Nepal Ka Jhanda Chaukor Kyun Nahi? 🇳🇵 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse sundar jhanda? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AjeebDuniya",
+  "#Nepal",
+  "#Flags",
+  "#Facts",
+  "#HindiFacts"
+ ],
+ "media": []
+}
