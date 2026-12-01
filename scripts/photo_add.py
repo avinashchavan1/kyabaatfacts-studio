@@ -21,7 +21,7 @@ im = Image.open(tmp).convert("RGB")
 if crop:
     x0, y0, x1, y1 = [float(v) for v in crop.split(",")]; W, H = im.size; im = im.crop((int(W * x0), int(H * y0), int(W * x1), int(H * y1)))
 im.save(out, quality=93)
-credit = f"{author} · {'NASA' if src.startswith('nasa:') else 'Wikimedia'} · {lic}"
+credit = "NASA · public domain" if src.startswith("nasa:") else f"{author} · Wikimedia · {lic}"
 js = open(f"{d}/shots.js", encoding="utf-8").read()
 js2 = re.sub(r"(key: '%s'[^}]*?credit: )''" % re.escape(key), lambda m: m.group(1) + json.dumps(credit, ensure_ascii=False).replace('"', "'"), js, count=1)
 open(f"{d}/shots.js", "w", encoding="utf-8").write(js2)

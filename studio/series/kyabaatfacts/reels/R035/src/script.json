@@ -1,0 +1,256 @@
+{
+ "reel": "R035",
+ "title": "Agar suraj achanak bujh jaaye toh? 8 minute tak pata hi nahi chalega",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "EarthSky · Astronomy.com (NASA Goddard physicist) · IFLScience · NASA",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "EarthSky · Astronomy.com (NASA Goddard physicist) · IFLScien",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Agar Aisa Ho Toh?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Sunlight takes about 8 minutes 20 seconds to reach Earth",
+   "ref": "EarthSky; IFLScience",
+   "sources": [
+    "https://earthsky.org/space/sun-light-motion-change/",
+    "https://www.iflscience.com/if-the-sun-suddenly-vanished-it-would-take-earth-8-minutes-and-20-seconds-before-feeling-any-change-83514"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Changes in gravity (gravitational waves) travel at the speed of light, so Earth would feel the Sun's absence after about 8 minutes, orbiting until then",
+   "ref": "Astronomy.com (NASA Goddard physicist); EarthSky",
+   "sources": [
+    "https://www.astronomy.com/science/if-the-sun-suddenly-disappeared-it-would-take-about-eight-minutes-for-earth-to-become-dark-due-to-the-speed-of-light-how-long-would-it-take-to-feel-the-absence-of-the-suns-gravity/",
+    "https://earthsky.org/space/sun-light-motion-change/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Without the Sun's pull, Earth would stop curving and continue in a straight line at the same speed",
+   "ref": "EarthSky",
+   "sources": [
+    "https://earthsky.org/space/sun-light-motion-change/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Within days the surface temperature would fall below zero; photosynthesis would stop",
+   "ref": "IFLScience; Discovery",
+   "sources": [
+    "https://www.iflscience.com/if-the-sun-suddenly-vanished-it-would-take-earth-8-minutes-and-20-seconds-before-feeling-any-change-83514",
+    "https://www.discovery.com/science/What-Would-Happen-If-the-Sun-Disappeared"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Sun is about halfway through its roughly 10-billion-year lifetime and will not suddenly burn out",
+   "ref": "NASA",
+   "sources": [
+    "https://www.nasa.gov/general/will-the-sun-ever-burn-out-we-asked-a-nasa-expert-episode-60/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "अगर सूरज अचानक बुझ जाए... तो हमें आठ मिनट तक पता ही नहीं चलेगा! कैसे? सुनो.",
+   "en": "If the Sun suddenly went out... we wouldn't even know for 8 minutes! How? Listen.",
+   "units": [
+    "[excited] अगर सूरज अचानक बुझ जाए... तो हमें आठ मिनट तक पता ही नहीं चलेगा!",
+    "[curious] कैसे? सुनो."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SURAJ BUJH GAYA?",
+     null
+    ],
+    [
+     "8 MINUTE TAK PATA NAHI!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Astronomy.com · EarthSky",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "सूरज की रोशनी को हम तक पहुँचने में, करीब आठ मिनट बीस सेकंड लगते हैं. यानी अभी जो धूप दिख रही है... वो आठ मिनट पुरानी है!",
+   "en": "Sunlight takes about 8 minutes 20 seconds to reach us. So the sunshine you see right now... is 8 minutes old!",
+   "units": [
+    "[curious] सूरज की रोशनी को हम तक पहुँचने में, करीब आठ मिनट बीस सेकंड लगते हैं.",
+    "[amazed] यानी अभी जो धूप दिख रही है... वो आठ मिनट पुरानी है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "EarthSky · IFLScience"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और सूरज की ग्रैविटी? वैज्ञानिकों के मुताबिक़, वो भी रोशनी की रफ़्तार से चलती है! तो आठ मिनट तक धरती, बुझे हुए सूरज के चारों तरफ़ घूमती रहेगी!",
+   "en": "And the Sun's gravity? According to scientists, it also travels at the speed of light! So for 8 minutes, Earth would keep circling a Sun that's already gone!",
+   "units": [
+    "[curious] और सूरज की ग्रैविटी?",
+    "[amazed] वैज्ञानिकों के मुताबिक़, वो भी रोशनी की रफ़्तार से चलती है! तो आठ मिनट तक धरती, बुझे हुए सूरज के चारों तरफ़ घूमती रहेगी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Astronomy.com (NASA Goddard physicist)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और फिर? धरती मुड़ना बंद कर देगी, और सीधी लाइन में अंतरिक्ष में निकल जाएगी! क्या बात है!",
+   "en": "And then? Earth would stop curving and shoot off into space in a straight line! Kya baat hai!",
+   "units": [
+    "[curious] और फिर?",
+    "[amazed] धरती मुड़ना बंद कर देगी, और सीधी लाइन में अंतरिक्ष में निकल जाएगी!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "EarthSky",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और कुछ ही दिनों में, ज़मीन का तापमान शून्य से नीचे चला जाएगा... पौधे खाना बनाना बंद कर देंगे... और पूरी खाने की चेन पे असर पड़ेगा!",
+   "en": "And within days, surface temperatures would plunge below zero... plants would stop making food... and the whole food chain would be hit!",
+   "units": [
+    "[serious] और कुछ ही दिनों में, ज़मीन का तापमान शून्य से नीचे चला जाएगा...",
+    "[curious] पौधे खाना बनाना बंद कर देंगे... और पूरी खाने की चेन पे असर पड़ेगा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "IFLScience · Discovery"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "पर घबराओ मत, सूरज ऐसे अचानक नहीं बुझता... वो अभी अपनी आधी उम्र पे है! तो अगली बार धूप में खड़े हो, याद रखना... ये रोशनी आठ मिनट का सफ़र करके आई है!",
+   "en": "But don't worry, the Sun doesn't just switch off... it's only halfway through its life! So next time you stand in the sunshine, remember... this light travelled 8 minutes to get here!",
+   "units": [
+    "[playfully] पर घबराओ मत, सूरज ऐसे अचानक नहीं बुझता... वो अभी अपनी आधी उम्र पे है!",
+    "[excited] तो अगली बार धूप में खड़े हो, याद रखना... ये रोशनी आठ मिनट का सफ़र करके आई है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] अगर सूरज अचानक बुझ जाए... तो हमें आठ मिनट तक पता ही नहीं चलेगा!",
+   "en": "If the Sun went out, we wouldn't know for 8 minutes!",
+   "card": [
+    "SURAJ BUJH GAYA?",
+    "8 MINUTE TAK PATA NAHI!"
+   ]
+  },
+  {
+   "hi": "[amazed] अभी जो धूप तुम पे पड़ रही है... वो आठ मिनट पुरानी है!",
+   "en": "The sunlight on you right now is 8 minutes old!",
+   "card": [
+    "YE DHOOP",
+    "8 MINUTE PURANI!"
+   ]
+  },
+  {
+   "hi": "[curious] सूरज गायब हो जाए, तो धरती आठ मिनट तक भूत की तरह उसके चारों ओर घूमती रहेगी!",
+   "en": "If the Sun vanished, Earth would circle its ghost for 8 minutes!",
+   "card": [
+    "SURAJ GAAYAB...",
+    "DHARTI GHOOMTI RAHEGI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SURAJ BUJH GAYA?",
+  "stamp": "8 MINUTE TAK PATA NAHI!",
+  "line": "What if the Sun went out",
+  "badge": "AGAR AISA HO TOH?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Cinematic, suspenseful space underscore: a ticking countdown pulse and warm solar synth pad under the hook, eerie stillness for 'Earth keeps circling a dead Sun', a dramatic whoosh and rising strings as Earth flies off in a straight line at the reveal around 30 seconds, cold sparse textures for the freezing, then a warm reassuring sunrise swell for the ending. No vocals."
+ },
+ "avoid": [
+  "'weeks' to freeze (sources say days)",
+  "implying the Sun could really vanish",
+  "dramatic extinction claims"
+ ],
+ "verify_note": "Thought experiment. Light and gravity both take ~8 min 20 s; Earth orbits a vanished Sun for ~8 min then flies off straight; below zero within days, photosynthesis stops; Sun halfway through ~10-bn-yr life (NASA).",
+ "caption": "Agar suraj achanak bujh jaaye... toh humein 8 minute tak pata hi nahi chalega! ☀️🌑\n\n🌍 Roshni ko yahan aane mein ~8 min 20 sec lagte hain, aur scientists ke mutaabik gravity bhi utni hi tez chalti hai. Toh 8 minute tak dharti bujhe suraj ke chaaron taraf ghoomti rahegi, phir seedhi line mein antariksh mein nikal jaayegi! (Ghabrao mat: suraj abhi apni aadhi umar pe hai.)\n\nSources: NASA, Astronomy.com, EarthSky, IFLScience.\nPhotos: NASA (public domain).\n\nComment karo: agar 8 minute bache hon, toh kya karoge? 👇",
+ "youtube_title": "Agar Suraj Bujh Jaaye? 8 Minute Tak Pata Nahi! ☀️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "8 minute bache hon toh kya karoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AgarAisaHoToh",
+  "#Sun",
+  "#Space",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_sun.jpg",
+   "what": "Sun, full disk with a prominence eruption (SDO)",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001770",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_earth.jpg",
+   "what": "Earthrise over the Moon's horizon, Apollo 8, 24 Dec 1968",
+   "source": "https://images.nasa.gov/details/as08-14-2383",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 4
+  }
+ ]
+}
