@@ -1,0 +1,258 @@
+{
+ "reel": "R018",
+ "title": "Bijli ek jagah do baar nahi girti?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "NOAA National Weather Service · NOAA NWS · NASA image library · Guinness World Records",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "NOAA National Weather Service · NOAA NWS · NASA image librar",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Myth or Fact?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "'Lightning never strikes the same place twice' is a myth: lightning often strikes the same place repeatedly, especially tall, pointy, isolated objects",
+   "ref": "NOAA National Weather Service",
+   "sources": [
+    "https://www.weather.gov/safety/lightning-myths",
+    "https://www.weather.gov/okx/LightningSafetyAwarenessWeek"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Empire State Building is hit about 23 times a year on average (NOAA; another NOAA article says ~25)",
+   "ref": "NOAA NWS; NOAA; NASA SVS",
+   "sources": [
+    "https://www.weather.gov/okx/LightningSafetyAwarenessWeek",
+    "https://www.noaa.gov/stories/5-striking-facts-versus-myths-about-lightning-you-should-know",
+    "https://svs.gsfc.nasa.gov/30872/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "NASA recorded lightning strikes at Launch Complex 39B, Kennedy Space Center, in 2014 and again in 2019 (also 2011 and 2022)",
+   "ref": "NASA image library",
+   "sources": [
+    "https://images.nasa.gov/details/KSC-20140329-PH-NAS01_0001",
+    "https://images.nasa.gov/details/KSC-20190809-PH-NAS01_0001",
+    "https://images.nasa.gov/details/KSC-20110527-PH-NAS01_0001"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Roy Sullivan, a US park ranger, holds the Guinness record for most lightning strikes survived: seven (some doubt the details; no strike was witnessed)",
+   "ref": "Guinness World Records; Mental Floss",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/most-lightning-strikes-survived",
+    "https://www.mentalfloss.com/science/weather/meet-man-struck-lightning-7-times"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In a thunderstorm avoid elevated places and isolated tall objects such as a lone tree",
+   "ref": "NOAA National Weather Service",
+   "sources": [
+    "https://www.weather.gov/safety/lightning-myths"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कहते हैं, बिजली एक जगह पे दो बार नहीं गिरती... बिल्कुल ग़लत! कुछ जगहों पे तो हर साल बीस से ज़्यादा बार गिरती है!",
+   "en": "They say lightning never strikes the same place twice... Totally wrong! Some places get hit more than 20 times a year!",
+   "units": [
+    "[curious] कहते हैं, बिजली एक जगह पे दो बार नहीं गिरती...",
+    "[excited] बिल्कुल ग़लत! कुछ जगहों पे तो हर साल बीस से ज़्यादा बार गिरती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "BIJLI EK JAGAH DO BAAR NAHI GIRTI?",
+     null
+    ],
+    [
+     "MYTH!",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "न्यूयॉर्क की एम्पायर स्टेट बिल्डिंग को ही देख लो... उसपे हर साल औसतन तेईस बार बिजली गिरती है!",
+   "en": "Just look at New York's Empire State Building... it gets hit by lightning about 23 times a year!",
+   "units": [
+    "[curious] न्यूयॉर्क की एम्पायर स्टेट बिल्डिंग को ही देख लो...",
+    "[amazed] उसपे हर साल औसतन तेईस बार बिजली गिरती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA National Weather Service"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "बिजली को लंबी, नुकीली और अकेली चीज़ें पसंद हैं. ऊँची इमारतें, टावर, अकेले पेड़... ये बार-बार उसका निशाना बनते हैं.",
+   "en": "Lightning likes tall, pointy, isolated things. Tall buildings, towers, lone trees... they get hit again and again.",
+   "units": [
+    "[serious] बिजली को लंबी, नुकीली और अकेली चीज़ें पसंद हैं.",
+    "[curious] ऊँची इमारतें, टावर, अकेले पेड़... ये बार-बार उसका निशाना बनते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA National Weather Service"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "ये देखो, नासा के एक लॉन्च पैड का टावर... दो हज़ार चौदह में बिजली गिरी. और दो हज़ार उन्नीस में फिर से, उसी लॉन्च पैड पे! क्या बात है!",
+   "en": "Look, a tower at a NASA launch pad... lightning hit it in 2014. And again in 2019, at the same launch pad! Kya baat hai!",
+   "units": [
+    "[curious] ये देखो, नासा के एक लॉन्च पैड का टावर... दो हज़ार चौदह में बिजली गिरी.",
+    "[amazed] और दो हज़ार उन्नीस में फिर से, उसी लॉन्च पैड पे!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NASA Kennedy Space Center, Pad 39B",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और एक आदमी, रॉय सलिवन, गिनीज़ रिकॉर्ड के हिसाब से सात बार बिजली की चपेट में आए... और हर बार बच गए! इसलिए तूफ़ान में ऊँची जगह और अकेले पेड़ से दूर रहो.",
+   "en": "And one man, Roy Sullivan, was hit by lightning seven times by Guinness's count... and survived every time! So in a storm, stay away from high ground and lone trees.",
+   "units": [
+    "[playfully] और एक आदमी, रॉय सलिवन, गिनीज़ रिकॉर्ड के हिसाब से सात बार बिजली की चपेट में आए... और हर बार बच गए!",
+    "[serious] इसलिए तूफ़ान में ऊँची जगह और अकेले पेड़ से दूर रहो."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Guinness World Records · NOAA NWS"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई बोले, बिजली एक जगह दो बार नहीं गिरती... बोलना: एम्पायर स्टेट बिल्डिंग से पूछो!",
+   "en": "So next time someone says lightning never strikes twice... say: ask the Empire State Building!",
+   "units": [
+    "[playfully] तो अगली बार कोई बोले, बिजली एक जगह दो बार नहीं गिरती...",
+    "[excited] बोलना: एम्पायर स्टेट बिल्डिंग से पूछो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[curious] कहते हैं, बिजली एक जगह पे दो बार नहीं गिरती... / [excited] बिल्कुल ग़लत!",
+   "en": "Lightning never strikes twice? Totally wrong!",
+   "card": [
+    "BIJLI EK JAGAH DO BAAR NAHI GIRTI?",
+    "MYTH!"
+   ]
+  },
+  {
+   "hi": "[amazed] एक बिल्डिंग पे हर साल तेईस बार बिजली गिरती है!",
+   "en": "One building gets hit by lightning 23 times a year!",
+   "card": [
+    "EK BUILDING",
+    "SAAL MEIN 23 BAAR BIJLI!"
+   ]
+  },
+  {
+   "hi": "[playfully] एक आदमी पे सात बार बिजली गिरी... और वो हर बार बच गया!",
+   "en": "A man was struck by lightning 7 times and survived!",
+   "card": [
+    "7 BAAR BIJLI GIRI",
+    "PHIR BHI ZINDA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "4.0s",
+  "hook": "BIJLI DO BAAR NAHI GIRTI?",
+  "stamp": "MYTH!",
+  "line": "Lightning strikes the same place again and again",
+  "badge": "MYTH OR FACT?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Stormy, punchy myth-buster underscore: low rumbling synth bass and distant thunder-like toms under the hook, a playful 'busted!' brass hit at the word 'wrong' around 4 seconds, electric pulsing arpeggios building through the Empire State and towers section, a big crackling bright swell at the 'struck again at the same launch pad' reveal around 30 seconds, then a cheeky bouncy groove for the ending. No vocals."
+ },
+ "avoid": [
+  "an exact strike count beyond 'about 23'",
+  "photos of Roy Sullivan",
+  "'lightning always hits the tallest thing' (it usually does, not always)"
+ ],
+ "verify_note": "Myth. NOAA: lightning often strikes the same place; Empire State ~23 strikes/yr; NASA Pad 39B struck 2014 + 2019; Roy Sullivan 7 (Guinness, details doubted); safety: avoid high ground/lone trees.",
+ "caption": "Bijli ek jagah do baar nahi girti? MYTH! ⚡\n\n🏙️ Empire State Building pe har saal lagbhag 23 baar bijli girti hai. NASA ke launch pad 39B pe 2014 mein giri, aur 2019 mein phir se! Bijli ko lambi, nukeeli, akeli cheezein pasand hain. Toofan mein unchi jagah aur akele ped se door raho.\n\nSources: NOAA National Weather Service, NASA, Guinness World Records.\nPhotos: NASA (public domain).\n\nComment karo: tumne sabse paas se bijli kab dekhi? 👇",
+ "youtube_title": "Bijli Ek Jagah Do Baar Nahi Girti? MYTH! ⚡ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse paas se bijli kab dekhi? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#MythOrFact",
+  "#Lightning",
+  "#Science",
+  "#Weather",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_l2014.jpg",
+   "what": "Lightning strike at Launch Complex 39B, Kennedy Space Center, 29 Mar 2014 (cropped)",
+   "source": "https://images.nasa.gov/details/KSC-20140329-PH-NAS01_0001",
+   "license": "Public domain (NASA)",
+   "credit": "NASA",
+   "shot": 4
+  },
+  {
+   "file": "src/proof_l2019.jpg",
+   "what": "Lightning strike at Launch Complex 39B, Kennedy Space Center, 9 Aug 2019 (cropped)",
+   "source": "https://images.nasa.gov/details/KSC-20190809-PH-NAS01_0001",
+   "license": "Public domain (NASA)",
+   "credit": "NASA",
+   "shot": 4
+  }
+ ],
+ "kind_hint": "myth_buster"
+}

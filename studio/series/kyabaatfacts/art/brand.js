@@ -390,9 +390,9 @@ function kbSticker(c, emoji, x, y, R, s = 1, rot = 0, disc = true) {
 function kbHero(ctx, h, u, t, sh, from = 0.05) {
   if (!h) return;
   const o = typeof h === 'string' || Array.isArray(h) ? { emoji: h } : h, list = Array.isArray(o.emoji) ? o.emoji : [o.emoji];
-  const y0 = o.y ?? 1020, R = o.size ?? (list.length > 1 ? 170 : 260), s = backOut(map(u, kbT(o.at, sh, from), kbT(o.at, sh, from) + 0.45));
+  const y0 = o.y ?? 1020, R = o.size ?? (list.length > 2 ? 125 : list.length > 1 ? 170 : 260), s = backOut(map(u, kbT(o.at, sh, from), kbT(o.at, sh, from) + 0.45));
   list.forEach((e, i) => {
-    const x = list.length === 1 ? 540 : 540 + (i - (list.length - 1) / 2) * (R * 2.3);
+    const x = list.length === 1 ? 540 : 540 + (i - (list.length - 1) / 2) * (R * (list.length > 2 ? 2.25 : 2.3));
     let y = y0, rot = 0, k = s;
     const a = o.anim ?? 'bob';
     if (a === 'bob') y += Math.sin(t * 2.2 + i) * 14;
@@ -417,7 +417,7 @@ function kbAuto(VIS) {
         kbBadge(c, CAT.label, CAT.col, ease(u, 0, 0.3));
         if (v.card) (sh.card || []).forEach(([s, col], i) => { const st = sentenceStarts(sh, 2), q = i ? ease(u, st[1] - 0.05, st[1] + 0.3) : 1; if (q > 0) textFit(c, s, 540, 430 + i * 120 + (1 - q) * 22, { size: 86, weight: 900, color: col || KB.W, alpha: q, stroke: 14, shadow: 0 }, 980); });
         for (const L of v.labels ?? []) { const a = kbT(L.at, sh, 0.2), b = kbT(L.until, sh, 1e9); if (u >= a && u < b) kbLabel(c, L.text, L.y ?? 430, u, a, { size: L.size ?? 54, fill: L.fill ?? KB.W }); }
-        if (v.counter) { const C = v.counter, a = kbT(C.at, sh, 0.4), d = C.dur ?? 1.4, n = Math.round((C.from ?? 0) + ((C.to) - (C.from ?? 0)) * easeOut(map(u, a, a + d)));
+        if (v.counter && u >= kbT(v.counter.at, sh, 0.4) - 0.05 && u < kbT(v.counter.until, sh, 1e9)) { const C = v.counter, a = kbT(C.at, sh, 0.4), d = C.dur ?? 1.4, n = Math.round((C.from ?? 0) + ((C.to) - (C.from ?? 0)) * easeOut(map(u, a, a + d)));
           const land = u > a + d ? 1 + 0.12 * Math.max(0, 1 - (u - a - d) / 0.3) : 1;
           c.save(); c.translate(540, C.y ?? 690); c.scale(land, land); text(c, `${n.toLocaleString('en-IN')}${C.unit ? ' ' + C.unit : ''}`, 0, 0, { size: C.size ?? 96, weight: 900, color: C.col ?? KB.INK, stroke: 0, shadow: 0 }); c.restore();
           kbBurst(c, 540, (C.y ?? 690) - 20, u, a + d, 10, 240, [KB.Y, KB.W, KB.RED], 2); }
