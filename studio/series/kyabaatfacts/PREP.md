@@ -25,7 +25,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R029 | Kela ek berry hai, strawberry nahi! | Science Wala Sach | **prepared** (art done) |
 | R030 | Dimaag sharir ki 20% energy kha jaata hai | Dimaag Ka Khel | **prepared** (photos TODO: neurons, brain) |
 | R031 | Samundar ki zameen ka 70% hissa ab tak naapa hi nahi gaya | Samundar Ke Raaz | **prepared** (photos TODO: ship) |
-| R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | Paise Ki Kahani | todo |
+| R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | Paise Ki Kahani | **prepared** (photos TODO: cotton) |
 | R033 | Sirf 23 log, aur 50% chance ki do ka birthday same! | Numbers Ka Jaadu | todo |
 | R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | todo |
 | R035 | Agar suraj achanak bujh jaaye toh? 8 minute tak pata hi nahi chalega | Agar Aisa Ho Toh? | todo |

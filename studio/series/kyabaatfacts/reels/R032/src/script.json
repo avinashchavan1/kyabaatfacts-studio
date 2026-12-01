@@ -1,0 +1,229 @@
+{
+ "reel": "R032",
+ "title": "Notes kaagaz ke nahi, cotton ke bane hote hain",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "RBI currency FAQ (as summarised by TaxGuru) · Giesecke+Devrient · RBI currency FAQ",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "RBI currency FAQ (as summarised by TaxGuru) · Giesecke+Devri",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Paise Ki Kahani",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Indian banknotes are printed on 100% cotton paper",
+   "ref": "RBI currency FAQ (as summarised by TaxGuru); Daily Guardian",
+   "sources": [
+    "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=136",
+    "https://taxguru.in/rbi/faqs-indian-currency-guide-money-matters.html?amp=1&cpage=2",
+    "https://thedailyguardian.com/india/indian-currency-notes-what-theyre-actually-made-of-will-surprise-you-615981/amp/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Banknote paper is made from cotton fibre rather than the wood pulp of ordinary paper, for strength and durability",
+   "ref": "Giesecke+Devrient",
+   "sources": [
+    "https://www.gi-de.com/en/payment/cash/banknote-production/substrates/banknote-paper",
+    "https://www.gi-de.com/en/spotlight/currency-technology/cotton-banknotes-natural-security"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Cotton banknote paper often survives an accidental trip through the washing machine",
+   "ref": "Giesecke+Devrient",
+   "sources": [
+    "https://www.gi-de.com/en/payment/cash/banknote-production/substrates/banknote-paper"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Indian banknotes are printed at four presses: Nashik and Dewas (SPMCIL, Government of India) and Mysuru and Salboni (Reserve Bank)",
+   "ref": "RBI currency FAQ",
+   "sources": [
+    "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=136"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुम्हारी जेब के नोट साधारण कागज़ के नहीं हैं... कपास के बने हैं! हाँ, वही कपास, जिससे कपड़े बनते हैं!",
+   "en": "The notes in your pocket aren't ordinary paper... they're made of cotton! Yes, the same cotton clothes are made from!",
+   "units": [
+    "[excited] तुम्हारी जेब के नोट साधारण कागज़ के नहीं हैं... कपास के बने हैं!",
+    "[curious] हाँ, वही कपास, जिससे कपड़े बनते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "NOTE = KAAGAZ?",
+     null
+    ],
+    [
+     "NAHI, COTTON!",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "रिज़र्व बैंक के मुताबिक़, भारत के नोट सौ प्रतिशत कॉटन वाले कागज़ पे छपते हैं. आम कागज़ लकड़ी के गूदे से बनता है... और नोट वाला, कपास से!",
+   "en": "According to the Reserve Bank, India's notes are printed on 100% cotton paper. Ordinary paper is made from wood pulp... but note paper, from cotton!",
+   "units": [
+    "[curious] रिज़र्व बैंक के मुताबिक़, भारत के नोट सौ प्रतिशत कॉटन वाले कागज़ पे छपते हैं.",
+    "[amazed] आम कागज़ लकड़ी के गूदे से बनता है... और नोट वाला, कपास से!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "RBI currency FAQ · Giesecke+Devrient"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "कपास ही क्यों? क्योंकि इसके रेशे बहुत मज़बूत होते हैं... नोट सालों तक हाथों-हाथ घूमता रहता है, और फटता नहीं!",
+   "en": "Why cotton? Because its fibres are very strong... a note keeps changing hands for years without tearing!",
+   "units": [
+    "[curious] कपास ही क्यों?",
+    "[serious] क्योंकि इसके रेशे बहुत मज़बूत होते हैं... नोट सालों तक हाथों-हाथ घूमता रहता है, और फटता नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Giesecke+Devrient (banknote paper)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "इसीलिए अगर गलती से जेब में नोट धुल जाए... तो अक्सर बच जाता है! साधारण कागज़ होता, तो गल जाता! क्या बात है!",
+   "en": "That's why if a note accidentally goes through the wash in your pocket... it often survives! Ordinary paper would turn to mush! Kya baat hai!",
+   "units": [
+    "[playfully] इसीलिए अगर गलती से जेब में नोट धुल जाए...",
+    "[amazed] तो अक्सर बच जाता है! साधारण कागज़ होता, तो गल जाता!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Giesecke+Devrient",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और ये नोट छपते कहाँ हैं? चार प्रेस में: नासिक, देवास, मैसूरु और सालबोनी!",
+   "en": "And where are these notes printed? In four presses: Nashik, Dewas, Mysuru and Salboni!",
+   "units": [
+    "[curious] और ये नोट छपते कहाँ हैं?",
+    "[serious] चार प्रेस में: नासिक, देवास, मैसूरु और सालबोनी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "RBI currency FAQ"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार नोट गिनो... याद रखना, तुम असल में कपास गिन रहे हो!",
+   "en": "So next time you count notes... remember, you're actually counting cotton!",
+   "units": [
+    "[playfully] तो अगली बार नोट गिनो...",
+    "[excited] याद रखना, तुम असल में कपास गिन रहे हो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तुम्हारी जेब के नोट साधारण कागज़ के नहीं हैं... कपास के बने हैं!",
+   "en": "Your notes aren't paper, they're cotton!",
+   "card": [
+    "NOTE = KAAGAZ?",
+    "NAHI, COTTON!"
+   ]
+  },
+  {
+   "hi": "[playfully] नोट जेब में धुल गया और बच गया? इसकी वजह है कपास!",
+   "en": "Note survived the wash? Thank cotton!",
+   "card": [
+    "NOTE DHUL GAYA?",
+    "PHIR BHI BACH GAYA!"
+   ]
+  },
+  {
+   "hi": "[curious] जिस कपास से तुम्हारी शर्ट बनी है... उसी से तुम्हारे नोट भी!",
+   "en": "Your shirt and your notes: both cotton!",
+   "card": [
+    "SHIRT AUR NOTE",
+    "DONO KAPAS!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "NOTE = KAAGAZ?",
+  "stamp": "NAHI, COTTON!",
+  "line": "Your banknotes are made of cotton",
+  "badge": "PAISE KI KAHANI",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Light, clever money-facts underscore: cash-register clicks and coin-like plucks over a bouncy bass and soft tabla, a soft whirr for the washing-machine moment, a bright 'cha-ching' swell at the 'it often survives the wash' reveal around 30 seconds, ending playful. No vocals."
+ },
+ "avoid": [
+  "images of banknotes",
+  "the US dollar 75/25 figure",
+  "claiming notes are waterproof"
+ ],
+ "verify_note": "Indian notes on 100% cotton paper (RBI FAQ via TaxGuru: re-check wording); cotton fibres (not wood pulp) for strength (G+D); often survive washing (G+D); 4 presses Nashik, Dewas, Mysuru, Salboni (RBI FAQ).",
+ "caption": "Tumhari jeb ke note saadharan kaagaz ke nahi... kapas ke bane hain! 💵👕\n\n🏦 RBI ke mutaabik note 100% cotton waale kaagaz pe chhapte hain. Aam kaagaz lakdi ke goode se banta hai, note waala kapas se: isliye mazboot, saalon tak chalta hai, aur galti se dhul jaaye toh aksar bach jaata hai! Note chhapte hain Nashik, Dewas, Mysuru aur Salboni mein.\n\nSources: RBI currency FAQ, Giesecke+Devrient.\n\nComment karo: kabhi note jeb mein dhul gaya hai? 👇",
+ "youtube_title": "Note Kaagaz Ke Nahi, Kapas Ke Bane Hain! 💵 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kabhi note dhul gaya? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#PaiseKiKahani",
+  "#Money",
+  "#RBI",
+  "#India",
+  "#HindiFacts"
+ ],
+ "media": []
+}
