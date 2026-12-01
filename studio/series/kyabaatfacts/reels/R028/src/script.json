@@ -1,0 +1,230 @@
+{
+ "reel": "R028",
+ "title": "Samosa India ka nahi, Central Asia se aaya",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Samosa) · Live History India · Wikipedia",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Samosa) · Live History India · Wikipedia",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Khaane Ka Itihaas",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The first known mention of the samosa's ancestor is by the Iranian historian Abolfazl Beyhaqi (995-1077) in his Tarikh-e Beyhaghi",
+   "ref": "Wikipedia (Samosa); Dawn",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samosa",
+    "https://dawn.com/news/1192717"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Around 1300 CE Amir Khusrau wrote that princes and nobles enjoyed the samosa prepared from meat, ghee and onion",
+   "ref": "Live History India; Wikipedia",
+   "sources": [
+    "https://livehistoryindia.com/story/living-culture/the-samosa-trail",
+    "https://en.wikipedia.org/wiki/Samosa"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Ibn Battuta described the 'sambusak' served at Muhammad bin Tughluq's court: a small pie stuffed with minced meat, almonds, pistachios, walnuts and spices",
+   "ref": "Wikipedia; Dawn",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samosa",
+    "https://dawn.com/news/1192717"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The vegetarian potato-filled samosa is probably an Indian innovation; potatoes came to India with the Portuguese",
+   "ref": "Live History India; Wikipedia (potato history, see R006)",
+   "sources": [
+    "https://livehistoryindia.com/story/living-culture/the-samosa-trail",
+    "https://en.wikipedia.org/wiki/Samosa"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "समोसा... असल में भारत का नहीं है! ये ईरान और मध्य एशिया की तरफ़ से आया! सुनो इसका हज़ार साल का सफ़र.",
+   "en": "The samosa... isn't actually from India! It came from Iran and Central Asia! Here's its thousand-year journey.",
+   "units": [
+    "[excited] समोसा... असल में भारत का नहीं है! ये ईरान और मध्य एशिया की तरफ़ से आया!",
+    "[curious] सुनो इसका हज़ार साल का सफ़र."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SAMOSA BHARAT KA NAHI!",
+     null
+    ],
+    [
+     "TO KAHAN KA?",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ग्यारहवीं सदी में, ईरान के इतिहासकार बेहक़ी ने अपनी किताब में इसका ज़िक्र किया... तब इसका नाम था, संबोसा!",
+   "en": "In the 11th century, the Iranian historian Bayhaqi mentioned it in his book... back then it was called 'sanbosa'!",
+   "units": [
+    "[curious] ग्यारहवीं सदी में, ईरान के इतिहासकार बेहक़ी ने अपनी किताब में इसका ज़िक्र किया...",
+    "[amazed] तब इसका नाम था, संबोसा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Tarikh-e Beyhaghi (via Wikipedia, Dawn)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "फिर ये भारत पहुँचा... तेरह सौ के आसपास, अमीर ख़ुसरो ने लिखा: राजकुमार और अमीर, मांस, घी और प्याज़ वाला समोसा खाते हैं!",
+   "en": "Then it reached India... around 1300, Amir Khusrau wrote: princes and nobles enjoy samosas made of meat, ghee and onion!",
+   "units": [
+    "[curious] फिर ये भारत पहुँचा...",
+    "[serious] तेरह सौ के आसपास, अमीर ख़ुसरो ने लिखा: राजकुमार और अमीर, मांस, घी और प्याज़ वाला समोसा खाते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Amir Khusrau (via Live History India)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और इब्न बतूता? मुहम्मद बिन तुग़लक़ के दरबार में उसे संबूसक परोसा गया... क़ीमा, बादाम, पिस्ता और अखरोट से भरा! क्या बात है!",
+   "en": "And Ibn Battuta? At Muhammad bin Tughluq's court he was served 'sambusak'... stuffed with minced meat, almonds, pistachios and walnuts! Kya baat hai!",
+   "units": [
+    "[curious] और इब्न बतूता? मुहम्मद बिन तुग़लक़ के दरबार में उसे संबूसक परोसा गया...",
+    "[amazed] क़ीमा, बादाम, पिस्ता और अखरोट से भरा!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Ibn Battuta's account (via Wikipedia, Dawn)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तो आलू वाला समोसा कब आया? आलू तो भारत आया ही पुर्तगालियों के साथ... आलू वाला समोसा, असल में भारत का अपना जुगाड़ है!",
+   "en": "So when did the potato samosa arrive? Potatoes only reached India with the Portuguese... the potato samosa is really India's own twist!",
+   "units": [
+    "[curious] तो आलू वाला समोसा कब आया?",
+    "[playfully] आलू तो भारत आया ही पुर्तगालियों के साथ... आलू वाला समोसा, असल में भारत का अपना जुगाड़ है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live History India · R006 sources (potato)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार चाय के साथ समोसा खाओ... याद रखना, ये हज़ार साल का सफ़र तय करके तुम्हारी प्लेट तक आया है!",
+   "en": "So next time you have a samosa with chai... remember, it travelled a thousand years to reach your plate!",
+   "units": [
+    "[playfully] तो अगली बार चाय के साथ समोसा खाओ...",
+    "[excited] याद रखना, ये हज़ार साल का सफ़र तय करके तुम्हारी प्लेट तक आया है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] समोसा... असल में भारत का नहीं है!",
+   "en": "The samosa isn't actually from India!",
+   "card": [
+    "SAMOSA BHARAT KA NAHI!",
+    "TO KAHAN KA?"
+   ]
+  },
+  {
+   "hi": "[amazed] सात सौ साल पहले, समोसे में आलू नहीं, क़ीमा और मेवे भरे जाते थे!",
+   "en": "700 years ago, samosas had mince and nuts, not potato!",
+   "card": [
+    "SAMOSE MEIN MEVE?",
+    "700 SAAL PEHLE!"
+   ]
+  },
+  {
+   "hi": "[playfully] तुम्हारा प्यारा समोसा, एक हज़ार साल का सफ़र करके आया है!",
+   "en": "Your samosa travelled a thousand years!",
+   "card": [
+    "TUMHARA SAMOSA",
+    "1000 SAAL KA SAFAR!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.5s",
+  "hook": "SAMOSA BHARAT KA NAHI!",
+  "stamp": "TO KAHAN KA?",
+  "line": "The samosa's 1000-year journey",
+  "badge": "KHAANE KA ITIHAAS",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Warm, flavourful food-history underscore: oud and santoor with a light dholak groove, Persian-to-Indian colour shifting through the journey, a royal court flourish with shehnai at Ibn Battuta's feast around 25-30 seconds, a bright fun swell at the 'stuffed with nuts' reveal, then a cosy chai-time ending. No vocals."
+ },
+ "avoid": [
+  "confusing Beyhaqi with Akbar's Abul-Fazl",
+  "an exact year for the potato samosa",
+  "'samosa is not Indian food today' (it's a shared heritage)"
+ ],
+ "verify_note": "Sanbosag first mentioned by Beyhaqi (11th c.); Amir Khusrau ~1300 (meat, ghee, onion); Ibn Battuta at Tughluq's court (mince, almonds, pistachios, walnuts); potato samosa an Indian innovation; potato via the Portuguese (R006).",
+ "caption": "Samosa asal mein Bharat ka nahi hai! Ye Iran aur Central Asia ki taraf se aaya. 🥟\n\n📜 11vi sadi mein Iran ke itihaskar Behaqi ne 'sanbosa' ka zikr kiya. ~1300 mein Amir Khusro ne likha: amir log maans, ghee, pyaaz waala samosa khaate hain. Ibn Battuta ko Tughlaq ke darbaar mein keema aur meve waala 'sambusak' mila! Aur aaloo waala samosa? Wo Bharat ka apna jugaad hai.\n\nSources: Wikipedia (Samosa), Dawn, Live History India.\n\nComment karo: samosa chutney ke saath ya chai ke saath? 👇",
+ "youtube_title": "Samosa India Ka Nahi! 1000 Saal Ka Safar 🥟 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Samosa chutney ya chai ke saath? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KhaaneKaItihaas",
+  "#Samosa",
+  "#FoodHistory",
+  "#India",
+  "#HindiFacts"
+ ],
+ "media": []
+}
