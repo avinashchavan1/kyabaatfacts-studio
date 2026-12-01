@@ -1,0 +1,218 @@
+{
+ "reel": "R060",
+ "title": "Kalinga ki jung ne Ashoka ko kaise badal diya",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "World History Encyclopedia · Ashoka's Rock Edict XIII (via World History Encyclopedia) · Know India (Govt of India)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "World History Encyclopedia · Ashoka's Rock Edict XIII (via W",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Itihaas Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Ashoka conquered Kalinga (modern Odisha) around 261-260 BCE",
+   "ref": "World History Encyclopedia",
+   "sources": [
+    "https://www.worldhistory.org/Ashoka_the_Great/",
+    "https://www.worldhistory.org/Edicts_of_Ashoka/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Rock Edict XIII records 100,000 killed and 150,000 deported, and Ashoka's deep remorse for the conquest",
+   "ref": "Ashoka's Rock Edict XIII (via World History Encyclopedia)",
+   "sources": [
+    "https://www.worldhistory.org/Edicts_of_Ashoka/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "After the war Ashoka turned to Dhamma (good conduct, decency to others) and spread it through edicts on rocks and pillars",
+   "ref": "World History Encyclopedia",
+   "sources": [
+    "https://www.worldhistory.org/Edicts_of_Ashoka/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The State Emblem of India is an adaptation of the Lion Capital of Ashoka at Sarnath",
+   "ref": "Know India (Govt of India)",
+   "sources": [
+    "https://knowindia.india.gov.in/national-identity-elements/state-emblem.php"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एक राजा ने जंग जीती... और जीत के बाद इतना पछताया, कि उसने जंग ही छोड़ दी!",
+   "en": "A king won a war... and then regretted it so much that he gave up war itself!",
+   "units": [
+    "[excited] एक राजा ने जंग जीती...",
+    "[amazed] और जीत के बाद इतना पछताया, कि उसने जंग ही छोड़ दी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "JUNG JEETI...",
+     null
+    ],
+    [
+     "PHIR PACHHTAAYA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "लगभग दो हज़ार दो सौ अस्सी साल पहले... मौर्य सम्राट अशोक ने कलिंग पे हमला किया, जो आज का ओडिशा है.",
+   "en": "Around 260 BCE, the Mauryan emperor Ashoka attacked Kalinga, today's Odisha.",
+   "units": [
+    "[curious] लगभग दो हज़ार दो सौ अस्सी साल पहले...",
+    "[serious] मौर्य सम्राट अशोक ने कलिंग पे हमला किया, जो आज का ओडिशा है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "World History Encyclopedia"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "अशोक ने ख़ुद अपने शिलालेख नंबर तेरह में खुदवाया... एक लाख लोग मारे गए, और डेढ़ लाख लोगों को बंदी बनाकर ले जाया गया.",
+   "en": "Ashoka himself had it carved in his Rock Edict 13: one lakh killed, and one and a half lakh people taken away as captives.",
+   "units": [
+    "[serious] अशोक ने ख़ुद अपने शिलालेख नंबर तेरह में खुदवाया...",
+    "[curious] एक लाख लोग मारे गए, और डेढ़ लाख लोगों को बंदी बनाकर ले जाया गया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Ashoka's Rock Edict XIII (via World History Encyclopedia)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और उसी शिलालेख में लिखवाया, कि उसे कलिंग जीतने का गहरा पछतावा है. एक सम्राट, जिसने अपनी ग़लती पत्थर पे लिखवा दी! क्या बात है!",
+   "en": "And in the same edict he wrote that he felt deep remorse for conquering Kalinga. An emperor carving his own regret in stone! Kya baat hai!",
+   "units": [
+    "[curious] और उसी शिलालेख में लिखवाया, कि उसे कलिंग जीतने का गहरा पछतावा है.",
+    "[amazed] एक सम्राट, जिसने अपनी ग़लती पत्थर पे लिखवा दी!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Ashoka's Rock Edict XIII",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "उसके बाद अशोक ने अपनाया 'धम्म'... यानी अच्छा व्यवहार, सबकी इज़्ज़त. और पूरे देश में चट्टानों और खंभों पे, अपने संदेश खुदवाए.",
+   "en": "After that Ashoka took up 'dhamma', meaning good conduct and respect for all, and had his messages carved on rocks and pillars across the land.",
+   "units": [
+    "[curious] उसके बाद अशोक ने अपनाया 'धम्म'... यानी अच्छा व्यवहार, सबकी इज़्ज़त.",
+    "[excited] और पूरे देश में चट्टानों और खंभों पे, अपने संदेश खुदवाए."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "World History Encyclopedia"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और आज, सारनाथ का उसका शेरों वाला स्तंभ, भारत का राष्ट्रीय चिन्ह है! तो अगली बार वो शेर देखो... तो याद करना, वो राजा जो अपनी जीत पे पछताया.",
+   "en": "And today his lion capital from Sarnath is India's national emblem! So next time you see those lions... remember the king who regretted his war.",
+   "units": [
+    "[excited] और आज, सारनाथ का उसका शेरों वाला स्तंभ, भारत का राष्ट्रीय चिन्ह है!",
+    "[playfully] तो अगली बार वो शेर देखो... तो याद करना, वो राजा जो अपनी जीत पे पछताया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Know India (Govt of India)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक राजा ने जंग जीती... और जीत के बाद इतना पछताया, कि जंग ही छोड़ दी!",
+   "en": "A king won a war, then regretted it forever.",
+   "card": [
+    "JUNG JEETI...",
+    "PHIR PACHHTAAYA!"
+   ]
+  },
+  {
+   "hi": "[amazed] एक सम्राट ने अपनी ग़लती, पत्थर पे लिखवा दी!",
+   "en": "An emperor carved his mistake in stone!",
+   "card": [
+    "APNI GALTI",
+    "PATTHAR PE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "JUNG JEETI...",
+  "stamp": "PHIR PACHHTAAYA!",
+  "line": "How Kalinga changed Ashoka",
+  "badge": "ITIHAAS KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Epic-to-reflective Indian history underscore: war drums and low brass for the battle setup, falling into a sorrowful solo bansuri at the remorse reveal around 30 seconds, then a calm, hopeful sitar theme for dhamma and the loop. No vocals."
+ },
+ "avoid": [
+  "legendary 'Chandashoka' stories from later texts",
+  "claiming Ashoka stopped all violence/army"
+ ],
+ "verify_note": "Kalinga c.261–260 BCE; Edict XIII: 100,000 killed, 150,000 deported, remorse; dhamma edicts (WHE); emblem from Sarnath capital (Know India).",
+ "caption": "Ek raja ne jung jeeti... aur phir itna pachhtaaya ki jung hi chhod di! ⚔️😔\n\nLagbhag 260 BCE mein samrat Ashok ne Kalinga (aaj ka Odisha) pe hamla kiya. Unke apne Shilalekh 13 mein likha hai: 1 laakh maare gaye, 1.5 laakh bandi bane, aur Ashok ko gehra pachhtaawa hua. Uske baad unhone 'dhamma' apnaaya aur poore desh mein sandesh khudwaaye. Aaj Sarnath ka unka sher-stambh Bharat ka rashtriya chinh hai!\n\nSources: Ashok ka Shilalekh 13, World History Encyclopedia, Know India (Govt of India).\n\nComment karo: itihaas ka kaun sa raja tumhe sabse dilchasp lagta hai? 👇",
+ "youtube_title": "Jung Jeeti, Phir Pachhtaaya: Kalinga Ne Ashok Ko Badal Diya ⚔️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse dilchasp raja? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ItihaasKeRaaz",
+  "#Ashoka",
+  "#Kalinga",
+  "#History",
+  "#HindiFacts"
+ ],
+ "media": []
+}
