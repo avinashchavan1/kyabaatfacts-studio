@@ -1,0 +1,247 @@
+{
+ "reel": "R039",
+ "title": "QR code thoda phat jaaye phir bhi scan kyun ho jaata hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Seagull Scientific · Own test (Python qrcode, OpenCV QRCodeDetector, 1 Dec 2026) · IEEE Milestone (ETHW)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Seagull Scientific · Own test (Python qrcode, OpenCV QRCodeD",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Tech Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "QR codes add redundant data using Reed-Solomon error correction so damaged codes can still be read",
+   "ref": "Seagull Scientific; T.LY",
+   "sources": [
+    "https://help.seagullscientific.com/10.1/en/Content/ErrorCorrection_QRCode.html",
+    "https://t.ly/blog/qr-codes-correction-levels"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "There are four error-correction levels: L ~7%, M ~15%, Q ~25%, H ~30% of codewords recoverable",
+   "ref": "Seagull Scientific; Aspose",
+   "sources": [
+    "https://help.seagullscientific.com/10.1/en/Content/ErrorCorrection_QRCode.html",
+    "https://reference.aspose.com/barcode/net/aspose.barcode.generation/qrerrorlevel"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Our own test: a level-H QR code with a torn chunk still decoded correctly",
+   "ref": "Own test (Python qrcode, OpenCV QRCodeDetector, 1 Dec 2026)",
+   "sources": [
+    "studio/series/kyabaatfacts/research/R039.md"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The QR code was developed at Denso (later Denso Wave) by Masahiro Hara's team to track automotive parts, and announced in 1994",
+   "ref": "IEEE Milestone (ETHW); Wikipedia; EPO",
+   "sources": [
+    "https://ethw.org/Milestones:QR_(Quick_Response)_Code,_1994",
+    "https://en.wikipedia.org/wiki/Masahiro_Hara",
+    "https://epo.org/learning-events/european-inventor/finalists/2014/hara.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "QR कोड थोड़ा फट जाए, गंदा हो जाए... फिर भी स्कैन हो जाता है! कैसे? ये है इसका छुपा जादू.",
+   "en": "A QR code gets torn or dirty... and still scans! How? Here's its hidden magic.",
+   "units": [
+    "[excited] QR कोड थोड़ा फट जाए, गंदा हो जाए... फिर भी स्कैन हो जाता है!",
+    "[curious] कैसे? ये है इसका छुपा जादू."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "QR PHATA HUA?",
+     null
+    ],
+    [
+     "PHIR BHI SCAN!",
+     "#FF4B3E"
+    ]
+   ],
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "QR कोड में तुम्हारी जानकारी के साथ, कुछ एक्स्ट्रा बैकअप डेटा भी छुपाया जाता है... इसे कहते हैं, एरर करेक्शन.",
+   "en": "Along with your information, a QR code hides some extra backup data... it's called error correction.",
+   "units": [
+    "[curious] QR कोड में तुम्हारी जानकारी के साथ, कुछ एक्स्ट्रा बैकअप डेटा भी छुपाया जाता है...",
+    "[serious] इसे कहते हैं, एरर करेक्शन."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Seagull Scientific · T.LY (Reed-Solomon)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "इसके चार लेवल होते हैं... सबसे ऊँचे लेवल पे, कोड का करीब तीस प्रतिशत हिस्सा ख़राब हो जाए, फिर भी डेटा वापस मिल जाता है!",
+   "en": "It has four levels... at the highest level, even if about 30 percent of the code is damaged, the data can still be recovered!",
+   "units": [
+    "[curious] इसके चार लेवल होते हैं...",
+    "[amazed] सबसे ऊँचे लेवल पे, कोड का करीब तीस प्रतिशत हिस्सा ख़राब हो जाए, फिर भी डेटा वापस मिल जाता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Seagull Scientific · Aspose (QR error levels)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "हमने ख़ुद टेस्ट किया: एक QR कोड बनाया, और उसका एक हिस्सा फाड़ दिया... और वो फिर भी पूरा पढ़ा गया! क्या बात है!",
+   "en": "We tested it ourselves: made a QR code and tore a chunk out of it... and it still read perfectly! Kya baat hai!",
+   "units": [
+    "[curious] हमने ख़ुद टेस्ट किया: एक QR कोड बनाया, और उसका एक हिस्सा फाड़ दिया...",
+    "[amazed] और वो फिर भी पूरा पढ़ा गया!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Our test (qrcode level H, decoded with OpenCV)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और QR कोड बना कहाँ? जापान की कंपनी डेन्सो में, मासाहिरो हारा की टीम ने, कार के पुर्ज़ों को ट्रैक करने के लिए! उन्नीस सौ चौरानवे में ये दुनिया के सामने आया.",
+   "en": "And where was the QR code born? At Denso in Japan, by Masahiro Hara's team, to track car parts! It was unveiled in 1994.",
+   "units": [
+    "[curious] और QR कोड बना कहाँ?",
+    "[serious] जापान की कंपनी डेन्सो में, मासाहिरो हारा की टीम ने, कार के पुर्ज़ों को ट्रैक करने के लिए! उन्नीस सौ चौरानवे में ये दुनिया के सामने आया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "IEEE Milestone · Wikipedia · EPO"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार फटा हुआ QR कोड भी स्कैन हो जाए... याद रखना, उसमें बैकअप छुपा था!",
+   "en": "So next time even a torn QR code scans... remember, it had a backup hidden inside!",
+   "units": [
+    "[playfully] तो अगली बार फटा हुआ QR कोड भी स्कैन हो जाए...",
+    "[excited] याद रखना, उसमें बैकअप छुपा था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] QR कोड थोड़ा फट जाए, गंदा हो जाए... फिर भी स्कैन हो जाता है!",
+   "en": "A torn QR code still scans!",
+   "card": [
+    "QR PHATA HUA?",
+    "PHIR BHI SCAN!"
+   ]
+  },
+  {
+   "hi": "[amazed] QR कोड का तीस प्रतिशत हिस्सा ख़राब हो जाए, फिर भी वो काम करता है!",
+   "en": "30% of a QR code can be damaged and it still works!",
+   "card": [
+    "30% KHARAAB...",
+    "PHIR BHI CHALTA HAI!"
+   ]
+  },
+  {
+   "hi": "[curious] QR कोड असल में कार के पुर्ज़े ट्रैक करने के लिए बना था!",
+   "en": "The QR code was made to track car parts!",
+   "card": [
+    "QR CODE KYUN BANA?",
+    "CAR KE PURZON KE LIYE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "QR PHATA HUA?",
+  "stamp": "PHIR BHI SCAN!",
+  "line": "Why damaged QR codes still scan",
+  "badge": "TECH KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Bright, techy, playful underscore: crisp digital blips and a bouncy synth bass, a glitchy 'tear' sound effect moment, a satisfying 'scan beep' and sparkly swell at the 'it still read perfectly' reveal around 30 seconds, a short Japanese-flavoured koto flourish for the Denso origin, upbeat ending. No vocals."
+ },
+ "avoid": [
+  "the Go-board inspiration story",
+  "'patent never enforced'",
+  "claiming every QR survives 30% damage (depends on level and where)"
+ ],
+ "verify_note": "Reed-Solomon error correction; levels L/M/Q/H ≈ 7/15/25/30%; own test: torn level-H code decodes; invented at Denso by Masahiro Hara's team to track car parts, announced 1994.",
+ "caption": "QR code thoda phat jaaye, phir bhi scan ho jaata hai! Kaise? 📱\n\n🔒 QR code mein jaankaari ke saath extra 'backup' data chhupa hota hai: error correction. Sabse ooche level (H) pe ~30% code kharaab ho jaaye, phir bhi data wapas mil jaata hai! Humne khud test kiya: QR phaada, phir bhi pura padha gaya. Aur QR bana tha Japan mein (Denso, 1994), car ke purze track karne ke liye!\n\nSources: IEEE Milestone, Seagull Scientific, Wikipedia (Masahiro Hara), EPO.\n\nComment karo: din mein kitne QR scan karte ho? 👇",
+ "youtube_title": "Phata QR Code Bhi Scan Kyun Hota Hai? 📱 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Din mein kitne QR scan karte ho? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#TechKaJaadu",
+  "#QRCode",
+  "#Technology",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_qrok.png",
+   "what": "Our own level-H QR code encoding 'KYA BAAT HAI!' (demo)",
+   "source": "generated (Python qrcode)",
+   "license": "own work",
+   "credit": "Kya Baat Facts demo",
+   "shot": 4
+  },
+  {
+   "file": "src/proof_qrtorn.png",
+   "what": "The same QR code with a torn chunk; still decodes (OpenCV)",
+   "source": "generated",
+   "license": "own work",
+   "credit": "Kya Baat Facts demo",
+   "shot": 4
+  }
+ ]
+}
