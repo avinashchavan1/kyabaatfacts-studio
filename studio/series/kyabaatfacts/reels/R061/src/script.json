@@ -1,0 +1,227 @@
+{
+ "reel": "R061",
+ "title": "Statue of Unity: 182 meter, duniya ki sabse oonchi murti",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Britannica · Dezeen · Business Insider · Atlas Obscura",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Britannica · Dezeen · Business Insider · Atlas Obscura",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Duniya Ke Record",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The Statue of Unity (Sardar Vallabhbhai Patel), Gujarat, is 182 m tall, the world's tallest statue",
+   "ref": "Britannica; Incredible India",
+   "sources": [
+    "https://britannica.com/topic/Statue-of-Unity",
+    "https://www.incredibleindia.gov.in/en/gujarat/vadodara/statue-of-unity"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Inaugurated on 31 October 2018 (Patel's birth anniversary)",
+   "ref": "Dezeen; Business Insider",
+   "sources": [
+    "https://www.dezeen.com/2018/11/01/worlds-tallest-statue-unity-sardar-vallabhbhai-patel-michael-graves/",
+    "https://www.businessinsider.in/worlds-tallest-statue-in-india-sardar-vallabhbhai-patel-2018/amp_articleshow/66441817.cms"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Statue of Liberty is about 93 m including its pedestal; the Statue of Unity is about twice as tall",
+   "ref": "Business Insider; Dezeen",
+   "sources": [
+    "https://www.businessinsider.in/worlds-tallest-statue-in-india-sardar-vallabhbhai-patel-2018/amp_articleshow/66441817.cms"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A viewing gallery sits at about 153 m",
+   "ref": "Dezeen; Architizer",
+   "sources": [
+    "https://www.dezeen.com/2018/11/01/worlds-tallest-statue-unity-sardar-vallabhbhai-patel-michael-graves/",
+    "https://architizer.com/blog/inspiration/industry/worlds-tallest-statue/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It surpassed the previous record holder, the Spring Temple Buddha in China, by about 54 m",
+   "ref": "Atlas Obscura",
+   "sources": [
+    "https://www.atlasobscura.com/places/statue-of-unity"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "दुनिया की सबसे ऊँची मूर्ति, भारत में है! एक सौ बयासी मीटर... स्टैच्यू ऑफ़ लिबर्टी से लगभग दुगनी!",
+   "en": "The world's tallest statue is in India! 182 metres: almost twice the Statue of Liberty!",
+   "units": [
+    "[excited] दुनिया की सबसे ऊँची मूर्ति, भारत में है!",
+    "[amazed] एक सौ बयासी मीटर... स्टैच्यू ऑफ़ लिबर्टी से लगभग दुगनी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "DUNIYA KI SABSE UNCHI",
+     null
+    ],
+    [
+     "MURTI: INDIA MEIN!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है स्टैच्यू ऑफ़ यूनिटी, सरदार वल्लभभाई पटेल की मूर्ति, गुजरात में. इसका उद्घाटन हुआ, इकतीस अक्टूबर दो हज़ार अठारह को... उनकी जयंती पे.",
+   "en": "It's the Statue of Unity, of Sardar Vallabhbhai Patel, in Gujarat. It was unveiled on 31 October 2018, his birth anniversary.",
+   "units": [
+    "[curious] ये है स्टैच्यू ऑफ़ यूनिटी, सरदार वल्लभभाई पटेल की मूर्ति, गुजरात में.",
+    "[playfully] इसका उद्घाटन हुआ, इकतीस अक्टूबर दो हज़ार अठारह को... उनकी जयंती पे."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Incredible India"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "स्टैच्यू ऑफ़ लिबर्टी, अपने चबूतरे समेत, करीब तिरानवे मीटर की है. और स्टैच्यू ऑफ़ यूनिटी, एक सौ बयासी मीटर!",
+   "en": "The Statue of Liberty, including its pedestal, is about 93 metres. The Statue of Unity is 182 metres!",
+   "units": [
+    "[curious] स्टैच्यू ऑफ़ लिबर्टी, अपने चबूतरे समेत, करीब तिरानवे मीटर की है.",
+    "[excited] और स्टैच्यू ऑफ़ यूनिटी, एक सौ बयासी मीटर!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Business Insider · Dezeen"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और इसके अंदर एक व्यूइंग गैलरी है, करीब एक सौ तिरपन मीटर ऊपर... तुम मूर्ति के सीने के पास से बाहर देखते हो! क्या बात है!",
+   "en": "And there's a viewing gallery inside, about 153 metres up... you look out from around the statue's chest! Kya baat hai!",
+   "units": [
+    "[curious] और इसके अंदर एक व्यूइंग गैलरी है, करीब एक सौ तिरपन मीटर ऊपर...",
+    "[amazed] तुम मूर्ति के सीने के पास से बाहर देखते हो!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Dezeen · Architizer",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इससे पहले रिकॉर्ड था, चीन के स्प्रिंग टेम्पल बुद्धा का. स्टैच्यू ऑफ़ यूनिटी ने उसे करीब चौवन मीटर से पीछे छोड़ दिया!",
+   "en": "Before it, the world record belonged to China's Spring Temple Buddha. The Statue of Unity beat it by about 54 metres!",
+   "units": [
+    "[curious] इससे पहले रिकॉर्ड था, चीन के स्प्रिंग टेम्पल बुद्धा का.",
+    "[excited] स्टैच्यू ऑफ़ यूनिटी ने उसे करीब चौवन मीटर से पीछे छोड़ दिया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Atlas Obscura"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो दुनिया की सबसे ऊँची मूर्ति... खड़ी है, हमारे भारत में!",
+   "en": "So the world's tallest statue... stands right here in India!",
+   "units": [
+    "[playfully] तो दुनिया की सबसे ऊँची मूर्ति...",
+    "[excited] खड़ी है, हमारे भारत में!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] दुनिया की सबसे ऊँची मूर्ति, भारत में है!",
+   "en": "The world's tallest statue is in India!",
+   "card": [
+    "DUNIYA KI SABSE UNCHI",
+    "MURTI: INDIA MEIN!"
+   ]
+  },
+  {
+   "hi": "[amazed] एक मूर्ति, जो स्टैच्यू ऑफ़ लिबर्टी से लगभग दुगनी ऊँची है!",
+   "en": "A statue almost twice the Statue of Liberty!",
+   "card": [
+    "LIBERTY SE",
+    "LAGBHAG DUGNI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "DUNIYA KI SABSE UNCHI",
+  "stamp": "182 METER!",
+  "line": "The world's tallest statue",
+  "badge": "DUNIYA KE RECORD",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Grand, proud and uplifting underscore: big Indian orchestral drums, soaring strings and a shehnai motif, rising scale as the heights stack up, a majestic lift at the 'look out from the statue's chest' reveal around 30 seconds, triumphant for the loop. No vocals."
+ },
+ "avoid": [
+  "comparing to the Liberty statue without its pedestal",
+  "politics"
+ ],
+ "verify_note": "182 m tallest statue (Britannica, Incredible India); inaugurated 31 Oct 2018; Liberty ~93 m with pedestal; gallery ~153 m (Dezeen, Architizer); beat Spring Temple Buddha by ~54 m (Atlas Obscura).",
+ "caption": "Duniya ki sabse oonchi murti Bharat mein hai! Statue of Unity: 182 meter 🇮🇳🗽\n\nSardar Vallabhbhai Patel ki yeh murti Gujarat mein hai, 31 October 2018 ko unki jayanti pe udghaatan hua. Statue of Liberty (chabootre samet ~93 m) se lagbhag dugni! Andar ~153 m upar viewing gallery hai, aur isne China ke Spring Temple Buddha ka record ~54 m se toda.\n\nSources: Britannica, Incredible India, Dezeen, Architizer, Atlas Obscura, Business Insider.\n\nComment karo: tum Statue of Unity gaye ho? 👇",
+ "youtube_title": "Duniya Ki Sabse Oonchi Murti: 182 Meter! 🇮🇳 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Statue of Unity gaye ho? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DuniyaKeRecord",
+  "#StatueOfUnity",
+  "#SardarPatel",
+  "#India",
+  "#HindiFacts"
+ ],
+ "media": []
+}
