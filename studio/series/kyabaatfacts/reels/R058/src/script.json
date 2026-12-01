@@ -1,0 +1,218 @@
+{
+ "reel": "R058",
+ "title": "GPS ko sahi chalne ke liye Einstein ki theory chahiye!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "GPS.gov · Ohio State University (Pogge) · Ohio State University",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "GPS.gov · Ohio State University (Pogge) · Ohio State Univers",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Tech Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "GPS satellites orbit at about 20,200 km and carry atomic clocks; receivers find position from signal timing",
+   "ref": "GPS.gov; Ohio State University",
+   "sources": [
+    "https://www.gps.gov/systems/gps/space/",
+    "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Special relativity: satellite clocks fall behind by ~7 µs/day; general relativity: they gain ~45 µs/day; net ~38 µs/day faster",
+   "ref": "Ohio State University (Pogge)",
+   "sources": [
+    "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Uncorrected, position errors would accumulate at about 10 km per day",
+   "ref": "Ohio State University (Pogge)",
+   "sources": [
+    "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The satellite clocks' frequency is offset (set slightly slow) before launch to compensate",
+   "ref": "Ohio State University; Penn State GEOG 862",
+   "sources": [
+    "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
+    "https://courses.ems.psu.edu/geog862/book/export/html/1714"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "आइंस्टीन के बिना, तुम्हारे फ़ोन का GPS... बस एक दिन में, करीब दस किलोमीटर ग़लत हो जाता!",
+   "en": "Without Einstein, your phone's GPS would be off by about 10 km... in just one day!",
+   "units": [
+    "[excited] आइंस्टीन के बिना, तुम्हारे फ़ोन का GPS...",
+    "[amazed] बस एक दिन में, करीब दस किलोमीटर ग़लत हो जाता!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "EINSTEIN KE BINA GPS?",
+     null
+    ],
+    [
+     "ROZ 10 KM GALAT!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "GPS सैटेलाइट, हमसे करीब बीस हज़ार किलोमीटर ऊपर घूमते हैं, और उनमें होती हैं बहुत सटीक atomic घड़ियाँ. तुम्हारा फ़ोन, उनके सिग्नल के टाइम से, तुम्हारी जगह निकालता है.",
+   "en": "GPS satellites circle about 20,000 km above us, carrying super-accurate atomic clocks. Your phone works out where you are from the timing of their signals.",
+   "units": [
+    "[curious] GPS सैटेलाइट, हमसे करीब बीस हज़ार किलोमीटर ऊपर घूमते हैं, और उनमें होती हैं बहुत सटीक atomic घड़ियाँ.",
+    "[playfully] तुम्हारा फ़ोन, उनके सिग्नल के टाइम से, तुम्हारी जगह निकालता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "GPS.gov · Ohio State University"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "आइंस्टीन ने कहा: तेज़ चलती घड़ी धीमी चलती है, रोज़ करीब सात माइक्रोसेकंड... पर कम gravity में घड़ी तेज़ चलती है, रोज़ करीब पैंतालीस माइक्रोसेकंड!",
+   "en": "Einstein said: a fast-moving clock runs slow, about 7 microseconds a day... but a clock in weaker gravity runs fast, about 45 microseconds a day!",
+   "units": [
+    "[curious] आइंस्टीन ने कहा: तेज़ चलती घड़ी धीमी चलती है, रोज़ करीब सात माइक्रोसेकंड...",
+    "[amazed] पर कम gravity में घड़ी तेज़ चलती है, रोज़ करीब पैंतालीस माइक्रोसेकंड!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Ohio State University (Prof. Richard Pogge)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "कुल मिलाकर, सैटेलाइट की घड़ी रोज़ करीब अड़तीस माइक्रोसेकंड आगे. सुनने में कुछ भी नहीं... पर बिना सुधार के, तुम्हारी लोकेशन रोज़ करीब दस किलोमीटर खिसक जाती! क्या बात है!",
+   "en": "Net result: the satellite clock gains about 38 microseconds a day. Sounds like nothing... but uncorrected, your location would drift about 10 km every day! Kya baat hai!",
+   "units": [
+    "[curious] कुल मिलाकर, सैटेलाइट की घड़ी रोज़ करीब अड़तीस माइक्रोसेकंड आगे. सुनने में कुछ भी नहीं...",
+    "[amazed] पर बिना सुधार के, तुम्हारी लोकेशन रोज़ करीब दस किलोमीटर खिसक जाती!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Ohio State University (Prof. Richard Pogge)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इसीलिए इंजीनियर रिलेटिविटी का सुधार करते हैं... सैटेलाइट की घड़ियों को, लॉन्च से पहले ही थोड़ा धीमा सेट किया जाता है!",
+   "en": "That's why engineers correct for relativity: the satellite clocks are tuned slightly slower before launch.",
+   "units": [
+    "[serious] इसीलिए इंजीनियर रिलेटिविटी का सुधार करते हैं...",
+    "[excited] सैटेलाइट की घड़ियों को, लॉन्च से पहले ही थोड़ा धीमा सेट किया जाता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Ohio State University · Penn State (GEOG 862)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार मैप खोलो... तो बोलना, थैंक यू आइंस्टीन!",
+   "en": "So next time you open a map... say thank you, Einstein!",
+   "units": [
+    "[playfully] तो अगली बार मैप खोलो...",
+    "[excited] तो बोलना, थैंक यू आइंस्टीन!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] आइंस्टीन के बिना, तुम्हारा GPS रोज़ दस किलोमीटर ग़लत हो जाता!",
+   "en": "Without Einstein, GPS would be 10 km off daily!",
+   "card": [
+    "EINSTEIN KE BINA GPS?",
+    "ROZ 10 KM GALAT!"
+   ]
+  },
+  {
+   "hi": "[amazed] अंतरिक्ष में घड़ियाँ, धरती से तेज़ चलती हैं... सच में!",
+   "en": "Clocks in space really run faster!",
+   "card": [
+    "SPACE MEIN GHADI",
+    "TEZ CHALTI HAI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "EINSTEIN KE BINA GPS?",
+  "stamp": "ROZ 10 KM GALAT!",
+  "line": "Why GPS needs relativity",
+  "badge": "TECH KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Sleek, techy science underscore: pulsing synth bass, precise clock-tick percussion and satellite-ping sounds, building tension through the clock maths, a big bright lift at the '10 km every day' reveal around 30 seconds, upbeat for the loop. No vocals."
+ },
+ "avoid": [
+  "claiming phones themselves correct relativity",
+  "seconds instead of microseconds"
+ ],
+ "verify_note": "−7 µs (SR), +45 µs (GR), net +38 µs/day, ~10 km/day error; clocks offset before launch (Ohio State/Pogge, Penn State); ~20,200 km orbit (GPS.gov).",
+ "caption": "Einstein ke bina tumhara GPS roz ~10 km galat ho jaata! 📱🛰️\n\nGPS satellite ~20,000 km upar atomic ghadiyon ke saath ghoomte hain. Einstein ke hisaab se tez raftaar se ghadi roz ~7 microsecond dheemi, aur kam gravity se ~45 microsecond tez chalti hai. Kul: roz ~38 microsecond aage! Bina sudhaar ke location roz ~10 km khisak jaati. Isliye satellite ki ghadiyan launch se pehle hi thodi dheemi set hoti hain.\n\nSources: Ohio State University, GPS.gov, Penn State.\n\nComment karo: Einstein ki kaun si baat sabse mazedaar lagi? 👇",
+ "youtube_title": "Einstein Ke Bina GPS Roz 10 KM Galat! 🛰️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Einstein ki mazedaar baat? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#TechKaJaadu",
+  "#GPS",
+  "#Einstein",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
