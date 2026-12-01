@@ -64,7 +64,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R068 | Dimaag khud dard mehsoos nahi karta | Dimaag Ka Khel | **prepared** (no photos: surgery photos show people) |
 | R069 | Duniya ka sabse bada jharna samundar ke andar hai! | Samundar Ke Raaz | **prepared** (no photos: invisible underwater) |
 | R070 | Shatranj ke 64 khaane aur chawal ke daane | Numbers Ka Jaadu | **prepared** (no photos: the maths is the visual) |
-| R071 | Anandibai Joshi: Bharat ki pehli mahila doctors mein se ek | Bharat Ka Pehla | todo |
+| R071 | Anandibai Joshi: Bharat ki pehli mahila doctors mein se ek | Bharat Ka Pehla | **prepared** (no photos: portraits show a person) |
 | R072 | Agar chand gayab ho jaaye toh? | Agar Aisa Ho Toh? | todo |
 | R073 | Haathi aaine mein khud ko pehchaan lete hain | Jaanwaron Ki Duniya | todo |
 | R074 | Ladakh ki Magnetic Hill: gaadi upar kyun chadhti hai? | Desh Ke Ajoobe | todo |

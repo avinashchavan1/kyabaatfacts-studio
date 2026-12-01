@@ -1,0 +1,218 @@
+{
+ "reel": "R071",
+ "title": "Anandibai Joshi: Bharat ki pehli mahila doctors mein se ek",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Library of Congress · Drexel University Legacy Center · Drexel University",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Library of Congress · Drexel University Legacy Center · Drex",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Bharat Ka Pehla",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Anandibai Joshi (Joshee) was born 31 March 1865 in Maharashtra and was married young",
+   "ref": "Library of Congress; Indian Culture portal",
+   "sources": [
+    "https://blogs.loc.gov/international-collections/2020/03/anandibai-joshee-the-first-indian-woman-to-earn-a-medical-degree-in-the-united-states/",
+    "https://www.indianculture.gov.in/snippets/title=Anandi_Gopal_Joshi/nid=2801297"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 1883 she joined the Woman's Medical College of Pennsylvania (now Drexel University College of Medicine)",
+   "ref": "Drexel University Legacy Center",
+   "sources": [
+    "https://drexel.edu/legacy-center/the-collections/research-guides/joshee/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "She received her MD on 11 March 1886, aged 21; among the first Indian women to qualify in Western medicine",
+   "ref": "Drexel University; Library of Congress",
+   "sources": [
+    "https://drexel.edu/legacy-center/the-collections/research-guides/joshee/",
+    "https://blogs.loc.gov/international-collections/2020/03/anandibai-joshee-the-first-indian-woman-to-earn-a-medical-degree-in-the-united-states/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "She returned to India in late 1886 and died on 26 February 1887, before turning 22",
+   "ref": "Library of Congress; Indian Culture portal",
+   "sources": [
+    "https://blogs.loc.gov/international-collections/2020/03/anandibai-joshee-the-first-indian-woman-to-earn-a-medical-degree-in-the-united-states/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "अठारह सौ छियासी में, इक्कीस साल की एक भारतीय औरत... अमेरिका जाकर डॉक्टर बनी!",
+   "en": "In 1886, a 21-year-old Indian woman became a doctor... in America!",
+   "units": [
+    "[excited] अठारह सौ छियासी में, इक्कीस साल की एक भारतीय औरत...",
+    "[amazed] अमेरिका जाकर डॉक्टर बनी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "1886 · 21 SAAL KI UMAR",
+     null
+    ],
+    [
+     "AMERICA MEIN DOCTOR!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "उनका नाम था आनंदीबाई जोशी, जन्म अठारह सौ पैंसठ में, महाराष्ट्र में. बहुत कम उम्र में उनकी शादी हो गई थी.",
+   "en": "Her name was Anandibai Joshi, born in 1865 in Maharashtra. She was married very young.",
+   "units": [
+    "[curious] उनका नाम था आनंदीबाई जोशी, जन्म अठारह सौ पैंसठ में, महाराष्ट्र में.",
+    "[serious] बहुत कम उम्र में उनकी शादी हो गई थी."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Library of Congress · Indian Culture portal"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "अठारह सौ तिरासी में, वो जहाज़ से अमेरिका गईं... और फ़िलाडेल्फ़िया के वुमन्स मेडिकल कॉलेज में दाख़िला लिया!",
+   "en": "In 1883 she sailed to America and joined the Woman's Medical College of Pennsylvania.",
+   "units": [
+    "[curious] अठारह सौ तिरासी में, वो जहाज़ से अमेरिका गईं...",
+    "[excited] और फ़िलाडेल्फ़िया के वुमन्स मेडिकल कॉलेज में दाख़िला लिया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Drexel University Legacy Center"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "ग्यारह मार्च अठारह सौ छियासी को, उन्हें MD की डिग्री मिली... पश्चिमी चिकित्सा में डॉक्टर बनने वाली, पहली भारतीय औरतों में से एक! क्या बात है!",
+   "en": "On 11 March 1886, she earned her MD degree: one of the first Indian women to qualify in Western medicine! Kya baat hai!",
+   "units": [
+    "[curious] ग्यारह मार्च अठारह सौ छियासी को, उन्हें MD की डिग्री मिली...",
+    "[amazed] पश्चिमी चिकित्सा में डॉक्टर बनने वाली, पहली भारतीय औरतों में से एक!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Drexel University · Library of Congress",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "अफ़सोस, वो बीमार पड़ीं, और फ़रवरी अठारह सौ सत्तासी में, बाईस की होने से पहले ही चल बसीं. पर उन्होंने, लाखों औरतों के लिए रास्ता खोल दिया.",
+   "en": "Sadly, she fell ill and passed away in February 1887, before she turned 22. But she opened the door for countless women.",
+   "units": [
+    "[serious] अफ़सोस, वो बीमार पड़ीं, और फ़रवरी अठारह सौ सत्तासी में, बाईस की होने से पहले ही चल बसीं.",
+    "[warm] पर उन्होंने, लाखों औरतों के लिए रास्ता खोल दिया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Library of Congress · Indian Culture portal"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो जब किसी महिला डॉक्टर को देखो... याद करना आनंदीबाई को, जिन्होंने इक्कीस साल में रास्ता दिखाया!",
+   "en": "So when you see a woman doctor... remember Anandibai, who showed the way at just 21!",
+   "units": [
+    "[warm] तो जब किसी महिला डॉक्टर को देखो...",
+    "[excited] याद करना आनंदीबाई को, जिन्होंने इक्कीस साल में रास्ता दिखाया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] अठारह सौ छियासी में, इक्कीस साल की एक भारतीय औरत, अमेरिका जाकर डॉक्टर बनी!",
+   "en": "In 1886 a 21-year-old Indian woman became a doctor in America!",
+   "card": [
+    "1886 · 21 SAAL KI UMAR",
+    "AMERICA MEIN DOCTOR!"
+   ]
+  },
+  {
+   "hi": "[curious] भारत की पहली महिला डॉक्टरों में से एक... जिनका नाम कम लोग जानते हैं!",
+   "en": "One of India's first women doctors, few know her name!",
+   "card": [
+    "PEHLI MAHILA DOCTORS",
+    "MEIN SE EK!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "1886 · 21 SAAL KI UMAR",
+  "stamp": "AMERICA MEIN DOCTOR!",
+  "line": "Anandibai Joshi, pioneer doctor",
+  "badge": "BHARAT KA PEHLA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Inspiring, heartfelt biography underscore: gentle piano and sarangi, a hopeful voyage motif with soft strings, a proud swelling lift at the 'MD on 11 March 1886' reveal around 30 seconds, a tender dip for her passing, then warm and uplifting for the loop. No vocals."
+ },
+ "avoid": [
+  "'the first Indian woman doctor' as a flat claim (say 'one of the first')",
+  "portrait photos"
+ ],
+ "verify_note": "b. 1865; WMCP 1883; MD 11 Mar 1886 at 21; died 26 Feb 1887 (Drexel, LoC, Indian Culture portal). 'One of the first' framing.",
+ "caption": "1886 mein 21 saal ki ek Bharatiya aurat America jaakar doctor bani! 👩‍⚕️🎓\n\nAnandibai Joshi ka janm 1865 mein Maharashtra mein hua, shaadi bahut kam umar mein ho gayi. 1883 mein woh jahaaz se America gayin aur Woman's Medical College of Pennsylvania mein daakhila liya. 11 March 1886 ko MD ki degree: pashchimi chikitsa mein doctor banne wali pehli Bharatiya auraton mein se ek! Afsos, Feb 1887 mein woh 22 ki hone se pehle chal basin.\n\nSources: Drexel University Legacy Center, Library of Congress, Indian Culture portal (Govt of India).\n\nComment karo: tumhare ghar mein koi doctor hai? 👇",
+ "youtube_title": "21 Saal Ki Umar Mein America Mein Doctor: Anandibai Joshi 👩‍⚕️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Ghar mein koi doctor? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#BharatKaPehla",
+  "#AnandibaiJoshi",
+  "#WomenInScience",
+  "#History",
+  "#HindiFacts"
+ ],
+ "media": []
+}
