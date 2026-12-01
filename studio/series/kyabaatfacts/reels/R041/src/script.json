@@ -1,0 +1,231 @@
+{
+ "reel": "R041",
+ "title": "Lothal: duniya ka sabse purana dockyard Gujarat mein",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Indian Culture portal (Govt of India, ASI) · Indian Culture portal · Wikipedia (Lothal) citing NIO · Amusing Planet",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Indian Culture portal (Govt of India, ASI) · Indian Culture ",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Itihaas Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Lothal (Gujarat) was a Harappan city whose dockyard was built around 2350 BCE; the ASI regards it as among the world's earliest known docks",
+   "ref": "Indian Culture portal (Govt of India, ASI)",
+   "sources": [
+    "https://www.indianculture.gov.in/archaeological-sites-of-india/lothal",
+    "https://en.wikipedia.org/wiki/Lothal"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The dock was a brick basin roughly 200 m long, connected via an old course of the Sabarmati river to the trade route",
+   "ref": "Indian Culture portal; Harappa.com; Amusing Planet",
+   "sources": [
+    "https://www.indianculture.gov.in/archaeological-sites-of-india/lothal",
+    "https://www.harappa.com/content/story-ancient-dock-lothal-history-indian-ocean",
+    "https://www.amusingplanet.com/2020/02/the-worlds-oldest-dock-at-lothal.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Some suggested the basin was an irrigation tank; the National Institute of Oceanography found marine microfossils (foraminifera) and salt/gypsum crystals, indicating seawater once filled it",
+   "ref": "Wikipedia (Lothal) citing NIO",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lothal"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Around 1900 BCE a catastrophic flood destroyed the dockyard and settlement, and the dock was never rebuilt",
+   "ref": "Amusing Planet; Indian Culture portal",
+   "sources": [
+    "https://www.amusingplanet.com/2020/02/the-worlds-oldest-dock-at-lothal.html",
+    "https://www.indianculture.gov.in/archaeological-sites-of-india/lothal"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "चार हज़ार साल से भी पहले, गुजरात में एक डॉकयार्ड था... जहाँ नावें आती-जाती थीं! नाम है, लोथल.",
+   "en": "More than four thousand years ago, Gujarat had a dockyard... where boats came and went! It's called Lothal.",
+   "units": [
+    "[excited] चार हज़ार साल से भी पहले, गुजरात में एक डॉकयार्ड था... जहाँ नावें आती-जाती थीं!",
+    "[curious] नाम है, लोथल."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "4,000+ SAAL PURANA DOCKYARD",
+     null
+    ],
+    [
+     "LOTHAL, GUJARAT!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Indian Culture portal (ASI)",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये हड़प्पा सभ्यता का शहर था... और भारतीय पुरातत्व सर्वेक्षण, यानी ए-एस-आई, इसे दुनिया के सबसे पुराने ज्ञात डॉकयार्ड में से एक मानता है.",
+   "en": "It was a city of the Harappan civilisation... and the Archaeological Survey of India counts it among the world's oldest known dockyards.",
+   "units": [
+    "[curious] ये हड़प्पा सभ्यता का शहर था...",
+    "[serious] और भारतीय पुरातत्व सर्वेक्षण, यानी ए-एस-आई, इसे दुनिया के सबसे पुराने ज्ञात डॉकयार्ड में से एक मानता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Indian Culture portal (Govt of India)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "ईंटों से बना एक बड़ा बेसिन, करीब दो सौ मीटर लंबा... जो साबरमती नदी के पुराने रास्ते से, व्यापार के रास्ते तक जुड़ा था!",
+   "en": "A big basin built of bricks, about 200 metres long... connected through an old course of the Sabarmati river to the trade routes!",
+   "units": [
+    "[curious] ईंटों से बना एक बड़ा बेसिन, करीब दो सौ मीटर लंबा...",
+    "[amazed] जो साबरमती नदी के पुराने रास्ते से, व्यापार के रास्ते तक जुड़ा था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Indian Culture portal · Harappa.com"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर कुछ लोगों को शक था, ये बस सिंचाई का टैंक है... फिर इसमें समुंदरी सूक्ष्म जीवों के निशान और नमक के क्रिस्टल मिले... यानी इसमें कभी समुंदर का पानी भरता था! क्या बात है!",
+   "en": "But some suspected it was just an irrigation tank... then traces of tiny marine organisms and salt crystals were found in it... so seawater once filled it! Kya baat hai!",
+   "units": [
+    "[curious] पर कुछ लोगों को शक था, ये बस सिंचाई का टैंक है...",
+    "[amazed] फिर इसमें समुंदरी सूक्ष्म जीवों के निशान और नमक के क्रिस्टल मिले... यानी इसमें कभी समुंदर का पानी भरता था!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "National Institute of Oceanography (via Wikipedia)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "करीब उन्नीस सौ ईसा पूर्व, एक भयानक बाढ़ ने डॉक और शहर, दोनों तबाह कर दिए... और फिर इसे दोबारा कभी नहीं बनाया गया.",
+   "en": "Around 1900 BCE, a terrible flood destroyed both the dock and the city... and it was never rebuilt.",
+   "units": [
+    "[serious] करीब उन्नीस सौ ईसा पूर्व, एक भयानक बाढ़ ने डॉक और शहर, दोनों तबाह कर दिए...",
+    "[curious] और फिर इसे दोबारा कभी नहीं बनाया गया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Indian Culture portal · Amusing Planet"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई बड़ा बंदरगाह देखो... याद रखना, भारत में चार हज़ार साल पहले भी डॉकयार्ड था!",
+   "en": "So next time you see a big harbour... remember, India had a dockyard four thousand years ago!",
+   "units": [
+    "[playfully] तो अगली बार कोई बड़ा बंदरगाह देखो...",
+    "[excited] याद रखना, भारत में चार हज़ार साल पहले भी डॉकयार्ड था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] चार हज़ार साल से भी पहले, गुजरात में एक डॉकयार्ड था!",
+   "en": "Over 4,000 years ago, Gujarat had a dockyard!",
+   "card": [
+    "4,000+ SAAL PURANA DOCKYARD",
+    "LOTHAL, GUJARAT!"
+   ]
+  },
+  {
+   "hi": "[amazed] हड़प्पा के लोग, समुंदर तक जहाज़ चलाते थे... और उनका डॉक आज भी है!",
+   "en": "Harappans ran boats to the sea, and their dock survives!",
+   "card": [
+    "HARAPPA KA DOCK",
+    "AAJ BHI HAI!"
+   ]
+  },
+  {
+   "hi": "[curious] ये टैंक था या डॉकयार्ड? जवाब मिला... समुंदर के नमक से!",
+   "en": "Tank or dockyard? Sea salt gave the answer!",
+   "card": [
+    "TANK YA DOCKYARD?",
+    "NAMAK NE BATAAYA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "4,000 SAAL PURANA DOCKYARD",
+  "stamp": "LOTHAL!",
+  "line": "One of the world's oldest known docks",
+  "badge": "ITIHAAS KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Ancient, mysterious, seafaring underscore: wooden flutes and low frame drums with gentle waves, a sense of a busy ancient port, a detective-like curious motif for the 'just a tank?' debate, a bright discovery swell at 'seawater once filled it' around 30 seconds, a sombre flood moment, ending proud and warm. No vocals."
+ },
+ "avoid": [
+  "'the oldest dock in the world' as settled fact",
+  "exact dimensions beyond 'about 200 m'",
+  "hiding the tank-vs-dock debate"
+ ],
+ "verify_note": "Lothal dock ~2350 BCE, Harappan; ASI: among the earliest known docks; ~200 m brick basin linked via old Sabarmati; tank theory vs NIO marine microfossils + salt; ~1900 BCE flood, never rebuilt.",
+ "caption": "4,000 saal se bhi pehle Gujarat mein ek dockyard tha, jahan naavein aati-jaati thin! ⛵\n\n🏺 Lothal, Harappa sabhyata ka shehar. ASI ise duniya ke sabse puraane gyaat dockyards mein se ek maanta hai. Eenton ka ~200 meter lamba basin, jo puraani Sabarmati se juda tha. Kuch log ise tank maante the, par isme samundari sookshm jeevon ke nishaan aur namak mila: yaani isme samundar ka paani bharta tha! ~1900 BCE ki baadh ke baad kabhi dobara nahi bana.\n\nSources: Indian Culture (Govt of India/ASI), Harappa.com, NIO (via Wikipedia).\n\nComment karo: Lothal gaye ho? 👇",
+ "youtube_title": "4000 Saal Purana Dockyard Gujarat Mein! ⛵ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Lothal gaye ho? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ItihaasKeRaaz",
+  "#Lothal",
+  "#Harappa",
+  "#Gujarat",
+  "#HindiFacts"
+ ],
+ "media": []
+}
