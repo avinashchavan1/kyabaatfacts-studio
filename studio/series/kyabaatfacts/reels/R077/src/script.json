@@ -1,0 +1,219 @@
+{
+ "reel": "R077",
+ "title": "Paani mein ungliyan sikud kyun jaati hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Newcastle University · Smithsonian · Newcastle University (Kareklas et al., 2013) · PLoS One (2014)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Newcastle University · Smithsonian · Newcastle University (K",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Sharir Ka Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Water-induced finger wrinkling is an active process: the autonomic nervous system constricts blood vessels below the skin",
+   "ref": "Newcastle University; Nature News",
+   "sources": [
+    "https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html",
+    "https://www.nature.com/articles/nature.2013.12175"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Fingers with damaged/severed nerves do not wrinkle; known since the 1930s",
+   "ref": "Smithsonian; Nature News",
+   "sources": [
+    "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-do-we-get-prune-fingers-180956024/",
+    "https://www.nature.com/articles/nature.2013.12175"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Kareklas et al. (2013): participants moved wet marbles faster with wrinkled fingers (no difference for dry objects)",
+   "ref": "Newcastle University (Kareklas et al., 2013)",
+   "sources": [
+    "https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A 2014 PLoS One study found wrinkling did not improve handling of wet objects; the grip benefit is unresolved",
+   "ref": "PLoS One (2014); Smithsonian",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/24416318/",
+    "https://www.smithsonianmag.com/smithsonian-institution/ask-smithsonian-why-do-we-get-prune-fingers-180956024/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "पानी में उंगलियाँ सिकुड़ना, पानी सोखने से नहीं होता... ये तुम्हारा दिमाग़ करवाता है!",
+   "en": "Fingers wrinkling in water isn't because they soak up water... your brain does it!",
+   "units": [
+    "[excited] पानी में उंगलियाँ सिकुड़ना, पानी सोखने से नहीं होता...",
+    "[amazed] ये तुम्हारा दिमाग़ करवाता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "UNGLIYAAN KYUN SIKUDTI?",
+     null
+    ],
+    [
+     "DIMAAG KARWAATA HAI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये एक ऐक्टिव प्रोसेस है. तुम्हारा नर्वस सिस्टम, उंगलियों की खाल के नीचे की छोटी ख़ून की नसों को सिकोड़ देता है.",
+   "en": "It's an active process: your nervous system tightens the tiny blood vessels under the skin of your fingertips.",
+   "units": [
+    "[curious] ये एक ऐक्टिव प्रोसेस है.",
+    "[serious] तुम्हारा नर्वस सिस्टम, उंगलियों की खाल के नीचे की छोटी ख़ून की नसों को सिकोड़ देता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Newcastle University · Nature News"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "सबूत? जिस उंगली की नस कट जाए, वो सिकुड़ती ही नहीं! डॉक्टर ये बात, उन्नीस सौ तीस के दशक से जानते हैं!",
+   "en": "The proof? When the nerves to a finger are damaged, it doesn't wrinkle at all! Doctors have known this since the 1930s.",
+   "units": [
+    "[curious] सबूत? जिस उंगली की नस कट जाए, वो सिकुड़ती ही नहीं!",
+    "[amazed] डॉक्टर ये बात, उन्नीस सौ तीस के दशक से जानते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Smithsonian · Nature News"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर क्यों? एक आइडिया: झुर्रियाँ, टायर की धारियों जैसी हैं... गीली चीज़ें पकड़ने के लिए. दो हज़ार तेरह की एक स्टडी में, लोगों ने सिकुड़ी उंगलियों से गीले कंचे तेज़ी से उठाए! क्या बात है!",
+   "en": "But why? One idea: wrinkles work like tyre treads, for a better grip on wet things. In a 2013 study, people moved wet marbles faster with wrinkled fingers! Kya baat hai!",
+   "units": [
+    "[curious] पर क्यों? एक आइडिया: झुर्रियाँ, टायर की धारियों जैसी हैं... गीली चीज़ें पकड़ने के लिए.",
+    "[amazed] दो हज़ार तेरह की एक स्टडी में, लोगों ने सिकुड़ी उंगलियों से गीले कंचे तेज़ी से उठाए!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Newcastle University (Kareklas et al., 2013)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर सच्चाई: दो हज़ार चौदह की एक स्टडी में, ऐसा कोई फ़ायदा नहीं मिला. तो ग्रिप वाली बात, अभी बस एक अंदाज़ा है!",
+   "en": "But be honest: a 2014 study found no such benefit. So the grip idea is still just a hypothesis!",
+   "units": [
+    "[serious] पर सच्चाई: दो हज़ार चौदह की एक स्टडी में, ऐसा कोई फ़ायदा नहीं मिला.",
+    "[playfully] तो ग्रिप वाली बात, अभी बस एक अंदाज़ा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "PLoS One (2014) · Smithsonian"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार नहाते वक़्त उंगलियाँ सिकुड़ें... याद रखना, ये तुम्हारे दिमाग़ का काम है!",
+   "en": "So next time your fingers wrinkle in the bath... remember, that's your brain at work!",
+   "units": [
+    "[playfully] तो अगली बार नहाते वक़्त उंगलियाँ सिकुड़ें...",
+    "[excited] याद रखना, ये तुम्हारे दिमाग़ का काम है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] पानी में उंगलियाँ सिकुड़ना, पानी सोखने से नहीं होता... दिमाग़ करवाता है!",
+   "en": "Wrinkly fingers are your brain's doing!",
+   "card": [
+    "UNGLIYAAN KYUN SIKUDTI?",
+    "DIMAAG KARWAATA HAI!"
+   ]
+  },
+  {
+   "hi": "[curious] नस कटी उंगली, पानी में सिकुड़ती ही नहीं!",
+   "en": "A finger with a cut nerve doesn't wrinkle!",
+   "card": [
+    "NAS KATI UNGLI",
+    "SIKUDTI HI NAHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "UNGLIYAAN KYUN SIKUDTI?",
+  "stamp": "DIMAAG KARWAATA HAI!",
+  "line": "Why fingers wrinkle in water",
+  "badge": "SHARIR KA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Splashy, curious body-science underscore: watery plucks, drip-like percussion and soft bubbly synths, an investigative pulse, a bright 'aha' lift at the 'wet marbles faster' reveal around 30 seconds, then a thoughtful beat for the honest twist and playful for the loop. No vocals."
+ },
+ "avoid": [
+  "stating the grip theory as fact",
+  "'skin absorbs water' as the cause"
+ ],
+ "verify_note": "Active vasoconstriction, nerve-damage evidence (Newcastle, Nature, Smithsonian); 2013 grip study vs 2014 null result (Newcastle, PLoS One) → hypothesis.",
+ "caption": "Paani mein ungliyan paani sokhne se nahi sikudtin, yeh tumhara dimaag karwaata hai! 🖐️🧠\n\nNervous system ungliyon ki khaal ke neeche ki chhoti nason ko sikod deta hai. Saboot? Jis ungli ki nas kat jaaye, woh sikudti hi nahi (1930s se pata hai)! Kyun? Ek idea: tyre ki dhaariyon jaisi grip. 2013 ki study mein log geele kanche tezi se uthaa paaye, par 2014 ki study mein koi faayda nahi mila. Toh yeh abhi bas andaaza hai!\n\nSources: Newcastle University, Nature, Smithsonian, PLoS One.\n\nComment karo: tum kitni der nahaate ho? 😄👇",
+ "youtube_title": "Paani Mein Ungliyan Kyun Sikudti Hain? Dimaag Ka Kaam! 🖐️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kitni der nahaate ho? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SharirKaSach",
+  "#Body",
+  "#Science",
+  "#Brain",
+  "#HindiFacts"
+ ],
+ "media": []
+}
