@@ -1,0 +1,220 @@
+{
+ "reel": "R051",
+ "title": "Gandhi ji ki photo notes pe kab aayi?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "RBI (Republic India issues) · RBI · British Library",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "RBI (Republic India issues) · RBI · British Library",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Paise Ki Kahani",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Independent India's redesigned one-rupee note of 1949 carried the Ashoka Lion Capital (Sarnath) instead of a Gandhi portrait",
+   "ref": "RBI (Republic India issues)",
+   "sources": [
+    "https://rbi.org.in/scripts/pm_republicindia.aspx"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 1969 a commemorative issue for Gandhi's birth centenary showed him seated with Sevagram Ashram behind",
+   "ref": "RBI (Republic India issues)",
+   "sources": [
+    "https://rbi.org.in/scripts/pm_republicindia.aspx",
+    "https://www.businesstoday.in/india/story/how-did-mahatma-gandhi-become-the-face-of-indian-currency-heres-the-history-559235-2026-10-02"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Mahatma Gandhi Series began in 1996",
+   "ref": "RBI",
+   "sources": [
+    "https://rbi.org.in/scripts/pm_republicindia.aspx"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The portrait is cropped (and mirrored) from a 1946 photograph of Gandhi with Lord Pethick-Lawrence at Viceroy's House (now Rashtrapati Bhavan)",
+   "ref": "British Library; The Better India; Scroll",
+   "sources": [
+    "https://searcharchives.bl.uk/catalog/041-003177030",
+    "https://www.thebetterindia.com/35477/gandhi-image-on-currency-notes/",
+    "https://amp.scroll.in/article/849566/the-new-rupee-notes-may-be-eye-popping-but-they-have-mahatma-gandhi-on-the-right-side"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "नोटों पे गांधी जी हमेशा से नहीं थे! आज़ादी के बीस साल बाद तक, नोटों पे उनकी फ़ोटो थी ही नहीं!",
+   "en": "Gandhi ji wasn't always on our notes! For over 20 years after independence, his photo wasn't on them at all!",
+   "units": [
+    "[excited] नोटों पे गांधी जी हमेशा से नहीं थे!",
+    "[amazed] आज़ादी के बीस साल बाद तक, नोटों पे उनकी फ़ोटो थी ही नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "NOTE PE GANDHI JI?",
+     null
+    ],
+    [
+     "HAMESHA NAHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ उनचास में, आज़ाद भारत का नया एक रुपये का नोट आया... और उस पे था, अशोक स्तंभ... सारनाथ के शेर.",
+   "en": "In 1949, independent India's new one-rupee note came out... and on it was the Ashoka pillar, the lions of Sarnath.",
+   "units": [
+    "[curious] उन्नीस सौ उनचास में, आज़ाद भारत का नया एक रुपये का नोट आया...",
+    "[serious] और उस पे था, अशोक स्तंभ... सारनाथ के शेर."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "RBI (Republic India issues)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "फिर उन्नीस सौ उनहत्तर में, गांधी जी की सौवीं जयंती पे... पहली बार नोटों पे उनकी तस्वीर आई... बैठे हुए, पीछे सेवाग्राम आश्रम!",
+   "en": "Then in 1969, for Gandhi ji's 100th birth anniversary, his picture came on notes for the first time: seated, with Sevagram Ashram behind him.",
+   "units": [
+    "[curious] फिर उन्नीस सौ उनहत्तर में, गांधी जी की सौवीं जयंती पे...",
+    "[excited] पहली बार नोटों पे उनकी तस्वीर आई... बैठे हुए, पीछे सेवाग्राम आश्रम!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "RBI (Republic India issues)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ छियानवे में आई 'महात्मा गांधी सीरीज़'. और वो मुस्कुराता चेहरा? असल में, उन्नीस सौ छियालीस की एक असली फ़ोटो से काटा गया है! क्या बात है!",
+   "en": "In 1996 came the 'Mahatma Gandhi Series'. And that smiling face? It's actually cut from a real photo taken in 1946! Kya baat hai!",
+   "units": [
+    "[curious] उन्नीस सौ छियानवे में आई 'महात्मा गांधी सीरीज़'. और वो मुस्कुराता चेहरा?",
+    "[amazed] असल में, उन्नीस सौ छियालीस की एक असली फ़ोटो से काटा गया है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "RBI · British Library",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "उस फ़ोटो में गांधी जी के साथ थे अंग्रेज़ नेता, लॉर्ड पेथिक-लॉरेंस... वायसराय हाउस में, जो आज राष्ट्रपति भवन है. और नोट पे, चेहरा उल्टा यानी mirror करके लगाया गया है!",
+   "en": "In that photo Gandhi ji was with a British leader, Lord Pethick-Lawrence, at Viceroy's House, today's Rashtrapati Bhavan. And on the note, the face is mirrored!",
+   "units": [
+    "[curious] उस फ़ोटो में गांधी जी के साथ थे अंग्रेज़ नेता, लॉर्ड पेथिक-लॉरेंस... वायसराय हाउस में, जो आज राष्ट्रपति भवन है.",
+    "[playfully] और नोट पे, चेहरा उल्टा यानी mirror करके लगाया गया है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "British Library · The Better India · Scroll"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार नोट निकालो... गांधी जी की मुस्कान देखना... वो उन्नीस सौ छियालीस की एक मुलाक़ात की है!",
+   "en": "So next time you take out a note... look at Gandhi ji's smile. It's from a meeting in 1946!",
+   "units": [
+    "[playfully] तो अगली बार नोट निकालो...",
+    "[excited] गांधी जी की मुस्कान देखना... वो उन्नीस सौ छियालीस की एक मुलाक़ात की है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] नोटों पे गांधी जी हमेशा से नहीं थे!",
+   "en": "Gandhi ji wasn't always on our notes!",
+   "card": [
+    "NOTE PE GANDHI JI?",
+    "HAMESHA NAHI!"
+   ]
+  },
+  {
+   "hi": "[amazed] नोट पे गांधी जी की मुस्कान, उन्नीस सौ छियालीस की एक फ़ोटो से है!",
+   "en": "The smile on our notes is from a 1946 photo!",
+   "card": [
+    "NOTE KI MUSKAAN",
+    "1946 KI PHOTO!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "NOTE PE GANDHI JI?",
+  "stamp": "HAMESHA NAHI!",
+  "line": "When Gandhi first came on Indian notes",
+  "badge": "PAISE KI KAHANI",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Warm, nostalgic Indian history underscore: soft sitar and harmonium over a gentle tabla pulse, a sepia-toned build through the dates, a heartfelt lift at the '1946 photo' reveal around 30 seconds, light and warm for the loop. No vocals."
+ },
+ "avoid": [
+  "real banknote images",
+  "naming a denomination for the 1969 issue (sources differ)",
+  "dollar emojis"
+ ],
+ "verify_note": "1949 ₹1 with Lion Capital, 1969 centenary issue (seated Gandhi, Sevagram), 1996 MG Series (RBI); portrait cropped and mirrored from 1946 photo with Pethick-Lawrence at Viceroy's House (British Library, The Better India, Scroll).",
+ "caption": "Notes pe Gandhi ji hamesha se nahi the! Aazadi ke 20 saal baad tak unki photo thi hi nahi 💸\n\n1949 ke naye ₹1 note pe tha Ashok stambh. 1969 mein Gandhi ji ki 100vi jayanti pe pehli baar unki tasveer aayi (baithe hue, peeche Sevagram ashram). 1996 mein aayi Mahatma Gandhi Series. Aur woh muskurata chehra? 1946 ki ek asli photo se kaata gaya hai, jismein woh Lord Pethick-Lawrence ke saath the, aur note pe use mirror karke lagaya gaya hai!\n\nSources: RBI, British Library, The Better India, Scroll.\n\nComment karo: tumhare paas sabse purana note kaun sa hai? 👇",
+ "youtube_title": "Notes Pe Gandhi Ji Kab Aaye? Woh Photo 1946 Ki Hai! | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse purana note kaun sa hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#PaiseKiKahani",
+  "#Rupee",
+  "#Gandhi",
+  "#History",
+  "#HindiFacts"
+ ],
+ "media": []
+}

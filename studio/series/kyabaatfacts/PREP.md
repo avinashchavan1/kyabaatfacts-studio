@@ -44,7 +44,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R048 | Chai India mein popular kaise hui? Ek ad campaign se! | Khaane Ka Itihaas | **prepared** (photos TODO: garden, chai) |
 | R049 | Har aankh mein ek andha dhabba hai - aur tumhe dikhta nahi! | Dimaag Ka Khel | **prepared** (no photos: drawn X-and-dot test card) |
 | R050 | Tumhari har doosri saans samundar ki den hai | Samundar Ke Raaz | **prepared** (art done) |
-| R051 | Gandhi ji ki photo notes pe kab aayi? | Paise Ki Kahani | todo |
+| R051 | Gandhi ji ki photo notes pe kab aayi? | Paise Ki Kahani | **prepared** (no photos: drawn note; real notes and the 1946 photo break the photo rules) |
 | R052 | Kaagaz ko 42 baar modo toh chand tak pahunch jaaye! | Numbers Ka Jaadu | todo |
 | R053 | Bharat ki pehli film: Raja Harishchandra (1913) | Bharat Ka Pehla | todo |
 | R054 | Agar duniya ke saare log ek saath jump karein toh? | Agar Aisa Ho Toh? | todo |
