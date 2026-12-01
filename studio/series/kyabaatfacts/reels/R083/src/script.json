@@ -1,0 +1,219 @@
+{
+ "reel": "R083",
+ "title": "Bhutan sirf GDP nahi, khushi bhi naapta hai",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "OECD · Constitution of Bhutan (2008) via Wikipedia · World Economic Forum",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "OECD · Constitution of Bhutan (2008) via Wikipedia · World E",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Ajeeb Duniya",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "In the 1970s Bhutan's fourth king, Jigme Singye Wangchuck, said Gross National Happiness is more important than Gross Domestic Product (dates given as 1972 or late 1970s)",
+   "ref": "OECD; Asian Development Bank",
+   "sources": [
+    "https://www.oecd.org/en/publications/well-being-knowledge-exchange-platform-kep_93d45d63-en/bhutan-s-gross-national-happiness-gnh-index_ff75e0a9-en.html",
+    "https://www.adb.org/news/features/gross-national-happiness-bhutan-12-things-know"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "GNH is a goal of government in the Constitution of Bhutan (2008)",
+   "ref": "Constitution of Bhutan (2008) via Wikipedia; Gulf News",
+   "sources": [
+    "https://en.wikipedia.com/wiki/Bhutan_GNH_Index"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Bhutan measures well-being through the GNH Index across nine domains (e.g. health, education, time use, community vitality, ecology)",
+   "ref": "OECD; OPHI",
+   "sources": [
+    "https://www.oecd.org/en/publications/well-being-knowledge-exchange-platform-kep_93d45d63-en/bhutan-s-gross-national-happiness-gnh-index_ff75e0a9-en.html",
+    "https://ophi.org.uk/node/3258"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Bhutan pursues happiness alongside (not instead of) economic growth",
+   "ref": "World Economic Forum; ADB",
+   "sources": [
+    "https://www.weforum.org/stories/2016/05/4-lessons-from-bhutan-on-the-pursuit-of-happiness-above-gdp/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "ज़्यादातर देश, तरक्क़ी पैसों से नापते हैं... पर हमारा पड़ोसी भूटान, ख़ुशी भी नापता है!",
+   "en": "Most countries measure success by money... but our neighbour Bhutan also measures happiness!",
+   "units": [
+    "[excited] ज़्यादातर देश, तरक्क़ी पैसों से नापते हैं...",
+    "[amazed] पर हमारा पड़ोसी भूटान, ख़ुशी भी नापता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "DESH KI TARAKKI?",
+     null
+    ],
+    [
+     "BHUTAN: KHUSHI SE!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ सत्तर के दशक में, भूटान के चौथे राजा, जिग्मे सिंग्ये वांगचुक ने कहा... 'ग्रॉस नेशनल हैप्पीनेस, GDP से ज़्यादा ज़रूरी है!'",
+   "en": "In the 1970s, Bhutan's fourth king, Jigme Singye Wangchuck, said: 'Gross National Happiness is more important than Gross Domestic Product.'",
+   "units": [
+    "[curious] उन्नीस सौ सत्तर के दशक में, भूटान के चौथे राजा, जिग्मे सिंग्ये वांगचुक ने कहा...",
+    "[excited] 'ग्रॉस नेशनल हैप्पीनेस, GDP से ज़्यादा ज़रूरी है!'"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "OECD · Asian Development Bank"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और ये बस नारा नहीं: भूटान के दो हज़ार आठ के संविधान में, ग्रॉस नेशनल हैप्पीनेस को सरकार का लक्ष्य बनाया गया.",
+   "en": "And it isn't just a slogan: Bhutan's constitution of 2008 makes Gross National Happiness a goal of the government.",
+   "units": [
+    "[curious] और ये बस नारा नहीं:",
+    "[serious] भूटान के दो हज़ार आठ के संविधान में, ग्रॉस नेशनल हैप्पीनेस को सरकार का लक्ष्य बनाया गया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Constitution of Bhutan (2008) · Wikipedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "भूटान तो बाक़ायदा ख़ुशी का सर्वे करता है, GNH इंडेक्स... सेहत, पढ़ाई, समय, समाज, पर्यावरण... सब नापता है! क्या बात है!",
+   "en": "Bhutan even runs a national happiness survey, the GNH Index, measuring health, education, time use, community, environment and more! Kya baat hai!",
+   "units": [
+    "[curious] भूटान तो बाक़ायदा ख़ुशी का सर्वे करता है, GNH इंडेक्स...",
+    "[amazed] सेहत, पढ़ाई, समय, समाज, पर्यावरण... सब नापता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "OECD · OPHI (Oxford)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "सच कहें तो, भूटान GDP भी नापता है. पर बड़े फ़ैसलों में, ख़ुशी भी साथ में तौली जाती है.",
+   "en": "To be fair, Bhutan still tracks its GDP too. But happiness sits right beside it in every big decision.",
+   "units": [
+    "[serious] सच कहें तो, भूटान GDP भी नापता है.",
+    "[warm] पर बड़े फ़ैसलों में, ख़ुशी भी साथ में तौली जाती है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "World Economic Forum · ADB"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई पूछे, देश कैसा चल रहा है... पूछना, पर क्या लोग ख़ुश हैं?",
+   "en": "So next time someone asks how a country is doing... ask them: but is it happy?",
+   "units": [
+    "[playfully] तो अगली बार कोई पूछे, देश कैसा चल रहा है...",
+    "[excited] पूछना, पर क्या लोग ख़ुश हैं?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] हमारा पड़ोसी भूटान, पैसे ही नहीं, ख़ुशी भी नापता है!",
+   "en": "Bhutan measures happiness, not just money!",
+   "card": [
+    "DESH KI TARAKKI?",
+    "BHUTAN: KHUSHI SE!"
+   ]
+  },
+  {
+   "hi": "[amazed] एक देश के संविधान में, ख़ुशी सरकार का लक्ष्य है!",
+   "en": "A country whose constitution aims for happiness!",
+   "card": [
+    "SAMVIDHAAN MEIN",
+    "KHUSHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "DESH KI TARAKKI?",
+  "stamp": "BHUTAN: KHUSHI SE!",
+  "line": "Bhutan's Gross National Happiness",
+  "badge": "AJEEB DUNIYA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Serene, joyful Himalayan underscore: soft dramyen-like plucks, prayer-bell shimmer and gentle flute, a peaceful warm build, a bright smiling lift at the 'national happiness survey' reveal around 30 seconds, uplifting for the loop. No vocals."
+ },
+ "avoid": [
+  "'Bhutan doesn't measure GDP'",
+  "'happiest country in the world' claims",
+  "dollar emojis"
+ ],
+ "verify_note": "4th king's GNH>GDP (OECD, ADB, WEF); constitution 2008 (Wikipedia/Gulf News); GNH Index nine domains (OECD, OPHI); GDP still tracked (WEF).",
+ "caption": "Zyaadatar desh taraqqi paison se naapte hain, par hamaara padosi Bhutan khushi bhi naapta hai! 🇧🇹😊\n\n1970s mein Bhutan ke chauthe raja Jigme Singye Wangchuck ne kaha: 'Gross National Happiness, GDP se zyaada zaroori hai.' 2008 ke samvidhaan mein yeh sarkaar ka lakshya bana. Bhutan baakaayda GNH Index survey karta hai: sehat, padhaai, samay, samaaj, paryaavaran! (Haan, GDP bhi naapta hai.)\n\nSources: OECD, Asian Development Bank, OPHI (Oxford), World Economic Forum.\n\nComment karo: tumhe sabse zyaada khushi kis cheez se milti hai? 👇",
+ "youtube_title": "Bhutan Paise Nahi, Khushi Bhi Naapta Hai! 🇧🇹 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse zyaada khushi kisse? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AjeebDuniya",
+  "#Bhutan",
+  "#Happiness",
+  "#GNH",
+  "#HindiFacts"
+ ],
+ "media": []
+}

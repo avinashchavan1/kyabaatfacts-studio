@@ -109,7 +109,7 @@ Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwa
 | R080 | Machhar kuch logon ko zyada kyun kaatte hain? | R | Aisa Kyun? |  | Turn 4 |
 | R081 | Duniya ka pehla paper money - China | R | Kisne Banaya? |  | Turn 4 |
 | R082 | Aryabhata ne 1,500 saal pehle bataya ki dharti ghoomti hai | R | Antriksh |  | Turn 4 |
-| R083 | Bhutan GDP nahi, khushi naapta hai | R | Ajeeb Duniya |  | Turn 4 |
+| R083 | Bhutan sirf GDP nahi, khushi bhi naapta hai | R | Ajeeb Duniya |  | Turn 4 |
 | R084 | Gulab jamun ke naam mein 'gulab' kyun? | R | Khaane Ka Itihaas |  | Turn 4 |
 | R085 | Gaana dimaag mein atak kyun jaata hai? (earworm) | R | Dimaag Ka Khel |  | Turn 4 |
 | R086 | Blue whale: duniya ka sabse bada jaanwar, kabhi ka bhi | R | Samundar Ke Raaz |  | Turn 4 |
