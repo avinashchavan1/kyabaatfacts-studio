@@ -1,0 +1,225 @@
+{
+ "reel": "R052",
+ "title": "Kaagaz ko 42 baar modo toh chand tak pahunch jaaye!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Maths (calculation) · UNESCO · FAI · NASA Space Place · Guinness World Records",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Maths (calculation) · UNESCO · FAI · NASA Space Place · Guin",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Numbers Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Paper is ~0.1 mm thick; n folds give 0.1 mm × 2^n: 10 → 10.2 cm, 20 → 104.9 m, 30 → 107.4 km, 42 → ~439,800 km",
+   "ref": "Maths (calculation)",
+   "sources": [
+    "https://www.mathscareers.org.uk/?p=7609"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Qutub Minar is 72.5 m tall",
+   "ref": "UNESCO",
+   "sources": [
+    "https://whc.unesco.org/en/list/233/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Kármán line at 100 km is the commonly used boundary of space",
+   "ref": "FAI",
+   "sources": [
+    "https://www.fai.org/page/icare-boundary"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Moon's average distance is 384,400 km",
+   "ref": "NASA Space Place",
+   "sources": [
+    "https://spaceplace.nasa.gov/moon-distance/en/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Britney Gallivan folded a single piece of paper in half 12 times on 27 Jan 2002, using a ~4,000 ft (1.2 km) roll of toilet paper",
+   "ref": "Guinness World Records",
+   "sources": [
+    "https://guinnessworldrecords.com/world-records/494571-most-times-to-fold-a-piece-of-paper",
+    "https://www.guinnessworldrecords.com/news/2025/10/how-many-times-can-you-actually-fold-a-piece-of-paper-student-busts-myth"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एक काग़ज़ को बस बयालीस बार आधा मोड़ो... तो वो चाँद तक पहुँच जाएगा!",
+   "en": "Fold a sheet of paper in half just 42 times... and it would reach the Moon!",
+   "units": [
+    "[excited] एक काग़ज़ को बस बयालीस बार आधा मोड़ो...",
+    "[amazed] तो वो चाँद तक पहुँच जाएगा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "42 BAAR MODO",
+     null
+    ],
+    [
+     "CHAAND TAK!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "एक काग़ज़ लगभग ज़ीरो पॉइंट एक मिलीमीटर मोटा होता है. और हर बार मोड़ने पे, मोटाई डबल हो जाती है.",
+   "en": "A sheet of paper is about 0.1 millimetre thick. And every fold doubles the thickness.",
+   "units": [
+    "[curious] एक काग़ज़ लगभग ज़ीरो पॉइंट एक मिलीमीटर मोटा होता है.",
+    "[playfully] और हर बार मोड़ने पे, मोटाई डबल हो जाती है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Maths: 0.1 mm × 2ⁿ"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "दस बार: करीब दस सेंटीमीटर. बीस बार: करीब एक सौ पाँच मीटर, क़ुतुब मीनार से ऊँचा! तीस बार: एक सौ सात किलोमीटर... space की सीमा के पार!",
+   "en": "10 folds: about 10 centimetres. 20 folds: about 105 metres, taller than Qutub Minar! 30 folds: 107 kilometres, past the edge of space!",
+   "units": [
+    "[curious] दस बार: करीब दस सेंटीमीटर. बीस बार: करीब एक सौ पाँच मीटर, क़ुतुब मीनार से ऊँचा!",
+    "[amazed] तीस बार: एक सौ सात किलोमीटर... space की सीमा के पार!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Maths · UNESCO (Qutub Minar 72.5 m) · FAI (Kármán line, 100 km)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और बयालीस बार: करीब चार लाख चालीस हज़ार किलोमीटर! चाँद तो बस तीन लाख चौरासी हज़ार किलोमीटर दूर है! क्या बात है!",
+   "en": "And 42 folds: about 4 lakh 40 thousand kilometres! The Moon is only about 3 lakh 84 thousand kilometres away! Kya baat hai!",
+   "units": [
+    "[excited] और बयालीस बार: करीब चार लाख चालीस हज़ार किलोमीटर!",
+    "[amazed] चाँद तो बस तीन लाख चौरासी हज़ार किलोमीटर दूर है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Maths · NASA Space Place",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर असल में? रिकॉर्ड है बस बारह बार! दो हज़ार दो में, स्टूडेंट ब्रिटनी गैलिवन ने, करीब एक किलोमीटर से लंबे टॉयलेट पेपर से किया!",
+   "en": "But in real life? The record is just 12 folds! In 2002, student Britney Gallivan did it with toilet paper about 1.2 km long!",
+   "units": [
+    "[curious] पर असल में? रिकॉर्ड है बस बारह बार!",
+    "[playfully] दो हज़ार दो में, स्टूडेंट ब्रिटनी गैलिवन ने, करीब एक किलोमीटर से लंबे टॉयलेट पेपर से किया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Guinness World Records"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "यही है डबलिंग का जादू... बार-बार डबल करो... और बयालीस क़दम में चाँद!",
+   "en": "That's the magic of doubling: double it again and again... and 42 steps take you to the Moon!",
+   "units": [
+    "[playfully] यही है डबलिंग का जादू...",
+    "[excited] बार-बार डबल करो... और बयालीस क़दम में चाँद!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक काग़ज़ को बस बयालीस बार आधा मोड़ो... तो वो चाँद तक पहुँच जाएगा!",
+   "en": "Fold paper 42 times and it reaches the Moon!",
+   "card": [
+    "42 BAAR MODO",
+    "CHAAND TAK!"
+   ]
+  },
+  {
+   "hi": "[curious] काग़ज़ को तीस बार मोड़ो, तो वो space तक पहुँच जाए!",
+   "en": "Fold paper 30 times and it reaches space!",
+   "card": [
+    "30 BAAR MODO",
+    "SPACE TAK!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "42 BAAR MODO",
+  "stamp": "CHAAND TAK!",
+  "line": "Fold paper 42 times to reach the Moon",
+  "badge": "NUMBERS KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Building, clever maths underscore: a ticking pizzicato motif that doubles in tempo and layers with each step, rising synth arpeggios, a huge cosmic lift at the '42 folds reach the Moon' reveal around 30 seconds, playful bounce for the loop. No vocals."
+ },
+ "avoid": [
+  "implying it can actually be done",
+  "imprecise 'lakhs of km' without the numbers"
+ ],
+ "verify_note": "0.1 mm × 2⁴² ≈ 439,805 km > Moon's 384,400 km (NASA); Qutub 72.5 m (UNESCO); Kármán 100 km (FAI); Gallivan 12 folds 2002 (Guinness).",
+ "caption": "Ek kaagaz ko bas 42 baar aadha modo, toh woh chaand tak pahunch jaaye! 📄🌕\n\nKaagaz ~0.1 mm mota, har fold pe double: 10 fold = ~10 cm, 20 fold = ~105 m (Qutub Minar se ooncha!), 30 fold = ~107 km (space ke paar!), aur 42 fold = ~4,39,800 km. Chaand bas 3,84,400 km door hai! Asli record? Sirf 12 fold, 2002 mein Britney Gallivan ne 1.2 km lambe toilet paper se.\n\nSources: NASA Space Place, Guinness World Records, UNESCO, FAI + simple maths.\n\nComment karo: tum kitni baar mod paaye? 👇",
+ "youtube_title": "Kaagaz 42 Baar Modo, Chaand Tak Pahunch Jaaye! 📄🌕 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tum kitni baar mod paaye? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#NumbersKaJaadu",
+  "#Maths",
+  "#Moon",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
