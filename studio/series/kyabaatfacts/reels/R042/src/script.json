@@ -1,0 +1,231 @@
+{
+ "reel": "R042",
+ "title": "Chenab Bridge: duniya ka sabse ooncha railway bridge",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "PIB (Ministry of Railways) · PIB · PIB New India Samachar",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "PIB (Ministry of Railways) · PIB · PIB New India Samachar",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Duniya Ke Record",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The Chenab Rail Bridge in Jammu & Kashmir is the world's highest railway (arch) bridge",
+   "ref": "PIB (Ministry of Railways)",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1910926",
+    "https://en.wikipedia.org/wiki/Chenab_Bridge"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It stands 359 m above the river, 35 m taller than the Eiffel Tower",
+   "ref": "PIB",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1709652",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1910926"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The bridge is 1,315 m long with a 467 m steel arch",
+   "ref": "PIB New India Samachar; Wikipedia",
+   "sources": [
+    "https://newindiasamachar.pib.gov.in/WriteReadData/flipbook/2022/Mar/1st/English/files/basic-html/page2.html",
+    "https://en.wikipedia.org/wiki/Chenab_Bridge"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It is part of the Udhampur-Srinagar-Baramulla Rail Link (USBRL) and was inaugurated by the Prime Minister in 2025",
+   "ref": "PIB; Free Press Journal; AOL",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1910926",
+    "https://www.freepressjournal.in/india/chenab-bridge-worlds-highest-railway-arch-unites-kashmir-with-engineering-marvel",
+    "https://www.aol.com/news/pictured-world-highest-railway-arch-120540493.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "दुनिया का सबसे ऊँचा रेलवे पुल... भारत में है! नाम है, चिनाब ब्रिज, जम्मू-कश्मीर में.",
+   "en": "The world's highest railway bridge... is in India! It's the Chenab Bridge, in Jammu and Kashmir.",
+   "units": [
+    "[excited] दुनिया का सबसे ऊँचा रेलवे पुल... भारत में है!",
+    "[curious] नाम है, चिनाब ब्रिज, जम्मू-कश्मीर में."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "DUNIYA KA SABSE UNCHA RAIL PUL",
+     null
+    ],
+    [
+     "BHARAT MEIN!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "PIB (Ministry of Railways)",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये चिनाब नदी से, तीन सौ उनसठ मीटर ऊपर बना है... सोचो, सौ मंज़िल की बिल्डिंग से भी ज़्यादा ऊँचा!",
+   "en": "It stands 359 metres above the Chenab river... imagine, higher than a hundred-storey building!",
+   "units": [
+    "[curious] ये चिनाब नदी से, तीन सौ उनसठ मीटर ऊपर बना है...",
+    "[amazed] सोचो, सौ मंज़िल की बिल्डिंग से भी ज़्यादा ऊँचा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "PIB"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पूरा पुल करीब तेरह सौ पंद्रह मीटर लंबा है... और बीच में स्टील का एक विशाल मेहराब, चार सौ सड़सठ मीटर का!",
+   "en": "The whole bridge is about 1,315 metres long... with a giant steel arch in the middle, 467 metres long!",
+   "units": [
+    "[curious] पूरा पुल करीब तेरह सौ पंद्रह मीटर लंबा है...",
+    "[amazed] और बीच में स्टील का एक विशाल मेहराब, चार सौ सड़सठ मीटर का!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "PIB (New India Samachar) · Wikipedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "अब ज़रा पेरिस के एफ़िल टावर से मिलाओ... चिनाब ब्रिज, एफ़िल टावर से भी पैंतीस मीटर ज़्यादा ऊँचा है! क्या बात है!",
+   "en": "Now compare it with the Eiffel Tower in Paris... the Chenab Bridge is 35 metres taller than the Eiffel Tower! Kya baat hai!",
+   "units": [
+    "[curious] अब ज़रा पेरिस के एफ़िल टावर से मिलाओ...",
+    "[amazed] चिनाब ब्रिज, एफ़िल टावर से भी पैंतीस मीटर ज़्यादा ऊँचा है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "PIB",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ये उधमपुर-श्रीनगर-बारामूला रेल लाइन का हिस्सा है... और दो हज़ार पच्चीस में प्रधानमंत्री ने इसका उद्घाटन किया.",
+   "en": "It's part of the Udhampur-Srinagar-Baramulla rail line... and the Prime Minister inaugurated it in 2025.",
+   "units": [
+    "[serious] ये उधमपुर-श्रीनगर-बारामूला रेल लाइन का हिस्सा है...",
+    "[curious] और दो हज़ार पच्चीस में प्रधानमंत्री ने इसका उद्घाटन किया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "PIB · Free Press Journal"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई एफ़िल टावर की ऊँचाई की बात करे... बोलना: हमारी ट्रेन तो उससे भी ऊपर चलती है!",
+   "en": "So next time someone talks about the Eiffel Tower's height... say: our trains run even higher than that!",
+   "units": [
+    "[playfully] तो अगली बार कोई एफ़िल टावर की ऊँचाई की बात करे...",
+    "[excited] बोलना: हमारी ट्रेन तो उससे भी ऊपर चलती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] दुनिया का सबसे ऊँचा रेलवे पुल... भारत में है!",
+   "en": "The world's highest railway bridge is in India!",
+   "card": [
+    "DUNIYA KA SABSE UNCHA RAIL PUL",
+    "BHARAT MEIN!"
+   ]
+  },
+  {
+   "hi": "[amazed] भारत में एक रेल पुल, एफ़िल टावर से भी ऊँचा है!",
+   "en": "An Indian rail bridge taller than the Eiffel Tower!",
+   "card": [
+    "EIFFEL TOWER SE BHI",
+    "UNCHA RAIL PUL!"
+   ]
+  },
+  {
+   "hi": "[curious] नदी से तीन सौ उनसठ मीटर ऊपर... ट्रेन चलती है! कहाँ?",
+   "en": "Trains run 359 metres above a river. Where?",
+   "card": [
+    "NADI SE 359 METER UPAR",
+    "TRAIN!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "DUNIYA KA SABSE UNCHA RAIL PUL",
+  "stamp": "BHARAT MEIN!",
+  "line": "Taller than the Eiffel Tower",
+  "badge": "DUNIYA KE RECORD",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Soaring, epic, proud underscore with Kashmiri colour: santoor and rabab over sweeping strings and big drums, a sense of height and wind in the mountains, a rising build through the numbers, a triumphant swell at 'taller than the Eiffel Tower' around 30 seconds, ending proud and uplifting. No vocals."
+ },
+ "avoid": [
+  "an exact inauguration date until confirmed",
+  "'highest bridge' (it's the highest RAILWAY bridge)"
+ ],
+ "verify_note": "Chenab Rail Bridge: world's highest railway arch bridge; 359 m above river, 35 m taller than the Eiffel Tower (PIB); 1,315 m long, 467 m arch; USBRL; inaugurated 2025.",
+ "caption": "Duniya ka sabse ooncha railway pul... Bharat mein hai! 🌉\n\n🏔️ Jammu-Kashmir ka Chenab Bridge, nadi se 359 meter upar: Eiffel Tower se bhi 35 meter ooncha! Karib 1,315 meter lamba, beech mein 467 meter ka steel ka mehraab. Udhampur-Srinagar-Baramulla line ka hissa, 2025 mein udghaatan.\n\nSources: PIB (Ministry of Railways), New India Samachar, Wikipedia.\n\nComment karo: is pul se train mein jaana chahoge? 👇",
+ "youtube_title": "Eiffel Tower Se Ooncha Railway Pul India Mein! 🌉 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Is pul se train mein jaana chahoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DuniyaKeRecord",
+  "#ChenabBridge",
+  "#IndianRailways",
+  "#Kashmir",
+  "#HindiFacts"
+ ],
+ "media": []
+}
