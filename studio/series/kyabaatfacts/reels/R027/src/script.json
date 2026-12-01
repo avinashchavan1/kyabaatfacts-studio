@@ -1,0 +1,239 @@
+{
+ "reel": "R027",
+ "title": "Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Merriam-Webster · Dictionary.com",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Merriam-Webster · Dictionary.com",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Shabdon Ki Kahani",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "'Shampoo' comes from Hindi/Urdu 'champo' (cā̃po), imperative of cā̃pnā 'to press, massage'; its earliest English sense was massage",
+   "ref": "Merriam-Webster; Dictionary.com",
+   "sources": [
+    "https://www.merriam-webster.com/wordplay/10-english-words-from-hindi-and-urdu",
+    "https://www.dictionary.com/e/words-from-urdu-hindi/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "'Jungle' comes from Hindi 'jangal', from Sanskrit 'jangala' meaning rough, waterless (arid) land",
+   "ref": "Dictionary.com",
+   "sources": [
+    "https://www.dictionary.com/e/words-from-urdu-hindi/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "'Pyjama' comes from Hindi/Urdu 'payjama': 'pay' (leg) + 'jama' (garment)",
+   "ref": "Dictionary.com; Better India",
+   "sources": [
+    "https://www.dictionary.com/e/words-from-urdu-hindi/",
+    "https://thebetterindia.com/57965/english-words-borrowed-from-hindi"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "'Thug' comes from Hindi 'thag' meaning cheat, swindler, rogue",
+   "ref": "Merriam-Webster; Dictionary.com",
+   "sources": [
+    "https://www.merriam-webster.com/wordplay/10-english-words-from-hindi-and-urdu",
+    "https://www.dictionary.com/e/words-from-urdu-hindi/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "'Bungalow' comes from Hindi/Urdu for a house 'in the Bengal style'; 'loot' from Hindi 'lūṭ' (booty, spoil)",
+   "ref": "Merriam-Webster; Dictionary.com",
+   "sources": [
+    "https://www.merriam-webster.com/wordplay/10-english-words-from-hindi-and-urdu",
+    "https://www.dictionary.com/e/words-from-urdu-hindi/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "शैम्पू, जंगल, पजामा, ठग... ये अंग्रेज़ी के शब्द असल में हिंदी से गए हैं! यक़ीन नहीं? एक-एक करके देखो.",
+   "en": "Shampoo, jungle, pyjama, thug... these English words actually came from Hindi! Don't believe it? Let's go one by one.",
+   "units": [
+    "[excited] शैम्पू, जंगल, पजामा, ठग... ये अंग्रेज़ी के शब्द असल में हिंदी से गए हैं!",
+    "[curious] यक़ीन नहीं? एक-एक करके देखो."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SHAMPOO · JUNGLE · PYJAMA · THUG",
+     null
+    ],
+    [
+     "HINDI SE GAYE!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Merriam-Webster · Dictionary.com",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "शैम्पू आया 'चाँपो' से... यानी दबाओ, मालिश करो! अंग्रेज़ी में भी पहले इसका मतलब मालिश ही था... बाल धोना बाद में जुड़ा!",
+   "en": "Shampoo came from 'champo'... meaning press, massage! In English too it first meant massage... washing hair came later!",
+   "units": [
+    "[curious] शैम्पू आया 'चाँपो' से... यानी दबाओ, मालिश करो!",
+    "[amazed] अंग्रेज़ी में भी पहले इसका मतलब मालिश ही था... बाल धोना बाद में जुड़ा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Merriam-Webster"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "जंगल आया हिंदी के 'जंगल' से, और वो संस्कृत के 'जंगल' से. पर मज़े की बात? संस्कृत में इसका मतलब था, सूखी, बंजर ज़मीन!",
+   "en": "Jungle came from the Hindi 'jangal', which came from Sanskrit 'jangala'. The fun part? In Sanskrit it meant dry, barren land!",
+   "units": [
+    "[curious] जंगल आया हिंदी के 'जंगल' से, और वो संस्कृत के 'जंगल' से.",
+    "[amazed] पर मज़े की बात? संस्कृत में इसका मतलब था, सूखी, बंजर ज़मीन!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Dictionary.com"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पजामा? 'पाय' यानी पैर, और 'जामा' यानी कपड़ा... पैरों का कपड़ा! और ठग? सीधा हिंदी का 'ठग', अंग्रेज़ी में 'थग' बन गया! क्या बात है!",
+   "en": "Pyjama? 'Pay' means leg and 'jama' means garment... a leg garment! And thug? Straight from Hindi 'thag', it became 'thug' in English! Kya baat hai!",
+   "units": [
+    "[playfully] पजामा? 'पाय' यानी पैर, और 'जामा' यानी कपड़ा... पैरों का कपड़ा!",
+    "[amazed] और ठग? सीधा हिंदी का 'ठग', अंग्रेज़ी में 'थग' बन गया!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Dictionary.com · Merriam-Webster",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और लिस्ट यहीं ख़त्म नहीं होती... बंगला से बंगलो, और लूट से लूट! अंग्रेज़ी में भी 'लूट' ही बोलते हैं!",
+   "en": "And the list doesn't end there... 'bangla' became bungalow, and 'loot' stayed loot! English says 'loot' too!",
+   "units": [
+    "[curious] और लिस्ट यहीं ख़त्म नहीं होती...",
+    "[excited] बंगला से बंगलो, और लूट से लूट! अंग्रेज़ी में भी 'लूट' ही बोलते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Merriam-Webster · Dictionary.com"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई अंग्रेज़ी में शैम्पू बोले... बोलना: भाई, ये शब्द तो हमारा है!",
+   "en": "So next time someone says 'shampoo' in English... say: bro, that word is ours!",
+   "units": [
+    "[playfully] तो अगली बार कोई अंग्रेज़ी में शैम्पू बोले...",
+    "[excited] बोलना: भाई, ये शब्द तो हमारा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] शैम्पू, जंगल, पजामा, ठग... ये अंग्रेज़ी के शब्द असल में हिंदी से गए हैं!",
+   "en": "Shampoo, jungle, pyjama, thug: all from Hindi!",
+   "card": [
+    "SHAMPOO · JUNGLE · PYJAMA · THUG",
+    "HINDI SE GAYE!"
+   ]
+  },
+  {
+   "hi": "[amazed] 'शैम्पू' का असली मतलब बाल धोना नहीं... मालिश है! और ये शब्द हिंदी का है!",
+   "en": "'Shampoo' really means massage, and it's a Hindi word!",
+   "card": [
+    "SHAMPOO KA MATLAB?",
+    "MAALISH!"
+   ]
+  },
+  {
+   "hi": "[playfully] अंग्रेज़ बोलते हैं 'थग'... पर ये तो हमारा 'ठग' है!",
+   "en": "The English say 'thug', but it's our 'thag'!",
+   "card": [
+    "THUG?",
+    "HUMARA 'ठग'!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SHAMPOO · JUNGLE · PYJAMA",
+  "stamp": "HINDI SE GAYE!",
+  "line": "English words that came from Hindi",
+  "badge": "SHABDON KI KAHANI",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Witty, bright word-play underscore: playful sitar and pizzicato strings over a light, bouncy tabla-and-handclap groove, a little 'ding' for each word reveal, a cheerful rising swell at the 'pyjama and thug' reveal around 30 seconds, then a proud, upbeat Bollywood-flavoured ending. No vocals."
+ },
+ "avoid": [
+  "Thuggee / Kali association",
+  "the 'bangri' outlier etymology for thug",
+  "claiming exact first-use years in narration"
+ ],
+ "verify_note": "shampoo < champo (press/massage; first English sense massage); jungle < jangal < Skt jangala (arid land); pyjama < pay + jama; thug < thag (cheat); bungalow < Bengal-style house; loot < lut.",
+ "caption": "Shampoo, Jungle, Pyjama, Thug... ye English ke shabd asal mein Hindi se gaye hain! 🧴🌳👖\n\n✍️ Shampoo = 'champo' (dabao, maalish karo: English mein bhi pehle matlab maalish tha!). Jungle = jangal (Sanskrit mein matlab sookhi zameen!). Pyjama = pay (pair) + jama (kapda). Thug = thag. Aur bungalow, loot bhi!\n\nSources: Merriam-Webster, Dictionary.com.\n\nComment karo: tumhe aur kaun sa English shabd pata hai jo Hindi se gaya? 👇",
+ "youtube_title": "Shampoo, Jungle, Pyjama: English Ne Hindi Se Liye! ✍️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Aur kaun sa shabd Hindi se gaya? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ShabdonKiKahani",
+  "#Hindi",
+  "#English",
+  "#Words",
+  "#HindiFacts"
+ ],
+ "media": []
+}

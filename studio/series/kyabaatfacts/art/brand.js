@@ -390,7 +390,7 @@ function kbSticker(c, emoji, x, y, R, s = 1, rot = 0, disc = true) {
 function kbHero(ctx, h, u, t, sh, from = 0.05) {
   if (!h) return;
   const o = typeof h === 'string' || Array.isArray(h) ? { emoji: h } : h, list = Array.isArray(o.emoji) ? o.emoji : [o.emoji];
-  const y0 = o.y ?? 1020, R = o.size ?? (list.length > 2 ? 125 : list.length > 1 ? 170 : 260), s = backOut(map(u, kbT(o.at, sh, from), kbT(o.at, sh, from) + 0.45));
+  const y0 = o.y ?? 1020, R = o.size ?? (list.length > 3 ? 100 : list.length > 2 ? 125 : list.length > 1 ? 170 : 260), s = backOut(map(u, kbT(o.at, sh, from), kbT(o.at, sh, from) + 0.45));
   list.forEach((e, i) => {
     const x = list.length === 1 ? 540 : 540 + (i - (list.length - 1) / 2) * (R * (list.length > 2 ? 2.25 : 2.3));
     let y = y0, rot = 0, k = s;

@@ -20,7 +20,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R024 | ₹ symbol kisne banaya? | Kisne Banaya? | **prepared** (no photos: the sign is drawn) |
 | R025 | Chandrayaan-3: India first at the Moon's south pole | Antriksh | **prepared** (art done) |
 | R026 | Japan mein train 20 second jaldi gayi - aur company ne maafi maangi! | Ajeeb Duniya | **prepared** (photos TODO: train, shinkansen) |
-| R027 | Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd | Shabdon Ki Kahani | todo |
+| R027 | Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd | Shabdon Ki Kahani | **prepared** (no photos: word cards) |
 | R028 | Samosa India ka nahi, Central Asia se aaya | Khaane Ka Itihaas | todo |
 | R029 | Kela ek berry hai, strawberry nahi! | Science Wala Sach | todo |
 | R030 | Dimaag sharir ki 20% energy kha jaata hai | Dimaag Ka Khel | todo |
