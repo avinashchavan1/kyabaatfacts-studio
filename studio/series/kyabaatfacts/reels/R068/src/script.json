@@ -1,0 +1,210 @@
+{
+ "reel": "R068",
+ "title": "Dimaag khud dard mehsoos nahi karta",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "BrainFacts.org (Society for Neuroscience) · BrainFacts.org · BrainLine",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "BrainFacts.org (Society for Neuroscience) · BrainFacts.org ·",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Dimaag Ka Khel",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Brain tissue has no nociceptors (pain receptors)",
+   "ref": "BrainFacts.org (Society for Neuroscience)",
+   "sources": [
+    "https://brainfacts.org/thinking-sensing-and-behaving/pain/2021/why-doesnt-the-brain-have-nociceptors-020321"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Because of this, awake brain surgery is possible; patients can talk so surgeons can map and protect critical areas",
+   "ref": "BrainFacts.org; TIME",
+   "sources": [
+    "https://brainfacts.org/thinking-sensing-and-behaving/pain/2021/why-doesnt-the-brain-have-nociceptors-020321",
+    "https://time.com/awake-brain-surgery"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Headache pain comes from the meninges (especially the dura) and blood vessels, which do have nociceptors",
+   "ref": "BrainLine; BrainFacts.org",
+   "sources": [
+    "https://www.brainline.org/author/brian-greenwald/qa/can-brain-itself-feel-pain",
+    "https://brainfacts.org/thinking-sensing-and-behaving/pain/2021/why-doesnt-the-brain-have-nociceptors-020321"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुम्हारा दिमाग़, पूरे शरीर का दर्द महसूस करता है... पर दिमाग़ का अपना टिशू, ख़ुद दर्द महसूस नहीं कर सकता!",
+   "en": "Your brain feels all your body's pain... but the brain tissue itself can't feel pain!",
+   "units": [
+    "[excited] तुम्हारा दिमाग़, पूरे शरीर का दर्द महसूस करता है...",
+    "[amazed] पर दिमाग़ का अपना टिशू, ख़ुद दर्द महसूस नहीं कर सकता!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "DIMAAG KO DARD?",
+     null
+    ],
+    [
+     "KHUD NAHI HOTA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "दर्द पकड़ने के लिए, ख़ास नसें होती हैं... नोसिसेप्टर्स. और दिमाग़ के टिशू में, ये होती ही नहीं!",
+   "en": "Pain is detected by special nerve endings called nociceptors. And the brain tissue has none of them!",
+   "units": [
+    "[curious] दर्द पकड़ने के लिए, ख़ास नसें होती हैं... नोसिसेप्टर्स.",
+    "[playfully] और दिमाग़ के टिशू में, ये होती ही नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "BrainFacts.org (Society for Neuroscience)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "इसीलिए डॉक्टर कुछ दिमाग़ के ऑपरेशन, मरीज़ के जागते हुए भी कर सकते हैं! इसे कहते हैं, अवेक ब्रेन सर्जरी.",
+   "en": "That's why doctors can do some brain operations while the patient is awake! It's called awake brain surgery.",
+   "units": [
+    "[curious] इसीलिए डॉक्टर कुछ दिमाग़ के ऑपरेशन, मरीज़ के जागते हुए भी कर सकते हैं!",
+    "[serious] इसे कहते हैं, अवेक ब्रेन सर्जरी."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "BrainFacts.org · TIME"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "ऑपरेशन के दौरान मरीज़ बात भी कर सकता है... ताकि डॉक्टर देख सकें, कि ज़रूरी हिस्से सुरक्षित रहें! क्या बात है!",
+   "en": "The patient can even talk during the operation, so doctors can check that important areas stay safe! Kya baat hai!",
+   "units": [
+    "[curious] ऑपरेशन के दौरान मरीज़ बात भी कर सकता है...",
+    "[amazed] ताकि डॉक्टर देख सकें, कि ज़रूरी हिस्से सुरक्षित रहें!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "TIME (awake brain surgery)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तो फिर सिरदर्द कहाँ से आता है? दिमाग़ के आसपास की परतों, मेनिन्जेस, और ख़ून की नसों से... उनमें दर्द के सेंसर होते हैं.",
+   "en": "Then where does a headache come from? From the layers around the brain, the meninges, and blood vessels, which do have pain sensors.",
+   "units": [
+    "[curious] तो फिर सिरदर्द कहाँ से आता है?",
+    "[serious] दिमाग़ के आसपास की परतों, मेनिन्जेस, और ख़ून की नसों से... उनमें दर्द के सेंसर होते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "BrainLine · BrainFacts.org"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो जो हर दर्द महसूस करता है... वो अपना दर्द महसूस नहीं करता!",
+   "en": "So the organ that feels every pain... can't feel its own!",
+   "units": [
+    "[playfully] तो जो हर दर्द महसूस करता है...",
+    "[excited] वो अपना दर्द महसूस नहीं करता!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तुम्हारा दिमाग़, पूरे शरीर का दर्द महसूस करता है... पर अपना नहीं!",
+   "en": "Your brain feels every pain except its own!",
+   "card": [
+    "DIMAAG KO DARD?",
+    "KHUD NAHI HOTA!"
+   ]
+  },
+  {
+   "hi": "[amazed] कुछ ब्रेन ऑपरेशन में, मरीज़ जागता रहता है... और बात भी करता है!",
+   "en": "In some brain surgeries, the patient stays awake and talks!",
+   "card": [
+    "BRAIN SURGERY MEIN",
+    "MAREEZ JAAGTA HAI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "DIMAAG KO DARD?",
+  "stamp": "KHUD NAHI HOTA!",
+  "line": "Why the brain can't feel pain",
+  "badge": "DIMAAG KA KHEL",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Intriguing, clinical-but-friendly underscore: soft heartbeat-monitor pulse, curious plucked synths and airy pads, quiet suspense through the surgery part, a bright astonished lift at the 'patient can talk during the operation' reveal around 30 seconds, light for the loop. No vocals."
+ },
+ "avoid": [
+  "medical advice about headaches",
+  "saying 'the head' feels no pain"
+ ],
+ "verify_note": "No nociceptors in brain tissue; awake surgery (BrainFacts, TIME); headache from meninges + vessels (BrainLine, BrainFacts).",
+ "caption": "Dimaag poore shareer ka dard mehsoos karta hai, par khud ka dard nahi! 🧠\n\nDard pakadne wali khaas nasein (nociceptors) dimaag ke tissue mein hoti hi nahi. Isiliye kuch brain operations mareez ke jaagte hue ho sakte hain, aur mareez baat bhi karta hai! Toh sirdard? Woh aata hai dimaag ke aaspaas ki parton (meninges) aur khoon ki nason se.\n\nSources: BrainFacts.org (Society for Neuroscience), TIME, BrainLine.\n\nComment karo: tumhe sabse zyada sirdard kab hota hai? 👇",
+ "youtube_title": "Dimaag Khud Dard Mehsoos Nahi Karta! 🧠 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sirdard kab hota hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DimaagKaKhel",
+  "#Brain",
+  "#Science",
+  "#Body",
+  "#HindiFacts"
+ ],
+ "media": []
+}
