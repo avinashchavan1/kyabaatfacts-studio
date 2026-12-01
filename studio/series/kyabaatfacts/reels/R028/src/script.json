@@ -226,5 +226,14 @@
   "#India",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_samosa.jpg",
+   "what": "Vegetable samosas filled with spiced potato and peas (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=57324450",
+   "license": "CC BY 2.0",
+   "credit": "Xin Mei / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
 }

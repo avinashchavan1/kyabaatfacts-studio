@@ -14,14 +14,14 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R018 | Bijli ek jagah do baar nahi girti? | Myth or Fact? | **prepared** (art done) |
 | R019 | UPI payment 2 second mein kaise pahunch jaata hai? | Tech Ka Jaadu | **prepared** (art done) |
 | R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (photos TODO: soda, pig) |
-| R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | **prepared** (photos TODO: golconda, replica, tower) |
+| R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | **prepared** (photos TODO: replica) |
 | R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | **prepared** (photos TODO: hills, knup) |
-| R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | **prepared** (photos TODO: onion, cells) |
+| R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | **prepared** (photos TODO: onion) |
 | R024 | ₹ symbol kisne banaya? | Kisne Banaya? | **prepared** (no photos: the sign is drawn) |
 | R025 | Chandrayaan-3: India first at the Moon's south pole | Antriksh | **prepared** (art done) |
-| R026 | Japan mein train 20 second jaldi gayi - aur company ne maafi maangi! | Ajeeb Duniya | **prepared** (photos TODO: train, shinkansen) |
+| R026 | Japan mein train 20 second jaldi gayi - aur company ne maafi maangi! | Ajeeb Duniya | **prepared** (photos TODO: train) |
 | R027 | Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd | Shabdon Ki Kahani | **prepared** (no photos: word cards) |
-| R028 | Samosa India ka nahi, Central Asia se aaya | Khaane Ka Itihaas | **prepared** (photos TODO: samosa, sambusa) |
+| R028 | Samosa India ka nahi, Central Asia se aaya | Khaane Ka Itihaas | **prepared** (photos TODO: sambusa) |
 | R029 | Kela ek berry hai, strawberry nahi! | Science Wala Sach | todo |
 | R030 | Dimaag sharir ki 20% energy kha jaata hai | Dimaag Ka Khel | todo |
 | R031 | Samundar ka 80% se zyada hissa ab tak dekha hi nahi gaya | Samundar Ke Raaz | todo |

@@ -16,7 +16,7 @@ const VIS = {
        hero2: { emoji: ['🥩', '🌰', '🥜'], at: 's2', anim: 'bob' }, stamp: { text: 'MEVE WAALA SAMOSA!', at: 's2+0.3', y: 560, size: 72 }, kya: 's3' },
   5: { bg: 'yellow', hero: { emoji: '🥔', anim: 'bob' }, labels: [{ text: 'AALOO KAB AAYA?', at: 0.2, until: 's2' }],
        stamp: { text: 'AALOO SAMOSA = BHARAT KA JUGAAD!', at: 's2+0.6', y: 520, size: 56 },
-       proof: { key: 'samosa', at: 'end-3.8', len: 3.6, label: 'ASLI SAMOSA', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'samosa', at: 'end-3.8', len: 3.6, label: 'ASLI SAMOSA', credit: 'Xin Mei · Wikimedia · CC BY 2.0', focus: [0.5, 0.5], zoom: 1.3 } },
   6: { bg: 'yellow', hero: { emoji: ['☕', '🥟'], anim: 'bob' }, labels: [{ text: 'CHAI + SAMOSA', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: '"HAZAAR SAAL KA SAFAR!"', at: 's2+0.3' } },
   7: { cta: true },

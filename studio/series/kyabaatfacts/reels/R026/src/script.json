@@ -236,5 +236,14 @@
   "#Facts",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_shinkansen.jpg",
+   "what": "N700 series on the Tokaido Shinkansen with Mount Fuji",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=141673820",
+   "license": "CC BY-SA 4.0",
+   "credit": "Charlie fong / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
 }

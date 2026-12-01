@@ -248,5 +248,22 @@
   "#India",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_golconda.jpg",
+   "what": "Golconda Fort, Hyderabad",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=34139364",
+   "license": "CC BY-SA 3.0",
+   "credit": "Bernard Gagnon / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_tower.jpg",
+   "what": "The White Tower, Tower of London",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=52448482",
+   "license": "CC BY-SA 4.0",
+   "credit": "Dietmar Rabich / Wikimedia Commons",
+   "shot": 6
+  }
+ ]
 }

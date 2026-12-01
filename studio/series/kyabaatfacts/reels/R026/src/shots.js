@@ -16,7 +16,7 @@ const VIS = {
        stamp: { text: '20 SECOND = MAAFI!', at: 's2+0.1', y: 520, size: 80 }, kya: 's3' },
   5: { bg: 'sky', hero: { emoji: '🚄', anim: 'fly' }, labels: [{ text: 'BULLET TRAIN?', at: 0.2, until: 's2' }],
        big: { text: '~1.6 MINUTE DERI', at: 's2+0.3', y: 620, size: 86, col: KB.INK },
-       proof: { key: 'shinkansen', at: 'end-3.9', len: 3.7, label: 'ASLI PHOTO · SHINKANSEN', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'shinkansen', at: 'end-3.9', len: 3.7, label: 'ASLI PHOTO · SHINKANSEN', credit: 'Charlie fong · Wikimedia · CC BY-SA 4.0', focus: [0.72, 0.5], zoom: 1.6, notes: [{ x: 0.72, y: 0.5, r: 0.12, at: 0.9, text: 'YE RAHI BULLET TRAIN', tx: 0.45, ty: 0.85 }] } },
   6: { bg: 'yellow', hero: { emoji: '🕐', anim: 'shake' }, labels: [{ text: '"BAS 5 MINUTE..."', at: 0.2, until: 's2' }],
        hero2: { emoji: '🙇', at: 's2', anim: 'bob' }, stamp: { text: '"20 SECOND PE BHI MAAFI!"', at: 's2+0.3' } },
   7: { cta: true },

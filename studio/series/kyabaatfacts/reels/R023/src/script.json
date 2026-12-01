@@ -235,5 +235,14 @@
   "#Kitchen",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_cells.jpg",
+   "what": "Onion epidermis cells under a microscope (40x)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=146585229",
+   "license": "CC BY 2.0",
+   "credit": "loganrickert / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

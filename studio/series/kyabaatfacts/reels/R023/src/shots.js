@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'yellow', hero: { emoji: '🧅', anim: 'bob' }, hero2: { emoji: '😭', at: 's2-0.6', anim: 'shake' }, card: true },
   2: { bg: 'sky', hero: { emoji: '🧅', anim: 'pulse' }, labels: [{ text: 'KOSHIKAON MEIN SULFUR', at: 0.2, until: 's2' }],
        hero2: { emoji: '🔪', at: 's2', anim: 'shake' }, stamp: { text: 'KOSHIKAYEIN PHATI!', at: 's2+0.4', y: 560, size: 70 },
-       proof: { key: 'cells', at: 'end-4.0', len: 3.8, label: 'ASLI PHOTO · PYAAZ KI KOSHIKAYEIN', credit: '', focus: [0.5, 0.5], zoom: 1.4 } },
+       proof: { key: 'cells', at: 'end-4.0', len: 3.8, label: 'ASLI PHOTO · PYAAZ KI KOSHIKAYEIN', credit: 'loganrickert · Wikimedia · CC BY 2.0', focus: [0.5, 0.5], zoom: 1.4 } },
   3: { bg: 'night', hero: { emoji: '💨', anim: 'fly' }, labels: [{ text: 'DOOSRA ENZYME → GAS', at: 0.2, until: 's2', fill: KB.Y }],
        big: { text: 'PROPANETHIAL S-OXIDE', at: 's2+0.2', y: 600, size: 64, col: KB.Y } },
   4: { bg: 'sky', hero: { emoji: '👀', anim: 'shake' }, hero2: { emoji: '😭', at: 's2', anim: 'pulse' },
