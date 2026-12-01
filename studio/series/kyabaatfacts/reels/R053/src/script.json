@@ -1,0 +1,228 @@
+{
+ "reel": "R053",
+ "title": "Bharat ki pehli film: Raja Harishchandra (1913)",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Public Domain Review · ThePrint · Scroll · PIB",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Public Domain Review · ThePrint · Scroll · PIB",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Bharat Ka Pehla",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Raja Harishchandra (1913), directed and produced by Dadasaheb Phalke, is considered India's first full-length feature film; silent, with Marathi intertitles",
+   "ref": "Public Domain Review; Scroll",
+   "sources": [
+    "https://publicdomainreview.org/collection/raja-harishchandra-1913/",
+    "https://scroll.in/reel/836441/here-is-what-went-into-the-making-of-the-first-indian-feature-film"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Phalke was inspired after watching the silent film The Life of Christ, imagining Indian gods on screen",
+   "ref": "ThePrint; Britannica",
+   "sources": [
+    "https://theprint.in/theprint-profile/dadasaheb-phalke-the-painter-photographer-who-set-india-on-the-course-to-film-making/193568",
+    "https://www.britannica.com/biography/Dhundiraj-Govind-Phalke"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Phalke could not find women willing to act, so men played the female roles, including Taramati",
+   "ref": "Scroll; The Quint",
+   "sources": [
+    "https://scroll.in/reel/836441/here-is-what-went-into-the-making-of-the-first-indian-feature-film",
+    "https://www.thequint.com/entertainment/indian-cinema/making-of-raja-harishchandra-india-first-feature-film"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Theatrical release 3 May 1913 at the Coronation Cinematograph, Girgaon, Bombay (premiere 21 April 1913 at the Olympia Theatre)",
+   "ref": "Scroll; Public Domain Review",
+   "sources": [
+    "https://scroll.in/reel/836441/here-is-what-went-into-the-making-of-the-first-indian-feature-film"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Government of India instituted the Dadasaheb Phalke Award in 1969; India's highest award in cinema",
+   "ref": "PIB; Britannica",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1690048"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "भारत की पहली फ़ीचर फ़िल्म में, हीरोइन का रोल... एक आदमी ने किया था!",
+   "en": "In India's first feature film, the heroine was played... by a man!",
+   "units": [
+    "[excited] भारत की पहली फ़ीचर फ़िल्म में, हीरोइन का रोल...",
+    "[amazed] एक आदमी ने किया था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "PEHLI FILM KI HEROINE",
+     null
+    ],
+    [
+     "EK AADMI THA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ तेरह में, दादासाहेब फाल्के ने बनाई, 'राजा हरिश्चंद्र'. बिना आवाज़ की फ़िल्म... और पर्दे पे लिखे शब्द, मराठी में!",
+   "en": "In 1913, Dadasaheb Phalke made 'Raja Harishchandra': a silent film, with the words on screen in Marathi.",
+   "units": [
+    "[curious] उन्नीस सौ तेरह में, दादासाहेब फाल्के ने बनाई, 'राजा हरिश्चंद्र'.",
+    "[playfully] बिना आवाज़ की फ़िल्म... और पर्दे पे लिखे शब्द, मराठी में!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Public Domain Review · Scroll"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "आइडिया कहाँ से आया? फाल्के ने एक फ़िल्म देखी, 'द लाइफ़ ऑफ़ क्राइस्ट'... और सोचा, हमारे राम और कृष्ण पर्दे पे क्यों नहीं?",
+   "en": "Where did the idea come from? Phalke watched a film, 'The Life of Christ', and thought: why not our Ram and Krishna on screen?",
+   "units": [
+    "[curious] आइडिया कहाँ से आया? फाल्के ने एक फ़िल्म देखी, 'द लाइफ़ ऑफ़ क्राइस्ट'...",
+    "[excited] और सोचा, हमारे राम और कृष्ण पर्दे पे क्यों नहीं?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "ThePrint · Britannica"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर हीरोइन ढूँढना मुश्किल था. उस ज़माने में औरतें एक्टिंग के लिए तैयार नहीं थीं... तो रानी तारामती का रोल, एक आदमी ने किया! क्या बात है!",
+   "en": "But finding a heroine was hard: back then women weren't willing to act... so Queen Taramati was played by a man! Kya baat hai!",
+   "units": [
+    "[serious] पर हीरोइन ढूँढना मुश्किल था. उस ज़माने में औरतें एक्टिंग के लिए तैयार नहीं थीं...",
+    "[amazed] तो रानी तारामती का रोल, एक आदमी ने किया!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Scroll · The Quint",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तीन मई उन्नीस सौ तेरह को, बॉम्बे के कोरोनेशन सिनेमा में रिलीज़ हुई. और आज सिनेमा का सबसे बड़ा अवॉर्ड, उन्हीं के नाम पे है: दादासाहेब फाल्के अवॉर्ड, उन्नीस सौ उनहत्तर से!",
+   "en": "It released on 3 May 1913 at Bombay's Coronation Cinema. And today India's top film award carries his name: the Dadasaheb Phalke Award, since 1969.",
+   "units": [
+    "[curious] तीन मई उन्नीस सौ तेरह को, बॉम्बे के कोरोनेशन सिनेमा में रिलीज़ हुई.",
+    "[excited] और आज सिनेमा का सबसे बड़ा अवॉर्ड, उन्हीं के नाम पे है: दादासाहेब फाल्के अवॉर्ड, उन्नीस सौ उनहत्तर से!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "PIB · Britannica"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार फ़िल्म देखो... याद रखना, शुरुआत एक साइलेंट फ़िल्म से हुई, जिसकी हीरोइन भी आदमी था!",
+   "en": "So next time you watch a film... remember, it all began with a silent film whose heroine was a man!",
+   "units": [
+    "[playfully] तो अगली बार फ़िल्म देखो...",
+    "[excited] याद रखना, शुरुआत एक साइलेंट फ़िल्म से हुई, जिसकी हीरोइन भी आदमी था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] भारत की पहली फ़ीचर फ़िल्म में, हीरोइन का रोल एक आदमी ने किया था!",
+   "en": "India's first film heroine was a man!",
+   "card": [
+    "PEHLI FILM KI HEROINE",
+    "EK AADMI THA!"
+   ]
+  },
+  {
+   "hi": "[curious] भारत की पहली फ़िल्म में, एक भी आवाज़ नहीं थी!",
+   "en": "India's first film had no sound at all!",
+   "card": [
+    "PEHLI FILM MEIN",
+    "AWAAZ HI NAHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "PEHLI FILM KI HEROINE",
+  "stamp": "EK AADMI THA!",
+  "line": "India's first feature film, 1913",
+  "badge": "BHARAT KA PEHLA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Vintage silent-film underscore with an Indian twist: jaunty ragtime-style piano with harmonium and light tabla, a flickering projector rhythm, a playful dramatic sting at the 'Taramati was played by a man' reveal around 30 seconds, upbeat for the loop. No vocals."
+ },
+ "avoid": [
+  "naming the actor who played Taramati (disputed)",
+  "'first Indian film ever' (Pundalik 1912 debate): say 'first feature film'",
+  "film stills with identifiable people"
+ ],
+ "verify_note": "Raja Harishchandra 1913, silent, Marathi intertitles (PDR, Scroll); Life of Christ inspiration (ThePrint, Britannica); men in female roles (Scroll, Quint); release 3 May 1913 Coronation Cinema; Phalke Award 1969 (PIB).",
+ "caption": "Bharat ki pehli feature film mein heroine ka role ek aadmi ne kiya tha! 🎬🎭\n\n1913 mein Dadasaheb Phalke ne banayi 'Raja Harishchandra': bina awaaz ki film, parde pe Marathi shabd. Idea aaya 'The Life of Christ' film dekh ke: hamare Ram aur Krishna parde pe kyun nahi? Us zamaane mein auratein acting ke liye taiyaar nahi thi, toh rani Taramati ka role ek aadmi ne kiya. 3 May 1913 ko Bombay ke Coronation Cinema mein release hui!\n\nSources: Public Domain Review, Scroll, The Quint, ThePrint, Britannica, PIB.\n\nComment karo: tumhari favourite purani film? 👇",
+ "youtube_title": "Bharat Ki Pehli Film Ki Heroine Ek Aadmi Tha! 🎬 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Favourite purani film? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#BharatKaPehla",
+  "#IndianCinema",
+  "#DadasahebPhalke",
+  "#History",
+  "#HindiFacts"
+ ],
+ "media": []
+}
