@@ -215,5 +215,14 @@
   "#Nature",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_flock.jpg",
+   "what": "A flock of greater flamingos, Sečovlje salina (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=158989432",
+   "license": "CC BY-SA 4.0",
+   "credit": "Yerpo / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }

@@ -206,6 +206,15 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": [],
+ "media": [
+  {
+   "file": "src/proof_goldfish.jpg",
+   "what": "A goldfish (Carassius auratus)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=128685791",
+   "license": "CC0",
+   "credit": "Jackson Kusack / Wikimedia Commons",
+   "shot": 3
+  }
+ ],
  "kind_hint": "myth_buster"
 }

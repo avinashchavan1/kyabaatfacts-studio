@@ -10,7 +10,7 @@ const VIS = {
   2: { bg: 'sea', proof: { key: 'chick', at: 0.4, len: 4.0, label: 'ASLI · GREY BACHCHA', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '🥚', anim: 'bob' }, labels: [{ text: 'PAIDA HOTE HI: GREY!', at: 0.2, fill: KB.Y }] },
   3: { bg: 'sea', hero: { emoji: '🦐', anim: 'bob' }, labels: [{ text: 'KAAI + JHEENGE = CAROTENOIDS', at: 0.2, until: 's2', fill: KB.Y }],
-       proof: { key: 'flock', at: 's2', len: 4.0, label: 'ASLI · GULABI JHUND', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'flock', at: 's2', len: 4.0, label: 'ASLI · GULABI JHUND', credit: 'Yerpo · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.3 } },
   4: { bg: 'sea', hero: { emoji: '🍼', anim: 'pulse' }, labels: [{ text: "MAA + PAPA: 'CROP MILK'", at: 0.2, until: 's2', fill: KB.Y }],
        hero2: { emoji: '🤍', at: 's2', anim: 'shake' }, stamp: { text: 'MUMMY-PAPA FEEKE!', at: 's2+0.3', y: 560, size: 80 }, kya: 's3' },
   5: { bg: 'sea', hero: { emoji: '🦩', anim: 'pulse' }, labels: [{ text: 'BACHCHA KHUD KHAANE LAGA', at: 0.2, until: 's2', fill: KB.Y }],
