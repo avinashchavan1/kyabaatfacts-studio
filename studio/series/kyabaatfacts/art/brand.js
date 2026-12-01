@@ -423,8 +423,8 @@ function kbAuto(VIS) {
           kbBurst(c, 540, (C.y ?? 690) - 20, u, a + d, 10, 240, [KB.Y, KB.W, KB.RED], 2); }
         if (v.big) for (const B of [].concat(v.big)) { const a = kbT(B.at, sh, 0.3), q = kbPop(u, a); if (q > 0 && u < kbT(B.until, sh, 1e9)) { c.save(); c.translate(540, B.y ?? 690); c.scale(q, q); text(c, B.text, 0, 0, { size: B.size ?? 80, weight: 900, color: B.col ?? KB.INK, stroke: B.stroke ?? 0, shadow: 0 }); c.restore(); } }
         if (v.list) { const Lt = v.list, a0 = kbT(Lt.at, sh, 0.5); Lt.items.forEach((it, i) => { const a = Lt.times ? kbT(Lt.times[i], sh) : a0 + i * (Lt.gap ?? 0.9), q = kbPop(u, a); if (q > 0) { c.save(); c.translate(540, (Lt.y ?? 600) + i * 124); c.scale(q, q); kbPanel(c, -420, -52, 840, 104, KB.W, 52, 10); textFit(c, it, 0, 20, { size: 54, weight: 900, color: KB.INK, shadow: 0 }, 780); c.restore(); kbBurst(c, 900, (Lt.y ?? 600) + i * 124, u, a, 6, 90, [KB.Y, KB.RED], i); } }); }
-        if (v.compare) { const Cm = v.compare, a = kbT(Cm.at, sh, 0.5), k = easeOut(map(u, a, a + 1.2)), mx = Math.max(Cm.a[1], Cm.b[1]);
-          [[Cm.a, KB.W], [Cm.b, KB.RED]].forEach(([[lab, val], col], i) => { const y = (Cm.y ?? 620) + i * 150, w = 440 * (val / mx) * k;
+        if (v.compare && u >= kbT(v.compare.at, sh, 0.5) && u < kbT(v.compare.until, sh, 1e9)) { const Cm = v.compare, a = kbT(Cm.at, sh, 0.5), k = easeOut(map(u, a, a + 1.2)), mx = Math.max(Cm.a[1], Cm.b[1]);
+          [[Cm.a, KB.W], [Cm.b, KB.RED]].forEach(([[lab, val], col], i) => { const y = (Cm.y ?? 600) + i * 150, w = 440 * (val / mx) * k;
             text(c, lab, 220, y - 30, { size: 44, weight: 900, color: KB.W, align: 'left', stroke: 10, strokeCol: KB.INK, shadow: 0 });
             c.fillStyle = KB.INK; c.fillRect(224, y - 6, w, 60); c.fillStyle = col; c.strokeStyle = KB.INK; c.lineWidth = 8; c.fillRect(220, y - 10, w, 60); c.strokeRect(220, y - 10, w, 60);
             if (k > 0.95) text(c, `${val.toLocaleString('en-IN')}${Cm.unit ? ' ' + Cm.unit : ''}`, 220 + w + 20, y + 34, { size: 44, weight: 900, color: KB.Y, align: 'left', stroke: 10, strokeCol: KB.INK, shadow: 0 }); }); }

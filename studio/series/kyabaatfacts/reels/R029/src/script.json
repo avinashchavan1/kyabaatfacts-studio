@@ -225,5 +225,22 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_straw.jpg",
+   "what": "Strawberry achenes close-up",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=25110012",
+   "license": "CC BY 2.0",
+   "credit": "atramos / Wikimedia Commons",
+   "shot": 4
+  },
+  {
+   "file": "src/proof_banana.jpg",
+   "what": "Yelakki banana cross-section, Bengaluru",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=197341875",
+   "license": "CC BY 4.0",
+   "credit": "Mohanramus / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

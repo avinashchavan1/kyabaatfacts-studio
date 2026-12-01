@@ -1,0 +1,237 @@
+{
+ "reel": "R030",
+ "title": "Dimaag sharir ki 20% energy kha jaata hai",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Harvard BioNumbers · arithmetic from BioNumbers · PMC review · NCBI Bookshelf (Basic Neurochemistry) · Smithsonian Human Origins",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Harvard BioNumbers · arithmetic from BioNumbers · PMC review",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Dimaag Ka Khel",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The human brain is about 2% of body weight but accounts for about 20% of the body's resting energy use",
+   "ref": "Harvard BioNumbers; PNAS (Herculano-Houzel) via PMC",
+   "sources": [
+    "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108621",
+    "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108620",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3046985"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A 70 kg person's brain is about 1.4 kg (2% of body weight; arithmetic)",
+   "ref": "arithmetic from BioNumbers",
+   "sources": [
+    "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108620"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The brain's high energy use is largely explained by its very large number of neurons and their signalling",
+   "ref": "PMC review",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3046985"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The brain uses about 20% of the body's total oxygen supply (at rest)",
+   "ref": "NCBI Bookshelf (Basic Neurochemistry)",
+   "sources": [
+    "https://www.ncbi.nlm.nih.gov/books/NBK28124/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Scientists link humans' large, energy-hungry brain to our success; it needs a lot of food energy",
+   "ref": "Smithsonian Human Origins",
+   "sources": [
+    "https://humanorigins.si.edu/education/fun-facts/our-big-hungry-brain"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुम्हारा दिमाग़ शरीर के वज़न का सिर्फ़ दो प्रतिशत है... पर शरीर की बीस प्रतिशत एनर्जी खा जाता है! इतना भूखा क्यों?",
+   "en": "Your brain is just 2% of your body weight... but it eats up 20% of your body's energy! Why so hungry?",
+   "units": [
+    "[excited] तुम्हारा दिमाग़ शरीर के वज़न का सिर्फ़ दो प्रतिशत है... पर शरीर की बीस प्रतिशत एनर्जी खा जाता है!",
+    "[curious] इतना भूखा क्यों?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "DIMAAG: 2% VAZAN",
+     null
+    ],
+    [
+     "20% ENERGY!",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Harvard BioNumbers · PNAS review",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "सोचो, सत्तर किलो के इंसान का दिमाग़, बस डेढ़ किलो के आसपास... पर शरीर की हर पाँच यूनिट एनर्जी में से एक, अकेले दिमाग़ के हिस्से!",
+   "en": "Think about it: a 70-kilo person's brain is only about one and a half kilos... yet one in every five units of the body's energy goes to the brain alone!",
+   "units": [
+    "[curious] सोचो, सत्तर किलो के इंसान का दिमाग़, बस डेढ़ किलो के आसपास...",
+    "[amazed] पर शरीर की हर पाँच यूनिट एनर्जी में से एक, अकेले दिमाग़ के हिस्से!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Harvard BioNumbers (2% / 20%)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और ये एनर्जी जाती कहाँ? अरबों न्यूरॉन लगातार एक-दूसरे को सिग्नल भेजते रहते हैं... इसी में सबसे ज़्यादा खर्च होता है!",
+   "en": "And where does that energy go? Billions of neurons keep sending each other signals... that's where most of it is spent!",
+   "units": [
+    "[curious] और ये एनर्जी जाती कहाँ?",
+    "[serious] अरबों न्यूरॉन लगातार एक-दूसरे को सिग्नल भेजते रहते हैं... इसी में सबसे ज़्यादा खर्च होता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Herculano-Houzel, PNAS / PMC"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और जब तुम आराम कर रहे हो, तब भी? तब भी शरीर की करीब बीस प्रतिशत ऑक्सीजन, अकेला दिमाग़ ले लेता है! क्या बात है!",
+   "en": "And when you're resting? Even then, the brain alone takes about 20% of the body's oxygen! Kya baat hai!",
+   "units": [
+    "[curious] और जब तुम आराम कर रहे हो, तब भी?",
+    "[amazed] तब भी शरीर की करीब बीस प्रतिशत ऑक्सीजन, अकेला दिमाग़ ले लेता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NCBI Bookshelf (Basic Neurochemistry)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "वैज्ञानिक मानते हैं, यही बड़ा और भूखा दिमाग़ इंसान की सबसे बड़ी ताक़त बना... बस इसे चलाने के लिए, पेट भी भरा होना चाहिए!",
+   "en": "Scientists think this big, hungry brain became humans' greatest strength... it just needs a full stomach to run!",
+   "units": [
+    "[curious] वैज्ञानिक मानते हैं, यही बड़ा और भूखा दिमाग़ इंसान की सबसे बड़ी ताक़त बना...",
+    "[playfully] बस इसे चलाने के लिए, पेट भी भरा होना चाहिए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Smithsonian Human Origins"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई बोले, दिमाग़ मत खाओ... बोलना: दिमाग़ तो ख़ुद सबसे ज़्यादा खाता है!",
+   "en": "So next time someone says 'don't eat my brain'... say: the brain itself is the biggest eater!",
+   "units": [
+    "[playfully] तो अगली बार कोई बोले, दिमाग़ मत खाओ...",
+    "[excited] बोलना: दिमाग़ तो ख़ुद सबसे ज़्यादा खाता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तुम्हारा दिमाग़ शरीर के वज़न का सिर्फ़ दो प्रतिशत है... पर बीस प्रतिशत एनर्जी खा जाता है!",
+   "en": "Your brain is 2% of your weight but eats 20% of your energy!",
+   "card": [
+    "DIMAAG: 2% VAZAN",
+    "20% ENERGY!"
+   ]
+  },
+  {
+   "hi": "[amazed] सोते हुए भी तुम्हारा दिमाग़ शरीर की बीस प्रतिशत ऑक्सीजन ले लेता है!",
+   "en": "Even at rest your brain takes 20% of your oxygen!",
+   "card": [
+    "AARAAM MEIN BHI",
+    "20% OXYGEN!"
+   ]
+  },
+  {
+   "hi": "[playfully] 'दिमाग़ मत खाओ' बोलते हो? दिमाग़ ख़ुद सबसे बड़ा खाऊ है!",
+   "en": "'Don't eat my brain'? The brain is the biggest eater!",
+   "card": [
+    "DIMAAG MAT KHAAO?",
+    "DIMAAG KHUD KHAATA HAI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "DIMAAG: 2% VAZAN",
+  "stamp": "20% ENERGY!",
+  "line": "Your brain eats 20% of your energy",
+  "badge": "DIMAAG KA KHEL",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Smart, electric, curious underscore for a brain-energy short: pulsing synth arpeggios like firing neurons over a soft beat, a sense of buzzing activity growing through the 'billions of neurons' section, a calm breathy pad that blooms into a bright swell at the 'even at rest, 20% of your oxygen' reveal around 30 seconds, ending playful and witty. No vocals."
+ },
+ "avoid": [
+  "'thinking hard burns lots of calories'",
+  "the 50% glucose outlier",
+  "the 10% brain myth (that's R005)"
+ ],
+ "verify_note": "Brain ~2% of body weight, ~20% of resting energy (BioNumbers, PMC) and ~20% of oxygen (NCBI); cost driven by neurons signalling; big hungry brain linked to human success (Smithsonian).",
+ "caption": "Tumhara dimaag sharir ke vazan ka sirf 2% hai... par 20% energy kha jaata hai! 🧠⚡\n\n⚖️ 70 kilo ke insaan ka dimaag bas ~1.4 kilo, phir bhi har 5 unit energy mein se 1 dimaag ki! Arabon neurons lagaataar signal bhejte rehte hain. Aur aaraam karte hue bhi dimaag sharir ki ~20% oxygen le leta hai.\n\nSources: Harvard BioNumbers, NCBI, PMC, Smithsonian Human Origins.\n\nComment karo: kisi ne tumhara 'dimaag khaaya' aaj? 😄👇",
+ "youtube_title": "Dimaag 2% Vazan, 20% Energy! 🧠 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Aaj kisne dimaag khaaya? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DimaagKaKhel",
+  "#Brain",
+  "#Science",
+  "#HumanBody",
+  "#HindiFacts"
+ ],
+ "media": []
+}
