@@ -1,0 +1,220 @@
+{
+ "reel": "R063",
+ "title": "Snakes & Ladders aur Ludo: dono India ke khel!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Indian Culture portal (Govt of India) · Scroll · PBS",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Indian Culture portal (Govt of India) · Scroll · PBS",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Kisne Banaya?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Snakes and Ladders descends from the Indian game Gyan Chaupar / Moksha Patam (exact origins debated)",
+   "ref": "Indian Culture portal (Govt of India); Scroll",
+   "sources": [
+    "https://indianculture.gov.in/timeless-trends/games/title=Gyan-Chaupar/nid=3000412",
+    "https://scroll.in/article/972864/gyan-chaupar-to-snakes-and-ladders-how-a-game-about-a-karmic-journey-became-a-plaything-for-kids"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The board taught karma: ladders as virtues, snakes as vices, the final square as moksha",
+   "ref": "Scroll; Deccan Herald",
+   "sources": [
+    "https://scroll.in/article/972864/gyan-chaupar-to-snakes-and-ladders-how-a-game-about-a-karmic-journey-became-a-plaything-for-kids",
+    "https://www.deccanherald.com/features/an-indian-game-that-transfixed-victorian-england-1230460.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "British officers brought it to England in the 19th century, where it became a children's game",
+   "ref": "Scroll; Country Life",
+   "sources": [
+    "https://www.countrylife.co.uk/luxury/art-and-antiques/curious-questions-where-did-the-snakes-and-ladders-board-game-come-from"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Ludo/Parcheesi derive from the Indian game Pachisi; Fatehpur Sikri has a courtyard laid out as a Pachisi board ('Pachisi Court')",
+   "ref": "PBS; Archnet; Lonely Planet",
+   "sources": [
+    "https://www.pbs.org/thestoryofindia/gallery/photos/15.html",
+    "https://next.archnet.org/sites/6438",
+    "https://www.lonelyplanet.com/pois/1294056"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "साँप-सीढ़ी और लूडो... दोनों खेल, भारत ने दुनिया को दिए!",
+   "en": "Snakes & Ladders and Ludo... both games were India's gift to the world!",
+   "units": [
+    "[excited] साँप-सीढ़ी और लूडो...",
+    "[amazed] दोनों खेल, भारत ने दुनिया को दिए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SAANP-SEEDHI + LUDO",
+     null
+    ],
+    [
+     "DONO INDIA KE!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "साँप-सीढ़ी का पुराना नाम था... ज्ञान चौपड़, या मोक्ष पटम!",
+   "en": "The old form of Snakes & Ladders was called Gyan Chaupar, or Moksha Patam.",
+   "units": [
+    "[curious] साँप-सीढ़ी का पुराना नाम था...",
+    "[playfully] ज्ञान चौपड़, या मोक्ष पटम!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Indian Culture portal (Govt of India) · Scroll"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "ये कर्म का सबक सिखाता था... सीढ़ी यानी अच्छे काम, साँप यानी बुराइयाँ... और आख़िरी ख़ाना, मोक्ष!",
+   "en": "It taught a lesson of karma: ladders were good deeds, snakes were vices, and the last square was moksha.",
+   "units": [
+    "[curious] ये कर्म का सबक सिखाता था...",
+    "[excited] सीढ़ी यानी अच्छे काम, साँप यानी बुराइयाँ... और आख़िरी ख़ाना, मोक्ष!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Scroll · Deccan Herald"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "उन्नीसवीं सदी में अंग्रेज़ इसे इंग्लैंड ले गए... और आत्मा का सबक, बन गया बच्चों का खेल! क्या बात है!",
+   "en": "In the 19th century the British took it to England... and a lesson about the soul became a kids' game! Kya baat hai!",
+   "units": [
+    "[curious] उन्नीसवीं सदी में अंग्रेज़ इसे इंग्लैंड ले गए...",
+    "[amazed] और आत्मा का सबक, बन गया बच्चों का खेल!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Scroll · Country Life",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और लूडो आया है भारत के पचीसी से. फ़तेहपुर सीकरी में तो एक आँगन है, जिसे 'पचीसी कोर्ट' कहते हैं... पत्थर पे बना विशाल बोर्ड!",
+   "en": "And Ludo comes from India's Pachisi. At Fatehpur Sikri there's even a courtyard called the 'Pachisi Court', a giant board in stone!",
+   "units": [
+    "[curious] और लूडो आया है भारत के पचीसी से.",
+    "[excited] फ़तेहपुर सीकरी में तो एक आँगन है, जिसे 'पचीसी कोर्ट' कहते हैं... पत्थर पे बना विशाल बोर्ड!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "PBS · Archnet · Lonely Planet"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार साँप काटे, या गोटी कटे... याद रखना, ये खेल भारत के हैं!",
+   "en": "So next time a snake bites you or your piece gets cut... remember, these games are from India!",
+   "units": [
+    "[playfully] तो अगली बार साँप काटे, या गोटी कटे...",
+    "[excited] याद रखना, ये खेल भारत के हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] साँप-सीढ़ी और लूडो... दोनों खेल, भारत ने दुनिया को दिए!",
+   "en": "Snakes & Ladders and Ludo: both from India!",
+   "card": [
+    "SAANP-SEEDHI + LUDO",
+    "DONO INDIA KE!"
+   ]
+  },
+  {
+   "hi": "[curious] साँप-सीढ़ी असल में बच्चों का खेल नहीं, कर्म का सबक था!",
+   "en": "Snakes & Ladders was a lesson in karma!",
+   "card": [
+    "SAANP-SEEDHI =",
+    "KARMA KA SABAK!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SAANP-SEEDHI + LUDO",
+  "stamp": "DONO INDIA KE!",
+  "line": "Board games India gave the world",
+  "badge": "KISNE BANAYA?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Playful, folk-flavoured game-night underscore: dholak, rolling-dice percussion and a bouncy sarangi melody, a rising-ladder motif and a slithery snake slide, a cheeky lift at the 'became a kids' game' reveal around 30 seconds, fun for the loop. No vocals."
+ },
+ "avoid": [
+  "Akbar's living-pawn story as fact",
+  "a named inventor or exact century for Gyan Chaupar"
+ ],
+ "verify_note": "Gyan Chaupar/Moksha Patam → Snakes & Ladders, karma lesson, taken to England (Indian Culture portal, Scroll, Deccan Herald, Country Life); Pachisi → Ludo, Pachisi Court (PBS, Archnet).",
+ "caption": "Saanp-seedhi aur Ludo, dono khel Bharat ne duniya ko diye! 🐍🪜🎲\n\nSaanp-seedhi ka puraana roop tha Gyan Chaupar ya Moksha Patam: seedhi = achhe kaam, saanp = buraiyan, aakhri khaana = moksha! 1800s mein angrez ise England le gaye aur yeh bachchon ka khel ban gaya. Aur Ludo aaya Pachisi se; Fatehpur Sikri mein to 'Pachisi Court' naam ka patthar ka bada board hai!\n\nSources: Indian Culture portal (Govt of India), Scroll, Deccan Herald, Country Life, PBS, Archnet.\n\nComment karo: Ludo mein tumhara favourite rang? 👇",
+ "youtube_title": "Saanp-Seedhi Aur Ludo: Dono India Ke Khel! 🐍🎲 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Ludo ka favourite rang? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KisneBanaya",
+  "#SnakesAndLadders",
+  "#Ludo",
+  "#History",
+  "#HindiFacts"
+ ],
+ "media": []
+}
