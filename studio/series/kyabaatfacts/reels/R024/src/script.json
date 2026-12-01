@@ -1,0 +1,241 @@
+{
+ "reel": "R024",
+ "title": "₹ symbol kisne banaya?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Know India (Govt of India) · IMF Finance & Development · NPR",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Know India (Govt of India) · IMF Finance & Development · NPR",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Kisne Banaya?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "India had no graphic currency symbol before the ₹ sign was adopted in 2010 (the rupee was written as Rs/Re)",
+   "ref": "Know India (Govt of India); India.com",
+   "sources": [
+    "https://knowindia.india.gov.in/national-identity-elements/currency-symbol.php",
+    "https://www.india.com/business/who-gave-symbol-of-rupee-d-udaya-kumar-iit-bombayindia-had-no-currency-symbol-before-2010-dr-manmohan-singh-upa-7949494/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A public competition launched in 2009 received over 3,000 entries, short-listed to five",
+   "ref": "IMF Finance & Development; NPR",
+   "sources": [
+    "https://www.imf.org/external/pubs/ft/fandd/2015/12/currency.htm",
+    "https://www.npr.org/sections/thetwo-way/2010/07/15/128535437/currency"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The winning design was by D. Udaya Kumar, then of IIT Bombay; the Union Cabinet approved it on 15 July 2010",
+   "ref": "NPR; IMF; Wikipedia summary",
+   "sources": [
+    "https://www.npr.org/sections/thetwo-way/2010/07/15/128535437/currency",
+    "https://www.imf.org/external/pubs/ft/fandd/2015/12/currency.htm",
+    "https://en.wikipedia.org/wiki/Indian_rupee_sign"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The sign is an amalgam of the Devanagari 'Ra' (र) and the Roman capital 'R'",
+   "ref": "Know India (Govt of India)",
+   "sources": [
+    "https://knowindia.india.gov.in/national-identity-elements/currency-symbol.php"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The two parallel lines at the top represent the national flag and the 'equal to' sign",
+   "ref": "Know India (Govt of India); IMF",
+   "sources": [
+    "https://knowindia.india.gov.in/national-identity-elements/currency-symbol.php",
+    "https://www.imf.org/external/pubs/ft/fandd/2015/12/currency.htm"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "ये रुपये का निशान... दो हज़ार दस से पहले था ही नहीं! तो इसे बनाया किसने?",
+   "en": "This rupee sign... didn't even exist before 2010! So who made it?",
+   "units": [
+    "[excited] ये रुपये का निशान... दो हज़ार दस से पहले था ही नहीं!",
+    "[curious] तो इसे बनाया किसने?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "₹ 2010 SE PEHLE THA HI NAHI!",
+     null
+    ],
+    [
+     "BANAYA KISNE?",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "Know India (Govt of India)",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "दो हज़ार नौ में सरकार ने एक मुक़ाबला रखा: रुपये के लिए एक निशान बनाओ! तीन हज़ार से ज़्यादा डिज़ाइन आए!",
+   "en": "In 2009 the government held a contest: design a sign for the rupee! Over 3,000 designs came in!",
+   "units": [
+    "[curious] दो हज़ार नौ में सरकार ने एक मुक़ाबला रखा: रुपये के लिए एक निशान बनाओ!",
+    "[amazed] तीन हज़ार से ज़्यादा डिज़ाइन आए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "IMF Finance & Development · NPR"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और जीता... आईआईटी बॉम्बे का एक स्टूडेंट, डी. उदय कुमार! पंद्रह जुलाई दो हज़ार दस को, केंद्रीय मंत्रिमंडल ने उनका डिज़ाइन चुन लिया.",
+   "en": "And the winner... an IIT Bombay student, D. Udaya Kumar! On 15 July 2010, the Union Cabinet chose his design.",
+   "units": [
+    "[curious] और जीता... आईआईटी बॉम्बे का एक स्टूडेंट, डी. उदय कुमार!",
+    "[serious] पंद्रह जुलाई दो हज़ार दस को, केंद्रीय मंत्रिमंडल ने उनका डिज़ाइन चुन लिया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NPR · IMF"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "अब ग़ौर से देखो... इसमें हिंदी का 'र' भी है, और अंग्रेज़ी का 'आर' भी! एक निशान, दो लिपियाँ! क्या बात है!",
+   "en": "Now look closely... it has the Hindi 'र' and the English 'R'! One sign, two scripts! Kya baat hai!",
+   "units": [
+    "[curious] अब ग़ौर से देखो... इसमें हिंदी का 'र' भी है, और अंग्रेज़ी का 'आर' भी!",
+    "[amazed] एक निशान, दो लिपियाँ!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Know India (Govt of India)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और ऊपर की दो लाइनें? सरकार के मुताबिक़, ये तिरंगे की याद दिलाती हैं... और बराबरी का निशान भी हैं.",
+   "en": "And the two lines on top? According to the government, they recall the tricolour... and are also an 'equals' sign.",
+   "units": [
+    "[curious] और ऊपर की दो लाइनें?",
+    "[serious] सरकार के मुताबिक़, ये तिरंगे की याद दिलाती हैं... और बराबरी का निशान भी हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Know India · IMF"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार रुपये का निशान लिखो... याद रखना, ये एक स्टूडेंट का डिज़ाइन है, जिसे पूरे देश ने अपनाया!",
+   "en": "So next time you write the rupee sign... remember, it's a student's design that the whole country adopted!",
+   "units": [
+    "[playfully] तो अगली बार रुपये का निशान लिखो...",
+    "[excited] याद रखना, ये एक स्टूडेंट का डिज़ाइन है, जिसे पूरे देश ने अपनाया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] ये रुपये का निशान... दो हज़ार दस से पहले था ही नहीं!",
+   "en": "The rupee sign didn't exist before 2010!",
+   "card": [
+    "₹ 2010 SE PEHLE THA HI NAHI!",
+    "BANAYA KISNE?"
+   ]
+  },
+  {
+   "hi": "[amazed] रुपये के निशान में हिंदी का 'र' और अंग्रेज़ी का 'आर'... दोनों छुपे हैं!",
+   "en": "The rupee sign hides both 'र' and 'R'!",
+   "card": [
+    "₹ MEIN CHHUPE HAIN",
+    "र + R!"
+   ]
+  },
+  {
+   "hi": "[curious] रुपये का निशान एक स्टूडेंट ने बनाया था... सुनो कैसे!",
+   "en": "A student designed the rupee sign!",
+   "card": [
+    "₹ KA DESIGNER",
+    "EK STUDENT!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "₹ KISNE BANAYA?",
+  "stamp": "EK STUDENT NE!",
+  "line": "The story of the rupee sign",
+  "badge": "KISNE BANAYA?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Proud, light and inspiring underscore for a short about a student who designed India's rupee sign: warm sitar and piano over soft strings and a gentle beat, a hopeful build through the contest and the student's win, a bright 'aha' swell at the 'Hindi ra and English R together' reveal around 30 seconds, ending warm and patriotic without being heavy. No vocals."
+ },
+ "avoid": [
+  "the unverified '3,331 entries'",
+  "the prize amount (unsourced)",
+  "photos of the designer",
+  "photos of notes/coins"
+ ],
+ "verify_note": "No rupee symbol before 2010; 2009 contest, >3,000 entries; D. Udaya Kumar (IIT Bombay); Cabinet approval 15 Jul 2010; र + R; top lines = tricolour + equals sign (Know India).",
+ "caption": "₹ ka nishaan 2010 se pehle tha hi nahi! Banaya kisne? ✏️\n\n🎓 2009 mein sarkar ne mukaabla rakha, 3,000 se zyada design aaye. Jeeta IIT Bombay ke student D. Udaya Kumar ne, aur 15 July 2010 ko Cabinet ne mohar laga di. Isme Hindi ka 'र' bhi hai aur English ka 'R' bhi! Upar ki do line tirange aur barabari (=) ka nishaan hain.\n\nSources: Know India (Govt of India), IMF, NPR.\n\nComment karo: tumne ye 'र + R' pehle notice kiya tha? 👇",
+ "youtube_title": "₹ Symbol Kisne Banaya? Ek Student Ne! ✏️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "'र + R' pehle notice kiya tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KisneBanaya",
+  "#Rupee",
+  "#India",
+  "#Design",
+  "#HindiFacts"
+ ],
+ "media": []
+}
