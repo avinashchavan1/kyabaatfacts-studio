@@ -48,7 +48,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R052 | Kaagaz ko 42 baar modo toh chand tak pahunch jaaye! | Numbers Ka Jaadu | **prepared** (no photos: the maths is the visual) |
 | R053 | Bharat ki pehli film: Raja Harishchandra (1913) | Bharat Ka Pehla | **prepared** (no photos: stills show actors; drawn film strip) |
 | R054 | Agar duniya ke saare log ek saath jump karein toh? | Agar Aisa Ho Toh? | **prepared** (no photos: thought experiment) |
-| R055 | Flamingo gulabi kyun hote hain? Khaane ki wajah se! | Jaanwaron Ki Duniya | todo |
+| R055 | Flamingo gulabi kyun hote hain? Khaane ki wajah se! | Jaanwaron Ki Duniya | **prepared** (photos TODO: chick, flock) |
 | R056 | Meghalaya ke zinda pul - roots se bane bridge | Desh Ke Ajoobe | from L01 |
 | R057 | Goldfish ki memory 3 second? | Myth or Fact? | todo |
 | R058 | GPS ko sahi chalne ke liye Einstein ki theory chahiye! | Tech Ka Jaadu | todo |
