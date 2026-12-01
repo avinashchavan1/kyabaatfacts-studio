@@ -69,7 +69,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R073 | Haathi aaine mein khud ko pehchaan lete hain | Jaanwaron Ki Duniya | **prepared** (photos TODO: elephant) |
 | R074 | Ladakh ki Magnetic Hill: gaadi upar kyun chadhti hai? | Desh Ke Ajoobe | **prepared** (no photos: viewpoint has signage) |
 | R075 | Saand laal rang se bhadakta hai? Myth! | Myth or Fact? | **prepared** (no photos: bullfight photos show people) |
-| R076 | Wi-Fi ka 'Fi' kisi cheez ka short form nahi hai! | Tech Ka Jaadu | todo |
+| R076 | Wi-Fi ka 'Fi' kisi cheez ka short form nahi hai! | Tech Ka Jaadu | **prepared** (no photos: logos are trademarks) |
 | R077 | Paani mein ungliyan sikud kyun jaati hain? | Sharir Ka Sach | todo |
 | R078 | Sher Shah Suri: the man who gave us the 'Rupiya' | Itihaas Ke Raaz | todo |
 | R079 | Mariana Trench mein Everest daal do, phir bhi upar 2 km paani! | Duniya Ke Record | todo |

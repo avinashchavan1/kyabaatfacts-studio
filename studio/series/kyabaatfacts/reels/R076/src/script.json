@@ -1,0 +1,210 @@
+{
+ "reel": "R076",
+ "title": "Wi-Fi ka 'Fi' kisi cheez ka short form nahi hai!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Boing Boing (Phil Belanger, 2005) · Boing Boing (Phil Belanger) · Boing Boing",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Boing Boing (Phil Belanger, 2005) · Boing Boing (Phil Belang",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Tech Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Wi-Fi is not an acronym for 'wireless fidelity'; it has no meaning (Phil Belanger, Wi-Fi Alliance founding member)",
+   "ref": "Boing Boing (Phil Belanger, 2005); Merriam-Webster",
+   "sources": [
+    "https://boingboing.net/2005/11/08/wifi-isnt-short-for-.html",
+    "https://www.merriam-webster.com/wordplay/what-does-wi-fi-really-mean"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The technology was known as IEEE 802.11b Direct Sequence; the group chose the name from ten proposed by Interbrand, a play on Hi-Fi",
+   "ref": "Boing Boing (Phil Belanger)",
+   "sources": [
+    "https://boingboing.net/2005/11/08/wifi-isnt-short-for-.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The tagline 'The Standard for Wireless Fidelity' was added later; Belanger called it a mistake that confused people; it was dropped",
+   "ref": "Boing Boing; Mental Floss",
+   "sources": [
+    "https://boingboing.net/2005/11/08/wifi-isnt-short-for-.html",
+    "https://www.mentalfloss.com/technology/what-does-wi-fi-stand-for"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुम्हें लगता है Wi-Fi का मतलब है 'वायरलेस फ़िडेलिटी'? ग़लत! Wi-Fi किसी चीज़ का शॉर्ट फ़ॉर्म है ही नहीं!",
+   "en": "You think Wi-Fi means 'Wireless Fidelity'? Wrong! Wi-Fi doesn't stand for anything at all!",
+   "units": [
+    "[excited] तुम्हें लगता है Wi-Fi का मतलब है 'वायरलेस फ़िडेलिटी'? ग़लत!",
+    "[amazed] Wi-Fi किसी चीज़ का शॉर्ट फ़ॉर्म है ही नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "WI-FI = WIRELESS FIDELITY?",
+     null
+    ],
+    [
+     "KUCH BHI NAHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "इस टेक्नोलॉजी का असली नाम था... 'IEEE 802.11b डायरेक्ट सीक्वेंस'! बोलो, कौन याद रखे?",
+   "en": "The technology's real name was very boring: 'IEEE 802.11b Direct Sequence'!",
+   "units": [
+    "[curious] इस टेक्नोलॉजी का असली नाम था...",
+    "[playfully] 'IEEE 802.11b डायरेक्ट सीक्वेंस'! बोलो, कौन याद रखे?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Boing Boing (Phil Belanger, 2005)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "तो इसके पीछे के ग्रुप ने, जो आज Wi-Fi Alliance है, एक ब्रांडिंग कंपनी को बुलाया, इंटरब्रांड. उसने दस नाम सुझाए!",
+   "en": "So the group behind it, now the Wi-Fi Alliance, hired a branding company, Interbrand, which suggested ten names.",
+   "units": [
+    "[curious] तो इसके पीछे के ग्रुप ने, जो आज Wi-Fi Alliance है, एक ब्रांडिंग कंपनी को बुलाया, इंटरब्रांड.",
+    "[excited] उसने दस नाम सुझाए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Boing Boing (Phil Belanger)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "उन्होंने चुना 'Wi-Fi'... 'हाई-फ़ाई' जैसा मज़ेदार नाम. संस्थापक सदस्य फ़िल बेलांजर ने कहा: 'Wi-Fi का कोई मतलब नहीं. ये शॉर्ट फ़ॉर्म नहीं है!' क्या बात है!",
+   "en": "They picked 'Wi-Fi', a catchy play on 'Hi-Fi'. Founding member Phil Belanger said: 'Wi-Fi doesn't stand for anything. There is no meaning.' Kya baat hai!",
+   "units": [
+    "[curious] उन्होंने चुना 'Wi-Fi'... 'हाई-फ़ाई' जैसा मज़ेदार नाम.",
+    "[amazed] संस्थापक सदस्य फ़िल बेलांजर ने कहा: 'Wi-Fi का कोई मतलब नहीं. ये शॉर्ट फ़ॉर्म नहीं है!'",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Boing Boing (Phil Belanger) · Merriam-Webster",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "बाद में किसी ने टैगलाइन जोड़ दी, 'द स्टैंडर्ड फ़ॉर वायरलेस फ़िडेलिटी'... और वहीं से कन्फ़्यूज़न शुरू! बेलांजर ने इसे ग़लती कहा.",
+   "en": "Later someone added the tagline 'The Standard for Wireless Fidelity'... and that's where the confusion started! Belanger called it a mistake.",
+   "units": [
+    "[curious] बाद में किसी ने टैगलाइन जोड़ दी, 'द स्टैंडर्ड फ़ॉर वायरलेस फ़िडेलिटी'...",
+    "[playfully] और वहीं से कन्फ़्यूज़न शुरू! बेलांजर ने इसे ग़लती कहा."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Boing Boing · Mental Floss"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार Wi-Fi का पासवर्ड माँगो... याद रखना, इस नाम का कोई मतलब ही नहीं!",
+   "en": "So next time you ask for the Wi-Fi password... remember, the name means nothing!",
+   "units": [
+    "[playfully] तो अगली बार Wi-Fi का पासवर्ड माँगो...",
+    "[excited] याद रखना, इस नाम का कोई मतलब ही नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] Wi-Fi का मतलब 'वायरलेस फ़िडेलिटी'? ग़लत!",
+   "en": "Wi-Fi = Wireless Fidelity? Wrong!",
+   "card": [
+    "WI-FI = WIRELESS FIDELITY?",
+    "KUCH BHI NAHI!"
+   ]
+  },
+  {
+   "hi": "[amazed] Wi-Fi नाम का कोई मतलब ही नहीं है!",
+   "en": "The name Wi-Fi means nothing!",
+   "card": [
+    "WI-FI KA MATLAB?",
+    "ZERO!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "WI-FI = WIRELESS FIDELITY?",
+  "stamp": "KUCH BHI NAHI!",
+  "line": "Wi-Fi doesn't stand for anything",
+  "badge": "TECH KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Quirky, upbeat tech underscore: bubbly synth blips, a bouncy electro beat and a modem-like chirp motif, playful build through the boring-name joke, a funny 'no meaning' reveal sting and bright lift around 30 seconds, fun for the loop. No vocals."
+ },
+ "avoid": [
+  "Wi-Fi logo images",
+  "a naming year (sources disagree)"
+ ],
+ "verify_note": "Not an acronym, Interbrand's 10 names, 802.11b DS, Hi-Fi pun, tagline later called a mistake (Boing Boing/Belanger, Merriam-Webster, Mental Floss).",
+ "caption": "Wi-Fi ka matlab 'Wireless Fidelity'? Galat! Wi-Fi kisi cheez ka short form hai hi nahi! 📶🤯\n\nAsli naam tha 'IEEE 802.11b Direct Sequence'. Toh group ne branding company Interbrand ko bulaaya, jisne 10 naam sujhaaye, aur chuna gaya 'Wi-Fi', 'Hi-Fi' jaisa catchy naam. Founding member Phil Belanger ne kaha: 'Wi-Fi doesn't stand for anything.' 'Wireless Fidelity' wali tagline baad mein judi, aur unhone use galti kaha!\n\nSources: Boing Boing (Phil Belanger), Merriam-Webster, Mental Floss.\n\nComment karo: tumhara Wi-Fi ka naam kya hai? 😄👇",
+ "youtube_title": "Wi-Fi Ka Matlab Kya Hai? Kuch Bhi Nahi! 📶 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhare Wi-Fi ka naam? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#TechKaJaadu",
+  "#WiFi",
+  "#Tech",
+  "#Facts",
+  "#HindiFacts"
+ ],
+ "media": []
+}
