@@ -15,7 +15,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R019 | UPI payment 2 second mein kaise pahunch jaata hai? | Tech Ka Jaadu | **prepared** (art done) |
 | R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (photos TODO: soda, pig) |
 | R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | **prepared** (photos TODO: golconda, replica, tower) |
-| R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | todo |
+| R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | **prepared** (photos TODO: hills, knup) |
 | R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | todo |
 | R024 | ₹ symbol kisne banaya? | Kisne Banaya? | todo |
 | R025 | Chandrayaan-3: India first at the Moon's south pole | Antriksh | todo |

@@ -1,0 +1,248 @@
+{
+ "reel": "R022",
+ "title": "Mawsynram: duniya ki sabse geeli jagah",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "WMO Weather & Climate Extremes Archive · arithmetic from the WMO figure · Britannica · IMD figures as reported (Wikipedia summary) · Ministry of Culture, Govt of India (exhibit of the week 167) · DNA India (IMD)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "WMO Weather & Climate Extremes Archive · arithmetic from the",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Duniya Ke Record",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "WMO lists Mawsynram's average annual rainfall as 11,872 mm (based on 1941-1979 records)",
+   "ref": "WMO Weather & Climate Extremes Archive",
+   "sources": [
+    "https://wmo.int/asu-map?map=Rain_041",
+    "https://www.britannica.com/place/Mawsynram"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "11.87 m of standing water would cover about a four-storey building (~3 m a storey; simple arithmetic)",
+   "ref": "arithmetic from the WMO figure",
+   "sources": [
+    "https://wmo.int/asu-map?map=Rain_041"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Moist monsoon winds from the Bay of Bengal are forced up by the Khasi Hills and drop their rain there",
+   "ref": "Britannica; Phys.org",
+   "sources": [
+    "https://www.britannica.com/place/Mawsynram",
+    "https://phys.org/news/2016-10-wettest-earth.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "On 17 June 2022 Mawsynram received 1,003.2 mm of rain in 24 hours",
+   "ref": "IMD figures as reported (Wikipedia summary)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mawsynram"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The knup is a Khasi bamboo rain shield worn on the back, covering it to the waist, keeping hands free for field work",
+   "ref": "Ministry of Culture, Govt of India (exhibit of the week 167)",
+   "sources": [
+    "https://www.indiaculture.gov.in/exhibit-week-167-10th-16th-august-2023",
+    "https://meghalayatourism.in/explore/about-meghalaya/art-handicrafts/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The 'wettest place' title is disputed: Cherrapunji (Sohra) per IMD data, and Lloró, Colombia",
+   "ref": "DNA India (IMD); WMO",
+   "sources": [
+    "https://www.dnaindia.com/india/report-cherrapunji-still-the-wettest-place-on-earth-1888909",
+    "https://www.wikiwand.com/en/articles/Mawsynram"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "भारत में एक गाँव है, जहाँ साल भर में करीब बारह मीटर बारिश होती है! नाम है मॉसिनराम... मेघालय में.",
+   "en": "There's a village in India that gets about 12 metres of rain a year! It's called Mawsynram... in Meghalaya.",
+   "units": [
+    "[excited] भारत में एक गाँव है, जहाँ साल भर में करीब बारह मीटर बारिश होती है!",
+    "[curious] नाम है मॉसिनराम... मेघालय में."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SAAL MEIN ~12 METER BAARISH!",
+     null
+    ],
+    [
+     "MAWSYNRAM",
+     "#FF4B3E"
+    ]
+   ],
+   "cite": "WMO weather records",
+   "min": 3.0
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "विश्व मौसम संगठन के रिकॉर्ड में, यहाँ की औसत सालाना बारिश... ग्यारह हज़ार आठ सौ बहत्तर मिलीमीटर! सोचो, अगर ये पानी कहीं न बहे... तो चार मंज़िल की बिल्डिंग डूब जाए!",
+   "en": "In the World Meteorological Organization's records, its average yearly rain is 11,872 millimetres! Imagine if that water never drained... a four-storey building would go under!",
+   "units": [
+    "[curious] विश्व मौसम संगठन के रिकॉर्ड में, यहाँ की औसत सालाना बारिश... ग्यारह हज़ार आठ सौ बहत्तर मिलीमीटर!",
+    "[amazed] सोचो, अगर ये पानी कहीं न बहे... तो चार मंज़िल की बिल्डिंग डूब जाए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "WMO (1941-1979 average)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "वजह? बंगाल की खाड़ी से आने वाली नम हवाएँ... खासी पहाड़ियों से टकराती हैं, ऊपर उठती हैं, और यहीं बरस जाती हैं.",
+   "en": "Why? Moist winds from the Bay of Bengal... hit the Khasi Hills, rise up, and pour down right here.",
+   "units": [
+    "[curious] वजह? बंगाल की खाड़ी से आने वाली नम हवाएँ...",
+    "[serious] खासी पहाड़ियों से टकराती हैं, ऊपर उठती हैं, और यहीं बरस जाती हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Phys.org"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और सत्रह जून दो हज़ार बाईस को... सिर्फ़ चौबीस घंटे में, एक मीटर से ज़्यादा बारिश! क्या बात है!",
+   "en": "And on 17 June 2022... more than a metre of rain in just 24 hours! Kya baat hai!",
+   "units": [
+    "[curious] और सत्रह जून दो हज़ार बाईस को...",
+    "[amazed] सिर्फ़ चौबीस घंटे में, एक मीटर से ज़्यादा बारिश!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "IMD via reports (1,003.2 mm in 24 h)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इसलिए यहाँ लोग छाता नहीं, नुप पहनते हैं... बाँस का बना कवच, जो पीठ ढक लेता है. हाथ भी खाली, और खेत का काम भी चालू!",
+   "en": "That's why people here don't carry umbrellas, they wear a knup... a bamboo shield that covers the back. Hands free, and the farm work goes on!",
+   "units": [
+    "[playfully] इसलिए यहाँ लोग छाता नहीं, नुप पहनते हैं... बाँस का बना कवच, जो पीठ ढक लेता है.",
+    "[curious] हाथ भी खाली, और खेत का काम भी चालू!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Ministry of Culture, Govt of India"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "वैसे पास का चेरापूंजी भी इस ख़िताब का दावेदार है. तो अगली बार बारिश से परेशान हो, तो याद करना... मॉसिनराम वाले बारह मीटर झेलते हैं!",
+   "en": "Mind you, nearby Cherrapunji also claims the title. So next time the rain bothers you, remember... Mawsynram puts up with 12 metres!",
+   "units": [
+    "[serious] वैसे पास का चेरापूंजी भी इस ख़िताब का दावेदार है.",
+    "[playfully] तो अगली बार बारिश से परेशान हो, तो याद करना... मॉसिनराम वाले बारह मीटर झेलते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "IMD via DNA India"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] भारत में एक गाँव है, जहाँ साल भर में करीब बारह मीटर बारिश होती है!",
+   "en": "An Indian village gets about 12 metres of rain a year!",
+   "card": [
+    "SAAL MEIN ~12 METER BAARISH!",
+    "MAWSYNRAM"
+   ]
+  },
+  {
+   "hi": "[amazed] एक दिन में एक मीटर बारिश! ये हुआ था भारत के एक गाँव में!",
+   "en": "A metre of rain in one day, in an Indian village!",
+   "card": [
+    "EK DIN MEIN",
+    "1 METER BAARISH!"
+   ]
+  },
+  {
+   "hi": "[playfully] यहाँ लोग छाता नहीं, बाँस का कवच पहनते हैं... क्योंकि बारिश रुकती ही नहीं!",
+   "en": "Here people wear bamboo shields, not umbrellas!",
+   "card": [
+    "CHHAATA NAHI",
+    "BAMBOO KA KAVACH!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "4.0s",
+  "hook": "SAAL MEIN 12 METER BAARISH!",
+  "stamp": "MAWSYNRAM",
+  "line": "The wettest place on Earth is in India",
+  "badge": "DUNIYA KE RECORD",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Lush, rainy, uplifting underscore with Northeast Indian colour: soft rain-like marimba droplets, bamboo flute and gentle hand percussion, building with rolling thunder-like drums as the monsoon winds hit the hills around 15-20 seconds, a big bright joyful swell at the 'over a metre in 24 hours' reveal around 30 seconds, then a playful folk-flavoured groove for the knup and ending. No vocals."
+ },
+ "avoid": [
+  "calling it the undisputed wettest place",
+  "the unverified 26,461 mm 12-month figure in narration",
+  "faces of villagers in photos"
+ ],
+ "verify_note": "Mawsynram avg 11,872 mm/yr (WMO, 1941-79); title disputed (Cherrapunji, Lloró); orographic rain from Bay of Bengal winds on the Khasi Hills; 1,003.2 mm in 24 h on 17 Jun 2022 (confirm IMD); knup bamboo back-shield.",
+ "caption": "Bharat ke ek gaon mein saal bhar mein lagbhag 12 meter baarish hoti hai! 🌧️\n\n☔ Mawsynram, Meghalaya: WMO ke record mein average 11,872 mm saal ka. Bay of Bengal ki nam hawa Khasi pahaadon se takraati hai aur yahin baras jaati hai. 17 June 2022 ko 24 ghante mein 1 meter se zyada! Log chhaata nahi, bamboo ka 'knup' pehente hain. (Cherrapunji bhi is khitaab ka daavedaar hai.)\n\nSources: WMO, Britannica, Ministry of Culture (Govt of India), IMD.\n\nComment karo: tumhare shehar mein sabse zyada baarish kab hui thi? 👇",
+ "youtube_title": "Duniya Ki Sabse Geeli Jagah India Mein! 🌧️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhare shehar mein sabse zyada baarish? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DuniyaKeRecord",
+  "#Mawsynram",
+  "#Meghalaya",
+  "#Rain",
+  "#HindiFacts"
+ ],
+ "media": []
+}
