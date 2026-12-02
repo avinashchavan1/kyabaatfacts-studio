@@ -1,0 +1,220 @@
+{
+ "reel": "R131",
+ "title": "Chewing gum 7 saal pet mein rehti hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Mayo Clinic · Cleveland Clinic · Duke Health · McGill OSS",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Mayo Clinic · Cleveland Clinic · Duke Health · McGill OSS",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Myth or Fact?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The seven-year claim is folklore",
+   "ref": "Mayo Clinic; Scientific American",
+   "sources": [
+    "https://newsnetwork.mayoclinic.org/?p=214461",
+    "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Gum base is indigestible",
+   "ref": "Cleveland Clinic; Healthline",
+   "sources": [
+    "https://health.clevelandclinic.org/what-happens-when-you-swallow-gum/",
+    "https://healthline.com/health/how-long-does-gum-take-to-digest"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It travels through the gut like food and is excreted, usually within a few days",
+   "ref": "Duke Health; Healthline; McGill OSS",
+   "sources": [
+    "https://www.dukehealth.org/blog/myth-or-fact-it-takes-seven-years-digest-chewing-gum",
+    "https://healthline.com/health/how-long-does-gum-take-to-digest",
+    "https://www.mcgill.ca/oss/node/7987"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Swallowing large amounts regularly can rarely cause blockages, especially in children",
+   "ref": "McGill OSS; KidsHealth",
+   "sources": [
+    "https://www.mcgill.ca/oss/node/7987",
+    "https://kidshealth.org/en/parents/swallowed-gum.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "निगली हुई च्युइंग गम, सात साल पेट में रहती है? नहीं! ये मिथक है.",
+   "en": "Swallowed chewing gum stays in your stomach for 7 years? No! It's a myth.",
+   "units": [
+    "[excited] निगली हुई च्युइंग गम, सात साल पेट में रहती है? नहीं! ये मिथक है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "CHEWING GUM",
+     null
+    ],
+    [
+     "7 SAAL PET MEIN? MYTH!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "सच ये है: गम का बेस, सच में पचता नहीं. शरीर उसे तोड़ नहीं पाता.",
+   "en": "Here's the truth: the gum base really can't be digested. Your body can't break it down.",
+   "units": [
+    "[curious] सच ये है: गम का बेस, सच में पचता नहीं.",
+    "[curious] शरीर उसे तोड़ नहीं पाता."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Cleveland Clinic · Healthline"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पर ना पचने का मतलब, अटक जाना नहीं! गम, बस खाने के रास्ते पर ही आगे बढ़ती है.",
+   "en": "But not digesting doesn't mean staying! Gum simply travels the same path as food.",
+   "units": [
+    "[playfully] पर ना पचने का मतलब, अटक जाना नहीं!",
+    "[excited] गम, बस खाने के रास्ते पर ही आगे बढ़ती है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Duke Health · Mayo Clinic"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "आमतौर पर, कुछ ही दिनों में बाहर निकल जाती है... बाक़ी न पचने वाली चीज़ों की तरह! क्या बात है!",
+   "en": "Usually, it comes out within a few days, just like other things your body can't digest! Kya baat hai!",
+   "units": [
+    "[curious] आमतौर पर, कुछ ही दिनों में बाहर निकल जाती है...",
+    "[amazed] बाक़ी न पचने वाली चीज़ों की तरह!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Healthline · McGill OSS",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "एक सावधानी: बहुत सारी गम बार-बार निगलना, ख़ासकर छोटे बच्चों के लिए, कभी-कभी रुकावट कर सकता है. तो थूक देना ही बेहतर!",
+   "en": "One caution: swallowing a lot of gum often, especially for small children, can rarely cause a blockage. So it's better to spit it out.",
+   "units": [
+    "[serious] एक सावधानी: बहुत सारी गम बार-बार निगलना, ख़ासकर छोटे बच्चों के लिए, कभी-कभी रुकावट कर सकता है.",
+    "[curious] तो थूक देना ही बेहतर!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "McGill OSS · KidsHealth"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो एक निगली हुई गम, सात साल नहीं रुकती... कुछ दिनों में विदा हो जाती है!",
+   "en": "So one swallowed gum won't stay for 7 years... it'll leave in a few days!",
+   "units": [
+    "[playfully] तो एक निगली हुई गम, सात साल नहीं रुकती...",
+    "[excited] कुछ दिनों में विदा हो जाती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] निगली हुई च्युइंग गम, सात साल पेट में रहती है? नहीं!",
+   "en": "Swallowed gum doesn't stay 7 years!",
+   "card": [
+    "CHEWING GUM",
+    "7 SAAL PET MEIN? MYTH!"
+   ]
+  },
+  {
+   "hi": "[curious] च्युइंग गम पचती नहीं, फिर भी पेट में नहीं रुकती! कैसे?",
+   "en": "Gum isn't digested, yet it doesn't stay. How?",
+   "card": [
+    "GUM PACHTI NAHI",
+    "PHIR BHI NIKALTI HAI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "CHEWING GUM",
+  "stamp": "7 SAAL PET MEIN? MYTH!",
+  "line": "What really happens",
+  "badge": "MYTH OR FACT?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Bubblegum-pop underscore: bouncy synth plucks, stretchy rubber-band sound effects and a playful bass line, cheeky suspense under the myth, a bright popping lift at the 'out in a few days' reveal around 22 seconds, sugary and fun for the loop. No vocals."
+ },
+ "avoid": [
+  "'perfectly safe to swallow lots'"
+ ],
+ "verify_note": "7-year folklore, indigestible base, passes in days, rare blockage with large amounts in children (Mayo, SciAm, Cleveland Clinic, Healthline, Duke, McGill, KidsHealth).",
+ "caption": "Nigli hui chewing gum 7 saal pet mein rehti hai? Nahi! Yeh myth hai 🫧\n\nSach: gum ka base sach mein pachta nahi. Par na pachne ka matlab atak jaana nahi! Gum khaane ke raaste par hi aage badhti hai aur aamtaur par kuch hi dinon mein bahar nikal jaati hai. Par bahut saari gum baar-baar nigalna, khaaskar chhote bachchon ke liye, kabhi-kabhi rukaavat kar sakta hai. Thook dena hi behtar!\n\nSources: Mayo Clinic, Cleveland Clinic, Duke Health, Healthline, McGill OSS, KidsHealth.\n\nComment karo: bachpan mein yeh suna tha? 👇",
+ "youtube_title": "Chewing Gum 7 Saal Pet Mein? 🫧 Myth Busted | Kya Baat Facts #Shorts",
+ "comment_prompt": "Bachpan mein suna tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#MythOrFact",
+  "#ChewingGum",
+  "#Health",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}

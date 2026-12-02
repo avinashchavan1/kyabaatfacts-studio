@@ -124,7 +124,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R128 | Railway patri ke beech pathar kyun bichhe hote hain? | Aisa Kyun? | **prepared** (photos TODO: ballast) |
 | R129 | Button 5,000 saal pehle Sindhu ghaati mein! | Kisne Banaya? | **prepared** (photos TODO: button) |
 | R130 | Mattur: the village where people still speak Sanskrit | Desh Ke Ajoobe | from L01 |
-| R131 | Chewing gum 7 saal pet mein rehti hai? | Myth or Fact? | todo |
+| R131 | Chewing gum 7 saal pet mein rehti hai? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R132 | Tumhara dil roz lagbhag 1 lakh baar dhadakta hai | Sharir Ka Sach | todo |
 | R133 | Rajendra Chola: the Indian king whose navy crossed the sea | Itihaas Ke Raaz | todo |
 | R134 | Rani ki Vav: ₹100 ke note wali baori | Desh Ke Ajoobe | todo |
