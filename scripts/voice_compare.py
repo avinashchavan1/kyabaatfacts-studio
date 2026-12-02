@@ -73,6 +73,10 @@ elif cmd == "build":
         for f in os.listdir(f"{D}/audio/narrator"):
             if re.match(rf"{uid}_t\d+\.mp3$", f): os.remove(f"{D}/audio/narrator/{f}")
         ff("-i", new[uid], "-ar", "44100", "-ac", "1", "-b:a", "192k", f"{D}/audio/narrator/{uid}_t1.mp3")
+        if os.path.isdir(f"{D}/audio/cb"):                       # the take picker reads the WAV copies in audio/cb
+            for f in os.listdir(f"{D}/audio/cb"):
+                if re.match(rf"{uid}_t\d+\.wav$", f): os.remove(f"{D}/audio/cb/{f}")
+            ff("-i", new[uid], "-ar", "24000", "-ac", "1", f"{D}/audio/cb/{uid}_t1.wav")
     s = json.load(open(f"{D}/src/script.json", encoding="utf-8")); s["reel"] = f"{code}_VS"
     for sh in s["shots"]: sh.pop("force_take", None)
     json.dump(s, open(f"{D}/src/script.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
