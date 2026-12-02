@@ -118,7 +118,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R122 | Space mein awaaz kyun nahi hoti? | Antriksh | **prepared** (art done) |
 | R123 | Cockroach bina sar ke hafte bhar zinda! | Jaanwaron Ki Duniya | **prepared** (photos TODO: roach) |
 | R124 | Jantar Mantar: pathar ki ghadi jo 2 second tak sahi time batati hai | Desh Ke Ajoobe | **prepared** (photos TODO: samrat) |
-| R125 | Ungliyan chatkaane se arthritis hota hai? | Myth or Fact? | todo |
+| R125 | Ungliyan chatkaane se arthritis hota hai? | Myth or Fact? | **prepared** (no photos: hands are people; drawn art) |
 | R126 | Ek cell mein 2 meter lamba DNA! | Sharir Ka Sach | todo |
 | R127 | Shivaji Maharaj ne samundar ke beech kila kaise banaya? (Sindhudurg) | Itihaas Ke Raaz | todo |
 | R128 | Railway patri ke beech pathar kyun bichhe hote hain? | Aisa Kyun? | todo |
