@@ -1,0 +1,218 @@
+{
+ "reel": "R120",
+ "title": "Bijli pehle dikhti hai, garaj baad mein - kyun?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "National Weather Service · NOAA",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "National Weather Service · NOAA",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Aisa Kyun?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Thunder is caused by lightning rapidly heating air, which expands explosively",
+   "ref": "National Weather Service",
+   "sources": [
+    "https://www.weather.gov/safety/lightning-science-thunder"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Sound travels about 1 km in 3 seconds (1 mile in 5); light arrives almost instantly",
+   "ref": "NOAA; Live Science",
+   "sources": [
+    "https://www.noaa.gov/jetstream/lightning-safety",
+    "https://livescience.com/37734-how-far-away-is-lightning-distance.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Flash-to-bang: count seconds, divide by 3 for kilometres",
+   "ref": "NOAA; NWS",
+   "sources": [
+    "https://www.noaa.gov/jetstream/lightning-safety",
+    "https://www.weather.gov/safety/lightning-science-thunder"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "NWS advises taking cover if the gap is 30 seconds or less",
+   "ref": "National Weather Service",
+   "sources": [
+    "https://www.weather.gov/fgz/lightning"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "बिजली और गरज, एक ही पल में होती हैं! तो चमक पहले क्यों दिखती है, और धमाका बाद में क्यों सुनाई देता है?",
+   "en": "Lightning and thunder happen at the same moment. So why do we see the flash first, and hear the boom later?",
+   "units": [
+    "[excited] बिजली और गरज, एक ही पल में होती हैं!",
+    "[curious] तो चमक पहले क्यों दिखती है, और धमाका बाद में क्यों सुनाई देता है?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "BIJLI PEHLE,",
+     null
+    ],
+    [
+     "GARAJ BAAD MEIN. KYUN?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "गरज असल में, हवा के फटने की आवाज़ है. बिजली हवा को इतनी तेज़ी से गरम करती है, कि वो धमाके से फैलती है!",
+   "en": "Thunder is the sound of air exploding outward. Lightning heats the air so fast that it expands with a bang.",
+   "units": [
+    "[curious] गरज असल में, हवा के फटने की आवाज़ है.",
+    "[excited] बिजली हवा को इतनी तेज़ी से गरम करती है, कि वो धमाके से फैलती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "National Weather Service"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "रोशनी, हर सेकंड लगभग तीन लाख किलोमीटर चलती है. पर आवाज़? तीन सेकंड में, बस लगभग एक किलोमीटर!",
+   "en": "Light travels about 300,000 kilometres every second. But sound covers only about 1 kilometre in 3 seconds.",
+   "units": [
+    "[curious] रोशनी, हर सेकंड लगभग तीन लाख किलोमीटर चलती है.",
+    "[playfully] पर आवाज़? तीन सेकंड में, बस लगभग एक किलोमीटर!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA · Live Science"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "तो चमक, लगभग उसी पल तुम तक पहुँच जाती है... और गरज, अभी रास्ते में होती है! क्या बात है!",
+   "en": "So the flash reaches you almost instantly, while the thunder is still on its way! Kya baat hai!",
+   "units": [
+    "[curious] तो चमक, लगभग उसी पल तुम तक पहुँच जाती है...",
+    "[amazed] और गरज, अभी रास्ते में होती है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NOAA",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "एक तरकीब: चमक और गरज के बीच के सेकंड गिनो, और तीन से भाग दो. उतने किलोमीटर दूर गिरी है बिजली, लगभग!",
+   "en": "Here's a trick: count the seconds between flash and thunder, and divide by 3. That's roughly how many kilometres away the lightning is.",
+   "units": [
+    "[excited] एक तरकीब: चमक और गरज के बीच के सेकंड गिनो, और तीन से भाग दो.",
+    "[curious] उतने किलोमीटर दूर गिरी है बिजली, लगभग!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NOAA · National Weather Service"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और अगर तीस सेकंड या कम हो, तो अंदर चले जाओ! चमक पहले आती है... पर तूफ़ान पास है!",
+   "en": "And if it's 30 seconds or less, go indoors! The flash comes first... but the storm is close.",
+   "units": [
+    "[serious] और अगर तीस सेकंड या कम हो, तो अंदर चले जाओ!",
+    "[playfully] चमक पहले आती है... पर तूफ़ान पास है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "National Weather Service"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] बिजली और गरज, एक ही पल में होती हैं! तो चमक पहले क्यों?",
+   "en": "Why do we see lightning before thunder?",
+   "card": [
+    "BIJLI PEHLE,",
+    "GARAJ BAAD MEIN. KYUN?"
+   ]
+  },
+  {
+   "hi": "[curious] सेकंड गिनो, और जानो बिजली कितनी दूर गिरी!",
+   "en": "Count seconds to know how far lightning struck!",
+   "card": [
+    "SECOND GINO",
+    "DOORI JAANO!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "BIJLI PEHLE,",
+  "stamp": "GARAJ BAAD MEIN. KYUN?",
+  "line": "Light vs sound",
+  "badge": "AISA KYUN?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Stormy, electric underscore: crackling synth hits, rolling timpani like distant thunder, rain textures, tense suspense under the setup, a bright electric lift at the 'thunder is still on its way' reveal around 25 seconds, a ticking counting motif, then urgent and energetic for the loop. No vocals."
+ },
+ "avoid": [
+  "exact speed of sound (varies with temperature)"
+ ],
+ "verify_note": "Thunder from heated air, 1 km per 3 s, light ~instant, divide by 3, 30-second rule (NWS, NOAA, Live Science).",
+ "caption": "Bijli aur garaj ek hi pal mein hoti hain! Toh chamak pehle kyun dikhti hai aur dhamaaka baad mein kyun? ⚡\n\nGaraj asal mein hawa ke phatne ki aawaaz hai. Roshni har second ~3 laakh km chalti hai, par aawaaz 3 second mein bas ~1 km! Tarkeeb: chamak aur garaj ke beech ke second gino, 3 se bhaag do = kitne km door bijli giri. Aur 30 second ya kam ho toh andar jaao!\n\nSources: National Weather Service, NOAA, Live Science.\n\nComment karo: agli baarish mein tum bhi ginoge? 👇",
+ "youtube_title": "Bijli Pehle, Garaj Baad Mein - Kyun? ⚡ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Agli baarish mein ginoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AisaKyun",
+  "#Lightning",
+  "#Thunder",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}

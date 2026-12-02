@@ -113,7 +113,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R117 | Pet ka acid pet ko hi kyun nahi gala deta? | Sharir Ka Sach | **prepared** (no photos: drawn art) |
 | R118 | Hampi: kabhi duniya ke sabse bade shehron mein se ek | Itihaas Ke Raaz | **prepared** (photos TODO: chariot) |
 | R119 | Duniya ka sabse purana zinda ped - 4,800 saal! | Duniya Ke Record | **prepared** (photos TODO: bristlecone) |
-| R120 | Bijli pehle dikhti hai, garaj baad mein - kyun? | Aisa Kyun? | todo |
+| R120 | Bijli pehle dikhti hai, garaj baad mein - kyun? | Aisa Kyun? | **prepared** (photos TODO: bolt) |
 | R121 | Fibre optics ke pioneer: Narinder Singh Kapany | Kisne Banaya? | todo |
 | R122 | Space mein awaaz kyun nahi hoti? | Antriksh | todo |
 | R123 | Cockroach bina sar ke hafte bhar zinda! | Jaanwaron Ki Duniya | todo |
