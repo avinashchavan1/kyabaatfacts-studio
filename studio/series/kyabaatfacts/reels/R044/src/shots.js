@@ -11,7 +11,7 @@ const VIS = {
        stamp: { text: 'CHATURANGA = SENA KE 4 ANG', at: 's2+0.2', y: 560, size: 62 } },
   3: { bg: 'yellow', hero: { emoji: ['🚶', '🐎', '🐘', '🛞'], anim: 'bob' }, labels: [{ text: 'PAIDAL · GHUDSAWAAR · HAATHI · RATH', at: 0.2, until: 's2', size: 42 }],
        stamp: { text: 'HAATHI → AAJ KA BISHOP!', at: 's2+0.6', y: 560, size: 66 },
-       proof: { key: 'chess', at: 'end-3.8', len: 3.6, label: 'ASLI PURAANA SHATRANJ', credit: 'Wilfredor · Wikimedia · CC0', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'chess', at: 'end-3.8', len: 3.6, label: 'AAJ KA CHESS · ISI SE NIKLA', credit: 'Wilfredor · Wikimedia · CC0', focus: [0.5, 0.5], zoom: 1.3 } },
   4: { bg: 'night', hero: { emoji: '🗺️', anim: 'pulse' }, list: { items: ['🇮🇳 CHATURANGA', '🇮🇷 SHATRANJ', '🕌 ARAB DUNIYA', '🇪🇸 SPAIN → DUNIYA'], at: 0.5, gap: 0.8, y: 360 },
        kya: 's3' },
   5: { bg: 'sky', hero: { emoji: '🧐', anim: 'shake' }, labels: [{ text: 'ITIHAASKAARON MEIN BAHAS', at: 0.2, until: 's2' }],

@@ -6,7 +6,7 @@ const CAT = { label: "ITIHAAS KE RAAZ", col: '#C47832' };
 const PHOTOS = { dock: 'proof_dock.jpg', lothal: 'proof_lothal.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
-  1: { bg: 'sea', hero: { emoji: '⛵', anim: 'fly' }, card: true },
+  1: { bg: 'sea', hero: { emoji: '🛶', anim: 'fly' }, card: true },
   2: { bg: 'yellow', hero: { emoji: '⛏️', anim: 'shake' }, labels: [{ text: 'HARAPPA SABHYATA', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'SABSE PURAANE GYAAT DOCK MEIN SE EK', at: 's2+0.6', y: 560, size: 52 } },
   3: { bg: 'sea', hero: { emoji: '🧱', anim: 'pulse' }, counter: { to: 200, unit: 'METER LAMBA', at: 0.6, dur: 1.2, until: 's2', col: KB.Y },

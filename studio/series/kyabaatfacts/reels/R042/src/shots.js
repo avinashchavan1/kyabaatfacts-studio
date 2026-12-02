@@ -11,7 +11,7 @@ const VIS = {
        proof: { key: 'chenab', at: 's2+0.2', len: 4.0, label: 'ASLI CHENAB BRIDGE', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
   3: { bg: 'sky', hero: { emoji: '📏', anim: 'pulse' }, counter: { to: 1315, unit: 'METER LAMBA', at: 0.6, dur: 1.3, until: 's2', col: KB.Y },
        stamp: { text: 'STEEL ARCH: 467 METER!', at: 's2+0.2', y: 560, size: 72 } },
-  4: { bg: 'night', compare: { a: ['EIFFEL TOWER', 324], b: ['CHENAB BRIDGE', 359], unit: 'M', at: 's2', y: 560 }, hero: { emoji: '🇫🇷', anim: 'bob', size: 200, y: 1110 },
+  4: { bg: 'night', compare: { a: ['EIFFEL TOWER', 324], b: ['CHENAB BRIDGE', 359], unit: 'M', at: 's2', y: 630 }, hero: { emoji: '🇫🇷', anim: 'bob', size: 200, y: 1110 },
        labels: [{ text: 'EIFFEL TOWER SE MILAAO...', at: 0.2, until: 's2' }], stamp: { text: '+35 METER UNCHA!', at: 's2+1.4', y: 410, size: 66 }, kya: 's3' },
   5: { bg: 'sky', hero: { emoji: '🚆', anim: 'fly' }, labels: [{ text: 'UDHAMPUR-SRINAGAR-BARAMULLA LINE', at: 0.2, until: 's2', size: 44 }],
        stamp: { text: '2025 · UDGHAATAN', at: 's2+0.3', y: 560, size: 80 } },

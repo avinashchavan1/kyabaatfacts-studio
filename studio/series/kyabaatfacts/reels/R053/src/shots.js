@@ -7,14 +7,14 @@ const PHOTOS = {  };
 function buildScenes() { return kbAutoScenes(); }
 function r53Reel(c, u, t, y = 1030) {
   const q = kbPop(u, 0.1); if (q <= 0) return;
-  c.save(); c.translate(540, y); c.scale(q, q); c.rotate(Math.sin(t * 1.3) * 0.04);
+  c.save(); c.translate(540, y); c.scale(q * 0.86, q * 0.86); c.rotate(Math.sin(t * 1.3) * 0.04);
   c.fillStyle = KB.INK; c.beginPath(); c.roundRect(-430, -130, 860, 260, 20); c.fill();
   const off = (t * 120) % 90;
   c.fillStyle = '#fff'; for (let x = -460 + off; x < 440; x += 90) { c.fillRect(x, -115, 40, 26); c.fillRect(x, 89, 40, 26); }
   c.fillStyle = '#E9E3D3'; for (let i = -1; i <= 1; i++) { c.beginPath(); c.roundRect(i * 280 - 120, -78, 240, 156, 10); c.fill(); }
   text(c, 'RAJA', -280, 18, { size: 54, weight: 900, color: KB.INK, shadow: 0 });
   text(c, 'HARISH', 0, 18, { size: 54, weight: 900, color: KB.INK, shadow: 0 });
-  text(c, 'CHANDRA', 280, 18, { size: 48, weight: 900, color: KB.INK, shadow: 0 });
+  text(c, 'CHANDRA', 280, 18, { size: 40, weight: 900, color: KB.INK, shadow: 0 });
   c.restore();
 }
 const VIS = {
