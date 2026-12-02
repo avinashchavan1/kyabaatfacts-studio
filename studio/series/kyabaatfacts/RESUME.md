@@ -3,7 +3,7 @@
 Last checkpoint: 2 Dec 2026. Status of every reel is in `PREP.md`; this file says how to carry on.
 
 ## Where things stand
-- Prepared (script.json, shots.js, draft timeline, research notes): see `PREP.md` (`**prepared**` rows), up to **R146** (all scripts R016–R146 done; QA pass on all reels done 2 Dec; photos done except R084 jamun, R142 fort — Commons 429s).
+- Prepared (script.json, shots.js, draft timeline, research notes): see `PREP.md` (`**prepared**` rows), up to **R146** (all scripts R016–R146 done; QA pass on all reels done 2 Dec; photos done except R142 fort — Commons 429s; retry "File:1857 jhansi fort2.jpg" or "File:Ramparts of Jhansi Fort.jpg").
 - **Next:** fill the open photo slots (rows with `photos TODO` in PREP.md), then record once ElevenLabs credits are topped up.
 - **Photos still open:** rows in `PREP.md` that say `photos TODO`.
 - **Recording blocked:** ElevenLabs credits are low (~684 chars). The owner will add a new key; then record with

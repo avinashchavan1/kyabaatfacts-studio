@@ -37,7 +37,7 @@ const VIS = {
        stamp: { text: '= GULAB JAL!', at: 's2+0.6', y: 560, size: 90 } },
   3: { bg: 'yellow', hero: { emoji: '🌹', anim: 'pulse' }, labels: [{ text: 'CHAASHNI MEIN GULAB JAL', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: "YAHI HAI 'GULAB'!", at: 's2+0.3', y: 560, size: 84 } },
-  4: { bg: 'yellow', proof: { key: 'jamun', at: 0.3, len: 's2+1', label: 'ASLI · JAMUN PHAL', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  4: { bg: 'yellow', proof: { key: 'jamun', at: 0.3, len: 's2+1', label: 'ASLI · JAMUN PHAL', credit: 'Ton Rulkens · Wikimedia · CC BY-SA 2.0', focus: [0.5, 0.5], zoom: 1.3 },
        draw: (c, u, t, sh) => { if (u > kbT('s2+1', sh)) r84Jamun(c, u, t, kbT('s2+1', sh)); else r84Bowl(c, u, t); }, stamp: { text: 'SAME SIZE · SAME RANG!', at: 's2+1', y: 560, size: 70 }, kya: 's3' },
   5: { bg: 'yellow', hero: { emoji: '🤷', anim: 'shake' }, labels: [{ text: 'KISNE BANAAYA?', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'PAKKA KOI NAHI JAANTA!', at: 's2+0.3', y: 560, size: 70 } },

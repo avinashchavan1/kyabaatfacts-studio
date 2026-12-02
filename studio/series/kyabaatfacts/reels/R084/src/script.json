@@ -206,5 +206,14 @@
   "#Food",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_jamun.jpg",
+   "what": "Jamun fruits",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=20744648",
+   "license": "CC BY-SA 2.0",
+   "credit": "Ton Rulkens / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
 }
