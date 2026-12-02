@@ -139,4 +139,4 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R143 | Dinosaurs aur insaan saath rehte the? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R144 | Chanakya vs Nanda: one insult that changed history | Itihaas Ke Raaz | **prepared** (no photos: no authentic portraits; drawn art) |
 | R145 | Konark mein chumbak tha? | Myth or Fact? | **prepared** (photos TODO: konark) |
-| R146 | Bajirao: the general who, it's said, never lost a battle | Itihaas Ke Raaz | todo |
+| R146 | Bajirao: the general who, it's said, never lost a battle | Itihaas Ke Raaz | **prepared** (no photos: drawn art) |
