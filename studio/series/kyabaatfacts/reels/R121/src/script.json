@@ -1,0 +1,221 @@
+{
+ "reel": "R121",
+ "title": "Fibre optics ke pioneer: Narinder Singh Kapany",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "UC Santa Cruz · Nature · Gulf News (AP)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "UC Santa Cruz · Nature · Gulf News (AP)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Kisne Banaya?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Narinder Singh Kapany was born on 31 Oct 1926 in Moga, Punjab, and raised in Dehradun",
+   "ref": "UC Santa Cruz; Optica",
+   "sources": [
+    "https://news.ucsc.edu/2020/12/narinder-kapany-in-memoriam/",
+    "https://www.optica.org/about/newsroom/obituaries/2020/narinder_s_kapany/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Hopkins & Kapany, 'A Flexible Fibrescope, using Static Scanning', Nature 173, 39-41 (1954)",
+   "ref": "Nature",
+   "sources": [
+    "https://www.nature.com/articles/173039b0",
+    "https://computerhistory.org/blog/narinder-kapany-hidden-figure-of-fiber-optics/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Kapany's November 1960 Scientific American article 'Fiber Optics' introduced/popularised the term",
+   "ref": "UC Santa Cruz; Computer History Museum",
+   "sources": [
+    "https://news.ucsc.edu/2020/12/narinder-kapany-in-memoriam/",
+    "https://computerhistory.org/blog/narinder-kapany-hidden-figure-of-fiber-optics/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Called the 'father of fiber optics'; posthumous Padma Vibhushan in 2021",
+   "ref": "Gulf News (AP); Wikipedia",
+   "sources": [
+    "https://gulfnews.com/world/americas/narinder-singh-kapany-father-of-fiber-optics-dies-at-94-1.1610255843371",
+    "https://en.wikipedia.org/wiki/Narinder_Singh_Kapany"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "इंटरनेट, काँच के पतले धागों में, रोशनी से चलता है! और इस टेक्नोलॉजी के एक बड़े पायनियर, पंजाब के मोगा में पैदा हुए थे!",
+   "en": "The internet runs on light, through thin glass threads. And one of the pioneers of that technology was born in Moga, Punjab!",
+   "units": [
+    "[excited] इंटरनेट, काँच के पतले धागों में, रोशनी से चलता है!",
+    "[amazed] और इस टेक्नोलॉजी के एक बड़े पायनियर, पंजाब के मोगा में पैदा हुए थे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "INTERNET KI ROSHNI",
+     null
+    ],
+    [
+     "MOGA SE SHURU!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "उनका नाम: नरिंदर सिंह कपानी. उन्नीस सौ छब्बीस में मोगा में जन्मे, और देहरादून में बड़े हुए.",
+   "en": "His name: Narinder Singh Kapany, born in 1926 in Moga and raised in Dehradun.",
+   "units": [
+    "[curious] उनका नाम: नरिंदर सिंह कपानी.",
+    "[curious] उन्नीस सौ छब्बीस में मोगा में जन्मे, और देहरादून में बड़े हुए."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "UC Santa Cruz · Optica"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ चौवन में लंदन में, उन्होंने और हैरल्ड हॉपकिन्स ने, नेचर जर्नल में रिसर्च छापी. काँच के रेशों के गुच्छे से, तस्वीर भेजकर दिखाई!",
+   "en": "In 1954, in London, he and Harold Hopkins published a paper in Nature showing images sent through a bundle of glass fibres.",
+   "units": [
+    "[curious] उन्नीस सौ चौवन में लंदन में, उन्होंने और हैरल्ड हॉपकिन्स ने, नेचर जर्नल में रिसर्च छापी.",
+    "[excited] काँच के रेशों के गुच्छे से, तस्वीर भेजकर दिखाई!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Nature (1954)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और उन्नीस सौ साठ में, उन्होंने साइंटिफ़िक अमेरिकन में एक लेख लिखा... जिसने 'फ़ाइबर ऑप्टिक्स' शब्द को मशहूर कर दिया! क्या बात है!",
+   "en": "And in 1960, he wrote an article in Scientific American that made the term 'fibre optics' famous! Kya baat hai!",
+   "units": [
+    "[curious] और उन्नीस सौ साठ में, उन्होंने साइंटिफ़िक अमेरिकन में एक लेख लिखा...",
+    "[amazed] जिसने 'फ़ाइबर ऑप्टिक्स' शब्द को मशहूर कर दिया!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "UC Santa Cruz · Computer History Museum",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "उन्हें अक्सर 'फ़ादर ऑफ़ फ़ाइबर ऑप्टिक्स' कहा जाता है. दो हज़ार इक्कीस में, भारत ने उन्हें पद्म विभूषण से सम्मानित किया!",
+   "en": "He's often called the 'father of fibre optics'. In 2021, India honoured him with the Padma Vibhushan.",
+   "units": [
+    "[curious] उन्हें अक्सर 'फ़ादर ऑफ़ फ़ाइबर ऑप्टिक्स' कहा जाता है.",
+    "[excited] दो हज़ार इक्कीस में, भारत ने उन्हें पद्म विभूषण से सम्मानित किया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Gulf News (AP) · Wikipedia"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो तुम्हारा हर वीडियो, रोशनी पर सफ़र करता है... और उस कहानी में, पंजाब का भी एक पन्ना है!",
+   "en": "So every video you stream travels on light... and that story has a chapter from Punjab!",
+   "units": [
+    "[playfully] तो तुम्हारा हर वीडियो, रोशनी पर सफ़र करता है...",
+    "[excited] और उस कहानी में, पंजाब का भी एक पन्ना है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] इंटरनेट, काँच के धागों में रोशनी से चलता है! और इसके एक पायनियर, मोगा से थे!",
+   "en": "A fibre-optics pioneer from Moga, Punjab!",
+   "card": [
+    "INTERNET KI ROSHNI",
+    "MOGA SE SHURU!"
+   ]
+  },
+  {
+   "hi": "[curious] 'फ़ाइबर ऑप्टिक्स' शब्द को मशहूर करने वाले, एक भारतीय थे!",
+   "en": "An Indian made 'fibre optics' famous!",
+   "card": [
+    "'FIBRE OPTICS'",
+    "EK INDIAN NE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "INTERNET KI ROSHNI",
+  "stamp": "MOGA SE SHURU!",
+  "line": "Narinder Singh Kapany",
+  "badge": "KISNE BANAYA?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Luminous tech underscore with a Punjabi touch: shimmering synth arpeggios like light pulses, a soft tumbi riff and dhol groove, curious build through the research years, a glowing triumphant lift at the 'made fibre optics famous' reveal around 28 seconds, proud and energetic for the loop. No vocals."
+ },
+ "avoid": [
+  "'inventor of the internet'",
+  "'robbed of the Nobel'",
+  "a portrait photo"
+ ],
+ "verify_note": "Born 1926 Moga, 1954 Nature fibrescope paper with Hopkins, 1960 Sci Am term, Padma Vibhushan 2021 (UCSC, Optica, Nature, CHM, AP, Wikipedia).",
+ "caption": "Internet kaanch ke patle dhaagon mein roshni se chalta hai! Aur is technology ke ek bade pioneer Punjab ke Moga mein paida hue the 🌐\n\nNarinder Singh Kapany (1926, Moga) ne 1954 mein Harold Hopkins ke saath Nature mein research chhaapi: kaanch ke reshon se tasveer bheji! 1960 mein unke Scientific American lekh ne \"fibre optics\" shabd ko mashhoor kiya. 2021 mein Bharat ne unhe Padma Vibhushan diya.\n\nSources: UC Santa Cruz, Optica, Nature, Computer History Museum, AP.\n\nComment karo: tumhare ghar fibre internet hai? 👇",
+ "youtube_title": "Fibre Optics Ke Pioneer: Narinder Singh Kapany 🌐 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Ghar pe fibre internet hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KisneBanaya",
+  "#FibreOptics",
+  "#Punjab",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
