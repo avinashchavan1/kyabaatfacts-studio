@@ -13,7 +13,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R017 | Chand Baori: 13 manzil neeche, 3,500 seedhiyan | Desh Ke Ajoobe | from L01 |
 | R018 | Bijli ek jagah do baar nahi girti? | Myth or Fact? | **prepared** (art done) |
 | R019 | UPI payment 2 second mein kaise pahunch jaata hai? | Tech Ka Jaadu | **prepared** (art done) |
-| R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (photos TODO: soda) |
+| R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (art done) |
 | R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | **prepared** (art done) |
 | R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | **prepared** (photos TODO: knup) |
 | R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | **prepared** (photos TODO: onion) |
