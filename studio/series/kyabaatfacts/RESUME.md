@@ -20,6 +20,7 @@ Last checkpoint: 2 Dec 2026. Status of every reel is in `PREP.md`; this file say
 5. Update the reel's row in `PREP.md` (and the title in `PLAN.md` if it changed), then commit and push.
 
 ## Photos
+- Careful: re-running a `prep_src/rNNN.py` rewrites shots.js and script.json and drops photos added later with photo_add.py; re-add them (or edit shots.js by hand) after a re-run.
 - Find: `python3 scripts/photo_find.py search "<query>" 8` (Commons; retry on 429) or `nasa`/`nasaget`.
 - Add: `python3 scripts/photo_add.py <ID> <key> "File:<name>" <shot> "<what it shows>"`.
 - Look at every photo: no people you could recognise, no logos, no text or watermarks; crop if needed (PIL).
