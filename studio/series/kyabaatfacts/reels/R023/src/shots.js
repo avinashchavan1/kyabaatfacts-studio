@@ -15,7 +15,7 @@ const VIS = {
   4: { bg: 'sky', hero: { emoji: '👀', anim: 'shake' }, hero2: { emoji: '😭', at: 's2', anim: 'pulse' },
        labels: [{ text: 'GAS → AANKHEIN', at: 0.2, until: 's2' }], stamp: { text: 'AANSU = SAFAAI!', at: 's2+0.3', y: 560, size: 70 }, kya: 's3' },
   5: { bg: 'yellow', hero: { emoji: '🔬', anim: 'bob' }, labels: [{ text: 'JAPAN KE SCIENTISTS NE KHOJA', at: 0.2, fill: KB.Y }],
-       proof: { key: 'onion', at: 's2-0.2', len: 4.0, label: 'ASLI PYAAZ', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'onion', at: 's2-0.2', len: 4.0, label: 'ASLI PYAAZ', credit: 'Daniel Paullll · Wikimedia · CC BY-SA 4.0', focus: [0.4, 0.62], zoom: 1.3 } },
   6: { bg: 'yellow', hero: { emoji: ['🔪', '🥽'], anim: 'bob' }, labels: [{ text: 'TEZ CHAAKU · CHASHMA', at: 0.2, until: 's2', fill: KB.Y }],
        hero2: { emoji: '🧅', at: 's2', anim: 'shake' }, stamp: { text: '"PYAAZ KA KEMIKAL HAMLA!"', at: 's2+0.3' } },
   7: { cta: true },

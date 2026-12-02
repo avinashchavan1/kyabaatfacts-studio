@@ -227,5 +227,22 @@
   "#Gujarat",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_dock.jpg",
+   "what": "The Lothal dockyard",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=60544467",
+   "license": "CC BY-SA 4.0",
+   "credit": "Sanjunath S / Wikimedia Commons",
+   "shot": 3
+  },
+  {
+   "file": "src/proof_lothal.jpg",
+   "what": "Lothal dockyard boundary wall",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=110602355",
+   "license": "CC BY-SA 4.0",
+   "credit": "Jashjashjash / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
 }

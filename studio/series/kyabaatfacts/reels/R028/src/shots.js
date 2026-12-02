@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'yellow', hero: { emoji: '🥟', anim: 'bob' }, hero2: { emoji: '🗺️', at: 's2-0.6', anim: 'pulse' }, card: true },
   2: { bg: 'night', hero: { emoji: '📜', anim: 'pulse' }, labels: [{ text: '11VI SADI · IRAN · BEHAQI', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'NAAM: "SANBOSA"', at: 's2+0.2', y: 560, size: 80 },
-       proof: { key: 'sambusa', at: 'end-4.0', len: 3.8, label: 'ASLI PHOTO · SAMBUSA', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'sambusa', at: 'end-4.0', len: 3.8, label: 'ASLI PHOTO · SAMBUSA', credit: 'Vipiak · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.3 } },
   3: { bg: 'yellow', hero: { emoji: '🐫', anim: 'fly' }, labels: [{ text: 'BHARAT PAHUNCHA', at: 0.2, until: 's2' }], hero2: { emoji: '✍️', at: 's2', anim: 'shake' },
        list: { items: ['~1300 · AMIR KHUSRO', 'MAANS · GHEE · PYAAZ'], at: 's2+0.3', gap: 1.4, y: 560 } },
   4: { bg: 'night', hero: { emoji: '👑', anim: 'pulse' }, labels: [{ text: 'IBN BATTUTA · TUGHLAQ KA DARBAAR', at: 0.2, until: 's2', size: 44 }],

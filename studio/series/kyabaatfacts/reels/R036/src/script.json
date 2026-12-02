@@ -244,6 +244,14 @@
    "license": "CC BY-SA 4.0",
    "credit": "Sharkcrew / Wikimedia Commons",
    "shot": 2
+  },
+  {
+   "file": "src/proof_fossil.jpg",
+   "what": "A fossil shark tooth",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=15100921",
+   "license": "CC BY-SA 3.0",
+   "credit": "Dominik Vogt / Wikimedia Commons",
+   "shot": 3
   }
  ]
 }

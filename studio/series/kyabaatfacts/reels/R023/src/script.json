@@ -243,6 +243,14 @@
    "license": "CC BY 2.0",
    "credit": "loganrickert / Wikimedia Commons",
    "shot": 2
+  },
+  {
+   "file": "src/proof_onion.jpg",
+   "what": "Cut onions",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=164299568",
+   "license": "CC BY-SA 4.0",
+   "credit": "Daniel Paullll / Wikimedia Commons",
+   "shot": 5
   }
  ]
 }
