@@ -1,0 +1,210 @@
+{
+ "reel": "R103",
+ "title": "Agar dharti ke aar-paar surang khod ke koodo toh?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "American Journal of Physics (Klotz, 2015) · American Journal of Physics",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "American Journal of Physics (Klotz, 2015) · American Journal",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Agar Aisa Ho Toh?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The gravity tunnel is a classic thought experiment (no air resistance, straight tunnel through the centre)",
+   "ref": "American Journal of Physics (Klotz, 2015); Wikipedia",
+   "sources": [
+    "https://arxiv.org/pdf/1308.1342",
+    "https://en.wikipedia.org/wiki/Gravity_train"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A uniform-density Earth gives simple harmonic motion and a ~42-minute fall; using the real Earth's density profile (PREM) gives ~38 minutes",
+   "ref": "American Journal of Physics (Klotz, 2015)",
+   "sources": [
+    "https://arxiv.org/pdf/1308.1342"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Without losses, the faller would oscillate back and forth indefinitely",
+   "ref": "American Journal of Physics; Wikipedia (Gravity train)",
+   "sources": [
+    "https://arxiv.org/pdf/1308.1342",
+    "https://en.wikipedia.org/wiki/Gravity_train"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "धरती के आर-पार सुरंग खोदकर कूद जाओ... तो करीब अड़तीस मिनट में, दूसरी तरफ़ निकल आओगे!",
+   "en": "Dig a tunnel straight through the Earth and jump in... you'd pop out on the other side in about 38 minutes!",
+   "units": [
+    "[excited] धरती के आर-पार सुरंग खोदकर कूद जाओ...",
+    "[amazed] तो करीब अड़तीस मिनट में, दूसरी तरफ़ निकल आओगे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "DHARTI KE AAR-PAAR KOODO?",
+     null
+    ],
+    [
+     "38 MINUTE MEIN PAAR!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये फ़िज़िक्स का एक मशहूर ख़्याली प्रयोग है: सोचो, ना हवा, ना गर्मी, और एकदम सीधी सुरंग!",
+   "en": "It's a famous physics thought experiment: imagine no air, no heat, and a perfect straight tunnel.",
+   "units": [
+    "[curious] ये फ़िज़िक्स का एक मशहूर ख़्याली प्रयोग है:",
+    "[playfully] सोचो, ना हवा, ना गर्मी, और एकदम सीधी सुरंग!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "American Journal of Physics (Klotz, 2015)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "गुरुत्वाकर्षण तुम्हें केंद्र की ओर, तेज़ और तेज़ खींचेगा... फिर केंद्र पार करते ही, धीमा करने लगेगा!",
+   "en": "Gravity would pull you faster and faster towards the centre... then, past the centre, it would start slowing you down.",
+   "units": [
+    "[curious] गुरुत्वाकर्षण तुम्हें केंद्र की ओर, तेज़ और तेज़ खींचेगा...",
+    "[amazed] फिर केंद्र पार करते ही, धीमा करने लगेगा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "American Journal of Physics · Wikipedia (Gravity train)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पुरानी किताबों का जवाब था, बयालीस मिनट. पर दो हज़ार पंद्रह की एक स्टडी ने, धरती के असली घनत्व से हिसाब लगाया: करीब अड़तीस मिनट! क्या बात है!",
+   "en": "The old textbook answer was 42 minutes. But a 2015 study using the real Earth's density found about 38 minutes! Kya baat hai!",
+   "units": [
+    "[curious] पुरानी किताबों का जवाब था, बयालीस मिनट.",
+    "[amazed] पर दो हज़ार पंद्रह की एक स्टडी ने, धरती के असली घनत्व से हिसाब लगाया: करीब अड़तीस मिनट!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "American Journal of Physics (Klotz, 2015)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और दूसरी सतह पे पहुँचकर तुम रुकोगे... फिर वापस गिरोगे! अगर कुछ ना रोके, तो झूले की तरह, हमेशा ऊपर-नीचे!",
+   "en": "And you'd stop exactly at the other surface... then fall back again, swinging up and down forever like a pendulum, if nothing stopped you!",
+   "units": [
+    "[curious] और दूसरी सतह पे पहुँचकर तुम रुकोगे... फिर वापस गिरोगे!",
+    "[playfully] अगर कुछ ना रोके, तो झूले की तरह, हमेशा ऊपर-नीचे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "American Journal of Physics · Wikipedia (Gravity train)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "बेशक, धरती का गरम केंद्र, ये नामुमकिन बना देता है. पर काग़ज़ पे... दुनिया के दूसरे छोर तक, अड़तीस मिनट!",
+   "en": "Of course, the Earth's hot core makes this impossible. But on paper... 38 minutes to the other side of the world!",
+   "units": [
+    "[serious] बेशक, धरती का गरम केंद्र, ये नामुमकिन बना देता है.",
+    "[excited] पर काग़ज़ पे... दुनिया के दूसरे छोर तक, अड़तीस मिनट!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] धरती के आर-पार कूदो, तो अड़तीस मिनट में दूसरी तरफ़!",
+   "en": "Jump through the Earth: 38 minutes to the other side!",
+   "card": [
+    "DHARTI KE AAR-PAAR KOODO?",
+    "38 MINUTE MEIN PAAR!"
+   ]
+  },
+  {
+   "hi": "[curious] धरती के बीच से सुरंग खोदकर कूदें, तो क्या होगा?",
+   "en": "What if you jumped into a tunnel through Earth?",
+   "card": [
+    "SURANG MEIN KOODE?",
+    "PHIR KYA?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "DHARTI KE AAR-PAAR KOODO?",
+  "stamp": "38 MINUTE MEIN PAAR!",
+  "line": "The gravity tunnel thought experiment",
+  "badge": "AGAR AISA HO TOH?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Thrilling, falling-sensation underscore: a rising-then-falling synth sweep, whooshing wind turning to silence, a pendulum-like swinging rhythm, a big 'aha' lift at the 'real Earth: about 38 minutes' reveal around 30 seconds, playful oscillating motif for the loop. No vocals."
+ },
+ "avoid": [
+  "implying it is possible",
+  "only quoting 42 min (outdated for the real Earth)"
+ ],
+ "verify_note": "Thought experiment; 42 min uniform vs ~38 min real Earth (Klotz, Am. J. Phys. 2015); oscillation (Klotz, Wikipedia).",
+ "caption": "Dharti ke aar-paar surang khodkar kood jao, toh karib 38 minute mein doosri taraf nikal aaoge! 🌍⏱️\n\nYeh physics ka mashhoor khayaali prayog hai: na hawa, na garmi, seedhi surang. Gurutvaakarshan kendra tak tezi se kheenchega, phir dheema karega. Puraani kitaabon ka jawaab 42 minute tha, par 2015 ki study (American Journal of Physics) ne dharti ke asli ghanatva se hisaab lagaaya: ~38 minute! Aur kuch na roke toh jhoole ki tarah hamesha upar-neeche!\n\nSources: American Journal of Physics (Klotz, 2015), Wikipedia (Gravity train).\n\nComment karo: dharti ke us paar kaunsa desh hai, pata hai? 👇",
+ "youtube_title": "Dharti Ke Aar-Paar Koodo Toh 38 Minute Mein Paar! 🌍 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Us paar kaunsa desh? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AgarAisaHoToh",
+  "#Physics",
+  "#Gravity",
+  "#WhatIf",
+  "#HindiFacts"
+ ],
+ "media": []
+}
