@@ -1,0 +1,220 @@
+{
+ "reel": "R135",
+ "title": "Shuturmurg ret mein sar chhupata hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Live Science · ScienceABC",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Live Science · ScienceABC",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Myth or Fact?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Ostriches don't bury their heads in sand (they would suffocate)",
+   "ref": "Live Science; McGill OSS",
+   "sources": [
+    "https://livescience.com/animals/birds/do-ostriches-really-bury-their-heads-in-the-sand",
+    "https://www.mcgill.ca/oss/article/did-you-know/ostriches-their-heads-sand"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "They nest in a scraped hollow in the ground and turn their eggs with their beaks several times a day",
+   "ref": "Live Science; Discover Wildlife; HowStuffWorks",
+   "sources": [
+    "https://livescience.com/animals/birds/do-ostriches-really-bury-their-heads-in-the-sand",
+    "https://www.discoverwildlife.com/animal-facts/birds/do-ostriches-really-bury-their-heads-in-the-sand",
+    "https://animals.howstuffworks.com/birds/do-ostriches-really-bury-heads-in-sand.htm"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "From a distance this looks like head-burying",
+   "ref": "Live Science; Discover Wildlife",
+   "sources": [
+    "https://livescience.com/animals/birds/do-ostriches-really-bury-their-heads-in-the-sand"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "When threatened they may lie flat with neck on the ground, the head blending with sand, or run",
+   "ref": "ScienceABC; McGill OSS",
+   "sources": [
+    "https://www.scienceabc.com/nature/animals/ostriches-really-bury-heads-sand.html",
+    "https://www.mcgill.ca/oss/article/did-you-know/ostriches-their-heads-sand"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "शुतुरमुर्ग डर के, रेत में सिर छुपाता है? नहीं! ऐसा करे, तो साँस ही न ले पाए!",
+   "en": "Ostriches bury their heads in the sand when scared? No! If they did, they couldn't even breathe.",
+   "units": [
+    "[excited] शुतुरमुर्ग डर के, रेत में सिर छुपाता है? नहीं!",
+    "[playfully] ऐसा करे, तो साँस ही न ले पाए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SHUTURMURG RET MEIN",
+     null
+    ],
+    [
+     "SIR CHHUPAATA? MYTH!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "तो ये बात आई कहाँ से? शुतुरमुर्ग पेड़ों पर घोंसला नहीं बनाते. वो अंडों के लिए, ज़मीन में एक हल्का गड्ढा खोदते हैं.",
+   "en": "So where did the idea come from? Ostriches don't nest in trees. They dig a shallow hole in the ground for their eggs.",
+   "units": [
+    "[curious] तो ये बात आई कहाँ से? शुतुरमुर्ग पेड़ों पर घोंसला नहीं बनाते.",
+    "[curious] वो अंडों के लिए, ज़मीन में एक हल्का गड्ढा खोदते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science · Discover Wildlife"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "दिन में कई बार, वो सिर नीचे गड्ढे में डालकर... चोंच से अंडे पलटते हैं!",
+   "en": "Several times a day, they lean their head down into the hole to turn the eggs with their beak.",
+   "units": [
+    "[curious] दिन में कई बार, वो सिर नीचे गड्ढे में डालकर...",
+    "[excited] चोंच से अंडे पलटते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science · HowStuffWorks"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "दूर से देखो, तो बिल्कुल ऐसा लगता है, जैसे सिर रेत में घुसा है! क्या बात है!",
+   "en": "From far away, that looks exactly like a head buried in the sand! Kya baat hai!",
+   "units": [
+    "[amazed] दूर से देखो, तो बिल्कुल ऐसा लगता है, जैसे सिर रेत में घुसा है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Live Science · Discover Wildlife",
+   "signature_unit": 1,
+   "no_cut": [
+    1
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और ख़तरे में, शुतुरमुर्ग गर्दन ज़मीन पर रखकर लेट सकता है. सिर रेत में घुल-मिल जाता है. या फिर भाग जाता है! शुतुरमुर्ग बहुत तेज़ दौड़ते हैं!",
+   "en": "And when in danger, an ostrich may lie flat with its neck on the ground. Its head blends in with the sand. Or it simply runs: ostriches are very fast!",
+   "units": [
+    "[curious] और ख़तरे में, शुतुरमुर्ग गर्दन ज़मीन पर रखकर लेट सकता है. सिर रेत में घुल-मिल जाता है.",
+    "[excited] या फिर भाग जाता है! शुतुरमुर्ग बहुत तेज़ दौड़ते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "ScienceABC · McGill OSS"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो शुतुरमुर्ग रेत में सिर नहीं छुपाता... बस अपने अंडों में बिज़ी होता है!",
+   "en": "So ostriches don't hide their heads in the sand... they're just busy with their eggs!",
+   "units": [
+    "[playfully] तो शुतुरमुर्ग रेत में सिर नहीं छुपाता...",
+    "[excited] बस अपने अंडों में बिज़ी होता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] शुतुरमुर्ग डर के, रेत में सिर छुपाता है? नहीं!",
+   "en": "Ostriches don't bury their heads in sand!",
+   "card": [
+    "SHUTURMURG RET MEIN",
+    "SIR CHHUPAATA? MYTH!"
+   ]
+  },
+  {
+   "hi": "[curious] शुतुरमुर्ग, सिर नीचे करके असल में क्या करता है?",
+   "en": "What is an ostrich really doing, head down?",
+   "card": [
+    "SIR NEECHE KARKE",
+    "ASAL MEIN KYA?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SHUTURMURG RET MEIN",
+  "stamp": "SIR CHHUPAATA? MYTH!",
+  "line": "What ostriches really do",
+  "badge": "MYTH OR FACT?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Comic savanna underscore: bouncy marimba, plucky kalimba and light African-style hand percussion, playful suspicion under the myth, a funny 'aha' lift at the 'looks like a buried head from far away' reveal around 22 seconds, quick running rhythm and upbeat for the loop. No vocals."
+ },
+ "avoid": [
+  "exact speed numbers",
+  "Pliny as certain origin"
+ ],
+ "verify_note": "Myth, ground nest + egg turning, looks like burying from afar, lie flat or run (Live Science, Discover Wildlife, HowStuffWorks, ScienceABC, McGill).",
+ "caption": "Shuturmurg darr ke ret mein sir chhupaata hai? Nahi! Aisa kare toh saans hi na le paaye 🪶\n\nShuturmurg ped par ghonsla nahi banaate, zameen mein halka gaddha khodte hain. Din mein kai baar sir neeche daalkar chonch se ande palat-te hain, aur door se lagta hai jaise sir ret mein ghusa hai! Khatre mein woh let jaate hain ya tez bhaag jaate hain.\n\nSources: Live Science, Discover Wildlife, HowStuffWorks, ScienceABC, McGill OSS.\n\nComment karo: tumne yeh myth suna tha? 👇",
+ "youtube_title": "Shuturmurg Ret Mein Sir Chhupaata Hai? 🪶 Myth Busted | Kya Baat Facts #Shorts",
+ "comment_prompt": "Yeh myth suna tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#MythOrFact",
+  "#Ostrich",
+  "#Animals",
+  "#Birds",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}
