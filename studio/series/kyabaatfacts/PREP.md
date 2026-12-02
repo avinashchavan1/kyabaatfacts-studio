@@ -85,7 +85,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R089 | Agar tum bina spacesuit ke space mein chale jao toh? | Agar Aisa Ho Toh? | **prepared** (no photos needed) |
 | R090 | King Cobra: duniya ka akela saanp jo ghonsla banata hai | Jaanwaron Ki Duniya | **prepared** (photos TODO: cobra) |
 | R091 | Lonar Jheel: meteor ne banayi jheel | Desh Ke Ajoobe | from L01 |
-| R092 | Oont kubad mein paani bharta hai? | Myth or Fact? | todo |
+| R092 | Oont kubad mein paani bharta hai? Myth! | Myth or Fact? | **prepared** (photos TODO: camel) |
 | R093 | Touchscreen dastaane pehen ke kyun nahi chalti? | Tech Ka Jaadu | todo |
 | R094 | Ubaasi kyun aati hai? Science ko bhi poora pata nahi! | Sharir Ka Sach | todo |
 | R095 | Sushruta: 2,000+ saal pehle plastic surgery | Itihaas Ke Raaz | todo |
