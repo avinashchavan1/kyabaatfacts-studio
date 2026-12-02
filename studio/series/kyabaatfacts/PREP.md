@@ -136,7 +136,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R140 | Konark ke pahiye: kya ye ghadi hain? | Desh Ke Ajoobe | **prepared** (photos TODO: wheel) |
 | R141 | Cheeni bachchon ko hyper banati hai? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R142 | Rani Lakshmibai: 1857 ki sherni | Itihaas Ke Raaz | **prepared** (photos TODO: fort) |
-| R143 | Dinosaurs aur insaan saath rehte the? | Myth or Fact? | todo |
+| R143 | Dinosaurs aur insaan saath rehte the? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R144 | Chanakya vs Nanda: one insult that changed history | Itihaas Ke Raaz | todo |
 | R145 | Konark mein chumbak tha? | Myth or Fact? | todo |
 | R146 | Bajirao: the general who, it's said, never lost a battle | Itihaas Ke Raaz | todo |
