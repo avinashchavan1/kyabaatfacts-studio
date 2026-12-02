@@ -1,0 +1,227 @@
+{
+ "reel": "R118",
+ "title": "Hampi: kabhi duniya ke sabse bade shehron mein se ek",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Britannica · Wikipedia (Hampi · Wikipedia",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Britannica · Wikipedia (Hampi · Wikipedia",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Itihaas Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Vijayanagara (around present-day Hampi, Karnataka) was the capital of the Vijayanagara Empire",
+   "ref": "Britannica; Wikipedia",
+   "sources": [
+    "https://www.britannica.com/place/Vijayanagar",
+    "https://en.wikipedia.org/wiki/Hampi"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Around 1500 it is described by historians as the world's second-largest city after Beijing",
+   "ref": "Wikipedia (Hampi; Vijayanagara)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hampi",
+    "https://en.wikipedia.org/wiki/Vijayanagara"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Foreign memoirs estimated its population at about 500,000 (estimates vary)",
+   "ref": "Wikipedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vijayanagara"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 1565 the empire was defeated at Talikota by Bijapur, Ahmadnagar and Golconda; the city was sacked",
+   "ref": "Britannica",
+   "sources": [
+    "https://www.britannica.com/place/Vijayanagar"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Group of Monuments at Hampi: UNESCO World Heritage Site since 1986",
+   "ref": "Wikipedia; UNESCO",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hampi",
+    "https://whc.unesco.org/en/list/241/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "लगभग पंद्रह सौ ईसवी में, दुनिया के सबसे बड़े शहरों में से एक, भारत में था! और आज, वो ज़्यादातर खंडहर है!",
+   "en": "Around the year 1500, one of the biggest cities in the world was in India. Today it's mostly ruins!",
+   "units": [
+    "[excited] लगभग पंद्रह सौ ईसवी में, दुनिया के सबसे बड़े शहरों में से एक, भारत में था!",
+    "[curious] और आज, वो ज़्यादातर खंडहर है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "1500 MEIN DUNIYA KA",
+     null
+    ],
+    [
+     "SABSE BADA SHEHAR?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है, विजयनगर, विजयनगर साम्राज्य की राजधानी. आज के कर्नाटक के हम्पी के आसपास.",
+   "en": "It's Vijayanagara, the capital of the Vijayanagara Empire, around today's Hampi in Karnataka.",
+   "units": [
+    "[curious] ये है, विजयनगर, विजयनगर साम्राज्य की राजधानी.",
+    "[curious] आज के कर्नाटक के हम्पी के आसपास."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Wikipedia"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "कई इतिहासकार कहते हैं, पंद्रह सौ के आसपास, ये बीजिंग के बाद, दुनिया का दूसरा सबसे बड़ा शहर था!",
+   "en": "Many historians say that around 1500 it was the world's second-largest city, after Beijing!",
+   "units": [
+    "[excited] कई इतिहासकार कहते हैं, पंद्रह सौ के आसपास, ये बीजिंग के बाद, दुनिया का दूसरा सबसे बड़ा शहर था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Hampi, Vijayanagara)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "विदेशी यात्रियों के अंदाज़े से, यहाँ लगभग पाँच लाख लोग रहते थे. आज से पाँच सौ साल पहले, पाँच लाख! क्या बात है!",
+   "en": "Foreign visitors estimated about 500,000 people lived there. That's half a million people, 500 years ago! Kya baat hai!",
+   "units": [
+    "[curious] विदेशी यात्रियों के अंदाज़े से, यहाँ लगभग पाँच लाख लोग रहते थे.",
+    "[amazed] आज से पाँच सौ साल पहले, पाँच लाख!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (estimates vary)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर पंद्रह सौ पैंसठ में, तालीकोटा की लड़ाई में साम्राज्य की सेना हार गई. शहर लूटा गया, बहुत कुछ तबाह हुआ, और वो फिर कभी नहीं उठ पाया.",
+   "en": "But in 1565, the empire's army lost the Battle of Talikota. The city was looted and largely destroyed, and never recovered.",
+   "units": [
+    "[serious] पर पंद्रह सौ पैंसठ में, तालीकोटा की लड़ाई में साम्राज्य की सेना हार गई.",
+    "[serious] शहर लूटा गया, बहुत कुछ तबाह हुआ, और वो फिर कभी नहीं उठ पाया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "आज, हम्पी के स्मारक, उन्नीस सौ छियासी से, यूनेस्को वर्ल्ड हेरिटेज साइट हैं. एक विशाल शहर, पत्थरों में!",
+   "en": "Today, the Group of Monuments at Hampi is a UNESCO World Heritage Site, since 1986. A giant city... in stone!",
+   "units": [
+    "[curious] आज, हम्पी के स्मारक, उन्नीस सौ छियासी से, यूनेस्को वर्ल्ड हेरिटेज साइट हैं.",
+    "[excited] एक विशाल शहर, पत्थरों में!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "UNESCO via Wikipedia"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] लगभग पंद्रह सौ ईसवी में, दुनिया के सबसे बड़े शहरों में से एक, भारत में था!",
+   "en": "In 1500, one of the world's biggest cities was in India!",
+   "card": [
+    "1500 MEIN DUNIYA KA",
+    "SABSE BADA SHEHAR?"
+   ]
+  },
+  {
+   "hi": "[curious] पाँच सौ साल पहले, पाँच लाख लोगों का शहर, आज खंडहर क्यों है?",
+   "en": "A city of half a million, now in ruins. Why?",
+   "card": [
+    "5 LAAKH KA SHEHAR",
+    "AAJ KHANDAHAR?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "1500 MEIN DUNIYA KA",
+  "stamp": "SABSE BADA SHEHAR?",
+  "line": "Hampi, Karnataka",
+  "badge": "ITIHAAS KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Grand South Indian historical underscore: veena and nadaswaram melody over mridangam, majestic and bustling under the city's glory, a soaring lift at the 'half a million people' reveal around 25 seconds, a sombre dip for Talikota, then a proud, hopeful lift for the loop. No vocals."
+ },
+ "avoid": [
+  "'the largest city in the world' as fact",
+  "exact population as fact"
+ ],
+ "verify_note": "Capital, ~1500 second-largest (scholars), ~500k estimate, Talikota 1565, UNESCO 1986 (Britannica, Wikipedia, UNESCO).",
+ "caption": "Lagbhag 1500 AD mein duniya ke sabse bade shehron mein se ek Bharat mein tha! Aaj woh zyaadatar khandahar hai 🏙️\n\nVijayanagara, Vijayanagara saamraajya ki raajdhaani (aaj ka Hampi, Karnataka). Kai itihaaskaar kehte hain 1500 ke aaspaas yeh Beijing ke baad duniya ka doosra sabse bada shehar tha, videshi yaatriyon ke andaaze se ~5 laakh log! Par 1565 mein Talikota ki ladaai haarne ke baad shehar loota gaya. Aaj Hampi UNESCO World Heritage Site hai (1986).\n\nSources: Britannica, Wikipedia, UNESCO.\n\nComment karo: tum Hampi gaye ho? 👇",
+ "youtube_title": "Hampi: Kabhi Duniya Ka No. 2 Shehar! 🏙️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Hampi gaye ho? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ItihaasKeRaaz",
+  "#Hampi",
+  "#Vijayanagara",
+  "#Karnataka",
+  "#HindiFacts"
+ ],
+ "media": []
+}

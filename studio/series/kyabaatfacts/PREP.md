@@ -111,7 +111,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R115 | Loktak: tairte huye islands aur floating national park | Desh Ke Ajoobe | from L01 |
 | R116 | Shave karne se baal ghane aate hain? | Myth or Fact? | **prepared** (no photos: drawn hair-tip art) |
 | R117 | Pet ka acid pet ko hi kyun nahi gala deta? | Sharir Ka Sach | **prepared** (no photos: drawn art) |
-| R118 | Hampi: kabhi duniya ke sabse bade shehron mein se ek | Itihaas Ke Raaz | todo |
+| R118 | Hampi: kabhi duniya ke sabse bade shehron mein se ek | Itihaas Ke Raaz | **prepared** (photos TODO: chariot) |
 | R119 | Duniya ka sabse purana zinda ped - 4,800 saal! | Duniya Ke Record | todo |
 | R120 | Bijli pehle dikhti hai, garaj baad mein - kyun? | Aisa Kyun? | todo |
 | R121 | Fibre optics ke pioneer: Narinder Singh Kapany | Kisne Banaya? | todo |
