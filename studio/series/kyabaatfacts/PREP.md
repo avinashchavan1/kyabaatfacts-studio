@@ -23,8 +23,8 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R027 | Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd | Shabdon Ki Kahani | **prepared** (no photos: word cards) |
 | R028 | Samosa India ka nahi, Central Asia se aaya | Khaane Ka Itihaas | **prepared** (photos TODO: sambusa) |
 | R029 | Kela ek berry hai, strawberry nahi! | Science Wala Sach | **prepared** (art done) |
-| R030 | Dimaag sharir ki 20% energy kha jaata hai | Dimaag Ka Khel | **prepared** (photos TODO: neurons) |
-| R031 | Samundar ki zameen ka 70% hissa ab tak naapa hi nahi gaya | Samundar Ke Raaz | **prepared** (photos TODO: (added 2 Dec: some installed) ship) |
+| R030 | Dimaag sharir ki 20% energy kha jaata hai | Dimaag Ka Khel | **prepared** (art done) |
+| R031 | Samundar ki zameen ka 70% hissa ab tak naapa hi nahi gaya | Samundar Ke Raaz | **prepared** (art done) |
 | R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | Paise Ki Kahani | **prepared** (photos TODO: (added 2 Dec: some installed) cotton) |
 | R033 | Sirf 23 log, aur 50% chance ki do ka birthday same! | Numbers Ka Jaadu | **prepared** (no photos: maths diagram) |
 | R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | **prepared** (photos TODO: (added 2 Dec: some installed) csmt, steam) |
@@ -37,7 +37,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R041 | Lothal: duniya ka sabse purana dockyard Gujarat mein | Itihaas Ke Raaz | **prepared** (photos TODO: dock, lothal) |
 | R042 | Chenab Bridge: duniya ka sabse ooncha railway bridge | Duniya Ke Record | **prepared** (photos TODO, priority: chenab) |
 | R043 | Aasmaan neela aur sunset naarangi kyun? | Aisa Kyun? | **prepared** (art done) |
-| R044 | Shatranj ka janm India mein - Chaturanga | Kisne Banaya? | **prepared** (photos TODO: (added 2 Dec: some installed) chess) |
+| R044 | Shatranj ka janm India mein - Chaturanga | Kisne Banaya? | **prepared** (art done) |
 | R045 | Mangal laal kyun hai? Us par zang lagi hai! | Antriksh | **prepared** (art done) |
 | R046 | Ek desh jahan saal mein 13 mahine: Ethiopia | Ajeeb Duniya | **prepared** (photos TODO: adey) |
 | R047 | 'Rupee' ka matlab kya hai? Chaandi! | Shabdon Ki Kahani | **prepared** (art done) |
@@ -52,11 +52,11 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R056 | Meghalaya ke zinda pul - roots se bane bridge | Desh Ke Ajoobe | from L01 |
 | R057 | Goldfish ki memory 3 second? Myth! | Myth or Fact? | **prepared** (art done) |
 | R058 | GPS ko sahi chalne ke liye Einstein ki theory chahiye! | Tech Ka Jaadu | **prepared** (no photos: none openly licensed found) |
-| R059 | Rongte kyun khade hote hain? | Sharir Ka Sach | **prepared** (photos TODO: (added 2 Dec: some installed) bumps) |
+| R059 | Rongte kyun khade hote hain? | Sharir Ka Sach | **prepared** (art done) |
 | R060 | Kalinga ki jung ne Ashoka ko kaise badal diya | Itihaas Ke Raaz | **prepared** (art done) |
 | R061 | Statue of Unity: 182 meter - duniya ki sabse oonchi murti | Duniya Ke Record | **prepared** (art done) |
 | R062 | Barf paani pe kyun tairti hai? | Aisa Kyun? | **prepared** (art done) |
-| R063 | Snakes & Ladders aur Ludo - dono India ke khel! | Kisne Banaya? | **prepared** (photos TODO: (added 2 Dec: some installed) court) |
+| R063 | Snakes & Ladders aur Ludo - dono India ke khel! | Kisne Banaya? | **prepared** (art done) |
 | R064 | Space station pe din mein 16 baar suraj ugta hai | Antriksh | **prepared** (art done) |
 | R065 | Nepal ka jhanda chaukor kyun nahi? | Ajeeb Duniya | **prepared** (no photos: flag drawn) |
 | R066 | Namaste ka asli matlab kya hai? | Shabdon Ki Kahani | **prepared** (photos TODO: hands) |
@@ -70,8 +70,8 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R074 | Ladakh ki Magnetic Hill: gaadi upar kyun chadhti hai? | Desh Ke Ajoobe | **prepared** (no photos: viewpoint has signage) |
 | R075 | Saand laal rang se bhadakta hai? Myth! | Myth or Fact? | **prepared** (no photos: bullfight photos show people) |
 | R076 | Wi-Fi ka 'Fi' kisi cheez ka short form nahi hai! | Tech Ka Jaadu | **prepared** (no photos: logos are trademarks) |
-| R077 | Paani mein ungliyan sikud kyun jaati hain? | Sharir Ka Sach | **prepared** (photos TODO: (added 2 Dec: some installed) fingers) |
-| R078 | Sher Shah Suri: 5 saal ka raja, sadiyon ki virasat | Itihaas Ke Raaz | **prepared** (photos TODO: (added 2 Dec: some installed) tomb) |
+| R077 | Paani mein ungliyan sikud kyun jaati hain? | Sharir Ka Sach | **prepared** (art done) |
+| R078 | Sher Shah Suri: 5 saal ka raja, sadiyon ki virasat | Itihaas Ke Raaz | **prepared** (art done) |
 | R079 | Mariana Trench mein Everest daal do, phir bhi upar 2 km paani! | Duniya Ke Record | **prepared** (photos TODO: trieste) |
 | R080 | Machhar kuch logon ko zyada kyun kaatte hain? | Aisa Kyun? | **prepared** (no photos needed) |
 | R081 | Duniya ka pehla paper money - China | Kisne Banaya? | **prepared** (photos TODO: note) |
@@ -79,11 +79,11 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R083 | Bhutan sirf GDP nahi, khushi bhi naapta hai | Ajeeb Duniya | **prepared** (photos TODO: dzong) |
 | R084 | Gulab jamun mein na gulab, na jamun! | Khaane Ka Itihaas | **prepared** (photos TODO: jamun) |
 | R085 | Gaana dimaag mein atak kyun jaata hai? (earworm) | Dimaag Ka Khel | **prepared** (no photos needed) |
-| R086 | Blue whale: duniya ka sabse bada jaanwar, kabhi ka bhi | Samundar Ke Raaz | **prepared** (photos TODO: whale) |
+| R086 | Blue whale: duniya ka sabse bada jaanwar, kabhi ka bhi | Samundar Ke Raaz | **prepared** (art done) |
 | R087 | Kisi number ko zero se bhaag kyun nahi kar sakte? | Numbers Ka Jaadu | **prepared** (no photos: the maths is the visual) |
 | R088 | PIN code 1972 mein kyun aaya? | Bharat Ka Pehla | **prepared** (no photos needed) |
 | R089 | Agar tum bina spacesuit ke space mein chale jao toh? | Agar Aisa Ho Toh? | **prepared** (no photos needed) |
-| R090 | King Cobra: duniya ka akela saanp jo ghonsla banata hai | Jaanwaron Ki Duniya | **prepared** (photos TODO: cobra) |
+| R090 | King Cobra: duniya ka akela saanp jo ghonsla banata hai | Jaanwaron Ki Duniya | **prepared** (art done) |
 | R091 | Lonar Jheel: meteor ne banayi jheel | Desh Ke Ajoobe | from L01 |
 | R092 | Oont kubad mein paani bharta hai? Myth! | Myth or Fact? | **prepared** (photos TODO: camel) |
 | R093 | Touchscreen dastaane pehen ke kyun nahi chalti? | Tech Ka Jaadu | **prepared** (no photos needed) |

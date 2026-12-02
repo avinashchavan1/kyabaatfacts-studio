@@ -12,7 +12,7 @@ const VIS = {
        proof: { key: 'brain', at: 'end-3.9', len: 3.7, label: 'ASLI DIMAAG', credit: 'Edeh Sophia · Wikimedia · CC0', focus: [0.5, 0.5], zoom: 1.3 } },
   3: { bg: 'night', hero: { emoji: '⚡', anim: 'shake' }, labels: [{ text: 'ENERGY KAHAN JAATI HAI?', at: 0.2, until: 's2' }],
        stamp: { text: 'ARABON NEURON · SIGNAL!', at: 's2+0.2', y: 520, size: 64 },
-       proof: { key: 'neurons', at: 's2+1.2', len: 3.8, label: 'ASLI NEURONS · MICROSCOPE SE', credit: '', focus: [0.5, 0.5], zoom: 1.4 } },
+       proof: { key: 'neurons', at: 's2+1.2', len: 3.8, label: 'ASLI NEURONS · MICROSCOPE SE', credit: 'NASA/JSC · NASA · public domain', focus: [0.5, 0.5], zoom: 1.4 } },
   4: { bg: 'sky', hero: { emoji: '😴', anim: 'bob' }, labels: [{ text: 'AARAAM MEIN BHI?', at: 0.2, until: 's2' }],
        counter: { to: 20, unit: '% OXYGEN!', at: 's2', dur: 1.2, col: KB.Y }, kya: 's3' },
   5: { bg: 'yellow', hero: { emoji: '💪', anim: 'pulse' }, labels: [{ text: 'INSAAN KI SABSE BADI TAAKAT', at: 0.2, until: 's2', fill: KB.Y }],

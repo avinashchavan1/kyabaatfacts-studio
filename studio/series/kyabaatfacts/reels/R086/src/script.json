@@ -223,5 +223,14 @@
   "#Animals",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_whale.jpg",
+   "what": "Antarctic blue whale surfacing among ice floes",
+   "source": "https://www.flickr.com/photos/33247428@N08/6792620078",
+   "license": "CC BY-SA 2.0",
+   "credit": "Oregon State University / Flickr",
+   "shot": 2
+  }
+ ]
 }

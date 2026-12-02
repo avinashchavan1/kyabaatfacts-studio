@@ -7,7 +7,7 @@ const PHOTOS = { whale: 'proof_whale.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sea', hero: { emoji: '🦕', anim: 'shake' }, hero2: { emoji: '🐋', at: 's2', anim: 'bob' }, card: true },
-  2: { bg: 'sea', proof: { key: 'whale', at: 's2', len: 4.0, label: 'ASLI · BLUE WHALE', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  2: { bg: 'sea', proof: { key: 'whale', at: 's2', len: 4.0, label: 'ASLI · BLUE WHALE', credit: 'Oregon State University · Flickr · CC BY-SA 2.0', focus: [0.55, 0.55], zoom: 1.3 },
        hero: { emoji: '🚌', anim: 'fly' }, counter: { to: 30, unit: 'METER+', at: 0.4, dur: 1.0, y: 470, until: 's2', col: KB.Y } },
   3: { bg: 'sea', hero: { emoji: '🐘', anim: 'bob' }, counter: { to: 190, unit: 'TON TAK!', at: 0.4, dur: 1.2, y: 470, col: KB.Y },
        stamp: { text: 'DARJANON HAATHI!', at: 's2+0.3', y: 580, size: 80 } },

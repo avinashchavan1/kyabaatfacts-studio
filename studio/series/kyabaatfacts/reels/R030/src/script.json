@@ -241,6 +241,14 @@
    "license": "CC0",
    "credit": "Edeh Sophia / Wikimedia Commons",
    "shot": 2
+  },
+  {
+   "file": "src/proof_neurons.jpg",
+   "what": "Dopaminergic neurons growing in a culture dish, fluorescence microscope (20x), NASA preflight image",
+   "source": "https://images.nasa.gov/details/jsc2019e040133",
+   "license": "public domain",
+   "credit": "NASA/JSC / NASA",
+   "shot": 3
   }
  ]
 }

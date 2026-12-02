@@ -215,5 +215,14 @@
   "#Wildlife",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_cobra.jpg",
+   "what": "King cobra (Ophiophagus hannah) rearing with hood spread",
+   "source": "https://commons.wikimedia.org/wiki/File:King-Cobra.jpg",
+   "license": "CC BY-SA 2.0",
+   "credit": "Hari Prasad / Wikimedia",
+   "shot": 2
+  }
+ ]
 }
