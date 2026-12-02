@@ -1,0 +1,219 @@
+{
+ "reel": "R108",
+ "title": "Neend mein jhatka kyun lagta hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "McGill OSS · TIME · NBC News",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "McGill OSS · TIME · NBC News",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Sharir Ka Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The jolt while falling asleep is called a hypnic jerk / sleep start",
+   "ref": "McGill OSS; TIME",
+   "sources": [
+    "https://www.mcgill.ca/oss/article/did-you-know/hypnic-jerks",
+    "https://time.com/5008693/sleep-start-hypnic-jerk/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "An estimated 60-70% of people experience them",
+   "ref": "TIME; Mental Floss",
+   "sources": [
+    "https://time.com/5008693/sleep-start-hypnic-jerk/",
+    "https://www.mentalfloss.com/science/health/causes-of-hypnic-jerk-during-sleep"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Leading hypothesis: as muscles relax the brain misreads it as falling; exact cause not clear",
+   "ref": "TIME; NBC News; McGill OSS",
+   "sources": [
+    "https://time.com/5008693/sleep-start-hypnic-jerk/",
+    "https://www.nbcnews.com/health/body-odd/why-do-we-twitch-were-falling-asleep-flna785741"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Caffeine, stress, intense exercise and sleep deprivation can increase them; generally harmless",
+   "ref": "NBC News; Mental Floss",
+   "sources": [
+    "https://www.nbcnews.com/health/body-odd/why-do-we-twitch-were-falling-asleep-flna785741",
+    "https://www.mentalfloss.com/science/health/causes-of-hypnic-jerk-during-sleep"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कभी सोते-सोते अचानक पूरा शरीर झटका खाता है, जैसे गिर रहे हो? इसका एक नाम है!",
+   "en": "Ever been falling asleep, and suddenly your whole body jerks, like you're falling? That has a name!",
+   "units": [
+    "[excited] कभी सोते-सोते अचानक पूरा शरीर झटका खाता है, जैसे गिर रहे हो?",
+    "[playfully] इसका एक नाम है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "NEEND MEIN JHATKA?",
+     null
+    ],
+    [
+     "ISKA NAAM HAI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "इसे कहते हैं, हिप्निक जर्क, या स्लीप स्टार्ट. अंदाज़ा है, कि साठ से सत्तर प्रतिशत लोगों को ये होता है!",
+   "en": "It's called a hypnic jerk, or a sleep start. An estimated 60 to 70 percent of people get them.",
+   "units": [
+    "[curious] इसे कहते हैं, हिप्निक जर्क, या स्लीप स्टार्ट.",
+    "[excited] अंदाज़ा है, कि साठ से सत्तर प्रतिशत लोगों को ये होता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "McGill OSS · TIME"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "जब नींद आती है, तो मांसपेशियाँ ढीली पड़ती हैं, और नर्वस सिस्टम धीमा होता है.",
+   "en": "As you drift off, your muscles relax and your nervous system slows down.",
+   "units": [
+    "[curious] जब नींद आती है, तो मांसपेशियाँ ढीली पड़ती हैं, और नर्वस सिस्टम धीमा होता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "TIME · NBC News"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "एक बड़ा अंदाज़ा ये है: दिमाग़ उस ढीलेपन को, गिरना समझ बैठता है... और तुम्हें बचाने के लिए, शरीर को झटका दे देता है! क्या बात है!",
+   "en": "One leading idea: the brain mistakes that sudden relaxation for falling, and jerks the body to catch you! Kya baat hai!",
+   "units": [
+    "[curious] एक बड़ा अंदाज़ा ये है: दिमाग़ उस ढीलेपन को, गिरना समझ बैठता है...",
+    "[amazed] और तुम्हें बचाने के लिए, शरीर को झटका दे देता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "TIME · McGill OSS",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "सच ये है, कि वैज्ञानिक अभी पूरी तरह पक्के नहीं हैं. पर ज़्यादा कैफ़ीन, तनाव, भारी कसरत, और कम नींद से, ये ज़्यादा होता है.",
+   "en": "Scientists still aren't fully sure why it happens. But too much caffeine, stress, hard workouts and poor sleep can make it more common.",
+   "units": [
+    "[serious] सच ये है, कि वैज्ञानिक अभी पूरी तरह पक्के नहीं हैं.",
+    "[curious] पर ज़्यादा कैफ़ीन, तनाव, भारी कसरत, और कम नींद से, ये ज़्यादा होता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NBC News · Mental Floss"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "ये आमतौर पर बिल्कुल नुक़सान नहीं करता. तो अगली बार झटका लगे... समझना, दिमाग़ तुम्हें पकड़ रहा था!",
+   "en": "It's usually harmless. So next time you jerk awake... it's just your brain trying to catch you!",
+   "units": [
+    "[playfully] ये आमतौर पर बिल्कुल नुक़सान नहीं करता.",
+    "[excited] तो अगली बार झटका लगे... समझना, दिमाग़ तुम्हें पकड़ रहा था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] कभी सोते-सोते अचानक पूरा शरीर झटका खाता है, जैसे गिर रहे हो?",
+   "en": "That falling jolt as you drift off has a name!",
+   "card": [
+    "NEEND MEIN JHATKA?",
+    "ISKA NAAM HAI!"
+   ]
+  },
+  {
+   "hi": "[curious] सोते वक़्त, तुम्हारा दिमाग़ सोचता है कि तुम गिर रहे हो!",
+   "en": "Your brain thinks you're falling!",
+   "card": [
+    "DIMAAG SOCHTA HAI",
+    "TUM GIR RAHE HO!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "NEEND MEIN JHATKA?",
+  "stamp": "ISKA NAAM HAI!",
+  "line": "The hypnic jerk",
+  "badge": "SHARIR KA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Dreamy lullaby underscore: soft music-box and warm pads, drifting slowly, then a sudden playful percussion hit like a jolt at the hook, curious build, a magical lift at the 'brain thinks you're falling' reveal around 25 seconds, gentle and bouncy for the loop. No vocals."
+ },
+ "avoid": [
+  "stating the cause as certain",
+  "evolutionary tree-falling story (not sourced)"
+ ],
+ "verify_note": "Name, 60–70% estimate, misread-relaxation hypothesis with honest uncertainty, triggers, harmless (TIME, McGill OSS, NBC, Mental Floss).",
+ "caption": "Sote-sote achaanak poora shareer jhatka khaata hai, jaise gir rahe ho? Iska ek naam hai! 😴\n\nIse kehte hain hypnic jerk. Andaaza hai ki 60–70% logon ko hota hai. Ek bada idea: neend aate hi muscles dheeli padti hain aur dimaag use girna samajh baithta hai, toh tumhe bachaane ke liye jhatka de deta hai! Pakka kaaran abhi bhi clear nahi; caffeine, tanaav aur kam neend se yeh zyada hota hai.\n\nSources: TIME, McGill OSS, NBC News, Mental Floss.\n\nComment karo: tumhe bhi yeh jhatka lagta hai? 👇",
+ "youtube_title": "Neend Mein Jhatka Kyun Lagta Hai? 😴 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhe bhi lagta hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SharirKaSach",
+  "#Sleep",
+  "#HypnicJerk",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
