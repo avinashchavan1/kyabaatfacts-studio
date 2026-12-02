@@ -1,0 +1,220 @@
+{
+ "reel": "R112",
+ "title": "USB banane wali team mein ek Indian - Ajay Bhatt",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia · Fast Company oral history · SlashGear · Business Insider",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia · Fast Company oral history · SlashGear · Business",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Kisne Banaya?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Ajay Bhatt, born 1957 in Vadodara, Gujarat, joined Intel in 1990 and is credited as a co-inventor of USB",
+   "ref": "Wikipedia; Outlook India",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ajay_Bhatt",
+    "https://www.outlookindia.com/business/bhatt-naturally-news-291183"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Before USB, peripherals used many different connectors",
+   "ref": "Fast Company oral history; Business Insider",
+   "sources": [
+    "https://www.fastcompany.com/3060705/an-oral-history-of-the-usb",
+    "https://www.businessinsider.in/tech/The-guy-who-invented-the-USB-didnt-make-a-dime-off-of-it-but-heres-why-hes-OK-with-that/articleshow/49794565.cms"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "USB was developed with a consortium of companies (Intel, Microsoft, Compaq, IBM and others); USB 1.0 spec released January 1996",
+   "ref": "SlashGear; EPO European Inventor Award",
+   "sources": [
+    "https://www.slashgear.com/1914617/usb-who-invented-who-owns-patent/",
+    "https://epo.org/en/news-events/european-inventor-award/meet-the-finalists/ajay-v-bhatt-bala-sudarshan-cadambi-jeff"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Intel made USB open and royalty-free; Bhatt didn't earn royalties",
+   "ref": "Business Insider; SlashGear",
+   "sources": [
+    "https://www.businessinsider.in/tech/The-guy-who-invented-the-USB-didnt-make-a-dime-off-of-it-but-heres-why-hes-OK-with-that/articleshow/49794565.cms",
+    "https://www.slashgear.com/1914617/usb-who-invented-who-owns-patent/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "जो यूएसबी पोर्ट तुम रोज़ इस्तेमाल करते हो? उसे बनाने में, वडोदरा के एक इंजीनियर का बड़ा हाथ है!",
+   "en": "That USB port you use every day? An Indian engineer from Vadodara helped create it!",
+   "units": [
+    "[excited] जो यूएसबी पोर्ट तुम रोज़ इस्तेमाल करते हो?",
+    "[amazed] उसे बनाने में, वडोदरा के एक इंजीनियर का बड़ा हाथ है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "USB KE PEECHHE",
+     null
+    ],
+    [
+     "EK INDIAN!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "उनका नाम है, अजय भट्ट. उन्नीस सौ सत्तावन में वडोदरा में जन्मे, और उन्नीस सौ नब्बे में अमेरिका में इंटेल से जुड़े.",
+   "en": "His name is Ajay Bhatt. Born in Vadodara, Gujarat, in 1957, he joined Intel in America in 1990.",
+   "units": [
+    "[curious] उनका नाम है, अजय भट्ट.",
+    "[curious] उन्नीस सौ सत्तावन में वडोदरा में जन्मे, और उन्नीस सौ नब्बे में अमेरिका में इंटेल से जुड़े."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Outlook India"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "उस ज़माने में, हर चीज़ का अलग प्लग होता था. प्रिंटर का अलग, माउस का अलग, कीबोर्ड का अलग. पूरी गड़बड़!",
+   "en": "Back then, every device needed a different plug: one for the printer, one for the mouse, one for the keyboard. It was a mess!",
+   "units": [
+    "[playfully] उस ज़माने में, हर चीज़ का अलग प्लग होता था.",
+    "[playfully] प्रिंटर का अलग, माउस का अलग, कीबोर्ड का अलग. पूरी गड़बड़!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Fast Company · Business Insider"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "भट्ट की इंटेल वाली टीम ने, दूसरी कंपनियों के साथ मिलकर, एक ही प्लग बनाया. जनवरी उन्नीस सौ छियानवे में, आया यूएसबी वन पॉइंट ओ! क्या बात है!",
+   "en": "Bhatt's team at Intel worked with other companies to make one universal plug: USB 1.0 arrived in January 1996! Kya baat hai!",
+   "units": [
+    "[curious] भट्ट की इंटेल वाली टीम ने, दूसरी कंपनियों के साथ मिलकर, एक ही प्लग बनाया.",
+    "[amazed] जनवरी उन्नीस सौ छियानवे में, आया यूएसबी वन पॉइंट ओ!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "SlashGear · EPO",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और इससे उन्हें रॉयल्टी नहीं मिली. इंटेल ने यूएसबी को फ़्री और खुला रखा, ताकि सब इस्तेमाल कर सकें.",
+   "en": "And he didn't earn royalties from it. Intel made USB open and royalty-free, so everyone could use it.",
+   "units": [
+    "[serious] और इससे उन्हें रॉयल्टी नहीं मिली.",
+    "[curious] इंटेल ने यूएसबी को फ़्री और खुला रखा, ताकि सब इस्तेमाल कर सकें."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Business Insider · SlashGear"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार यूएसबी लगाओ... तो वडोदरा के इंजीनियर को याद करना!",
+   "en": "So next time you plug in a USB... remember the engineer from Vadodara!",
+   "units": [
+    "[playfully] तो अगली बार यूएसबी लगाओ...",
+    "[excited] तो वडोदरा के इंजीनियर को याद करना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] जो यूएसबी पोर्ट तुम रोज़ इस्तेमाल करते हो? उसके पीछे एक भारतीय है!",
+   "en": "An Indian helped create USB!",
+   "card": [
+    "USB KE PEECHHE",
+    "EK INDIAN!"
+   ]
+  },
+  {
+   "hi": "[curious] यूएसबी बनाने वाले को, इससे एक रुपया रॉयल्टी नहीं मिली!",
+   "en": "USB's co-inventor got no royalties!",
+   "card": [
+    "USB SE ROYALTY",
+    "ZERO!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "USB KE PEECHHE",
+  "stamp": "EK INDIAN!",
+  "line": "Ajay Bhatt, from Vadodara",
+  "badge": "KISNE BANAYA?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Upbeat retro-tech underscore with a proud Indian touch: chiptune-style arpeggios, light electronic beat and a subtle sitar motif, playful chaos under the 'too many plugs' setup, a triumphant lift at the 'USB 1.0 in 1996' reveal around 28 seconds, bright and proud for the loop. No vocals."
+ },
+ "avoid": [
+  "'sole inventor of USB'",
+  "a portrait photo"
+ ],
+ "verify_note": "Born 1957 Vadodara, Intel 1990, consortium, USB 1.0 Jan 1996, royalty-free (Wikipedia, Outlook, SlashGear, EPO, Business Insider, Fast Company).",
+ "caption": "Jo USB port tum roz use karte ho? Use banaane mein Vadodara ke ek engineer ka bada haath hai! 🔌\n\nAjay Bhatt (janm 1957, Vadodara) 1990 mein Intel se jude. Us zamaane mein har cheez ka alag plug hota tha. Bhatt ki team ne doosri companiyon ke saath milkar ek universal plug banaaya: USB 1.0, January 1996! Aur unhe royalty nahi mili: Intel ne USB ko sabke liye free rakha.\n\nSources: Wikipedia, Outlook India, SlashGear, EPO, Business Insider, Fast Company.\n\nComment karo: tumhare paas kitne USB cables hain? 👇",
+ "youtube_title": "USB Ke Peechhe Ek Indian! Ajay Bhatt 🔌 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kitne USB cables hain? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KisneBanaya",
+  "#USB",
+  "#AjayBhatt",
+  "#Tech",
+  "#HindiFacts"
+ ],
+ "media": []
+}

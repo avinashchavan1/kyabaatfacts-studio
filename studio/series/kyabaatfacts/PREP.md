@@ -105,7 +105,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R109 | Nalanda: kya library sach mein 3 mahine jali? | Itihaas Ke Raaz | **prepared** (photos TODO: ruins) |
 | R110 | Insaan ka khoda sabse gehra gaddha: 12 km (Kola) | Duniya Ke Record | **prepared** (photos TODO: cap) |
 | R111 | Samundar khaara kyun hai, nadiyaan meethi kyun? | Aisa Kyun? | **prepared** (photos TODO: delta) |
-| R112 | USB banane wali team mein ek Indian - Ajay Bhatt | Kisne Banaya? | todo |
+| R112 | USB banane wali team mein ek Indian - Ajay Bhatt | Kisne Banaya? | **prepared** (photos TODO: usb) |
 | R113 | Ek chammach neutron star = arabon ton! | Antriksh | todo |
 | R114 | Sher ki dhaariyan skin pe bhi hoti hain | Jaanwaron Ki Duniya | todo |
 | R115 | Loktak: tairte huye islands aur floating national park | Desh Ke Ajoobe | from L01 |
