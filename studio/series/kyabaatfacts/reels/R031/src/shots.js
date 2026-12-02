@@ -15,7 +15,7 @@ const VIS = {
        hero2: { emoji: '🌊', at: 's2+0.8', anim: 'bob' }, stamp: { text: 'PAANI ROK DETA HAI!', at: 's2+1.0', y: 560, size: 76 } },
   4: { bg: 'sea', hero: { emoji: '🚢', anim: 'bob' }, labels: [{ text: 'SONAR: AAWAAZ NEECHE...', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'GOONJ = GEHRAAI!', at: 's2+0.1', y: 520, size: 80 },
-       proof: { key: 'ship', at: 0.9, len: 's2-0.2', label: 'ASLI SURVEY JAHAZ', credit: '', focus: [0.5, 0.5], zoom: 1.3 }, kya: 's3' },
+       proof: { key: 'ship', at: 0.9, len: 's2-0.2', label: 'ASLI SURVEY JAHAZ', credit: 'Alex O'Neal · Wikimedia · CC BY-SA 2.0', focus: [0.5, 0.5], zoom: 1.3 }, kya: 's3' },
   5: { bg: 'sea', hero: { emoji: '📈', anim: 'pulse' }, labels: [{ text: '~3% HAR SAAL', at: 0.2, until: 's2', fill: KB.Y }],
        counter: { to: 20, unit: 'SAAL AUR!', at: 's2+0.2', dur: 1.2, col: KB.Y } },
   6: { bg: 'sea', hero: { emoji: '🔍', anim: 'shake' }, labels: [{ text: '"SAB KHOJ LIYA..."', at: 0.2, until: 's2' }],

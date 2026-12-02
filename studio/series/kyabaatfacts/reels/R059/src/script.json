@@ -214,5 +214,14 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_bumps.jpg",
+   "what": "Goose bumps on an arm",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=4277167",
+   "license": "CC BY-SA 3.0",
+   "credit": "Ildar Sagdejev (Specious) / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

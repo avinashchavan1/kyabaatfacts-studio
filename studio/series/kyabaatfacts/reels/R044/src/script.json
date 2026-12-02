@@ -235,5 +235,14 @@
   "#India",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_chess.jpg",
+   "what": "Staunton chess pieces",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=147765079",
+   "license": "CC0",
+   "credit": "Wilfredor / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }

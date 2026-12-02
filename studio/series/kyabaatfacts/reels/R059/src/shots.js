@@ -8,7 +8,7 @@ function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sky', hero: { emoji: '😨', anim: 'shake' }, hero2: { emoji: '🌱', at: 's2', anim: 'bob' }, card: true },
   2: { bg: 'sky', hero: { emoji: '🥶', anim: 'shake' }, labels: [{ text: 'HAR BAAL KE PAAS: MAANSPESHI', at: 0.2, until: 's2', fill: KB.Y }],
-       proof: { key: 'bumps', at: 's2', len: 4.0, label: 'ASLI · RONGTE KHADE', credit: '', focus: [0.5, 0.5], zoom: 1.4 } },
+       proof: { key: 'bumps', at: 's2', len: 4.0, label: 'ASLI · RONGTE KHADE', credit: 'Ildar Sagdejev (Specious) · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.5], zoom: 1.4 } },
   3: { bg: 'sky', hero: { emoji: '🐈', anim: 'bob' }, labels: [{ text: 'FOOLE BAAL = GARMI', at: 0.2, until: 's2', fill: KB.Y }],
        hero2: { emoji: '🧍', at: 's2', anim: 'bob' }, stamp: { text: 'HUMEIN KHAAS FAAYDA NAHI', at: 's2+0.3', y: 560, size: 64 } },
   4: { bg: 'sky', hero: { emoji: '🐭', anim: 'bob' }, labels: [{ text: 'HARVARD · 2020 · CHUHON PE STUDY', at: 0.2, until: 's2', fill: KB.Y }],

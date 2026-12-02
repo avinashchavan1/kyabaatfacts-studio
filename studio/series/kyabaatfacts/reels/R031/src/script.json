@@ -243,6 +243,14 @@
    "license": "Public domain (NASA)",
    "credit": "NASA/JPL-Caltech (OMG)",
    "shot": 2
+  },
+  {
+   "file": "src/proof_ship.jpg",
+   "what": "The Alucia, a deep-ocean research vessel",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=14514633",
+   "license": "CC BY-SA 2.0",
+   "credit": "Alex O'Neal / Wikimedia Commons",
+   "shot": 4
   }
  ]
 }

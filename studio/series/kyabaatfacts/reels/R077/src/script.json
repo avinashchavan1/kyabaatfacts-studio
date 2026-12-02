@@ -215,5 +215,14 @@
   "#Brain",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_fingers.jpg",
+   "what": "Fingertips wrinkled after soaking in water",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=24079206",
+   "license": "CC BY 3.0",
+   "credit": "Sebastian Wallroth / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

@@ -13,7 +13,7 @@ const VIS = {
   4: { bg: 'yellow', hero: { emoji: '🚢', anim: 'fly' }, labels: [{ text: '1800s · INGLAND', at: 0.2, until: 's2', fill: KB.Y }],
        hero2: { emoji: '🧒', at: 's2', anim: 'bob' }, stamp: { text: 'SABAK → BACHCHON KA KHEL!', at: 's2+0.3', y: 560, size: 64 }, kya: 's3' },
   5: { bg: 'yellow', hero: { emoji: '🎲', anim: 'shake' }, labels: [{ text: 'PACHISI → LUDO', at: 0.2, until: 's2', fill: KB.Y }],
-       proof: { key: 'court', at: 's2', len: 4.0, label: 'ASLI · PACHISI COURT, FATEHPUR SIKRI', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'court', at: 's2', len: 4.0, label: 'ASLI · PACHISI COURT, FATEHPUR SIKRI', credit: 'Dirklaureyssens · Wikimedia · CC BY 3.0', focus: [0.5, 0.5], zoom: 1.3 } },
   6: { bg: 'yellow', hero: { emoji: '🐍', anim: 'shake' }, labels: [{ text: 'SAANP KAATE YA GOTI KATE...', at: 0.2, until: 's2' }],
        stamp: { text: 'KHEL INDIA KE HAIN!', at: 's2+0.3' } },
   7: { cta: true },

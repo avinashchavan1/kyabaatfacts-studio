@@ -8,7 +8,7 @@ function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sea', hero: { emoji: '🖐️', anim: 'bob' }, hero2: { emoji: '🧠', at: 's2', anim: 'pulse' }, card: true },
   2: { bg: 'sea', hero: { emoji: '🩸', anim: 'pulse' }, labels: [{ text: 'NERVOUS SYSTEM KA KAAM', at: 0.2, until: 's2', fill: KB.Y }],
-       proof: { key: 'fingers', at: 's2', len: 4.0, label: 'ASLI · SIKUDI UNGLIYAAN', credit: '', focus: [0.5, 0.5], zoom: 1.4 } },
+       proof: { key: 'fingers', at: 's2', len: 4.0, label: 'ASLI · SIKUDI UNGLIYAAN', credit: 'Sebastian Wallroth · Wikimedia · CC BY 3.0', focus: [0.5, 0.5], zoom: 1.4 } },
   3: { bg: 'sea', hero: { emoji: '✂️', anim: 'shake' }, labels: [{ text: 'NAS KATI = NO JHURRIYAAN', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: '1930s SE PATA HAI!', at: 's2+0.3', y: 560, size: 78 } },
   4: { bg: 'sea', hero: { emoji: '🛞', anim: 'pulse' }, labels: [{ text: 'TYRE KI DHAARIYON JAISI?', at: 0.2, until: 's2', fill: KB.Y }],
