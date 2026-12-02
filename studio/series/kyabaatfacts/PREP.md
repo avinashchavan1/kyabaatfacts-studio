@@ -74,7 +74,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R078 | Sher Shah Suri: 5 saal ka raja, sadiyon ki virasat | Itihaas Ke Raaz | **prepared** (art done) |
 | R079 | Mariana Trench mein Everest daal do, phir bhi upar 2 km paani! | Duniya Ke Record | **prepared** (photos TODO: trieste) |
 | R080 | Machhar kuch logon ko zyada kyun kaatte hain? | Aisa Kyun? | **prepared** (no photos needed) |
-| R081 | Duniya ka pehla paper money - China | Kisne Banaya? | **prepared** (photos TODO: note) |
+| R081 | Duniya ka pehla paper money - China | Kisne Banaya? | **prepared** (art done) |
 | R082 | Aryabhata ne 1,500 saal pehle bataya ki dharti ghoomti hai | Antriksh | **prepared** (no photos) |
 | R083 | Bhutan sirf GDP nahi, khushi bhi naapta hai | Ajeeb Duniya | **prepared** (photos TODO: dzong) |
 | R084 | Gulab jamun mein na gulab, na jamun! | Khaane Ka Itihaas | **prepared** (photos TODO: jamun) |
