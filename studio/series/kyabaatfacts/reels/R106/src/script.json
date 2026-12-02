@@ -212,6 +212,15 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": [],
+ "media": [
+  {
+   "file": "src/proof_bat.jpg",
+   "what": "An Egyptian fruit bat",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=153490838",
+   "license": "CC BY 4.0",
+   "credit": "Natasha Haggard / Wikimedia Commons",
+   "shot": 4
+  }
+ ],
  "kind_hint": "myth_buster"
 }

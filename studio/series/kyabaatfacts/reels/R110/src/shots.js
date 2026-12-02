@@ -15,7 +15,7 @@ const VIS = {
        stamp: { text: 'PLANKTON FOSSIL!', at: 's2+0.3', y: 560, size: 84 }, kya: 's3' },
   5: { bg: 'space', hero: { emoji: '🌡️', anim: 'shake' }, big: { text: '~180 °C', at: 0.3, until: 's2', y: 560, size: 130, col: KB.RED, stroke: 10 },
        stamp: { text: 'KHUDAI BAND!', at: 's2+0.3', y: 560, size: 90 } },
-  6: { bg: 'space', proof: { key: 'cap', at: 0.3, len: 's2+1', label: 'ASLI · KOLA KA DHAKKAN', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  6: { bg: 'space', proof: { key: 'cap', at: 0.3, len: 's2+1', label: 'ASLI · KOLA KA DHAKKAN', credit: 'Rakot13 · Wikimedia · CC BY-SA 3.0', focus: [0.49, 0.56], zoom: 1.6, notes: [{ x: 0.49, y: 0.56, r: 0.13, at: 0.4, text: 'YAHI HAI KUAN!', tx: 0.5, ty: 0.15 }] },
        hero: { emoji: '🔩', anim: 'bob' }, stamp: { text: '"WELL TO HELL" = JHOOTH', at: 's2+1', y: 560, size: 62 } },
   7: { cta: true },
 };

@@ -7,7 +7,7 @@ const PHOTOS = { ruins: 'proof_ruins.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sunset', hero: { emoji: '📚', anim: 'shake' }, card: true },
-  2: { bg: 'sunset', proof: { key: 'ruins', at: 0.3, len: 's2+1', label: 'ASLI · NALANDA KE KHANDAHAR', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  2: { bg: 'sunset', proof: { key: 'ruins', at: 0.3, len: 's2+1', label: 'ASLI · NALANDA KE KHANDAHAR', credit: 'Sumitsurai · Wikimedia · CC BY-SA 4.0', focus: [0.52, 0.45], zoom: 1.2 },
        hero: { emoji: '🎓', anim: 'bob' }, labels: [{ text: 'UNESCO · 2016', at: 's2+1', fill: KB.Y }] },
   3: { bg: 'sunset', hero: { emoji: '⚔️', anim: 'shake' }, labels: [{ text: '~1200 · HAMLA', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'DHEERE-DHEERE VEERAAN', at: 's2+0.3', y: 560, size: 66 } },

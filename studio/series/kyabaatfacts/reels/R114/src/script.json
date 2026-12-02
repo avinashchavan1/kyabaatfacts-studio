@@ -212,5 +212,14 @@
   "#India",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_tiger.jpg",
+   "what": "A Bengal tiger",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=88142663",
+   "license": "CC BY-SA 4.0",
+   "credit": "Charles J. Sharp / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
 }

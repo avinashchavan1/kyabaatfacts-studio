@@ -11,7 +11,7 @@ const VIS = {
        stamp: { text: 'RAAT + AAWAAZ = MYTH', at: 's2+0.3', y: 560, size: 70 } },
   3: { bg: 'night', hero: { emoji: '🔊', anim: 'pulse' }, labels: [{ text: 'ECHOLOCATION', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'CLICK... GOONJ!', at: 's2+0.3', y: 560, size: 84 } },
-  4: { bg: 'night', proof: { key: 'bat', at: 0.3, len: 's2+1', label: 'ASLI · FRUIT BAT', credit: '', focus: [0.5, 0.4], zoom: 1.3 },
+  4: { bg: 'night', proof: { key: 'bat', at: 0.3, len: 's2+1', label: 'ASLI · FRUIT BAT', credit: 'Natasha Haggard · Wikimedia · CC BY 4.0', focus: [0.5, 0.4], zoom: 1.3 },
        hero: { emoji: '🥭', anim: 'bob' }, stamp: { text: 'ULTRAVIOLET BHI DEKHTE!', at: 's2+1', y: 560, size: 64 }, kya: 's3' },
   5: { bg: 'night', hero: { emoji: '🦇', anim: 'bob' }, labels: [{ text: 'AANKH + AAWAAZ', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'DONO KA COMBO!', at: 's2+0.3', y: 560, size: 84 } },

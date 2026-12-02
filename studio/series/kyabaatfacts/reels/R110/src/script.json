@@ -227,5 +227,14 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_cap.jpg",
+   "what": "The welded cap of the Kola Superdeep Borehole (2012)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=21029748",
+   "license": "CC BY-SA 3.0",
+   "credit": "Rakot13 / Wikimedia Commons",
+   "shot": 6
+  }
+ ]
 }

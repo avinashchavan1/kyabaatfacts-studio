@@ -99,11 +99,11 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R103 | Agar dharti ke aar-paar surang khod ke koodo toh? | Agar Aisa Ho Toh? | **prepared** (no photos: thought experiment) |
 | R104 | Ullu apni gardan 270 degree ghuma sakta hai | Jaanwaron Ki Duniya | **prepared** (art done) |
 | R105 | Shani Shingnapur: jahan gharon mein darwaze nahi | Desh Ke Ajoobe | **prepared** (art done) |
-| R106 | Chamgadad andhe hote hain? | Myth or Fact? | **prepared** (photos TODO: bat) |
+| R106 | Chamgadad andhe hote hain? | Myth or Fact? | **prepared** (art done) |
 | R107 | Microwave khaana andar se garam nahi karta! | Tech Ka Jaadu | **prepared** (no photos: brand logos on ovens; drawn art) |
 | R108 | Neend mein jhatka kyun lagta hai? | Sharir Ka Sach | **prepared** (no photos: a sleeping person would be identifiable; drawn art) |
-| R109 | Nalanda: kya library sach mein 3 mahine jali? | Itihaas Ke Raaz | **prepared** (photos TODO: ruins) |
-| R110 | Insaan ka khoda sabse gehra gaddha: 12 km (Kola) | Duniya Ke Record | **prepared** (photos TODO: cap) |
+| R109 | Nalanda: kya library sach mein 3 mahine jali? | Itihaas Ke Raaz | **prepared** (art done) |
+| R110 | Insaan ka khoda sabse gehra gaddha: 12 km (Kola) | Duniya Ke Record | **prepared** (art done) |
 | R111 | Samundar khaara kyun hai, nadiyaan meethi kyun? | Aisa Kyun? | **prepared** (art done) |
 | R112 | USB banane wali team mein ek Indian - Ajay Bhatt | Kisne Banaya? | **prepared** (photos TODO: usb) |
 | R113 | Sugar cube jitna neutron star = 1 arab ton! | Antriksh | **prepared** (art done) |

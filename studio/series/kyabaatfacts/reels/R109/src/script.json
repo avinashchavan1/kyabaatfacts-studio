@@ -219,6 +219,15 @@
   "#History",
   "#HindiFacts"
  ],
- "media": [],
+ "media": [
+  {
+   "file": "src/proof_ruins.jpg",
+   "what": "Sariputta Stupa, Nalanda Mahavihara ruins",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=144724304",
+   "license": "CC BY-SA 4.0",
+   "credit": "Sumitsurai / Wikimedia Commons",
+   "shot": 2
+  }
+ ],
  "kind_hint": "myth_buster"
 }
