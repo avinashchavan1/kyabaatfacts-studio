@@ -15,7 +15,7 @@ const VIS = {
        stamp: { text: '~5 LAAKH LOG!', at: 's2+0.3', y: 560, size: 96 }, kya: 's3' },
   5: { bg: 'sunset', hero: { emoji: '⚔️', anim: 'shake' }, labels: [{ text: 'TALIKOTA · 1565', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'SHEHAR TABAAH', at: 's2+0.3', y: 560, size: 90 } },
-  6: { bg: 'sunset', proof: { key: 'chariot', at: 0.3, len: 's2+1', label: 'ASLI · HAMPI', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  6: { bg: 'sunset', proof: { key: 'chariot', at: 0.3, len: 's2+1', label: 'ASLI · HAMPI', credit: 'Ram Nagesh Thota · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '🪨', anim: 'bob' }, stamp: { text: 'UNESCO · 1986', at: 's2+1', y: 560, size: 90 } },
   7: { cta: true },
 };

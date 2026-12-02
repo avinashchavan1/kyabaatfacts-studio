@@ -17,7 +17,7 @@ function r134Note(c, u, t, at = 0.05, y = 980) {
 }
 const VIS = {
   1: { bg: 'sunset', draw: (c, u, t) => r134Note(c, u, t), card: true },
-  2: { bg: 'sunset', proof: { key: 'vav', at: 0.3, len: 's2+1.5', label: 'ASLI · RANI KI VAV', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  2: { bg: 'sunset', proof: { key: 'vav', at: 0.3, len: 's2+1.5', label: 'ASLI · RANI KI VAV', credit: 'Bernard Gagnon · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '🪜', anim: 'bob' }, stamp: { text: '100 RUPAYE · 2018', at: 's2+1.5', y: 560, size: 84 } },
   3: { bg: 'sunset', hero: { emoji: '👑', anim: 'bob' }, labels: [{ text: '11VI SADI', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'RANI UDAYAMATI (PARAMPARA)', at: 's2+0.3', y: 560, size: 60 } },

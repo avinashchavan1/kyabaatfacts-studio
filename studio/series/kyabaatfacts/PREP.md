@@ -105,29 +105,29 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R109 | Nalanda: kya library sach mein 3 mahine jali? | Itihaas Ke Raaz | **prepared** (art done) |
 | R110 | Insaan ka khoda sabse gehra gaddha: 12 km (Kola) | Duniya Ke Record | **prepared** (art done) |
 | R111 | Samundar khaara kyun hai, nadiyaan meethi kyun? | Aisa Kyun? | **prepared** (art done) |
-| R112 | USB banane wali team mein ek Indian - Ajay Bhatt | Kisne Banaya? | **prepared** (photos TODO: usb) |
+| R112 | USB banane wali team mein ek Indian - Ajay Bhatt | Kisne Banaya? | **prepared** (art done) |
 | R113 | Sugar cube jitna neutron star = 1 arab ton! | Antriksh | **prepared** (art done) |
 | R114 | Sher ki dhaariyan skin pe bhi hoti hain | Jaanwaron Ki Duniya | **prepared** (art done) |
 | R115 | Loktak: tairte huye islands aur floating national park | Desh Ke Ajoobe | from L01 |
 | R116 | Shave karne se baal ghane aate hain? | Myth or Fact? | **prepared** (no photos: drawn hair-tip art) |
 | R117 | Pet ka acid pet ko hi kyun nahi gala deta? | Sharir Ka Sach | **prepared** (no photos: drawn art) |
-| R118 | Hampi: kabhi duniya ke sabse bade shehron mein se ek | Itihaas Ke Raaz | **prepared** (photos TODO: chariot) |
-| R119 | Duniya ka sabse purana zinda ped - 4,800 saal! | Duniya Ke Record | **prepared** (photos TODO: bristlecone) |
+| R118 | Hampi: kabhi duniya ke sabse bade shehron mein se ek | Itihaas Ke Raaz | **prepared** (art done) |
+| R119 | Duniya ka sabse purana zinda ped - 4,800 saal! | Duniya Ke Record | **prepared** (art done) |
 | R120 | Bijli pehle dikhti hai, garaj baad mein - kyun? | Aisa Kyun? | **prepared** (art done) |
 | R121 | Fibre optics ke pioneer: Narinder Singh Kapany | Kisne Banaya? | **prepared** (art done) |
 | R122 | Space mein awaaz kyun nahi hoti? | Antriksh | **prepared** (art done) |
-| R123 | Cockroach bina sar ke hafte bhar zinda! | Jaanwaron Ki Duniya | **prepared** (photos TODO: roach) |
+| R123 | Cockroach bina sar ke hafte bhar zinda! | Jaanwaron Ki Duniya | **prepared** (art done) |
 | R124 | Jantar Mantar: pathar ki ghadi jo 2 second tak sahi time batati hai | Desh Ke Ajoobe | **prepared** (art done) |
 | R125 | Ungliyan chatkaane se arthritis hota hai? | Myth or Fact? | **prepared** (no photos: hands are people; drawn art) |
 | R126 | Ek cell mein 2 meter lamba DNA! | Sharir Ka Sach | **prepared** (no photos: drawn art) |
 | R127 | Shivaji Maharaj ne samundar ke beech kila kaise banaya? (Sindhudurg) | Itihaas Ke Raaz | **prepared** (photos TODO: fort) |
-| R128 | Railway patri ke beech pathar kyun bichhe hote hain? | Aisa Kyun? | **prepared** (photos TODO: ballast) |
+| R128 | Railway patri ke beech pathar kyun bichhe hote hain? | Aisa Kyun? | **prepared** (art done) |
 | R129 | Button 5,000 saal pehle Sindhu ghaati mein! | Kisne Banaya? | **prepared** (photos TODO: button) |
 | R130 | Mattur: the village where people still speak Sanskrit | Desh Ke Ajoobe | from L01 |
 | R131 | Chewing gum 7 saal pet mein rehti hai? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R132 | Tumhara dil roz lagbhag 1 lakh baar dhadakta hai | Sharir Ka Sach | **prepared** (no photos: drawn art) |
-| R133 | Rajendra Chola: the Indian king whose navy crossed the sea | Itihaas Ke Raaz | **prepared** (photos TODO: temple) |
-| R134 | Rani ki Vav: ₹100 ke note wali baori | Desh Ke Ajoobe | **prepared** (photos TODO: vav) |
+| R133 | Rajendra Chola: the Indian king whose navy crossed the sea | Itihaas Ke Raaz | **prepared** (art done) |
+| R134 | Rani ki Vav: ₹100 ke note wali baori | Desh Ke Ajoobe | **prepared** (art done) |
 | R135 | Shuturmurg ret mein sar chhupata hai? | Myth or Fact? | **prepared** (art done) |
 | R136 | Takshashila: duniya ki sabse purani universities mein se ek | Itihaas Ke Raaz | **prepared** (photos TODO: taxila) |
 | R137 | Barren Island: India ka ikloota active jwalamukhi | Desh Ke Ajoobe | **prepared** (art done) |

@@ -11,7 +11,7 @@ const VIS = {
        stamp: { text: '1: VAZAN PHAILAAO', at: 's2+0.3', y: 560, size: 84 } },
   3: { bg: 'sky', hero: { emoji: '🛤️', anim: 'bob' }, labels: [{ text: 'SLEEPERS KO PAKDO', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: '2: KHISAKNE NA DO', at: 's2+0.3', y: 560, size: 84 } },
-  4: { bg: 'sky', proof: { key: 'ballast', at: 0.3, len: 's2+1', label: 'ASLI · BALLAST', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  4: { bg: 'sky', proof: { key: 'ballast', at: 0.3, len: 's2+1', label: 'ASLI · BALLAST', credit: 'August Geyler · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '🪨', anim: 'shake' }, stamp: { text: 'NUKEELE = LOCK!', at: 's2+1', y: 560, size: 90 }, kya: 's3' },
   5: { bg: 'sky', hero: { emoji: '🌧️', anim: 'bob' }, labels: [{ text: '3: PAANI NIKLE', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'PAUDHE NAHI UGTE', at: 's2+0.3', y: 560, size: 84 } },

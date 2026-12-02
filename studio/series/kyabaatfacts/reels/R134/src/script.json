@@ -218,5 +218,14 @@
   "#Patan",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_vav.jpg",
+   "what": "Rani ki Vav, Patan",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=31340661",
+   "license": "CC BY-SA 3.0",
+   "credit": "Bernard Gagnon / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

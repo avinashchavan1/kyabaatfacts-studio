@@ -7,7 +7,7 @@ const PHOTOS = { roach: 'proof_roach.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'night', hero: { emoji: '🪳', anim: 'shake' }, card: true },
-  2: { bg: 'night', proof: { key: 'roach', at: 's2', len: 's2+3', label: 'ASLI · COCKROACH', credit: '', focus: [0.5, 0.5], zoom: 1.25 },
+  2: { bg: 'night', proof: { key: 'roach', at: 's2', len: 's2+3', label: 'ASLI · COCKROACH', credit: 'Insects Unlocked · Wikimedia · CC0', focus: [0.5, 0.5], zoom: 1.25 },
        hero: { emoji: '👃', anim: 'bob' }, labels: [{ text: 'MUNH-NAAK SE SAANS? NAHI', at: 0.2, until: 's2', fill: KB.Y }], stamp: { text: 'SPIRACLES!', at: 's2+0.3', y: 560, size: 100 } },
   3: { bg: 'night', hero: { emoji: '🩸', anim: 'bob' }, labels: [{ text: 'KHOON KA DABAAV KAM', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'GHAAV BAND!', at: 's2+0.3', y: 560, size: 96 } },

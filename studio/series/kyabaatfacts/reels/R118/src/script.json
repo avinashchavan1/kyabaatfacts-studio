@@ -223,5 +223,14 @@
   "#Karnataka",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_chariot.jpg",
+   "what": "Stone chariot, Vittala Temple, Hampi",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=51563982",
+   "license": "CC BY-SA 4.0",
+   "credit": "Ram Nagesh Thota / Wikimedia Commons",
+   "shot": 6
+  }
+ ]
 }

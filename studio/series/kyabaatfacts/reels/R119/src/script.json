@@ -223,5 +223,14 @@
   "#Trees",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_bristlecone.jpg",
+   "what": "A Great Basin bristlecone pine",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=11040152",
+   "license": "CC BY-SA 3.0",
+   "credit": "Dcrjsr / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

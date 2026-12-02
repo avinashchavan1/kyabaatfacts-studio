@@ -225,5 +225,14 @@
   "#TamilNadu",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_temple.jpg",
+   "what": "Gangaikonda Cholapuram temple",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=28042508",
+   "license": "CC BY-SA 3.0",
+   "credit": "Ranjithpk0302 / Wikimedia Commons",
+   "shot": 6
+  }
+ ]
 }

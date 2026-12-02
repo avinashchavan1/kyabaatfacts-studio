@@ -215,5 +215,14 @@
   "#Engineering",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_ballast.jpg",
+   "what": "Railway track on stone ballast",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=97817328",
+   "license": "CC BY-SA 4.0",
+   "credit": "August Geyler / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
 }

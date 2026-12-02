@@ -223,5 +223,14 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_roach.jpg",
+   "what": "An American cockroach",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=137738713",
+   "license": "CC0",
+   "credit": "Insects Unlocked / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

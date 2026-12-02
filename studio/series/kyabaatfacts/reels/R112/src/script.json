@@ -216,5 +216,14 @@
   "#Tech",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_usb.jpg",
+   "what": "USB Standard-A and Mini-B plugs",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=2205245",
+   "license": "Public domain",
+   "credit": "George Shuklin / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
 }

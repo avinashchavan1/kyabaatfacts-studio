@@ -11,7 +11,7 @@ const VIS = {
        stamp: { text: '1990 · INTEL', at: 's2+2.2', y: 560, size: 90 } },
   3: { bg: 'tech', hero: { emoji: '🖨️', anim: 'shake' }, hero2: { emoji: '🖱️', anim: 'bob', at: 's1+0.6' }, labels: [{ text: 'HAR CHEEZ KA ALAG PLUG', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'GADBAD!', at: 's2+0.3', y: 560, size: 100 } },
-  4: { bg: 'tech', proof: { key: 'usb', at: 0.3, len: 's2+1', label: 'ASLI · USB PLUG', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  4: { bg: 'tech', proof: { key: 'usb', at: 0.3, len: 's2+1', label: 'ASLI · USB PLUG', credit: 'George Shuklin · Wikimedia · Public domain', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '💻', anim: 'bob' }, stamp: { text: 'USB 1.0 · JAN 1996!', at: 's2+1', y: 560, size: 80 }, kya: 's3' },
   5: { bg: 'tech', hero: { emoji: '🆓', anim: 'pulse' }, labels: [{ text: 'ROYALTY: ZERO', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'SABKE LIYE FREE!', at: 's2+0.3', y: 560, size: 84 } },
