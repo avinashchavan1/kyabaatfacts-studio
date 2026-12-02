@@ -1,0 +1,224 @@
+{
+ "reel": "R109",
+ "title": "Nalanda: kya library sach mein 3 mahine jali?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "UNESCO · UNESCO nomination · EBSCO Research Starters · Wikipedia (Dharmasvamin)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "UNESCO · UNESCO nomination · EBSCO Research Starters · Wikip",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Itihaas Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Nalanda Mahavihara (Bihar) was a major Buddhist monastic-scholastic centre, established around the 5th century CE; inscribed as a UNESCO World Heritage Site in 2016",
+   "ref": "UNESCO",
+   "sources": [
+    "https://whc.unesco.org/en/decisions/6798",
+    "https://whc.unesco.org/document/217973"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It was sacked and abandoned in the 13th century; Bakhtiyar Khalji's raids (c. 1200) are commonly blamed",
+   "ref": "UNESCO nomination; Wikipedia",
+   "sources": [
+    "https://whc.unesco.org/document/217973",
+    "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The 'burned for three months' figure comes from later Tibetan accounts; the main Persian source, Minhaj's Tabaqat-i-Nasiri (1260), describes a fortified monastery without naming Nalanda and doesn't mention a library fire",
+   "ref": "EBSCO Research Starters; The Wire; Wikipedia",
+   "sources": [
+    "https://www.ebsco.com/research-starters/history/turkish-raiders-destroy-buddhist-university-nalanda",
+    "https://thewire.in/history/did-bakhtiyar-khilji-destroy-nalanda-university",
+    "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Dharmasvamin visited c. 1235 and found a reduced Nalanda with 90-year-old abbot Rahula Shribhadra and about 70 students",
+   "ref": "Wikipedia (Dharmasvamin); EBSCO",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dharmasvamin",
+    "https://www.ebsco.com/research-starters/history/turkish-raiders-destroy-buddhist-university-nalanda"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "नालंदा की लाइब्रेरी, तीन महीने तक जलती रही? ये हर जगह सुना होगा. पर क्या ये साबित है?",
+   "en": "Nalanda's library burned for 3 months? You've heard it everywhere. But is it proven?",
+   "units": [
+    "[excited] नालंदा की लाइब्रेरी, तीन महीने तक जलती रही? ये हर जगह सुना होगा.",
+    "[curious] पर क्या ये साबित है?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "NALANDA KI LIBRARY",
+     null
+    ],
+    [
+     "3 MAHINE JALI?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "पहले पक्की बात: बिहार का नालंदा, बौद्ध शिक्षा का बहुत बड़ा केंद्र था, लगभग पाँचवीं सदी से. आज इसके खंडहर, यूनेस्को वर्ल्ड हेरिटेज साइट हैं!",
+   "en": "First, what's certain: Nalanda in Bihar was a huge Buddhist centre of learning, founded around the 5th century. Today its ruins are a UNESCO World Heritage Site.",
+   "units": [
+    "[curious] पहले पक्की बात: बिहार का नालंदा, बौद्ध शिक्षा का बहुत बड़ा केंद्र था, लगभग पाँचवीं सदी से.",
+    "[excited] आज इसके खंडहर, यूनेस्को वर्ल्ड हेरिटेज साइट हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "UNESCO (2016)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "बारह सौ के आसपास, इस पर हमला हुआ, और धीरे-धीरे ये वीरान हो गया. आमतौर पर इसका दोष, बख़्तियार ख़िलजी के हमलों पर डाला जाता है.",
+   "en": "Around 1200, it was sacked and slowly abandoned. Bakhtiyar Khalji's raids are usually blamed.",
+   "units": [
+    "[serious] बारह सौ के आसपास, इस पर हमला हुआ, और धीरे-धीरे ये वीरान हो गया.",
+    "[serious] आमतौर पर इसका दोष, बख़्तियार ख़िलजी के हमलों पर डाला जाता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "UNESCO nomination · Wikipedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर 'तीन महीने की आग' वाली कहानी, बहुत बाद की तिब्बती परंपरा से आती है. और मुख्य फ़ारसी इतिहास-ग्रंथ में, नालंदा का नाम तक नहीं है! क्या बात है!",
+   "en": "But the 'three months of fire' story comes from much later Tibetan tradition. The main Persian chronicle doesn't even name Nalanda! Kya baat hai!",
+   "units": [
+    "[curious] पर 'तीन महीने की आग' वाली कहानी, बहुत बाद की तिब्बती परंपरा से आती है.",
+    "[amazed] और मुख्य फ़ारसी इतिहास-ग्रंथ में, नालंदा का नाम तक नहीं है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Tabaqat-i-Nasiri (1260) via EBSCO · The Wire",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और लगभग बारह सौ पैंतीस में, तिब्बती भिक्षु धर्मस्वामिन ने नालंदा को चलता हुआ पाया... नब्बे साल के गुरु, और लगभग सत्तर विद्यार्थी!",
+   "en": "And around 1235, a Tibetan monk, Dharmasvamin, found Nalanda still running: a 90-year-old teacher and about 70 students.",
+   "units": [
+    "[curious] और लगभग बारह सौ पैंतीस में, तिब्बती भिक्षु धर्मस्वामिन ने नालंदा को चलता हुआ पाया...",
+    "[excited] नब्बे साल के गुरु, और लगभग सत्तर विद्यार्थी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Dharmasvamin (Wikipedia) · EBSCO"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो नालंदा का पतन सच है... पर तीन महीने की आग? इतिहासकार कहते हैं, साबित नहीं!",
+   "en": "So Nalanda's fall is real... but the 3-month fire? Historians say: not proven.",
+   "units": [
+    "[serious] तो नालंदा का पतन सच है...",
+    "[playfully] पर तीन महीने की आग? इतिहासकार कहते हैं, साबित नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] नालंदा की लाइब्रेरी, तीन महीने तक जलती रही? ये हर जगह सुना होगा.",
+   "en": "Did Nalanda's library really burn for 3 months?",
+   "card": [
+    "NALANDA KI LIBRARY",
+    "3 MAHINE JALI?"
+   ]
+  },
+  {
+   "hi": "[curious] नालंदा पर लिखे सबसे पुराने फ़ारसी ग्रंथ में, नालंदा का नाम तक नहीं!",
+   "en": "The oldest chronicle doesn't even name Nalanda!",
+   "card": [
+    "NALANDA KA NAAM",
+    "TAK NAHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "NALANDA KI LIBRARY",
+  "stamp": "3 MAHINE JALI?",
+  "line": "What historians say",
+  "badge": "ITIHAAS KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Ancient, reflective Indian underscore: low tanpura drone, slow sarod phrases and soft temple bells, a serious, investigative tension through the setup, a gentle revelatory lift at 'the chronicle doesn't even name Nalanda' around 30 seconds, warm and thoughtful for the loop. No vocals."
+ },
+ "avoid": [
+  "'9 million books' as fact",
+  "'burned 3 months' as fact",
+  "blaming any religion or community",
+  "Quran-search anecdote"
+ ],
+ "verify_note": "UNESCO dates/inscription, 13th-c. sack, Tabaqat-i-Nasiri doesn't name Nalanda, Tibetan origin of 3-month claim, Dharmasvamin 1235 (UNESCO, EBSCO, The Wire, Wikipedia). Contested history framed honestly.",
+ "caption": "Nalanda ki library 3 mahine tak jalti rahi? Yeh har jagah suna hoga. Par kya yeh saabit hai? 📚\n\nPakki baat: Nalanda (Bihar) bauddh shiksha ka bahut bada kendra tha, aaj UNESCO World Heritage Site. 1200 ke aaspaas hamla hua aur yeh dheere-dheere veeraan hua. Par \"3 mahine ki aag\" baad ki Tibetan parampara se aati hai, aur mukhya Faarsi granth (Tabaqat-i-Nasiri) mein Nalanda ka naam tak nahi! 1235 ke aaspaas Dharmasvamin ne ise 90 saal ke guru aur ~70 chhaatron ke saath chalta paaya.\n\nSources: UNESCO, EBSCO Research Starters, The Wire, Wikipedia.\n\nComment karo: tumne 3 mahine wali baat suni thi? 👇",
+ "youtube_title": "Nalanda Library 3 Mahine Jali? Sach Kya Hai 📚 | Kya Baat Facts #Shorts",
+ "comment_prompt": "3 mahine wali baat suni thi? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ItihaasKeRaaz",
+  "#Nalanda",
+  "#Bihar",
+  "#History",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}

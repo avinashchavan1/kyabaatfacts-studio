@@ -102,7 +102,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R106 | Chamgadad andhe hote hain? | Myth or Fact? | **prepared** (photos TODO: bat) |
 | R107 | Microwave khaana andar se garam nahi karta! | Tech Ka Jaadu | **prepared** (no photos: brand logos on ovens; drawn art) |
 | R108 | Neend mein jhatka kyun lagta hai? | Sharir Ka Sach | **prepared** (no photos: a sleeping person would be identifiable; drawn art) |
-| R109 | Nalanda: kya library sach mein 3 mahine jali? | Itihaas Ke Raaz | todo |
+| R109 | Nalanda: kya library sach mein 3 mahine jali? | Itihaas Ke Raaz | **prepared** (photos TODO: ruins) |
 | R110 | Insaan ka khoda sabse gehra gaddha: 12 km (Kola) | Duniya Ke Record | todo |
 | R111 | Samundar khaara kyun hai, nadiyaan meethi kyun? | Aisa Kyun? | todo |
 | R112 | USB banane wali team mein ek Indian - Ajay Bhatt | Kisne Banaya? | todo |

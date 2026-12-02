@@ -3,8 +3,8 @@
 Last checkpoint: 2 Dec 2026. Status of every reel is in `PREP.md`; this file says how to carry on.
 
 ## Where things stand
-- Prepared (script.json, shots.js, draft timeline, research notes): see `PREP.md` (`**prepared**` rows), up to **R108**.
-- **Next to script:** R109 onward from `PLAN.md` (skip rows marked `from L01`, e.g. R115, R130). End of batch: R146.
+- Prepared (script.json, shots.js, draft timeline, research notes): see `PREP.md` (`**prepared**` rows), up to **R109**.
+- **Next to script:** R110 onward from `PLAN.md` (skip rows marked `from L01`, e.g. R115, R130). End of batch: R146.
 - **Photos still open:** rows in `PREP.md` that say `photos TODO`.
 - **Recording blocked:** ElevenLabs credits are low (~684 chars). The owner will add a new key; then record with
   2 takes per line (`make_reel.py narration` / `pick` / `audio`) and a score per reel (`engine/py/gen_score.py R 2`).
