@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'yellow', hero: { emoji: '🚆', anim: 'fly' }, hero2: { emoji: '🙇', at: 's2-0.8', anim: 'bob' }, card: true },
   2: { bg: 'sky', hero: { emoji: '⏱️', anim: 'pulse' }, labels: [{ text: '14 NOV 2017 · TOKYO KE PAAS', at: 0.2, until: 's2' }],
        big: [{ text: '9:44:40 ✓', at: 's2+0.2', until: 's2+2', y: 600, size: 86, col: KB.INK }, { text: '9:44:20 ✗', at: 's2+2', y: 600, size: 86, col: KB.RED }],
-       proof: { key: 'train', at: 'end-4.0', len: 3.8, label: 'ASLI PHOTO · TSUKUBA EXPRESS', credit: '', focus: [0.5, 0.5], zoom: 1.3 } },
+       proof: { key: 'train', at: 'end-4.0', len: 3.8, label: 'ASLI PHOTO · TSUKUBA EXPRESS', credit: 'inukkoro · Flickr · CC BY-SA 2.0', focus: [0.38, 0.55], zoom: 1.3 } },
   3: { bg: 'yellow', hero: { emoji: '📝', anim: 'shake' }, labels: [{ text: '"GEHRA KHED HAI"', at: 0.2, until: 's2', fill: KB.Y }],
        list: { items: ['KISI KI TRAIN NAHI CHHUTI', 'AGLI TRAIN: 4 MINUTE MEIN'], at: 's2+0.2', gap: 1.6, y: 560 } },
   4: { bg: 'night', hero: { emoji: '📋', anim: 'pulse' }, labels: [{ text: 'CONDUCTOR NE TIMETABLE NAHI DEKHA', at: 0.2, until: 's2', size: 44 }],

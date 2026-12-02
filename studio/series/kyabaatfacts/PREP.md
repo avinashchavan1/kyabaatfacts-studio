@@ -19,7 +19,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | **prepared** (art done) |
 | R024 | ₹ symbol kisne banaya? | Kisne Banaya? | **prepared** (no photos: the sign is drawn) |
 | R025 | Chandrayaan-3: India first at the Moon's south pole | Antriksh | **prepared** (art done) |
-| R026 | Japan mein train 20 second jaldi gayi - aur company ne maafi maangi! | Ajeeb Duniya | **prepared** (photos TODO: train) |
+| R026 | Japan mein train 20 second jaldi gayi - aur company ne maafi maangi! | Ajeeb Duniya | **prepared** (art done) |
 | R027 | Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd | Shabdon Ki Kahani | **prepared** (no photos: word cards) |
 | R028 | Samosa India ka nahi, Central Asia se aaya | Khaane Ka Itihaas | **prepared** (art done) |
 | R029 | Kela ek berry hai, strawberry nahi! | Science Wala Sach | **prepared** (art done) |
@@ -30,7 +30,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | **prepared** (art done) |
 | R035 | Agar suraj achanak bujh jaaye toh? 8 minute tak pata hi nahi chalega | Agar Aisa Ho Toh? | **prepared** (art done) |
 | R036 | Sharks are older than trees | Jaanwaron Ki Duniya | **prepared** (art done) |
-| R037 | Howrah Bridge: ek bhi nut-bolt nahi! | Desh Ke Ajoobe | **prepared** (photos TODO: rivets) |
+| R037 | Howrah Bridge: ek bhi nut-bolt nahi! | Desh Ke Ajoobe | **prepared** (art done) |
 | R038 | Brihadeeswarar ki parchhai zameen pe nahi padti? | Myth or Fact? | **prepared** (photos TODO: (added 2 Dec: some installed) temple, shadow; find newspaper original) |
 | R039 | QR code thoda phat jaaye phir bhi scan kyun ho jaata hai? | Tech Ka Jaadu | **prepared** (own QR demo, tested) |
 | R040 | Khud ko gudgudi kyun nahi kar sakte? | Sharir Ka Sach | **prepared** (no photos: illustrated) |
