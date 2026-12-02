@@ -1,0 +1,218 @@
+{
+ "reel": "R116",
+ "title": "Shave karne se baal ghane aate hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Which? · UT Austin Think Twice · Cleveland Clinic · Healthline",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Which? · UT Austin Think Twice · Cleveland Clinic · Healthli",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Myth or Fact?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Mildred Trotter's 1928 study found shaving doesn't affect hair colour, texture or growth rate",
+   "ref": "Which?; UT Austin Think Twice",
+   "sources": [
+    "https://www.which.co.uk/news/article/does-shaving-make-your-hair-grow-back-faster-aJdjk0U2FNj9",
+    "https://sites.utexas.edu/think-twice/does-shaving-make-hair-grow-back-thicker-and-darker/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Later work in the Journal of Investigative Dermatology reaffirmed it",
+   "ref": "UT Austin Think Twice",
+   "sources": [
+    "https://sites.utexas.edu/think-twice/does-shaving-make-hair-grow-back-thicker-and-darker/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Shaved hair has a blunt tip, which feels coarser and can look darker/thicker",
+   "ref": "Cleveland Clinic; Healthline",
+   "sources": [
+    "https://health.clevelandclinic.org/does-shaving-make-hair-thicker/",
+    "https://www.healthline.com/health/does-shaving-make-hair-thicker"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Shaving cuts only the shaft; the follicle below the skin is unaffected",
+   "ref": "Healthline; Cleveland Clinic",
+   "sources": [
+    "https://www.healthline.com/health/does-shaving-make-hair-thicker",
+    "https://health.clevelandclinic.org/does-shaving-make-hair-thicker/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "शेव करने से बाल घने आते हैं? नहीं! ये मिथक है. और विज्ञान ने ये, लगभग सौ साल पहले ही जाँच लिया था!",
+   "en": "Shaving makes hair grow back thicker? No! It's a myth, and science checked it almost 100 years ago.",
+   "units": [
+    "[excited] शेव करने से बाल घने आते हैं? नहीं! ये मिथक है.",
+    "[curious] और विज्ञान ने ये, लगभग सौ साल पहले ही जाँच लिया था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SHAVE SE BAAL",
+     null
+    ],
+    [
+     "GHANE? MYTH!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ अट्ठाईस में, वैज्ञानिक मिल्ड्रेड ट्रॉटर ने शेविंग पर रिसर्च की. नतीजा: शेव से बालों का रंग, बनावट, या बढ़ने की रफ़्तार, कुछ नहीं बदलता!",
+   "en": "In 1928, scientist Mildred Trotter studied shaving and found it doesn't change hair's colour, texture, or how fast it grows.",
+   "units": [
+    "[curious] उन्नीस सौ अट्ठाईस में, वैज्ञानिक मिल्ड्रेड ट्रॉटर ने शेविंग पर रिसर्च की.",
+    "[excited] नतीजा: शेव से बालों का रंग, बनावट, या बढ़ने की रफ़्तार, कुछ नहीं बदलता!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Which? · UT Austin Think Twice"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "बाद में, एक बड़े त्वचा-विज्ञान जर्नल की रिसर्च ने, यही बात पक्की की.",
+   "en": "Later research in the Journal of Investigative Dermatology confirmed it.",
+   "units": [
+    "[curious] बाद में, एक बड़े त्वचा-विज्ञान जर्नल की रिसर्च ने, यही बात पक्की की."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "UT Austin Think Twice"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "तो फिर घने क्यों लगते हैं? रेज़र बाल को सीधा काटता है... पतली नोक की जगह, मोटा कटा सिरा बचता है. इसलिए चुभता है, और गहरा दिखता है! क्या बात है!",
+   "en": "So why does it feel thicker? A razor cuts the hair straight, leaving a blunt tip instead of a soft, thin one. So it feels rough and looks darker! Kya baat hai!",
+   "units": [
+    "[curious] तो फिर घने क्यों लगते हैं? रेज़र बाल को सीधा काटता है...",
+    "[amazed] पतली नोक की जगह, मोटा कटा सिरा बचता है. इसलिए चुभता है, और गहरा दिखता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Cleveland Clinic · Healthline",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और रेज़र, सिर्फ़ चमड़ी के ऊपर का बाल काटता है. बाल बनाने वाली जड़, यानी फ़ॉलिकल, को छूता तक नहीं!",
+   "en": "And a razor only cuts the hair above the skin. The root, the follicle that makes the hair, isn't touched at all.",
+   "units": [
+    "[curious] और रेज़र, सिर्फ़ चमड़ी के ऊपर का बाल काटता है.",
+    "[serious] बाल बनाने वाली जड़, यानी फ़ॉलिकल, को छूता तक नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Healthline · Cleveland Clinic"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो शेव से बाल घने नहीं होते... बस उनकी नोक बदल जाती है!",
+   "en": "So shaving doesn't make hair thicker... it just changes the tip!",
+   "units": [
+    "[playfully] तो शेव से बाल घने नहीं होते...",
+    "[excited] बस उनकी नोक बदल जाती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] शेव करने से बाल घने आते हैं? नहीं! ये मिथक है.",
+   "en": "Shaving doesn't make hair thicker!",
+   "card": [
+    "SHAVE SE BAAL",
+    "GHANE? MYTH!"
+   ]
+  },
+  {
+   "hi": "[curious] शेव के बाद बाल चुभते क्यों हैं? वजह बहुत सिंपल है!",
+   "en": "Why does shaved hair feel rough?",
+   "card": [
+    "SHAVE KE BAAD",
+    "BAAL CHUBHTE KYUN?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SHAVE SE BAAL",
+  "stamp": "GHANE? MYTH!",
+  "line": "What science found in 1928",
+  "badge": "MYTH OR FACT?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Cheeky, bouncy underscore: plucky pizzicato, snappy finger-snaps and a light funky bass, playful suspicion under the myth, a bright 'aha' lift at the 'blunt tip' reveal around 28 seconds, confident and fun for the loop. No vocals."
+ },
+ "avoid": [
+  "claims about waxing or laser"
+ ],
+ "verify_note": "Trotter 1928, J Invest Dermatol reaffirmation, blunt tip, follicle untouched (Which?, UT Austin, Cleveland Clinic, Healthline).",
+ "caption": "Shave karne se baal ghane aate hain? Nahi! Yeh myth hai 🪒\n\n1928 mein vaigyanik Mildred Trotter ne research ki: shave se baalon ka rang, banaawat ya badhne ki raftaar kuch nahi badalta. Razor baal ko seedha kaatta hai, toh patli nok ki jagah mota kata sira bachta hai. Isliye chubhta hai aur gehra dikhta hai! Aur jad (follicle) ko razor chhoota tak nahi.\n\nSources: Which?, UT Austin Think Twice, Cleveland Clinic, Healthline.\n\nComment karo: tumne bhi yeh myth suna tha? 👇",
+ "youtube_title": "Shave Se Baal Ghane Aate Hain? 🪒 Myth Busted | Kya Baat Facts #Shorts",
+ "comment_prompt": "Yeh myth suna tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#MythOrFact",
+  "#Shaving",
+  "#Hair",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}

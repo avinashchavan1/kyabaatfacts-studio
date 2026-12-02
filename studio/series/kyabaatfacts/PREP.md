@@ -109,7 +109,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R113 | Sugar cube jitna neutron star = 1 arab ton! | Antriksh | **prepared** (photos TODO: crab) |
 | R114 | Sher ki dhaariyan skin pe bhi hoti hain | Jaanwaron Ki Duniya | **prepared** (photos TODO: tiger) |
 | R115 | Loktak: tairte huye islands aur floating national park | Desh Ke Ajoobe | from L01 |
-| R116 | Shave karne se baal ghane aate hain? | Myth or Fact? | todo |
+| R116 | Shave karne se baal ghane aate hain? | Myth or Fact? | **prepared** (no photos: drawn hair-tip art) |
 | R117 | Pet ka acid pet ko hi kyun nahi gala deta? | Sharir Ka Sach | todo |
 | R118 | Hampi: kabhi duniya ke sabse bade shehron mein se ek | Itihaas Ke Raaz | todo |
 | R119 | Duniya ka sabse purana zinda ped - 4,800 saal! | Duniya Ke Record | todo |
