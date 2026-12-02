@@ -12,7 +12,7 @@ const VIS = {
        stamp: { text: 'MUGHAL RASOI: PULAO + MASALA', at: 's2+0.3', y: 560, size: 58 } },
   4: { bg: 'yellow', hero: { emoji: '🙅', anim: 'shake' }, labels: [{ text: 'PUSHPESH PANT', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'IRAN SE! MUGHAL SABOOT NAHI!', at: 's2+0.3', y: 560, size: 58 }, kya: 's3' },
-  5: { bg: 'yellow', proof: { key: 'biryani', at: 's2', len: 4.0, label: 'APNI WALI BIRYANI', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  5: { bg: 'yellow', proof: { key: 'biryani', at: 's2', len: 4.0, label: 'APNI WALI BIRYANI', credit: 'Dheerajk88 · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '🧭', anim: 'bob' }, hero2: { emoji: '🍛', at: 's2', anim: 'pulse' }, list: { items: ['HYDERABADI', 'KOLKATA', 'MALABAR'], at: 's2', gap: 0.6, y: 380 } },
   6: { bg: 'yellow', hero: { emoji: '🍛', anim: 'pulse' }, labels: [{ text: 'KAHIN SE BHI AAYI HO...', at: 0.2, until: 's2' }],
        stamp: { text: 'BIRYANI SABKI HAI!', at: 's2+0.3' } },

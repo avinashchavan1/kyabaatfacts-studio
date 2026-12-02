@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'yellow', hero: { emoji: '🙏', anim: 'pulse' }, card: true },
   2: { bg: 'yellow', hero: { emoji: '📜', anim: 'bob' }, big: { text: 'NAMAH + TE', at: 0.4, until: 's2', y: 520, size: 104, col: KB.RED },
        stamp: { text: '= AAPKO PRANAAM!', at: 's2+0.6', y: 560, size: 80 } },
-  3: { bg: 'yellow', proof: { key: 'hands', at: 0.4, len: 's2+0.6', label: 'ANJALI MUDRA', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  3: { bg: 'yellow', proof: { key: 'hands', at: 0.4, len: 's2+0.6', label: 'ANJALI MUDRA', credit: 'Veit Zahlaus · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '🙏', anim: 'pulse' }, labels: [{ text: "'ANJ' = SAMMAAN", at: 's2', fill: KB.W }] },
   4: { bg: 'sky', hero: { emoji: '🦠', anim: 'shake' }, labels: [{ text: '2020 · CORONA', at: 0.2, until: 's2', fill: KB.Y }],
        hero2: { emoji: '🙏', at: 's2', anim: 'pulse' }, stamp: { text: 'HANDSHAKE NAHI, NAMASTE!', at: 's2+0.3', y: 560, size: 64 }, kya: 's3' },

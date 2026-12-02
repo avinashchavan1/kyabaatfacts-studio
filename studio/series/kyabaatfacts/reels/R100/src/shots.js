@@ -7,7 +7,7 @@ const PHOTOS = { vatican: 'proof_vatican.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sky', hero: { emoji: '🇮🇳', anim: 'pulse' }, hero2: { emoji: '🇻🇦', at: 's2', anim: 'pulse' }, card: true },
-  2: { bg: 'sky', proof: { key: 'vatican', at: 0.3, len: 's2+0.4', label: 'ASLI · VATICAN CITY', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  2: { bg: 'sky', proof: { key: 'vatican', at: 0.3, len: 's2+0.4', label: 'ASLI · VATICAN CITY', credit: 'lafiguradelpadre Congreso · Wikimedia · CC BY 2.0', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '📏', anim: 'pulse' }, big: { text: '0.44 KM²', at: 's2+0.5', y: 540, size: 110, col: KB.Y, stroke: 10 } },
   3: { bg: 'sky', hero: { emoji: '🇮🇳', anim: 'pulse' },
        compare: { a: ['RASHTRAPATI BHAVAN PARISAR', 130], b: ['POORA VATICAN', 44], unit: 'ha', at: 0.6, y: 430, until: 's2' },

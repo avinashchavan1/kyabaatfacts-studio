@@ -204,5 +204,14 @@
   "#Weather",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_vostok.jpg",
+   "what": "Vostok Station, Antarctica",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=5031361",
+   "license": "Public domain",
+   "credit": "NSF/Josh Landis, employee 1999-2001 / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

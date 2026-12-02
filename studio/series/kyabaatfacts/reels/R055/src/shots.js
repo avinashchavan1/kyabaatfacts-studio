@@ -7,7 +7,7 @@ const PHOTOS = { chick: 'proof_chick.jpg', flock: 'proof_flock.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sea', hero: { emoji: '🦩', anim: 'bob' }, hero2: { emoji: '🦐', at: 's2', anim: 'pulse' }, card: true },
-  2: { bg: 'sea', proof: { key: 'chick', at: 0.4, len: 4.0, label: 'ASLI · GREY BACHCHA', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  2: { bg: 'sea', proof: { key: 'chick', at: 0.4, len: 4.0, label: 'ASLI · GREY BACHCHA', credit: 'Eric Kilby · Wikimedia · CC BY-SA 2.0', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '🥚', anim: 'bob' }, labels: [{ text: 'PAIDA HOTE HI: GREY!', at: 0.2, fill: KB.Y }] },
   3: { bg: 'sea', hero: { emoji: '🦐', anim: 'bob' }, labels: [{ text: 'KAAI + JHEENGE = CAROTENOIDS', at: 0.2, until: 's2', fill: KB.Y }],
        proof: { key: 'flock', at: 's2', len: 4.0, label: 'ASLI · GULABI JHUND', credit: 'Yerpo · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.3 } },

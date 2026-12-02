@@ -216,5 +216,14 @@
   "#Maths",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_bakhshali.jpg",
+   "what": "The Bakhshali manuscript",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=73315787",
+   "license": "Public domain",
+   "credit": "National Geographic / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
 }

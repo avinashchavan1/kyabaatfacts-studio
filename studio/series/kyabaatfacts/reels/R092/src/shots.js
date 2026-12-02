@@ -7,7 +7,7 @@ const PHOTOS = { camel: 'proof_camel.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'yellow', hero: { emoji: '🐪', anim: 'bob' }, hero2: { emoji: '🧈', at: 's2', anim: 'pulse' }, card: true },
-  2: { bg: 'yellow', proof: { key: 'camel', at: 0.3, len: 's2+0.4', label: 'ASLI · OONT KA KUBAD', credit: '', focus: [0.5, 0.4], zoom: 1.3 },
+  2: { bg: 'yellow', proof: { key: 'camel', at: 0.3, len: 's2+0.4', label: 'ASLI · OONT KA KUBAD', credit: 'Clément Bardot · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.4], zoom: 1.3 },
        hero: { emoji: '🍱', anim: 'bob' }, stamp: { text: 'KHAANE KA BHANDAAR!', at: 's2+0.5', y: 560, size: 76 } },
   3: { bg: 'yellow', hero: { emoji: '💧', anim: 'pulse' }, labels: [{ text: 'CHARBI JALI...', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'THODA PAANI BHI BANA!', at: 's2+0.3', y: 560, size: 74 } },

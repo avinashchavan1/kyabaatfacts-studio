@@ -207,5 +207,14 @@
   "#Culture",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_hands.jpg",
+   "what": "Anjali mudra on a Buddha statue",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=34232609",
+   "license": "CC BY-SA 4.0",
+   "credit": "Veit Zahlaus / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }

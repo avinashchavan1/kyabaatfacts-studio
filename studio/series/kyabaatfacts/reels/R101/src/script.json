@@ -215,5 +215,14 @@
   "#IndianFood",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_biryani.jpg",
+   "what": "Hyderabadi biryani",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=40990265",
+   "license": "CC BY-SA 4.0",
+   "credit": "Dheerajk88 / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
 }

@@ -206,5 +206,14 @@
   "#History",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_button.jpg",
+   "what": "Harappan shell bracelets (museum)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=78234160",
+   "license": "CC0",
+   "credit": "Gary Todd / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
 }

@@ -7,7 +7,7 @@ const PHOTOS = { vostok: 'proof_vostok.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'night', hero: { emoji: '🥶', anim: 'shake' }, hero2: { emoji: '🌡️', at: 's2', anim: 'pulse' }, card: true },
-  2: { bg: 'night', proof: { key: 'vostok', at: 's2', len: 4.0, label: 'ASLI · ANTARKTIKA KI BARF', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  2: { bg: 'night', proof: { key: 'vostok', at: 's2', len: 4.0, label: 'ASLI · ANTARKTIKA KI BARF', credit: 'NSF/Josh Landis, employee 1999-2001 · Wikimedia · Public domain', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '🧊', anim: 'bob' }, big: { text: '21 JULY 1983', at: 0.4, until: 's2', y: 520, size: 96, col: KB.Y, stroke: 10 } },
   3: { bg: 'night', hero: { emoji: '🧊', anim: 'pulse' }, compare: { a: ['GHAR KA FREEZER', 18], b: ['VOSTOK', 89.2], unit: '° MINUS', at: 0.6, y: 430, until: 's2' },
        stamp: { text: '70° SE ZYAADA THANDA!', at: 's2+0.3', y: 560, size: 72 } },

@@ -216,5 +216,14 @@
   "#Facts",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_vatican.jpg",
+   "what": "Vatican City from the air",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=77871816",
+   "license": "CC BY 2.0",
+   "credit": "lafiguradelpadre Congreso / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

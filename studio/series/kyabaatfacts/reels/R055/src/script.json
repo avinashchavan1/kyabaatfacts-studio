@@ -223,6 +223,14 @@
    "license": "CC BY-SA 4.0",
    "credit": "Yerpo / Wikimedia Commons",
    "shot": 3
+  },
+  {
+   "file": "src/proof_chick.jpg",
+   "what": "A grey flamingo chick",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=44425905",
+   "license": "CC BY-SA 2.0",
+   "credit": "Eric Kilby / Wikimedia Commons",
+   "shot": 2
   }
  ]
 }

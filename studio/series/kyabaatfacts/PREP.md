@@ -48,7 +48,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R052 | Kaagaz ko 42 baar modo toh chand tak pahunch jaaye! | Numbers Ka Jaadu | **prepared** (no photos: the maths is the visual) |
 | R053 | Bharat ki pehli film: Raja Harishchandra (1913) | Bharat Ka Pehla | **prepared** (no photos: stills show actors; drawn film strip) |
 | R054 | Agar duniya ke saare log ek saath jump karein toh? | Agar Aisa Ho Toh? | **prepared** (no photos: thought experiment) |
-| R055 | Flamingo gulabi kyun hote hain? Khaane ki wajah se! | Jaanwaron Ki Duniya | **prepared** (photos TODO: chick) |
+| R055 | Flamingo gulabi kyun hote hain? Khaane ki wajah se! | Jaanwaron Ki Duniya | **prepared** (art done) |
 | R056 | Meghalaya ke zinda pul - roots se bane bridge | Desh Ke Ajoobe | from L01 |
 | R057 | Goldfish ki memory 3 second? Myth! | Myth or Fact? | **prepared** (art done) |
 | R058 | GPS ko sahi chalne ke liye Einstein ki theory chahiye! | Tech Ka Jaadu | **prepared** (no photos: none openly licensed found) |
@@ -59,7 +59,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R063 | Snakes & Ladders aur Ludo - dono India ke khel! | Kisne Banaya? | **prepared** (art done) |
 | R064 | Space station pe din mein 16 baar suraj ugta hai | Antriksh | **prepared** (art done) |
 | R065 | Nepal ka jhanda chaukor kyun nahi? | Ajeeb Duniya | **prepared** (no photos: flag drawn) |
-| R066 | Namaste ka asli matlab kya hai? | Shabdon Ki Kahani | **prepared** (photos TODO: hands) |
+| R066 | Namaste ka asli matlab kya hai? | Shabdon Ki Kahani | **prepared** (art done) |
 | R067 | Jalebi ka safar: Persia se Bharat | Khaane Ka Itihaas | **prepared** (art done) |
 | R068 | Dimaag khud dard mehsoos nahi karta | Dimaag Ka Khel | **prepared** (no photos: surgery photos show people) |
 | R069 | Duniya ka sabse bada jharna samundar ke andar hai! | Samundar Ke Raaz | **prepared** (no photos: invisible underwater) |
@@ -85,16 +85,16 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R089 | Agar tum bina spacesuit ke space mein chale jao toh? | Agar Aisa Ho Toh? | **prepared** (no photos needed) |
 | R090 | King Cobra: duniya ka akela saanp jo ghonsla banata hai | Jaanwaron Ki Duniya | **prepared** (art done) |
 | R091 | Lonar Jheel: meteor ne banayi jheel | Desh Ke Ajoobe | from L01 |
-| R092 | Oont kubad mein paani bharta hai? Myth! | Myth or Fact? | **prepared** (photos TODO: camel) |
+| R092 | Oont kubad mein paani bharta hai? Myth! | Myth or Fact? | **prepared** (art done) |
 | R093 | Touchscreen dastaane pehen ke kyun nahi chalti? | Tech Ka Jaadu | **prepared** (no photos needed) |
 | R094 | Ubaasi kyun aati hai? Science ko bhi poora pata nahi! | Sharir Ka Sach | **prepared** (no photos: faces) |
 | R095 | Sushruta: 2,000+ saal pehle plastic surgery | Itihaas Ke Raaz | **prepared** (no photos: surgery images show people) |
-| R096 | Duniya ki sabse thandi jagah: −89.2°C | Duniya Ke Record | **prepared** (photos TODO: vostok) |
+| R096 | Duniya ki sabse thandi jagah: −89.2°C | Duniya Ke Record | **prepared** (art done) |
 | R097 | Hawai jahaz zyaadatar safed kyun hote hain? | Aisa Kyun? | **prepared** (no photos: airline logos) |
-| R098 | Zero kisne diya? Brahmagupta ke niyam | Kisne Banaya? | **prepared** (photos TODO: bakhshali) |
+| R098 | Zero kisne diya? Brahmagupta ke niyam | Kisne Banaya? | **prepared** (art done) |
 | R099 | Chand pe footprints hazaaron saal tak rahenge - kyun? | Antriksh | **prepared** (art done) |
-| R100 | Duniya ka sabse chhota desh: Vatican City | Ajeeb Duniya | **prepared** (photos TODO: vatican) |
-| R101 | Biryani ki asli kahani: kahan se aayi? | Khaane Ka Itihaas | **prepared** (photos TODO: biryani) |
+| R100 | Duniya ka sabse chhota desh: Vatican City | Ajeeb Duniya | **prepared** (art done) |
+| R101 | Biryani ki asli kahani: kahan se aayi? | Khaane Ka Itihaas | **prepared** (art done) |
 | R102 | Phone vibrate hua... par hua hi nahi! (phantom vibration) | Dimaag Ka Khel | **prepared** (no photos needed) |
 | R103 | Agar dharti ke aar-paar surang khod ke koodo toh? | Agar Aisa Ho Toh? | **prepared** (no photos: thought experiment) |
 | R104 | Ullu apni gardan 270 degree ghuma sakta hai | Jaanwaron Ki Duniya | **prepared** (art done) |
@@ -120,9 +120,9 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R124 | Jantar Mantar: pathar ki ghadi jo 2 second tak sahi time batati hai | Desh Ke Ajoobe | **prepared** (art done) |
 | R125 | Ungliyan chatkaane se arthritis hota hai? | Myth or Fact? | **prepared** (no photos: hands are people; drawn art) |
 | R126 | Ek cell mein 2 meter lamba DNA! | Sharir Ka Sach | **prepared** (no photos: drawn art) |
-| R127 | Shivaji Maharaj ne samundar ke beech kila kaise banaya? (Sindhudurg) | Itihaas Ke Raaz | **prepared** (photos TODO: fort) |
+| R127 | Shivaji Maharaj ne samundar ke beech kila kaise banaya? (Sindhudurg) | Itihaas Ke Raaz | **prepared** (art done) |
 | R128 | Railway patri ke beech pathar kyun bichhe hote hain? | Aisa Kyun? | **prepared** (art done) |
-| R129 | Button 5,000 saal pehle Sindhu ghaati mein! | Kisne Banaya? | **prepared** (photos TODO: button) |
+| R129 | Button 5,000 saal pehle Sindhu ghaati mein! | Kisne Banaya? | **prepared** (art done) |
 | R130 | Mattur: the village where people still speak Sanskrit | Desh Ke Ajoobe | from L01 |
 | R131 | Chewing gum 7 saal pet mein rehti hai? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R132 | Tumhara dil roz lagbhag 1 lakh baar dhadakta hai | Sharir Ka Sach | **prepared** (no photos: drawn art) |

@@ -226,5 +226,14 @@
   "#Maharashtra",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_fort.jpg",
+   "what": "Sindhudurg fort wall by the sea",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=24089337",
+   "license": "CC BY 3.0",
+   "credit": "Aparnavenugopal / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

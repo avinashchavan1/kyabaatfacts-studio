@@ -7,7 +7,7 @@ const PHOTOS = { fort: 'proof_fort.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'ocean', hero: { emoji: '🌊', anim: 'shake' }, card: true },
-  2: { bg: 'ocean', proof: { key: 'fort', at: 0.3, len: 's2+1', label: 'ASLI · SINDHUDURG', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  2: { bg: 'ocean', proof: { key: 'fort', at: 0.3, len: 's2+1', label: 'ASLI · SINDHUDURG', credit: 'Aparnavenugopal · Wikimedia · CC BY 3.0', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '🏝️', anim: 'bob' }, stamp: { text: '25 NOV 1664', at: 's2+1', y: 560, size: 96 } },
   3: { bg: 'ocean', hero: { emoji: '⚓', anim: 'shake' }, labels: [{ text: 'KONKAN KI RAKSHA', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'VIDESHI TAAKATON KO ROKO!', at: 's2+0.3', y: 560, size: 62 } },
