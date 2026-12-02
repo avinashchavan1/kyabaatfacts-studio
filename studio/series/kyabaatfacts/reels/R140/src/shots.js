@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'sunset', hero: { emoji: '🛞', anim: 'shake' }, card: true },
   2: { bg: 'sunset', hero: { emoji: '☀️', anim: 'pulse' }, labels: [{ text: 'KONARK · 13VI SADI', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'SURYA DEV KA RATH!', at: 's2+0.3', y: 560, size: 80 } },
-  3: { bg: 'sunset', proof: { key: 'wheel', at: 0.3, len: 's2+1.5', label: 'ASLI · KONARK KA PAHIYA', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  3: { bg: 'sunset', proof: { key: 'wheel', at: 0.3, len: 's2+1.5', label: 'ASLI · KONARK KA PAHIYA', credit: 'Ankur Panchbudhe · Wikimedia · CC BY 2.0', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '🛞', anim: 'bob' }, stamp: { text: '24 PAHIYE · 8+8 TEELIYAN', at: 's2+1.5', y: 560, size: 66 } },
   4: { bg: 'sunset', hero: { emoji: '🕰️', anim: 'shake' }, labels: [{ text: 'PARCHHAAIN PADHO', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'DHOOP-GHADI JAISA!', at: 's2+0.3', y: 560, size: 84 }, kya: 's3' },

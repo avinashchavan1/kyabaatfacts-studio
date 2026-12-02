@@ -215,5 +215,14 @@
   "#India",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_eic.jpg",
+   "what": "East India House, London (1817 engraving)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=555093",
+   "license": "Public domain",
+   "credit": "Thomas Hosmer Shepherd / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }

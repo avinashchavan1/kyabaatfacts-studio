@@ -10,7 +10,7 @@ const VIS = {
   2: { bg: 'sunset', hero: { emoji: '📜', anim: 'bob' }, labels: [{ text: '31 DEC 1600 · CHARTER', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'MASAALE · KAPAAS · CHAAY', at: 's2+0.3', y: 560, size: 66 } },
   3: { bg: 'sunset', hero: { emoji: '⚔️', anim: 'shake' }, labels: [{ text: 'VYAAPAAR SE YUDDH TAK', at: 0.2, fill: KB.Y }],
-       proof: { key: 'eic', at: 0.3, len: 3.8, label: 'ASLI · EIC KA DAFTAR, LONDON', credit: '', focus: [0.5, 0.5], zoom: 1.15 } },
+       proof: { key: 'eic', at: 0.3, len: 3.8, label: 'ASLI · EIC KA DAFTAR, LONDON', credit: 'Thomas Hosmer Shepherd · Wikimedia · Public domain', focus: [0.5, 0.5], zoom: 1.15 } },
   4: { bg: 'sunset', hero: { emoji: '🛡️', anim: 'pulse' }, labels: [{ text: '1800s KI SHURUAAT', at: 0.2, until: 's2', fill: KB.Y }],
        big: { text: '~2.5 LAAKH SENA!', at: 's2+0.2', y: 560, size: 100, col: KB.RED, stroke: 10 }, kya: 's3' },
   5: { bg: 'sunset', hero: { emoji: '👑', anim: 'bob' }, labels: [{ text: 'ZYAADATAR SAINIK BHAARATEEY', at: 0.2, until: 's2', fill: KB.Y }],

@@ -218,6 +218,15 @@
   "#SunTemple",
   "#HindiFacts"
  ],
- "media": [],
+ "media": [
+  {
+   "file": "src/proof_wheel.jpg",
+   "what": "A stone wheel of the Konark Sun Temple",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=120571157",
+   "license": "CC BY 2.0",
+   "credit": "Ankur Panchbudhe / Wikimedia Commons",
+   "shot": 3
+  }
+ ],
  "kind_hint": "myth_buster"
 }
