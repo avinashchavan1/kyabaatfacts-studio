@@ -39,7 +39,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R043 | Aasmaan neela aur sunset naarangi kyun? | Aisa Kyun? | **prepared** (art done) |
 | R044 | Shatranj ka janm India mein - Chaturanga | Kisne Banaya? | **prepared** (art done) |
 | R045 | Mangal laal kyun hai? Us par zang lagi hai! | Antriksh | **prepared** (art done) |
-| R046 | Ek desh jahan saal mein 13 mahine: Ethiopia | Ajeeb Duniya | **prepared** (photos TODO: adey) |
+| R046 | Ek desh jahan saal mein 13 mahine: Ethiopia | Ajeeb Duniya | **prepared** (art done) |
 | R047 | 'Rupee' ka matlab kya hai? Chaandi! | Shabdon Ki Kahani | **prepared** (art done) |
 | R048 | Chai India mein popular kaise hui? Ek ad campaign se! | Khaane Ka Itihaas | **prepared** (art done) |
 | R049 | Har aankh mein ek andha dhabba hai - aur tumhe dikhta nahi! | Dimaag Ka Khel | **prepared** (no photos: drawn X-and-dot test card) |
@@ -129,7 +129,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R133 | Rajendra Chola: the Indian king whose navy crossed the sea | Itihaas Ke Raaz | **prepared** (art done) |
 | R134 | Rani ki Vav: ₹100 ke note wali baori | Desh Ke Ajoobe | **prepared** (art done) |
 | R135 | Shuturmurg ret mein sar chhupata hai? | Myth or Fact? | **prepared** (art done) |
-| R136 | Takshashila: duniya ki sabse purani universities mein se ek | Itihaas Ke Raaz | **prepared** (photos TODO: taxila) |
+| R136 | Takshashila: duniya ki sabse purani universities mein se ek | Itihaas Ke Raaz | **prepared** (art done) |
 | R137 | Barren Island: India ka ikloota active jwalamukhi | Desh Ke Ajoobe | **prepared** (art done) |
 | R138 | Insaan ke sirf 5 senses hain? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R139 | Ek company jiske paas apni army thi - East India Company | Itihaas Ke Raaz | **prepared** (art done) |

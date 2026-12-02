@@ -223,5 +223,14 @@
   "#Chanakya",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_taxila.jpg",
+   "what": "Ruins of the Jaulian Buddhist monastery, Taxila (UNESCO World Heritage Site) (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=35786159",
+   "license": "CC BY-SA 3.0",
+   "credit": "ClicksByMohammadOmer / Wikimedia",
+   "shot": 2
+  }
+ ]
 }

@@ -7,7 +7,7 @@ const PHOTOS = { taxila: 'proof_taxila.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sunset', hero: { emoji: '🎓', anim: 'shake' }, card: true },
-  2: { bg: 'sunset', proof: { key: 'taxila', at: 0.3, len: 's2+1.5', label: 'ASLI · TAXILA', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  2: { bg: 'sunset', proof: { key: 'taxila', at: 0.3, len: 's2+1.5', label: 'ASLI · TAXILA', credit: 'ClicksByMohammadOmer · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '🗺️', anim: 'bob' }, stamp: { text: 'GANDHARA', at: 's2+1.5', y: 560, size: 100 } },
   3: { bg: 'sunset', hero: { emoji: '📜', anim: 'bob' }, labels: [{ text: 'JAATAK KATHAAYEIN', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'MASHHOOR GURU!', at: 's2+0.3', y: 560, size: 96 } },

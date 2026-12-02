@@ -215,5 +215,14 @@
   "#Facts",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_adey.jpg",
+   "what": "Adey abeba (Bidens macroptera), the yellow flower of the Ethiopian New Year season (cropped)",
+   "source": "https://www.inaturalist.org/photos/319795543",
+   "license": "CC BY-SA 4.0",
+   "credit": "Luke Lythgoe / iNaturalist",
+   "shot": 4
+  }
+ ]
 }
