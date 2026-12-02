@@ -90,7 +90,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R094 | Ubaasi kyun aati hai? Science ko bhi poora pata nahi! | Sharir Ka Sach | **prepared** (no photos: faces) |
 | R095 | Sushruta: 2,000+ saal pehle plastic surgery | Itihaas Ke Raaz | **prepared** (no photos: surgery images show people) |
 | R096 | Duniya ki sabse thandi jagah: −89.2°C | Duniya Ke Record | **prepared** (photos TODO: vostok) |
-| R097 | Hawai jahaz zyaadatar safed kyun hote hain? | Aisa Kyun? | todo |
+| R097 | Hawai jahaz zyaadatar safed kyun hote hain? | Aisa Kyun? | **prepared** (no photos: airline logos) |
 | R098 | Zero kisne diya? Brahmagupta ke rules | Kisne Banaya? | todo |
 | R099 | Chand pe footprints laakhon saal tak rahenge - kyun? | Antriksh | todo |
 | R100 | Duniya ka sabse chhota desh: Vatican City | Ajeeb Duniya | todo |

@@ -1,0 +1,220 @@
+{
+ "reel": "R097",
+ "title": "Hawai jahaz zyaadatar safed kyun hote hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Business Insider via Yahoo · Flightradar24",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Business Insider via Yahoo · Flightradar24",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Aisa Kyun?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "White reflects sunlight, minimising heating and solar damage (MIT Prof. R. John Hansman to Business Insider)",
+   "ref": "Business Insider via Yahoo; Flying Magazine",
+   "sources": [
+    "https://ca.news.yahoo.com/why-planes-nearly-always-painted-123118842.html",
+    "https://www.flyingmag.com/why-are-so-many-airplanes-painted-white/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Plastic, fibreglass and carbon-fibre parts (e.g. nose cone) need the most heat protection, so they are usually white",
+   "ref": "Flightradar24; Flying Magazine",
+   "sources": [
+    "https://www.flightradar24.com/blog/aviation-explainer-series/why-are-aircraft-white/",
+    "https://www.flyingmag.com/why-are-so-many-airplanes-painted-white/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Cracks, damage and oil leaks are easier to spot on white",
+   "ref": "Flightradar24; The Points Guy",
+   "sources": [
+    "https://www.flightradar24.com/blog/aviation-explainer-series/why-are-aircraft-white/",
+    "https://thepointsguy.com/airline/why-are-most-aircraft-painted-predominantly-white/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Coloured liveries fade and need more frequent repainting; white is cheaper to maintain",
+   "ref": "Flightradar24; Slashgear",
+   "sources": [
+    "https://www.flightradar24.com/blog/aviation-explainer-series/why-are-aircraft-white/",
+    "https://www.slashgear.com/1648334/commercial-airplanes-painted-white-reason"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कभी ग़ौर किया, ज़्यादातर हवाई जहाज़ सफ़ेद क्यों होते हैं? ये स्टाइल नहीं... इसके पीछे बड़े स्मार्ट कारण हैं!",
+   "en": "Ever noticed most planes are white? It's not about style... there are some very smart reasons!",
+   "units": [
+    "[excited] कभी ग़ौर किया, ज़्यादातर हवाई जहाज़ सफ़ेद क्यों होते हैं?",
+    "[curious] ये स्टाइल नहीं... इसके पीछे बड़े स्मार्ट कारण हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "HAWAI JAHAZ SAFED KYUN?",
+     null
+    ],
+    [
+     "SMART REASONS!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "पहला कारण: सफ़ेद रंग, धूप को लौटा देता है. MIT के प्रोफ़ेसर जॉन हैन्समैन कहते हैं, इससे जहाज़ गरम नहीं होता, और धूप से नुक़सान नहीं होता.",
+   "en": "Reason one: white reflects sunlight. MIT professor John Hansman says it keeps the plane from heating up and protects it from sun damage.",
+   "units": [
+    "[curious] पहला कारण: सफ़ेद रंग, धूप को लौटा देता है.",
+    "[serious] MIT के प्रोफ़ेसर जॉन हैन्समैन कहते हैं, इससे जहाज़ गरम नहीं होता, और धूप से नुक़सान नहीं होता."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Business Insider (via Yahoo News) · Flying Magazine"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "प्लास्टिक, फ़ाइबरग्लास और कार्बन फ़ाइबर वाले हिस्से, जैसे जहाज़ की नाक... गर्मी से सबसे ज़्यादा डरते हैं, इसलिए लगभग हमेशा सफ़ेद!",
+   "en": "Parts made of plastic, fibreglass and carbon fibre, like the nose cone, are especially sensitive to heat, so they're almost always white.",
+   "units": [
+    "[curious] प्लास्टिक, फ़ाइबरग्लास और कार्बन फ़ाइबर वाले हिस्से, जैसे जहाज़ की नाक...",
+    "[playfully] गर्मी से सबसे ज़्यादा डरते हैं, इसलिए लगभग हमेशा सफ़ेद!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Flightradar24 · Flying Magazine"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "दूसरा कारण: सफ़ेद रंग पे दरारें, डेंट और तेल का रिसाव... जाँच के वक़्त, तुरंत दिख जाते हैं! क्या बात है!",
+   "en": "Reason two: on white paint, cracks, dents and oil leaks are much easier to spot during inspections! Kya baat hai!",
+   "units": [
+    "[curious] दूसरा कारण: सफ़ेद रंग पे दरारें, डेंट और तेल का रिसाव...",
+    "[amazed] जाँच के वक़्त, तुरंत दिख जाते हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Flightradar24 · The Points Guy",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और सफ़ेद रंग, बाक़ी रंगों से कम फीका पड़ता है... तो बार-बार पेंट नहीं करना पड़ता. पैसे बचते हैं!",
+   "en": "And white paint fades less than colours, so planes need repainting less often. That saves money!",
+   "units": [
+    "[curious] और सफ़ेद रंग, बाक़ी रंगों से कम फीका पड़ता है...",
+    "[excited] तो बार-बार पेंट नहीं करना पड़ता. पैसे बचते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Flightradar24 · Slashgear"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार सफ़ेद जहाज़ दिखे... वो ठंडा, सुरक्षित, और सस्ता भी है!",
+   "en": "So next time you see a white plane... it's staying cool, safe and cheap!",
+   "units": [
+    "[playfully] तो अगली बार सफ़ेद जहाज़ दिखे...",
+    "[excited] वो ठंडा, सुरक्षित, और सस्ता भी है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] ज़्यादातर हवाई जहाज़ सफ़ेद क्यों होते हैं?",
+   "en": "Why are most planes white?",
+   "card": [
+    "HAWAI JAHAZ SAFED KYUN?",
+    "SMART REASONS!"
+   ]
+  },
+  {
+   "hi": "[curious] हवाई जहाज़ का सफ़ेद रंग, उसे ठंडा भी रखता है और सुरक्षित भी!",
+   "en": "A plane's white paint keeps it cool and safe!",
+   "card": [
+    "SAFED RANG =",
+    "THANDA + SAFE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "HAWAI JAHAZ SAFED KYUN?",
+  "stamp": "SMART REASONS!",
+  "line": "Why most planes are white",
+  "badge": "AISA KYUN?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Breezy, uplifting aviation underscore: airy synth pads, a gentle jet-whoosh swell and light propulsive percussion, a clean bright lift at the 'cracks and leaks are easy to spot' reveal around 30 seconds, soaring for the loop. No vocals."
+ },
+ "avoid": [
+  "airline logos",
+  "unverified paint-weight numbers"
+ ],
+ "verify_note": "Sun reflection (Hansman/BI, Flying); composite parts white (Flightradar24); damage visibility (Flightradar24, TPG); fading/cost (Flightradar24, Slashgear).",
+ "caption": "Kabhi gaur kiya, zyaadatar hawai jahaz safed kyun hote hain? Style nahi, smart reasons! ✈️\n\nSafed rang dhoop lauta deta hai: jahaz garam nahi hota aur dhoop se nuksaan nahi hota (MIT ke Prof. John Hansman). Plastic, fiberglass, carbon fiber waale hisse (jaise jahaz ki naak) garmi se sabse zyaada darte hain. Safed pe daraarein, dent aur tel ka risaav turant dikh jaata hai! Aur safed kam pheeka padta hai, toh paise bachte hain.\n\nSources: Business Insider, Flying Magazine, Flightradar24, The Points Guy, Slashgear.\n\nComment karo: tumne pehli baar hawai jahaz mein kab safar kiya? 👇",
+ "youtube_title": "Hawai Jahaz Safed Kyun Hote Hain? ✈️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Pehli flight kab li? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AisaKyun",
+  "#Aviation",
+  "#Airplane",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
