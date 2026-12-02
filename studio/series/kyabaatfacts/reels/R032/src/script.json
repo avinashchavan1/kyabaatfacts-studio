@@ -225,5 +225,14 @@
   "#India",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_cotton.jpg",
+   "what": "An open cotton boll",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=84937226",
+   "license": "CC0",
+   "credit": "Alabama Extension / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

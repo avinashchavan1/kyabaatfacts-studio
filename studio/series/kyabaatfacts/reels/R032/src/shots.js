@@ -20,7 +20,7 @@ const VIS = {
   1: { bg: 'yellow', draw: (c, u, t, sh) => { if (u < kbT('s2', sh)) r32Note(c, u, t); }, hero: { emoji: '👕', anim: 'bob', at: 's2' }, card: true },
   2: { bg: 'sky', hero: { emoji: '🏛️', anim: 'pulse' }, labels: [{ text: 'RBI: 100% COTTON KAAGAZ', at: 0.2, until: 's2', fill: KB.Y }],
        list: { items: ['AAM KAAGAZ = LAKDI 🌳', 'NOTE KA KAAGAZ = KAPAS ☁️'], at: 's2+0.2', gap: 1.6, y: 560 },
-       proof: { key: 'cotton', at: 'end-3.9', len: 3.7, label: 'ASLI KAPAS', credit: '', focus: [0.5, 0.5], zoom: 1.4 } },
+       proof: { key: 'cotton', at: 'end-3.9', len: 3.7, label: 'ASLI KAPAS', credit: 'Alabama Extension · Wikimedia · CC0', focus: [0.5, 0.5], zoom: 1.4 } },
   3: { bg: 'yellow', hero: { emoji: '🧶', anim: 'pulse' }, labels: [{ text: 'KAPAS HI KYUN?', at: 0.2, until: 's2' }],
        stamp: { text: 'MAZBOOT RESHE!', at: 's2+0.2', y: 560, size: 84 } },
   4: { bg: 'sky', hero: { emoji: '🫧', anim: 'bob' }, hero2: { emoji: '😅', at: 's2', anim: 'shake' }, labels: [{ text: 'JEB MEIN DHUL GAYA?', at: 0.2, until: 's2' }],

@@ -228,5 +228,14 @@
   "#Mumbai",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_csmt.jpg",
+   "what": "Chhatrapati Shivaji Maharaj Terminus, Mumbai",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=156559093",
+   "license": "CC0",
+   "credit": "PadFoot2008 / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }

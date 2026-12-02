@@ -193,3 +193,7 @@ Applied to R007 + R009 as v2 (opt-in per reel with `KB_SAFE` in shots.js); roll 
 - **Loop ending:** the last story line echoes a word from the hook (R007 "ख़राब", R009 "birthday").
 - **Captions:** first line ≤125 chars, no em dashes, one clear comment ask.
 - Tools used read-only from a scratch copy (hookscore.py, beats.py, caption.py); English-only heuristics, used on the English lines.
+
+## Voice engine test (2 Dec 2026)
+- Tested a free local voice (VoxCPM2, the engine VoiceStudio uses) against Bunty on R001 (`voice_test/R001/`).
+- Owner's verdict: "not even 1% compared to ElevenLabs". **Decision: stay on ElevenLabs (Bunty). Don't propose local TTS again.**

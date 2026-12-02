@@ -8,7 +8,7 @@ function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'yellow', hero: { emoji: '🚂', anim: 'fly' }, card: true },
   2: { bg: 'sky', hero: { emoji: '🏛️', anim: 'bob' }, labels: [{ text: 'BORI BUNDER = AAJ KA CSMT', at: 0.2, until: 's2', fill: KB.Y }],
-       proof: { key: 'csmt', at: 0.9, len: 's2-0.1', label: 'ASLI PHOTO · CSMT, MUMBAI', credit: '', focus: [0.5, 0.45], zoom: 1.3 },
+       proof: { key: 'csmt', at: 0.9, len: 's2-0.1', label: 'ASLI PHOTO · CSMT, MUMBAI', credit: 'PadFoot2008 · Wikimedia · CC0', focus: [0.5, 0.45], zoom: 1.3 },
        counter: { to: 34, unit: 'KM TAK', at: 's2+0.2', dur: 1.2, col: KB.Y, y: 640 } },
   3: { bg: 'yellow', hero: { emoji: '👥', anim: 'pulse' }, counter: { to: 400, unit: 'LOG', at: 0.6, dur: 1.2, until: 's2', y: 640 },
        hero2: { emoji: ['🚂', '🚂', '🚂'], at: 's2', anim: 'bob' }, stamp: { text: '3 BHAAP KE ENGINE!', at: 's2+0.3', y: 560, size: 72 },
