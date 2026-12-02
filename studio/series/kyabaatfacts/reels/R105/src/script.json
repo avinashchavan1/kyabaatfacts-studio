@@ -1,0 +1,220 @@
+{
+ "reel": "R105",
+ "title": "Shani Shingnapur: jahan gharon mein darwaze nahi",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Deccan Herald (IANS) · Wikipedia · Daily FT (AFP) · Gulf News (AFP)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Deccan Herald (IANS) · Wikipedia · Daily FT (AFP) · Gulf New",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Houses in Shani Shingnapur traditionally have door frames but no doors or locks",
+   "ref": "Deccan Herald (IANS); Wikipedia",
+   "sources": [
+    "https://www.deccanherald.com/india/temple-town-doorless-homes-gets-2385506",
+    "https://en.wikipedia.org/wiki/Shani_Shingnapur"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Village in Ahmednagar district, Maharashtra, known for its Shani temple; residents believe Shani protects it",
+   "ref": "Wikipedia; Deccan Herald",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shani_Shingnapur"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "UCO Bank opened a 'lockless' branch there in January 2011, described as the first in India",
+   "ref": "Daily FT (AFP); Wikipedia",
+   "sources": [
+    "https://www.ft.lk/financial-services/god-as-guard-bank-in-india-opens-e28098locklesse28099-branch/42-15325",
+    "https://en.wikipedia.org/wiki/Shani_Shingnapur"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Thefts were reported in 2010 and 2011 and later; some villagers have asked for doors",
+   "ref": "Gulf News (AFP); Wikipedia",
+   "sources": [
+    "https://gulfnews.com/world/doorless-india-village-sure-thieves-wont-be-knocking-1.1436710",
+    "https://en.wikipedia.org/wiki/Shani_Shingnapur"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "महाराष्ट्र के एक गाँव में, घरों में दरवाज़े ही नहीं होते! बस खाली चौखट!",
+   "en": "In a village in Maharashtra, houses traditionally have no doors! Just an empty door frame.",
+   "units": [
+    "[excited] महाराष्ट्र के एक गाँव में, घरों में दरवाज़े ही नहीं होते!",
+    "[playfully] बस खाली चौखट!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "EK GAANV JAHAN",
+     null
+    ],
+    [
+     "GHARON MEIN DARWAZE NAHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है शनि शिंगणापुर, अहमदनगर ज़िले में. ये शनि देव के मंदिर के लिए मशहूर है.",
+   "en": "This is Shani Shingnapur, in Ahmednagar district. It's famous for its temple of Lord Shani.",
+   "units": [
+    "[curious] ये है शनि शिंगणापुर, अहमदनगर ज़िले में.",
+    "[curious] ये शनि देव के मंदिर के लिए मशहूर है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Deccan Herald (IANS)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "यहाँ के लोग मानते हैं, कि ख़ुद शनि देव गाँव की रक्षा करते हैं. इसलिए ना दरवाज़े, ना ताले!",
+   "en": "People here believe Lord Shani himself protects the village. So no doors, and no locks either.",
+   "units": [
+    "[curious] यहाँ के लोग मानते हैं, कि ख़ुद शनि देव गाँव की रक्षा करते हैं.",
+    "[playfully] इसलिए ना दरवाज़े, ना ताले!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Deccan Herald (IANS) · Wikipedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "दो हज़ार ग्यारह में, यूको बैंक ने यहाँ एक ब्रांच भी खोली... जिसे भारत का पहला 'लॉकलेस' बैंक कहा गया! क्या बात है!",
+   "en": "In 2011, UCO Bank even opened a branch here, called India's first 'lockless' bank! Kya baat hai!",
+   "units": [
+    "[excited] दो हज़ार ग्यारह में, यूको बैंक ने यहाँ एक ब्रांच भी खोली...",
+    "[amazed] जिसे भारत का पहला 'लॉकलेस' बैंक कहा गया!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Daily FT / AFP (2011) · Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर सच बताऊँ, 'ज़ीरो क्राइम' वाली बात पूरी तरह सही नहीं. दो हज़ार दस के बाद कुछ चोरियों की ख़बरें आईं, और कुछ लोगों ने दरवाज़े भी माँगे.",
+   "en": "But honestly: the 'zero crime' story isn't perfect. Some thefts were reported from 2010 onward, and some villagers have asked for doors.",
+   "units": [
+    "[serious] पर सच बताऊँ, 'ज़ीरो क्राइम' वाली बात पूरी तरह सही नहीं.",
+    "[serious] दो हज़ार दस के बाद कुछ चोरियों की ख़बरें आईं, और कुछ लोगों ने दरवाज़े भी माँगे."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "AFP via Gulf News · Wikipedia"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "फिर भी, बिना दरवाज़ों का पूरा गाँव, एक-दूसरे पे भरोसा... ऐसा नज़ारा बहुत कम मिलता है!",
+   "en": "Still, a whole village without doors, trusting each other... that's a rare sight!",
+   "units": [
+    "[playfully] फिर भी, बिना दरवाज़ों का पूरा गाँव, एक-दूसरे पे भरोसा...",
+    "[excited] ऐसा नज़ारा बहुत कम मिलता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] महाराष्ट्र के एक गाँव में, घरों में दरवाज़े ही नहीं होते!",
+   "en": "A village where houses have no doors!",
+   "card": [
+    "EK GAANV JAHAN",
+    "GHARON MEIN DARWAZE NAHI!"
+   ]
+  },
+  {
+   "hi": "[curious] एक बैंक, जिसके दरवाज़े पे ताला ही नहीं लगता!",
+   "en": "A bank that never locks its doors!",
+   "card": [
+    "EK BANK JISME",
+    "TAALA HI NAHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "EK GAANV JAHAN",
+  "stamp": "DARWAZE NAHI!",
+  "line": "Shani Shingnapur, Maharashtra",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Warm Indian village underscore: soft tanpura drone, gentle dholak and a bansuri melody, curious and slightly mysterious under the setup, a bright lift at the 'lockless bank' reveal around 28 seconds, a thoughtful honest dip, then warm and hopeful for the loop. No vocals."
+ },
+ "avoid": [
+  "'zero crime ever' as fact",
+  "'no police station' claims",
+  "'no doors anywhere today' (some homes now have them)"
+ ],
+ "verify_note": "Doorless tradition, Shani belief, UCO lockless branch 2011, theft reports (Deccan Herald/IANS, AFP, Wikipedia). Crime record framed honestly.",
+ "caption": "Maharashtra ke ek gaanv mein gharon mein darwaze hi nahi! Bas khaali chaukhat 🏠\n\nShani Shingnapur (Ahmednagar) ke log maante hain ki khud Shani Dev gaanv ki raksha karte hain, isliye na darwaze, na taale. 2011 mein UCO Bank ne yahan ek \"lockless\" branch bhi kholi! Par sach yeh bhi hai: 2010 ke baad kuch choriyon ki khabrein aayi aur kuch logon ne darwaze maange.\n\nSources: Deccan Herald (IANS), AFP, Wikipedia.\n\nComment karo: tum bina darwaze ke reh paoge? 👇",
+ "youtube_title": "Bina Darwaze Ka Gaanv! Shani Shingnapur 🏠 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Bina darwaze ke reh paoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#ShaniShingnapur",
+  "#Maharashtra",
+  "#India",
+  "#HindiFacts"
+ ],
+ "media": []
+}

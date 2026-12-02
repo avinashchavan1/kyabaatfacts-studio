@@ -98,7 +98,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R102 | Phone vibrate hua... par hua hi nahi! (phantom vibration) | Dimaag Ka Khel | **prepared** (no photos needed) |
 | R103 | Agar dharti ke aar-paar surang khod ke koodo toh? | Agar Aisa Ho Toh? | **prepared** (no photos: thought experiment) |
 | R104 | Ullu apni gardan 270 degree ghuma sakta hai | Jaanwaron Ki Duniya | **prepared** (photos TODO: owl) |
-| R105 | Shani Shingnapur: jahan gharon mein darwaze nahi | Desh Ke Ajoobe | todo |
+| R105 | Shani Shingnapur: jahan gharon mein darwaze nahi | Desh Ke Ajoobe | **prepared** (photos TODO: shani) |
 | R106 | Chamgadad andhe hote hain? | Myth or Fact? | todo |
 | R107 | Microwave khaana andar se kaise garam karta hai? | Tech Ka Jaadu | todo |
 | R108 | Neend mein jhatka kyun lagta hai? | Sharir Ka Sach | todo |
