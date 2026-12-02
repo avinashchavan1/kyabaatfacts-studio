@@ -1,0 +1,229 @@
+{
+ "reel": "R133",
+ "title": "Rajendra Chola: the Indian king whose navy crossed the sea",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia · UNESCO",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia · UNESCO",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Itihaas Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Rajendra Chola I ruled the Chola Empire of South India",
+   "ref": "Wikipedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rajendra_I"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 1025 a Chola naval expedition attacked Srivijaya's ports (Sumatra, Malay Peninsula)",
+   "ref": "Wikipedia; Cambridge University Press",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya",
+    "https://www.cambridge.org/core/product/identifier/CBO9789812309389A012/type/BOOK_PART"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Motives are uncertain; one view links it to Srivijaya's control of India-China sea trade",
+   "ref": "Wikipedia; Cambridge (Nagapattinam to Suvarnadwipa)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya",
+    "https://resolve.cambridge.org/core/books/nagapattinam-to-suvarnadwipa/naval-expeditions-of-the-cholas-in-the-context-of-asian-history/0D28FFD296A5575E375ACB928E294977"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "After the Ganges campaign he took the title Gangaikonda and built the new capital Gangaikonda Cholapuram",
+   "ref": "Wikipedia; The News Minute",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gangaikondacholapuram",
+    "https://www.thenewsminute.com/tamil-nadu/gangaikondacholapuram-city-chola-who-conquered-ganga-35138"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Gangaikonda Cholapuram temple was added to the UNESCO 'Great Living Chola Temples' in 2004",
+   "ref": "UNESCO; Wikipedia",
+   "sources": [
+    "https://whc.unesco.org/en/list/250",
+    "https://en.wikipedia.org/wiki/Great_Living_Chola_Temples"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "लगभग हज़ार साल पहले, एक भारतीय राजा ने, अपनी नौसेना समुंदर पार भेजी... दक्षिण-पूर्व एशिया तक!",
+   "en": "About 1,000 years ago, an Indian king sent his navy across the sea, all the way to Southeast Asia!",
+   "units": [
+    "[excited] लगभग हज़ार साल पहले, एक भारतीय राजा ने, अपनी नौसेना समुंदर पार भेजी...",
+    "[amazed] दक्षिण-पूर्व एशिया तक!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "1,000 SAAL PEHLE",
+     null
+    ],
+    [
+     "SAMUNDAR PAAR NAUSENA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "वो थे, राजेंद्र चोल प्रथम, दक्षिण भारत के चोल साम्राज्य के शासक.",
+   "en": "He was Rajendra Chola the First, ruler of the Chola Empire in South India.",
+   "units": [
+    "[curious] वो थे, राजेंद्र चोल प्रथम, दक्षिण भारत के चोल साम्राज्य के शासक."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Rajendra I)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "दस सौ पच्चीस में, उनके जहाज़ों ने श्रीविजय के बंदरगाहों पर हमला किया... सुमात्रा और मलय प्रायद्वीप के आसपास का, एक ताक़तवर समुद्री राज्य!",
+   "en": "In 1025, his fleet attacked the ports of Srivijaya, a powerful sea kingdom, around Sumatra and the Malay Peninsula.",
+   "units": [
+    "[curious] दस सौ पच्चीस में, उनके जहाज़ों ने श्रीविजय के बंदरगाहों पर हमला किया...",
+    "[excited] सुमात्रा और मलय प्रायद्वीप के आसपास का, एक ताक़तवर समुद्री राज्य!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Chola invasion of Srivijaya) · Cambridge"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "इतिहासकार पूरी तरह पक्के नहीं, कि क्यों. एक बड़ा अंदाज़ा: श्रीविजय, भारत और चीन के बीच के समुद्री व्यापार रास्ते पर, क़ब्ज़ा जमाए था! क्या बात है!",
+   "en": "Historians aren't fully sure why. One popular view: Srivijaya was controlling the sea trade route between India and China! Kya baat hai!",
+   "units": [
+    "[curious] इतिहासकार पूरी तरह पक्के नहीं, कि क्यों.",
+    "[amazed] एक बड़ा अंदाज़ा: श्रीविजय, भारत और चीन के बीच के समुद्री व्यापार रास्ते पर, क़ब्ज़ा जमाए था!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Cambridge (Nagapattinam to Suvarnadwipa)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इससे पहले, उनकी सेना उत्तर में गंगा तक गई थी. उन्होंने 'गंगैकोंड' उपाधि ली, और नई राजधानी बनाई: गंगैकोंड चोलपुरम!",
+   "en": "Earlier, his army had marched north to the Ganga. He took the title 'Gangaikonda' and built a new capital: Gangaikonda Cholapuram.",
+   "units": [
+    "[curious] इससे पहले, उनकी सेना उत्तर में गंगा तक गई थी.",
+    "[excited] उन्होंने 'गंगैकोंड' उपाधि ली, और नई राजधानी बनाई: गंगैकोंड चोलपुरम!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · The News Minute"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "वहाँ का भव्य मंदिर, यूनेस्को के 'ग्रेट लिविंग चोल टेम्पल्स' का हिस्सा है. ज़मीन और समुंदर, दोनों का राजा!",
+   "en": "Its grand temple is part of the UNESCO-listed Great Living Chola Temples. A king who ruled both land and sea!",
+   "units": [
+    "[curious] वहाँ का भव्य मंदिर, यूनेस्को के 'ग्रेट लिविंग चोल टेम्पल्स' का हिस्सा है.",
+    "[excited] ज़मीन और समुंदर, दोनों का राजा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "UNESCO · Wikipedia"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] हज़ार साल पहले, एक भारतीय राजा ने, नौसेना समुंदर पार भेजी!",
+   "en": "An Indian king's navy crossed the sea 1,000 years ago!",
+   "card": [
+    "1,000 SAAL PEHLE",
+    "SAMUNDAR PAAR NAUSENA!"
+   ]
+  },
+  {
+   "hi": "[curious] एक चोल राजा, जिसके जहाज़ सुमात्रा तक पहुँचे!",
+   "en": "A Chola king whose ships reached Sumatra!",
+   "card": [
+    "CHOLA JAHAAZ",
+    "SUMATRA TAK!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "1,000 SAAL PEHLE",
+  "stamp": "SAMUNDAR PAAR NAUSENA!",
+  "line": "Rajendra Chola I",
+  "badge": "ITIHAAS KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Epic South Indian maritime underscore: thundering thavil and mridangam, rolling ocean swells, a heroic nadaswaram theme, adventurous tension as the fleet sails, a grand triumphant lift at the 'controlling the sea trade' reveal around 28 seconds, majestic and proud for the temple ending. No vocals."
+ },
+ "avoid": [
+  "a single certain motive",
+  "fleet sizes",
+  "exact Ganges campaign year"
+ ],
+ "verify_note": "Rajendra I, 1025 Srivijaya expedition, uncertain motive, Gangaikonda title + capital, UNESCO 2004 (Wikipedia, Cambridge, The News Minute, UNESCO).",
+ "caption": "Lagbhag 1,000 saal pehle ek Bhaarateey raja ne apni nausena samundar paar Dakshin-Poorv Asia tak bheji! ⛵\n\nRajendra Chola I ke jahaazon ne 1025 mein Srivijaya (Sumatra, Malaya) ke bandargaahon par hamla kiya. Kyun? Itihaaskaar pakke nahi; ek bada andaaza: Srivijaya India-China ke samudri vyaapaar raaste par kabza jamaaye tha! Ganga tak sena bhejne ke baad unhone nayi raajdhaani Gangaikonda Cholapuram banaayi, jiska mandir aaj UNESCO ke Great Living Chola Temples ka hissa hai.\n\nSources: Wikipedia, Cambridge University Press, The News Minute, UNESCO.\n\nComment karo: tumne Chola mandir dekhe hain? 👇",
+ "youtube_title": "Samundar Paar Nausena Bhejne Wala Raja! ⛵ Rajendra Chola | Kya Baat Facts #Shorts",
+ "comment_prompt": "Chola mandir dekhe hain? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ItihaasKeRaaz",
+  "#RajendraChola",
+  "#Cholas",
+  "#TamilNadu",
+  "#HindiFacts"
+ ],
+ "media": []
+}
