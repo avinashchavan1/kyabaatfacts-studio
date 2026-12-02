@@ -35,7 +35,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R039 | QR code thoda phat jaaye phir bhi scan kyun ho jaata hai? | Tech Ka Jaadu | **prepared** (own QR demo, tested) |
 | R040 | Khud ko gudgudi kyun nahi kar sakte? | Sharir Ka Sach | **prepared** (no photos: illustrated) |
 | R041 | Lothal: duniya ka sabse purana dockyard Gujarat mein | Itihaas Ke Raaz | **prepared** (art done) |
-| R042 | Chenab Bridge: duniya ka sabse ooncha railway bridge | Duniya Ke Record | **prepared** (photos TODO, priority: chenab) |
+| R042 | Chenab Bridge: duniya ka sabse ooncha railway bridge | Duniya Ke Record | **prepared** (art done) |
 | R043 | Aasmaan neela aur sunset naarangi kyun? | Aisa Kyun? | **prepared** (art done) |
 | R044 | Shatranj ka janm India mein - Chaturanga | Kisne Banaya? | **prepared** (art done) |
 | R045 | Mangal laal kyun hai? Us par zang lagi hai! | Antriksh | **prepared** (art done) |
