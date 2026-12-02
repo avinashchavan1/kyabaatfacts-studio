@@ -94,7 +94,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R098 | Zero kisne diya? Brahmagupta ke niyam | Kisne Banaya? | **prepared** (photos TODO: bakhshali) |
 | R099 | Chand pe footprints hazaaron saal tak rahenge - kyun? | Antriksh | **prepared** (art done) |
 | R100 | Duniya ka sabse chhota desh: Vatican City | Ajeeb Duniya | **prepared** (photos TODO: vatican) |
-| R101 | Biryani ki asli kahani | Khaane Ka Itihaas | todo |
+| R101 | Biryani ki asli kahani: kahan se aayi? | Khaane Ka Itihaas | **prepared** (photos TODO: biryani) |
 | R102 | Phone vibrate hua... par hua hi nahi! (phantom vibration) | Dimaag Ka Khel | todo |
 | R103 | Agar dharti ke aar-paar surang khod ke koodo toh? | Agar Aisa Ho Toh? | todo |
 | R104 | Ullu apni gardan 270 degree ghuma sakta hai | Jaanwaron Ki Duniya | todo |

@@ -1,0 +1,219 @@
+{
+ "reel": "R101",
+ "title": "Biryani ki asli kahani: kahan se aayi?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Biryani) · Lizzie Collingham via Wikipedia · Wikipedia",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Biryani) · Lizzie Collingham via Wikipedia · Wiki",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Khaane Ka Itihaas",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "'Biryani' is usually traced to Persian birinj (rice) or biryan (fried/roasted)",
+   "ref": "Wikipedia (Biryani); Gulf News",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Biryani",
+    "https://gulfnews.com/uae/food-facts-biryani-without-borders-1.982449"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Lizzie Collingham argues it developed in Mughal royal kitchens as a mix of Indian spicy rice dishes and Persian pilaf",
+   "ref": "Lizzie Collingham via Wikipedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Biryani"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Pushpesh Pant says it originated in Iran and there is no evidence it came with the Mughals; Pratibha Karan suggests Arab traders",
+   "ref": "Wikipedia; Global Voices",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Biryani",
+    "https://globalvoices.org/2019/02/16/biryani-stories-in-search-of-the-origin-of-biryani/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Many regional styles exist (e.g. Hyderabadi, Kolkata, Malabar)",
+   "ref": "Wikipedia; SCMP",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Biryani",
+    "https://www.scmp.com/print/lifestyle/food-drink/article/3076127/story-biryani-rice-dish-special-occasions-unites-people-india"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "बिरयानी आई कहाँ से? इस पे तो खाने के इतिहासकार भी झगड़ते हैं!",
+   "en": "Where did biryani come from? Even food historians argue about it!",
+   "units": [
+    "[excited] बिरयानी आई कहाँ से?",
+    "[amazed] इस पे तो खाने के इतिहासकार भी झगड़ते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "BIRYANI KAHAN SE AAYI?",
+     null
+    ],
+    [
+     "ITIHAASKAAR BHI CONFUSED!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "नाम ज़्यादातर फ़ारसी से जोड़ा जाता है: 'बिरिंज' यानी चावल, और 'बिरयान' यानी तला या भुना हुआ!",
+   "en": "The name is usually traced to Persian: 'birinj' means rice, and 'biryan' means fried or roasted.",
+   "units": [
+    "[curious] नाम ज़्यादातर फ़ारसी से जोड़ा जाता है:",
+    "[playfully] 'बिरिंज' यानी चावल, और 'बिरयान' यानी तला या भुना हुआ!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Biryani) · Gulf News"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "इतिहासकार लिज़ी कॉलिंगहैम कहती हैं, ये मुग़ल शाही रसोई में बनी... फ़ारसी पुलाव, और भारत के मसालेदार चावल का मेल!",
+   "en": "Historian Lizzie Collingham says it took shape in the Mughal royal kitchens: Persian pulao mixed with India's spicy rice dishes.",
+   "units": [
+    "[curious] इतिहासकार लिज़ी कॉलिंगहैम कहती हैं, ये मुग़ल शाही रसोई में बनी...",
+    "[excited] फ़ारसी पुलाव, और भारत के मसालेदार चावल का मेल!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Lizzie Collingham ('Curry') via Wikipedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर खाने के इतिहासकार पुष्पेश पंत असहमत हैं: वो कहते हैं, ये ईरान से आई... और मुग़लों के साथ आने का कोई सबूत नहीं! क्या बात है!",
+   "en": "But food historian Pushpesh Pant disagrees: he says it came from Iran, and there's no evidence it arrived with the Mughals! Kya baat hai!",
+   "units": [
+    "[curious] पर खाने के इतिहासकार पुष्पेश पंत असहमत हैं: वो कहते हैं, ये ईरान से आई...",
+    "[amazed] और मुग़लों के साथ आने का कोई सबूत नहीं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Pushpesh Pant via Wikipedia · Global Voices",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "कुछ कहते हैं, अरब व्यापारी लाए. पर एक बात पक्की: आज भारत में दर्जनों तरह की बिरयानी है... हैदराबादी, कोलकाता, मालाबार!",
+   "en": "Some say Arab traders brought it. One thing is clear: today India has dozens of styles, from Hyderabadi to Kolkata to Malabar!",
+   "units": [
+    "[serious] कुछ कहते हैं, अरब व्यापारी लाए. पर एक बात पक्की:",
+    "[excited] आज भारत में दर्जनों तरह की बिरयानी है... हैदराबादी, कोलकाता, मालाबार!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Biryani) · SCMP"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो कहीं से भी आई हो... बिरयानी अब सबकी है!",
+   "en": "So wherever it came from... biryani belongs to everyone now!",
+   "units": [
+    "[playfully] तो कहीं से भी आई हो...",
+    "[excited] बिरयानी अब सबकी है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] बिरयानी आई कहाँ से? इतिहासकार भी झगड़ते हैं!",
+   "en": "Where did biryani come from? Historians argue!",
+   "card": [
+    "BIRYANI KAHAN SE AAYI?",
+    "ITIHAASKAAR BHI CONFUSED!"
+   ]
+  },
+  {
+   "hi": "[curious] बिरयानी का नाम, फ़ारसी शब्द 'चावल' से आया!",
+   "en": "Biryani's name comes from Persian 'rice'!",
+   "card": [
+    "BIRYANI =",
+    "'CHAAWAL'?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "BIRYANI KAHAN SE AAYI?",
+  "stamp": "ITIHAASKAAR CONFUSED!",
+  "line": "The real story of biryani",
+  "badge": "KHAANE KA ITIHAAS",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Rich, regal food-story underscore: oud and sitar trading lines over a slow dum-pukht rhythm, an aromatic build, a playful 'debate' sting at the 'no evidence it came with the Mughals' reveal around 30 seconds, festive for the loop. No vocals."
+ },
+ "avoid": [
+  "Mumtaz Mahal / Timur legends as fact",
+  "picking a winner in the debate"
+ ],
+ "verify_note": "Persian etymology (Wikipedia, Gulf News); Collingham vs Pant vs Karan views (Wikipedia, Global Voices); regional styles (Wikipedia, SCMP).",
+ "caption": "Biryani aayi kahaan se? Is pe toh khaane ke itihaaskaar bhi jhagadte hain! 🍛\n\nNaam zyaadatar Faarsi se: 'birinj' yaani chaawal, 'biryan' yaani tala/bhuna. Itihaaskaar Lizzie Collingham kehti hain yeh Mughal shaahi rasoi mein bani (Faarsi pulao + Bharat ke masaaledaar chaawal). Par Pushpesh Pant kehte hain yeh Iran se aayi, Mughalon ke saath aane ka koi saboot nahi! Kuch kehte hain Arab vyaapaari laaye. Ek baat pakki: aaj Bharat mein darjanon tarah ki biryani hai!\n\nSources: Wikipedia (Collingham, Pant, Karan), Gulf News, Global Voices, SCMP.\n\nComment karo: tumhari favourite biryani kaun si? 👇",
+ "youtube_title": "Biryani Kahan Se Aayi? Itihaaskaar Bhi Confused! 🍛 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Favourite biryani? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KhaaneKaItihaas",
+  "#Biryani",
+  "#FoodHistory",
+  "#IndianFood",
+  "#HindiFacts"
+ ],
+ "media": []
+}
