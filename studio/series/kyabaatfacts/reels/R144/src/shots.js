@@ -7,13 +7,13 @@ const PHOTOS = {  };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sunset', hero: { emoji: '👑', anim: 'shake' }, card: true },
-  2: { bg: 'sunset', hero: { emoji: '😤', anim: 'shake' }, labels: [{ text: 'NAND RAJA · MAGADH', at: 0.2, until: 's2', fill: KB.Y }],
+  2: { bg: 'sunset', hero: { emoji: '😤', anim: 'shake' }, labels: [{ text: 'NAND RAJA · MAGADH', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'CHANAKYA KI KASAM!', at: 's2+0.3', y: 560, size: 84 } },
-  3: { bg: 'sunset', hero: { emoji: '🧑‍🎓', anim: 'bob' }, labels: [{ text: 'CHANDRAGUPTA', at: 0.2, until: 's2', fill: KB.Y }],
+  3: { bg: 'sunset', hero: { emoji: '🗡️', anim: 'bob' }, labels: [{ text: 'CHANDRAGUPTA', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'SIKHAAYA + SENA', at: 's2+0.3', y: 560, size: 90 } },
-  4: { bg: 'sunset', hero: { emoji: '🗺️', anim: 'pulse' }, labels: [{ text: '~321 BCE', at: 0.2, until: 's2', fill: KB.Y }],
+  4: { bg: 'sunset', hero: { emoji: '🗺️', anim: 'pulse' }, labels: [{ text: '~321 BCE', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'MAURYA SAAMRAAJYA!', at: 's2+0.3', y: 560, size: 84 }, kya: 's3' },
-  5: { bg: 'sunset', hero: { emoji: '📜', anim: 'bob' }, labels: [{ text: 'BAAD KI KATHAAYEIN', at: 0.2, until: 's2', fill: KB.Y }],
+  5: { bg: 'sunset', hero: { emoji: '📜', anim: 'bob' }, labels: [{ text: 'BAAD KI KATHAAYEIN', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'PAKKA DARJ: BAHUT KAM', at: 's2+0.3', y: 560, size: 72 } },
   6: { bg: 'sunset', hero: { emoji: '🧠', anim: 'bob' }, labels: [{ text: 'CHANDRAGUPTA: ASLI ITIHAAS', at: 0.2, until: 's2' }],
        stamp: { text: '2,300 SAAL BAAD BHI!', at: 's2+0.3', size: 76 } },

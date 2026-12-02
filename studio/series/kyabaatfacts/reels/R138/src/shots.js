@@ -7,13 +7,13 @@ const PHOTOS = {  };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'tech', hero: { emoji: '🖐️', anim: 'shake' }, card: true },
-  2: { bg: 'tech', hero: { emoji: '👃', anim: 'bob' }, labels: [{ text: 'MASHHOOR 5', at: 0.2, until: 's2', fill: KB.Y }],
+  2: { bg: 'tech', hero: { emoji: '👃', anim: 'bob' }, labels: [{ text: 'MASHHOOR 5', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'AANKH BAND, NAAK CHHUO!', at: 's2+0.3', y: 560, size: 68 } },
-  3: { bg: 'tech', hero: { emoji: '🤸', anim: 'shake' }, labels: [{ text: 'PROPRIOCEPTION', at: 0.2, until: 's2', fill: KB.Y }],
+  3: { bg: 'tech', hero: { emoji: '🤸', anim: 'shake' }, labels: [{ text: 'PROPRIOCEPTION', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: '+ SANTULAN (KAAN)', at: 's2+0.3', y: 560, size: 84 } },
-  4: { bg: 'tech', hero: { emoji: '🌡️', anim: 'pulse' }, labels: [{ text: '"CHHOONA" = KAI SENSES', at: 0.2, until: 's2', fill: KB.Y }],
+  4: { bg: 'tech', hero: { emoji: '🌡️', anim: 'pulse' }, labels: [{ text: '"CHHOONA" = KAI SENSES', at: 0.2, until: 's2', fill: KB.W }],
        list: { items: ['DABAAV · TAAPMAAN', 'DARD', 'KHUJLI'], at: 's2+0.2', y: 400 }, kya: 's3' },
-  5: { bg: 'tech', hero: { emoji: '💓', anim: 'pulse' }, labels: [{ text: 'INTEROCEPTION: BHOOKH, DHADKAN', at: 0.2, until: 's2', fill: KB.Y }],
+  5: { bg: 'tech', hero: { emoji: '💓', anim: 'pulse' }, labels: [{ text: 'INTEROCEPTION: BHOOKH, DHADKAN', at: 0.2, until: 's2', fill: KB.W }],
        big: { text: '9 SE 33 TAK', at: 's2+0.3', y: 560, size: 110, col: KB.RED, stroke: 10 } },
   6: { bg: 'tech', hero: { emoji: '🧠', anim: 'bob' }, labels: [{ text: 'SIRF 5? NAHI', at: 0.2, until: 's2' }],
        stamp: { text: 'POORI TEAM!', at: 's2+0.3', size: 100 } },
