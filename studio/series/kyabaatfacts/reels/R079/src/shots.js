@@ -13,7 +13,7 @@ const VIS = {
        compare: { a: ['TRENCH KI GEHRAAI', 10935], b: ['EVEREST KI UNCHAAI', 8849], unit: 'm', at: 0.6, y: 430 } },
   4: { bg: 'sea', hero: { emoji: '🌊', anim: 'bob' }, counter: { to: 2086, unit: 'M PAANI UPAR!', at: 0.4, dur: 1.2, y: 470, until: 's2', col: KB.Y },
        stamp: { text: '1000 GUNA DABAAV!', at: 's2+0.3', y: 560, size: 80 }, kya: 's3' },
-  5: { bg: 'sea', proof: { key: 'trieste', at: 's2', len: 4.0, label: 'ASLI · TRIESTE PANDUBBI', credit: 'Unknown authorUnknown author · Wikimedia · Public domain', focus: [0.5, 0.5], zoom: 1.3 },
+  5: { bg: 'sea', proof: { key: 'trieste', at: 's2', len: 4.0, label: 'ASLI · TRIESTE PANDUBBI', credit: 'US Navy · Wikimedia · Public domain', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '⚓', anim: 'bob' }, big: { text: '23 JAN 1960', at: 0.4, until: 's2', y: 520, size: 96, col: KB.Y, stroke: 10 } },
   6: { bg: 'sea', hero: { emoji: '🏔️', anim: 'bob' }, labels: [{ text: 'SAMUNDAR KA SABSE GEHRA KONA...', at: 0.2, until: 's2' }],
        stamp: { text: 'EVEREST SE BHI GEHRA!', at: 's2+0.3', size: 66 } },
