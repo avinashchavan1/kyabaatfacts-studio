@@ -1,0 +1,209 @@
+{
+ "reel": "R141",
+ "title": "Cheeni bachchon ko hyper banati hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "PubMed 7474248 · PubMed 7963081 · Medical News Today",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "PubMed 7474248 · PubMed 7963081 · Medical News Today",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Myth or Fact?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "A 1995 JAMA meta-analysis of blinded, placebo-controlled studies found sugar does not affect children's behaviour or cognition (small effect in subsets not ruled out)",
+   "ref": "PubMed 7474248",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/7474248/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In an expectancy study, mothers told their child had sugar rated the child as more hyperactive although the drink was a placebo",
+   "ref": "PubMed 7963081; Medical News Today",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/7963081/",
+    "https://www.medicalnewstoday.com/articles/medical-myths-does-sugar-make-children-hyperactive"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Excess sugar is still unhealthy",
+   "ref": "Medical News Today",
+   "sources": [
+    "https://www.medicalnewstoday.com/articles/medical-myths-does-sugar-make-children-hyperactive"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "चीनी बच्चों को हाइपर बनाती है? विज्ञान कहता है, शायद नहीं! असली ट्विस्ट, माँ-बाप के दिमाग़ में है!",
+   "en": "Sugar makes kids hyper? Science says... probably not! The real twist is in the parents' minds.",
+   "units": [
+    "[excited] चीनी बच्चों को हाइपर बनाती है? विज्ञान कहता है, शायद नहीं!",
+    "[playfully] असली ट्विस्ट, माँ-बाप के दिमाग़ में है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "CHEENI SE BACHCHE",
+     null
+    ],
+    [
+     "HYPER? MYTH!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ पचानवे में, वैज्ञानिकों ने कई सावधान स्टडीज़ को मिलाकर देखा... जिनमें बच्चों को चीनी, या बिना चीनी वाला विकल्प मिला, बिना बताए कि कौन सा.",
+   "en": "In 1995, researchers combined many careful, blinded studies where kids got either sugar or a sugar-free substitute, without knowing which.",
+   "units": [
+    "[curious] उन्नीस सौ पचानवे में, वैज्ञानिकों ने कई सावधान स्टडीज़ को मिलाकर देखा...",
+    "[curious] जिनमें बच्चों को चीनी, या बिना चीनी वाला विकल्प मिला, बिना बताए कि कौन सा."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "JAMA (1995) meta-analysis via PubMed"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "नतीजा: चीनी से, बच्चों के व्यवहार या सोच पर, कोई असर नहीं दिखा!",
+   "en": "The result: sugar did not affect children's behaviour or thinking.",
+   "units": [
+    "[excited] नतीजा: चीनी से, बच्चों के व्यवहार या सोच पर, कोई असर नहीं दिखा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "JAMA (1995) via PubMed"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और ट्विस्ट ये: एक और स्टडी में, माँओं को बताया गया कि बच्चे ने चीनी खाई है... तो उन्होंने बच्चे को ज़्यादा हाइपर बताया, जबकि ड्रिंक में चीनी थी ही नहीं! क्या बात है!",
+   "en": "And here's the twist: in another study, mothers who were told their child had sugar rated them as more hyperactive, even though the drink was sugar-free! Kya baat hai!",
+   "units": [
+    "[curious] और ट्विस्ट ये: एक और स्टडी में, माँओं को बताया गया कि बच्चे ने चीनी खाई है...",
+    "[amazed] तो उन्होंने बच्चे को ज़्यादा हाइपर बताया, जबकि ड्रिंक में चीनी थी ही नहीं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "PubMed (expectancy study, 1994) · Medical News Today",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "वैज्ञानिक कहते हैं, कुछ बच्चों पर छोटा असर, पूरी तरह ख़ारिज नहीं किया जा सकता. और ज़्यादा चीनी, दाँतों और सेहत के लिए, फिर भी बुरी है!",
+   "en": "Scientists say a small effect in some children can't be fully ruled out. And too much sugar is still bad for teeth and health!",
+   "units": [
+    "[serious] वैज्ञानिक कहते हैं, कुछ बच्चों पर छोटा असर, पूरी तरह ख़ारिज नहीं किया जा सकता.",
+    "[playfully] और ज़्यादा चीनी, दाँतों और सेहत के लिए, फिर भी बुरी है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "JAMA (1995) via PubMed · Medical News Today"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो शायद चीनी नहीं... पार्टी का मज़ा है!",
+   "en": "So maybe it's not the sugar... it's the party!",
+   "units": [
+    "[playfully] तो शायद चीनी नहीं...",
+    "[excited] पार्टी का मज़ा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] चीनी बच्चों को हाइपर बनाती है? विज्ञान कहता है, शायद नहीं!",
+   "en": "Sugar doesn't make kids hyper!",
+   "card": [
+    "CHEENI SE BACHCHE",
+    "HYPER? MYTH!"
+   ]
+  },
+  {
+   "hi": "[curious] माँओं ने बच्चों को हाइपर बताया, पर ड्रिंक में चीनी थी ही नहीं!",
+   "en": "Moms saw 'hyper' kids, but there was no sugar!",
+   "card": [
+    "CHEENI THI HI NAHI",
+    "PHIR BHI HYPER?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "CHEENI SE BACHCHE",
+  "stamp": "HYPER? MYTH!",
+  "line": "What the studies found",
+  "badge": "MYTH OR FACT?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Hyper-playful underscore that calms down: sugary bouncing synths and party noisemakers at the start, a curious lab-style plucked section during the studies, a comic twist sting at the 'there was no sugar in the drink' reveal around 30 seconds, then a fun party groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'sugar is harmless'",
+  "ADHD claims"
+ ],
+ "verify_note": "1995 JAMA meta-analysis (no effect, subsets not ruled out), mothers' expectancy study, sugar still unhealthy (PubMed, Medical News Today).",
+ "caption": "Cheeni bachchon ko hyper banaati hai? Vigyaan kehta hai, shaayad nahi! 🍭\n\n1995 mein vaigyanikon ne kai saavdhaan studies milaayi: bachchon ko cheeni ya nakli meetha mila, bina bataaye. Nateeja: vyavhaar ya soch par koi asar nahi! Twist: ek study mein maaon ko bataaya gaya ki bachche ne cheeni khaayi, toh unhone use zyaada hyper bataaya, jabki drink mein cheeni thi hi nahi! (Zyaada cheeni phir bhi daanton aur sehat ke liye buri hai.)\n\nSources: JAMA (1995) via PubMed, Medical News Today.\n\nComment karo: tumhare ghar mein yeh kaha jaata hai? 👇",
+ "youtube_title": "Cheeni Se Bachche Hyper? 🍭 Myth Busted | Kya Baat Facts #Shorts",
+ "comment_prompt": "Ghar mein yeh kaha jaata hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#MythOrFact",
+  "#Sugar",
+  "#Parenting",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}
