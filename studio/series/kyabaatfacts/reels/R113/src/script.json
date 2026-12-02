@@ -214,5 +214,14 @@
   "#NASA",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_crab.jpg",
+   "what": "The Crab Nebula, a supernova remnant with a pulsar at its centre",
+   "source": "https://images.nasa.gov/details/PIA03606",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 2
+  }
+ ]
 }

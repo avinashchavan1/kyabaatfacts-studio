@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'ocean', hero: { emoji: '🌊', anim: 'shake' }, card: true },
   2: { bg: 'ocean', hero: { emoji: '🌧️', anim: 'bob' }, labels: [{ text: 'BAARISH + CHATTAAN', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'KHANIJ GHUL GAYE!', at: 's2+0.3', y: 560, size: 80 } },
-  3: { bg: 'ocean', proof: { key: 'delta', at: 0.3, len: 's2+1', label: 'ASLI · NADI SAMUNDAR SE MILTI', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  3: { bg: 'ocean', proof: { key: 'delta', at: 0.3, len: 's2+1', label: 'ASLI · GANGA DELTA (NASA)', credit: 'NASA · public domain', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '🏞️', anim: 'bob' }, stamp: { text: 'NAYA PAANI = MEETHI', at: 's2+1', y: 560, size: 72 } },
   4: { bg: 'ocean', hero: { emoji: '☀️', anim: 'pulse' }, labels: [{ text: 'PAANI UDA, NAMAK RAHA', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'KARODON SAAL!', at: 's2+0.3', y: 560, size: 90 }, kya: 's3' },

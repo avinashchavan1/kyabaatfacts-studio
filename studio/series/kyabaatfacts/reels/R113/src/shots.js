@@ -18,7 +18,7 @@ function r113Cube(c, u, at = 0.1) {
 }
 const VIS = {
   1: { bg: 'space', draw: (c, u) => r113Cube(c, u, 0.1), card: true },
-  2: { bg: 'space', proof: { key: 'crab', at: 0.3, len: 's2+1', label: 'ASLI · CRAB NEBULA (NASA)', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  2: { bg: 'space', proof: { key: 'crab', at: 0.3, len: 's2+1', label: 'ASLI · CRAB NEBULA (NASA)', credit: 'NASA · public domain', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '💥', anim: 'pulse' }, stamp: { text: 'SUPERNOVA KE BAAD', at: 's2+1', y: 560, size: 72 } },
   3: { bg: 'space', hero: { emoji: '☀️', anim: 'bob' }, labels: [{ text: 'SURAJ SE 2× TAK BHAAR', at: 0.2, until: 's2', fill: KB.Y }],
        big: { text: '~20 KM GEND!', at: 's2+0.3', y: 560, size: 110, col: KB.Y, stroke: 10 } },

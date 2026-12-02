@@ -207,5 +207,14 @@
   "#NASA",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_perseus.jpg",
+   "what": "The Perseus galaxy cluster (Chandra X-ray + radio)",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000078",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 4
+  }
+ ]
 }

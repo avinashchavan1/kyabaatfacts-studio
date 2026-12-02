@@ -214,5 +214,14 @@
   "#Earth",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_delta.jpg",
+   "what": "The Ganges delta meeting the Bay of Bengal, seen from the Space Shuttle",
+   "source": "https://images.nasa.gov/details/sts066-92-013",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 3
+  }
+ ]
 }

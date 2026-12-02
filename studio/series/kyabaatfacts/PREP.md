@@ -104,9 +104,9 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R108 | Neend mein jhatka kyun lagta hai? | Sharir Ka Sach | **prepared** (no photos: a sleeping person would be identifiable; drawn art) |
 | R109 | Nalanda: kya library sach mein 3 mahine jali? | Itihaas Ke Raaz | **prepared** (photos TODO: ruins) |
 | R110 | Insaan ka khoda sabse gehra gaddha: 12 km (Kola) | Duniya Ke Record | **prepared** (photos TODO: cap) |
-| R111 | Samundar khaara kyun hai, nadiyaan meethi kyun? | Aisa Kyun? | **prepared** (photos TODO: delta) |
+| R111 | Samundar khaara kyun hai, nadiyaan meethi kyun? | Aisa Kyun? | **prepared** (art done) |
 | R112 | USB banane wali team mein ek Indian - Ajay Bhatt | Kisne Banaya? | **prepared** (photos TODO: usb) |
-| R113 | Sugar cube jitna neutron star = 1 arab ton! | Antriksh | **prepared** (photos TODO: crab) |
+| R113 | Sugar cube jitna neutron star = 1 arab ton! | Antriksh | **prepared** (art done) |
 | R114 | Sher ki dhaariyan skin pe bhi hoti hain | Jaanwaron Ki Duniya | **prepared** (photos TODO: tiger) |
 | R115 | Loktak: tairte huye islands aur floating national park | Desh Ke Ajoobe | from L01 |
 | R116 | Shave karne se baal ghane aate hain? | Myth or Fact? | **prepared** (no photos: drawn hair-tip art) |
@@ -115,7 +115,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R119 | Duniya ka sabse purana zinda ped - 4,800 saal! | Duniya Ke Record | **prepared** (photos TODO: bristlecone) |
 | R120 | Bijli pehle dikhti hai, garaj baad mein - kyun? | Aisa Kyun? | **prepared** (photos TODO: bolt) |
 | R121 | Fibre optics ke pioneer: Narinder Singh Kapany | Kisne Banaya? | **prepared** (photos TODO: fibre) |
-| R122 | Space mein awaaz kyun nahi hoti? | Antriksh | **prepared** (photos TODO: perseus) |
+| R122 | Space mein awaaz kyun nahi hoti? | Antriksh | **prepared** (art done) |
 | R123 | Cockroach bina sar ke hafte bhar zinda! | Jaanwaron Ki Duniya | todo |
 | R124 | Jantar Mantar: pathar ki ghadi jo 2 second tak sahi time batati hai | Desh Ke Ajoobe | todo |
 | R125 | Ungliyan chatkaane se arthritis hota hai? | Myth or Fact? | todo |
