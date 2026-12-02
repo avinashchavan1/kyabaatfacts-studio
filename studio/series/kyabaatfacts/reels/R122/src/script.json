@@ -1,0 +1,211 @@
+{
+ "reel": "R122",
+ "title": "Space mein awaaz kyun nahi hoti?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "NASA · Chandra X-ray Center",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "NASA · Chandra X-ray Center",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Antriksh",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Sound needs a medium; most of space is nearly empty, so sound can't travel there",
+   "ref": "NASA",
+   "sources": [
+    "https://science.nasa.gov/learners/highlights/data-sonifications",
+    "https://www.npr.org/2022/08/24/1119192909/nasa-says-there-is-a-misconception-that-there-is-no-sound-in-space"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Perseus galaxy cluster's hot gas carries pressure waves from its central black hole",
+   "ref": "NASA; Chandra X-ray Center",
+   "sources": [
+    "https://chandra.si.edu/sound/perseus.html",
+    "https://science.nasa.gov/learners/highlights/data-sonifications"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The note is about 57 octaves below middle C; NASA scaled it up 57-58 octaves to make it audible (released May 2022)",
+   "ref": "Chandra X-ray Center; NPR",
+   "sources": [
+    "https://chandra.si.edu/sound/perseus.html",
+    "https://www.npr.org/2022/08/24/1119192909/nasa-says-there-is-a-misconception-that-there-is-no-sound-in-space"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "स्पेस में, कोई तुम्हारी चीख़ नहीं सुन सकता! क्यों? और क्या स्पेस सच में बिल्कुल ख़ामोश है?",
+   "en": "In space, no one can hear you scream. Why? And is space really completely silent?",
+   "units": [
+    "[excited] स्पेस में, कोई तुम्हारी चीख़ नहीं सुन सकता!",
+    "[curious] क्यों? और क्या स्पेस सच में बिल्कुल ख़ामोश है?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SPACE MEIN AAWAAZ",
+     null
+    ],
+    [
+     "KYUN NAHI?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "आवाज़ एक कंपन है, जिसे चलने के लिए कुछ चाहिए. जैसे हवा, पानी, या दीवार.",
+   "en": "Sound is a vibration that needs something to travel through, like air, water, or a wall.",
+   "units": [
+    "[curious] आवाज़ एक कंपन है, जिसे चलने के लिए कुछ चाहिए.",
+    "[curious] जैसे हवा, पानी, या दीवार."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पर स्पेस का ज़्यादातर हिस्सा, लगभग ख़ाली है. ले जाने के लिए कुछ नहीं, तो आवाज़ चल ही नहीं पाती!",
+   "en": "But most of space is nearly empty, almost a vacuum. With nothing to carry it, sound can't travel there.",
+   "units": [
+    "[serious] पर स्पेस का ज़्यादातर हिस्सा, लगभग ख़ाली है.",
+    "[curious] ले जाने के लिए कुछ नहीं, तो आवाज़ चल ही नहीं पाती!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर ट्विस्ट ये है: पर्सियस गैलेक्सी क्लस्टर में, इतनी गर्म गैस है... कि वहाँ एक ब्लैक होल, असली आवाज़ की लहरें बनाता है! क्या बात है!",
+   "en": "But here's the twist: in the Perseus galaxy cluster, there's so much hot gas that a black hole makes real sound waves in it! Kya baat hai!",
+   "units": [
+    "[curious] पर ट्विस्ट ये है: पर्सियस गैलेक्सी क्लस्टर में, इतनी गर्म गैस है...",
+    "[amazed] कि वहाँ एक ब्लैक होल, असली आवाज़ की लहरें बनाता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NASA · Chandra X-ray Center",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "वो सुर, मिडल सी से लगभग सत्तावन ऑक्टेव नीचे है. हम सुन ही नहीं सकते. तो नासा के वैज्ञानिकों ने, उसे ऊपर करके सुनने लायक़ बनाया!",
+   "en": "That note is about 57 octaves below middle C, far too low for us. So NASA scientists raised it to make it audible.",
+   "units": [
+    "[curious] वो सुर, मिडल सी से लगभग सत्तावन ऑक्टेव नीचे है. हम सुन ही नहीं सकते.",
+    "[excited] तो नासा के वैज्ञानिकों ने, उसे ऊपर करके सुनने लायक़ बनाया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Chandra X-ray Center · NPR"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो स्पेस ज़्यादातर ख़ामोश है... पर जहाँ गैस हो, वहाँ ब्लैक होल भी गा सकता है!",
+   "en": "So space is mostly silent... but where there's gas, even a black hole can sing!",
+   "units": [
+    "[playfully] तो स्पेस ज़्यादातर ख़ामोश है...",
+    "[excited] पर जहाँ गैस हो, वहाँ ब्लैक होल भी गा सकता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] स्पेस में, कोई तुम्हारी चीख़ नहीं सुन सकता! क्यों?",
+   "en": "Why is there no sound in space?",
+   "card": [
+    "SPACE MEIN AAWAAZ",
+    "KYUN NAHI?"
+   ]
+  },
+  {
+   "hi": "[curious] अंतरिक्ष में एक ब्लैक होल, सच में आवाज़ की लहरें बनाता है!",
+   "en": "A black hole that makes real sound waves!",
+   "card": [
+    "BLACK HOLE KI",
+    "AAWAAZ!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SPACE MEIN AAWAAZ",
+  "stamp": "KYUN NAHI?",
+  "line": "And the black hole that sings",
+  "badge": "ANTRIKSH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Eerie silent-space underscore: near-silence with airy pads and distant shimmer, a hollow vacuum feel under the setup, then a deep, otherworldly low drone that rises into a haunting choir-like synth at the 'black hole makes real sound waves' reveal around 27 seconds, wondrous and pulsing for the loop. No vocals."
+ },
+ "avoid": [
+  "'space is 100% silent everywhere'",
+  "claiming people could hear it directly"
+ ],
+ "verify_note": "Sound needs a medium, space nearly empty, Perseus black-hole sound waves 57 octaves below middle C, scaled up (NASA, Chandra, NPR).",
+ "caption": "Space mein koi tumhaari cheekh nahi sun sakta! Kyun? Aur kya space sach mein bilkul khaamosh hai? 😱\n\nAawaaz ek kampan hai jise chalne ke liye hawa, paani ya deewaar chahiye. Space lagbhag khaali hai, toh aawaaz chal hi nahi paati. Par twist: Perseus galaxy cluster mein itni garam gas hai ki ek black hole asli aawaaz ki lehrein banaata hai! Woh sur middle C se ~57 octave neeche hai, NASA ne use upar karke sunne laayak banaaya.\n\nSources: NASA, Chandra X-ray Center, NPR.\n\nComment karo: tum black hole ki aawaaz sunoge? 👇",
+ "youtube_title": "Space Mein Aawaaz Kyun Nahi Hoti? 🔊 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Black hole ki aawaaz sunoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#Antriksh",
+  "#Space",
+  "#BlackHole",
+  "#NASA",
+  "#HindiFacts"
+ ],
+ "media": []
+}

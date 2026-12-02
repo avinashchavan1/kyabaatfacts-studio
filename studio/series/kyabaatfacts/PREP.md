@@ -115,7 +115,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R119 | Duniya ka sabse purana zinda ped - 4,800 saal! | Duniya Ke Record | **prepared** (photos TODO: bristlecone) |
 | R120 | Bijli pehle dikhti hai, garaj baad mein - kyun? | Aisa Kyun? | **prepared** (photos TODO: bolt) |
 | R121 | Fibre optics ke pioneer: Narinder Singh Kapany | Kisne Banaya? | **prepared** (photos TODO: fibre) |
-| R122 | Space mein awaaz kyun nahi hoti? | Antriksh | todo |
+| R122 | Space mein awaaz kyun nahi hoti? | Antriksh | **prepared** (photos TODO: perseus) |
 | R123 | Cockroach bina sar ke hafte bhar zinda! | Jaanwaron Ki Duniya | todo |
 | R124 | Jantar Mantar: pathar ki ghadi jo 2 second tak sahi time batati hai | Desh Ke Ajoobe | todo |
 | R125 | Ungliyan chatkaane se arthritis hota hai? | Myth or Fact? | todo |
