@@ -1,0 +1,220 @@
+{
+ "reel": "R098",
+ "title": "Zero kisne diya? Brahmagupta ke niyam",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "University of Oxford · MacTutor (St Andrews) · Bodleian Libraries, Oxford (2017)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "University of Oxford · MacTutor (St Andrews) · Bodleian Libr",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Kisne Banaya?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Babylonians and Maya used zero-like placeholders, not zero as a number in its own right",
+   "ref": "University of Oxford; National Geographic",
+   "sources": [
+    "https://www.ox.ac.uk/node/1418850",
+    "https://www.nationalgeographic.com/history/article/origin-zero-bakhshali-manuscript-video-spd"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Brahmagupta (628 CE) first treated zero as a number with arithmetic rules",
+   "ref": "MacTutor (St Andrews); University of Oxford",
+   "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+    "https://www.ox.ac.uk/node/1418850"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Bakhshali manuscript's dot is the oldest recorded zero symbol; Bodleian radiocarbon dating (2017) placed some pages around the 3rd-4th century",
+   "ref": "Bodleian Libraries, Oxford (2017)",
+   "sources": [
+    "https://www.glam.ox.ac.uk/node/218481",
+    "https://www.smithsonianmag.com/smart-news/dating-ancient-indian-text-gives-new-timeline-history-zero-180964896/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The dating has been challenged by some scholars; the Indian dot evolved into the modern zero symbol",
+   "ref": "University of Oxford; Smithsonian; Wikipedia",
+   "sources": [
+    "https://www.ox.ac.uk/node/1418850",
+    "https://en.wikipedia.org/wiki/Bakhshali_manuscript"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "ज़ीरो को एक असली नंबर की तरह... दुनिया ने भारत से सीखा!",
+   "en": "Zero as a real number... the world learnt it from India!",
+   "units": [
+    "[excited] ज़ीरो को एक असली नंबर की तरह...",
+    "[amazed] दुनिया ने भारत से सीखा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "ZERO KISNE DIYA?",
+     null
+    ],
+    [
+     "BHARAT NE!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "बेबीलोन और माया जैसी पुरानी सभ्यताएँ, 'ख़ाली जगह' के लिए एक निशान लगाती थीं. पर उसे एक नंबर की तरह, हिसाब में नहीं लेती थीं.",
+   "en": "Other ancient cultures, like the Babylonians and the Maya, used a sign for an 'empty place'. But not as a number you could calculate with.",
+   "units": [
+    "[curious] बेबीलोन और माया जैसी पुरानी सभ्यताएँ, 'ख़ाली जगह' के लिए एक निशान लगाती थीं.",
+    "[serious] पर उसे एक नंबर की तरह, हिसाब में नहीं लेती थीं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "University of Oxford · National Geographic"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "छह सौ अट्ठाईस में, गणितज्ञ ब्रह्मगुप्त ने नियम लिखे... किसी नंबर में ज़ीरो जोड़ो, वही रहता है... और किसी भी नंबर को ज़ीरो से गुणा करो, तो ज़ीरो!",
+   "en": "In 628, mathematician Brahmagupta wrote the rules: a number plus zero stays the same, and any number times zero is zero.",
+   "units": [
+    "[curious] छह सौ अट्ठाईस में, गणितज्ञ ब्रह्मगुप्त ने नियम लिखे...",
+    "[excited] किसी नंबर में ज़ीरो जोड़ो, वही रहता है... और किसी भी नंबर को ज़ीरो से गुणा करो, तो ज़ीरो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "MacTutor (St Andrews) · University of Oxford"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और ज़ीरो का सबसे पुराना लिखा निशान, एक छोटा सा बिंदु, भारत की बख़्शाली पांडुलिपि में मिलता है... जिसके कुछ पन्ने, कार्बन डेटिंग में, तीसरी-चौथी सदी के निकले! क्या बात है!",
+   "en": "And the oldest known written zero symbol, a small dot, is in India's Bakhshali manuscript, with some pages carbon-dated to around the 3rd or 4th century! Kya baat hai!",
+   "units": [
+    "[curious] और ज़ीरो का सबसे पुराना लिखा निशान, एक छोटा सा बिंदु, भारत की बख़्शाली पांडुलिपि में मिलता है...",
+    "[amazed] जिसके कुछ पन्ने, कार्बन डेटिंग में, तीसरी-चौथी सदी के निकले!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Bodleian Libraries, Oxford (2017)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इस तारीख़ पे कुछ विद्वान बहस करते हैं. पर सब मानते हैं: वही छोटा सा बिंदु, आज का ज़ीरो बना!",
+   "en": "That dating is debated by some scholars. But everyone agrees: that little dot grew into the zero we use today.",
+   "units": [
+    "[serious] इस तारीख़ पे कुछ विद्वान बहस करते हैं.",
+    "[excited] पर सब मानते हैं: वही छोटा सा बिंदु, आज का ज़ीरो बना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "University of Oxford · Smithsonian"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो जब भी ज़ीरो देखो... याद रखना, ये भारत का दुनिया को तोहफ़ा है!",
+   "en": "So every time you see a zero... remember, it's India's gift to the world!",
+   "units": [
+    "[playfully] तो जब भी ज़ीरो देखो...",
+    "[excited] याद रखना, ये भारत का दुनिया को तोहफ़ा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] ज़ीरो को एक असली नंबर की तरह, दुनिया ने भारत से सीखा!",
+   "en": "The world learnt zero from India!",
+   "card": [
+    "ZERO KISNE DIYA?",
+    "BHARAT NE!"
+   ]
+  },
+  {
+   "hi": "[amazed] दुनिया का सबसे पुराना लिखा ज़ीरो, बस एक छोटा सा बिंदु था!",
+   "en": "The oldest written zero was just a dot!",
+   "card": [
+    "PEHLA ZERO =",
+    "EK BINDU!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "ZERO KISNE DIYA?",
+  "stamp": "BHARAT NE!",
+  "line": "How India gave the world zero",
+  "badge": "KISNE BANAYA?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Proud, cerebral Indian heritage underscore: tanpura and sitar with a ticking counting motif, a slowly building wonder, a radiant lift at the 'oldest written zero, a small dot' reveal around 30 seconds, proud for the loop. No vocals."
+ },
+ "avoid": [
+  "'India invented counting'",
+  "stating the Bakhshali date as settled"
+ ],
+ "verify_note": "Placeholders elsewhere (Oxford, NatGeo); Brahmagupta 628 rules (MacTutor, Oxford); Bakhshali dot, 2017 radiocarbon, disputed (Bodleian, Smithsonian, Wikipedia).",
+ "caption": "Zero ko ek asli number ki tarah duniya ne Bharat se seekha! 0️⃣🇮🇳\n\nBabylon aur Maya 'khaali jagah' ke liye nishaan lagaate the, par use number ki tarah hisaab mein nahi lete the. 628 mein Brahmagupta ne niyam likhe: N + 0 = N, N × 0 = 0. Aur zero ka sabse puraana likha nishaan, ek chhota sa bindu, Bakhshali paandulipi mein hai, jiske kuch panne carbon dating mein 3ri-4thi sadi ke nikle (taareekh pe bahas hai)!\n\nSources: University of Oxford / Bodleian, MacTutor, National Geographic, Smithsonian.\n\nComment karo: zero na hota toh kya hota? 👇",
+ "youtube_title": "Zero Kisne Diya? Bharat Ne! Brahmagupta Ke Niyam 0️⃣ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Zero na hota toh? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KisneBanaya",
+  "#Zero",
+  "#Brahmagupta",
+  "#Maths",
+  "#HindiFacts"
+ ],
+ "media": []
+}
