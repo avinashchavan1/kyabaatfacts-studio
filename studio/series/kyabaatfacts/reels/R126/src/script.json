@@ -1,0 +1,210 @@
+{
+ "reel": "R126",
+ "title": "Ek cell mein 2 meter lamba DNA!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Physics Factbook (hypertextbook) · Origins (SWAU) · Physics Factbook",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Physics Factbook (hypertextbook) · Origins (SWAU) · Physics ",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Sharir Ka Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "A human cell contains about 6 billion base pairs; stretched out, about 2 metres of DNA",
+   "ref": "Physics Factbook (hypertextbook); KQED",
+   "sources": [
+    "https://hypertextbook.com/facts/1998/StevenChen.shtml",
+    "https://www.kqed.org/quest/1219/a-long-and-winding-dna"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It is folded, coiled and supercoiled into a nucleus about 5-10 micrometres across",
+   "ref": "Origins (SWAU); KQED",
+   "sources": [
+    "https://origins.swau.edu/papers/complexity/trilo/gifs/dnasize.html",
+    "https://www.kqed.org/quest/1219/a-long-and-winding-dna"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "All the body's DNA end to end would reach the Sun and back many times (estimates vary from ~70 to hundreds of round trips)",
+   "ref": "Physics Factbook; I'm a Scientist",
+   "sources": [
+    "https://hypertextbook.com/facts/1998/StevenChen.shtml",
+    "https://archive.imascientist.org.uk/toxicm16-zone/question/how-long-is-all-your-dna-put-togetherness/index.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुम्हारे शरीर की हर छोटी सी कोशिका में, लगभग दो मीटर लंबा डीएनए है! तुमसे भी लंबा!",
+   "en": "Each tiny cell in your body holds about 2 metres of DNA! Taller than you!",
+   "units": [
+    "[excited] तुम्हारे शरीर की हर छोटी सी कोशिका में, लगभग दो मीटर लंबा डीएनए है!",
+    "[playfully] तुमसे भी लंबा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "EK CELL MEIN",
+     null
+    ],
+    [
+     "2 METRE DNA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "डीएनए, तुम्हारे शरीर की निर्देश-किताब है. हर कोशिका में, इसके लगभग छह अरब अक्षर होते हैं, जिन्हें बेस पेयर कहते हैं!",
+   "en": "DNA is the instruction book for your body. Each cell carries about 6 billion letters of it, called base pairs.",
+   "units": [
+    "[curious] डीएनए, तुम्हारे शरीर की निर्देश-किताब है.",
+    "[excited] हर कोशिका में, इसके लगभग छह अरब अक्षर होते हैं, जिन्हें बेस पेयर कहते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Physics Factbook (hypertextbook) · KQED"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "खींचो, तो लगभग दो मीटर. पर ये भरा होता है, सिर्फ़ पाँच से दस माइक्रोमीटर के केंद्रक में! रेत के दाने से भी बहुत छोटा!",
+   "en": "Stretched out, that's about 2 metres. But it's packed into a nucleus just 5 to 10 micrometres wide, far smaller than a grain of sand!",
+   "units": [
+    "[curious] खींचो, तो लगभग दो मीटर.",
+    "[amazed] पर ये भरा होता है, सिर्फ़ पाँच से दस माइक्रोमीटर के केंद्रक में! रेत के दाने से भी बहुत छोटा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Origins (SWAU) · KQED"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "कैसे? ये मुड़ता है, लिपटता है, और फिर से लिपटता है... जैसे धागा, छोटी-छोटी रीलों पर कसकर लपेटा हो! क्या बात है!",
+   "en": "How? It's folded, coiled, and coiled again, like thread wound tightly on tiny spools! Kya baat hai!",
+   "units": [
+    "[curious] कैसे? ये मुड़ता है, लिपटता है, और फिर से लिपटता है...",
+    "[amazed] जैसे धागा, छोटी-छोटी रीलों पर कसकर लपेटा हो!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "KQED · Origins (SWAU)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और तुम्हारे पूरे शरीर का डीएनए, एक लाइन में जोड़ो... तो सूरज तक जाकर वापस, कई बार! अंदाज़े दर्जनों से सैकड़ों चक्करों तक हैं!",
+   "en": "And all the DNA in your body, joined end to end, would stretch to the Sun and back many times over. Estimates range from dozens to hundreds of trips!",
+   "units": [
+    "[curious] और तुम्हारे पूरे शरीर का डीएनए, एक लाइन में जोड़ो...",
+    "[excited] तो सूरज तक जाकर वापस, कई बार! अंदाज़े दर्जनों से सैकड़ों चक्करों तक हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Physics Factbook · I'm a Scientist"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो हर छोटी सी कोशिका के अंदर... दो मीटर का तुम हो!",
+   "en": "So inside every tiny cell... there's 2 metres of you!",
+   "units": [
+    "[playfully] तो हर छोटी सी कोशिका के अंदर...",
+    "[excited] दो मीटर का तुम हो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तुम्हारी हर कोशिका में, लगभग दो मीटर लंबा डीएनए है!",
+   "en": "Each cell holds 2 metres of DNA!",
+   "card": [
+    "EK CELL MEIN",
+    "2 METRE DNA!"
+   ]
+  },
+  {
+   "hi": "[curious] तुम्हारे शरीर का डीएनए जोड़ो, तो सूरज तक कई बार जाकर वापस!",
+   "en": "Your DNA could reach the Sun and back!",
+   "card": [
+    "TUMHAARA DNA",
+    "SURAJ TAK!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "EK CELL MEIN",
+  "stamp": "2 METRE DNA!",
+  "line": "How DNA fits in a cell",
+  "badge": "SHARIR KA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Microscopic wonder underscore: twinkling celesta and spiralling synth arpeggios like a double helix, soft pulsing bass, curious build, a dazzling lift at the 'coiled on tiny spools' reveal around 27 seconds, cosmic swell for 'to the Sun and back', upbeat for the loop. No vocals."
+ },
+ "avoid": [
+  "one exact number of Sun trips"
+ ],
+ "verify_note": "~6 billion bp ≈ 2 m per cell, packed into 5–10 µm nucleus, body total = many Sun round trips (range) (Physics Factbook, KQED, SWAU, I'm a Scientist).",
+ "caption": "Tumhaare shareer ki har chhoti si koshika mein lagbhag 2 metre lamba DNA hai! Tumse bhi lamba 🧬\n\nHar koshika mein DNA ke ~6 arab akshar (base pairs) hote hain. Kheencho toh ~2 metre, par yeh 5–10 micrometre ke kendrak mein bhara hota hai: mudta hai, lipat-ta hai, phir lipat-ta hai! Aur poore shareer ka DNA jodo toh Suraj tak jaakar waapas, kai baar!\n\nSources: Physics Factbook, KQED, Origins (SWAU), I'm a Scientist.\n\nComment karo: yeh pata tha? 👇",
+ "youtube_title": "Ek Cell Mein 2 Metre DNA! 🧬 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Yeh pata tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SharirKaSach",
+  "#DNA",
+  "#HumanBody",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
