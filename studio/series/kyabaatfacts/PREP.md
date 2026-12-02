@@ -88,7 +88,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R092 | Oont kubad mein paani bharta hai? Myth! | Myth or Fact? | **prepared** (photos TODO: camel) |
 | R093 | Touchscreen dastaane pehen ke kyun nahi chalti? | Tech Ka Jaadu | **prepared** (no photos needed) |
 | R094 | Ubaasi kyun aati hai? Science ko bhi poora pata nahi! | Sharir Ka Sach | **prepared** (no photos: faces) |
-| R095 | Sushruta: 2,000+ saal pehle plastic surgery | Itihaas Ke Raaz | todo |
+| R095 | Sushruta: 2,000+ saal pehle plastic surgery | Itihaas Ke Raaz | **prepared** (no photos: surgery images show people) |
 | R096 | Duniya ki sabse thandi jagah: -89.2°C | Duniya Ke Record | todo |
 | R097 | Hawai jahaz zyaadatar safed kyun hote hain? | Aisa Kyun? | todo |
 | R098 | Zero kisne diya? Brahmagupta ke rules | Kisne Banaya? | todo |
