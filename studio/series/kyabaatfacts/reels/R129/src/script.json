@@ -1,0 +1,210 @@
+{
+ "reel": "R129",
+ "title": "Button 5,000 saal pehle Sindhu ghaati mein!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Indus inventions, citing McNeil 1990) · Ian McNeil via Wikipedia · AramcoWorld",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Indus inventions, citing McNeil 1990) · Ian McNei",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Kisne Banaya?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "One of the earliest known buttons, about 5,000 years old, is a shell button from Mohenjo-daro (Indus Valley Civilisation)",
+   "ref": "Wikipedia (Indus inventions, citing McNeil 1990); AramcoWorld",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_inventions_and_discoveries_of_the_Indus_Valley_Civilisation",
+    "https://www.aramcoworld.com/articles/2020/the-westward-journeys-of-buttons"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Early buttons were used more as ornaments than fasteners",
+   "ref": "Ian McNeil via Wikipedia; AramcoWorld",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_inventions_and_discoveries_of_the_Indus_Valley_Civilisation",
+    "https://www.aramcoworld.com/articles/2020/the-westward-journeys-of-buttons"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Functional buttons with buttonholes became common in medieval (13th-century) Europe; 'oldest' claims are provisional (Kenoyer)",
+   "ref": "AramcoWorld; Young Scientist India",
+   "sources": [
+    "https://www.aramcoworld.com/articles/2020/the-westward-journeys-of-buttons",
+    "https://www.youngscientistindia.org/kBase/Inventions/Buttons%2012-25.pdf"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "दुनिया के सबसे पुराने बटनों में से एक, लगभग पाँच हज़ार साल पुराना है... और वो मिला, सिंधु घाटी में!",
+   "en": "One of the oldest buttons ever found is about 5,000 years old, from the Indus Valley!",
+   "units": [
+    "[excited] दुनिया के सबसे पुराने बटनों में से एक, लगभग पाँच हज़ार साल पुराना है...",
+    "[amazed] और वो मिला, सिंधु घाटी में!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "5,000 SAAL PURAANA",
+     null
+    ],
+    [
+     "BUTTON!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये मिला, मोहनजोदड़ो में, सिंधु घाटी सभ्यता के बड़े शहरों में से एक. ये सीप से बना है, और इसमें छेद किए गए हैं.",
+   "en": "It was found at Mohenjo-daro, one of the great cities of the Indus Valley Civilisation. It's made of shell, with holes drilled through it.",
+   "units": [
+    "[curious] ये मिला, मोहनजोदड़ो में, सिंधु घाटी सभ्यता के बड़े शहरों में से एक.",
+    "[curious] ये सीप से बना है, और इसमें छेद किए गए हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · AramcoWorld"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पर सरप्राइज़ ये है: शायद ये कपड़े बंद करने के लिए नहीं था. ज़्यादा संभावना है, ये सजावट के लिए था!",
+   "en": "But here's the surprise: it was probably not used to close clothes. It was more likely an ornament, a decoration!",
+   "units": [
+    "[curious] पर सरप्राइज़ ये है: शायद ये कपड़े बंद करने के लिए नहीं था.",
+    "[amazed] ज़्यादा संभावना है, ये सजावट के लिए था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Ian McNeil (1990) via Wikipedia · AramcoWorld"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "यानी बटन की शुरुआत, एक गहने की तरह हुई! क्या बात है!",
+   "en": "So the button began as jewellery! Kya baat hai!",
+   "units": [
+    "[excited] यानी बटन की शुरुआत, एक गहने की तरह हुई!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · AramcoWorld",
+   "signature_unit": 1,
+   "no_cut": [
+    1
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "कपड़े बंद करने वाले बटन, काज के साथ, बहुत बाद में, मध्यकालीन यूरोप में आम हुए. और पुरातत्वविद कहते हैं, 'सबसे पुराना' का ख़िताब, नई खोज से बदल सकता है.",
+   "en": "Buttons with buttonholes for fastening clothes became common much later, in medieval Europe. And archaeologists say 'oldest' titles can change with new finds.",
+   "units": [
+    "[curious] कपड़े बंद करने वाले बटन, काज के साथ, बहुत बाद में, मध्यकालीन यूरोप में आम हुए.",
+    "[serious] और पुरातत्वविद कहते हैं, 'सबसे पुराना' का ख़िताब, नई खोज से बदल सकता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "AramcoWorld · Young Scientist India"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार शर्ट का बटन लगाओ... याद करना, इसकी कहानी पाँच हज़ार साल पहले, सिंधु घाटी से शुरू हुई!",
+   "en": "So next time you button your shirt... remember, it started 5,000 years ago, in the Indus Valley!",
+   "units": [
+    "[playfully] तो अगली बार शर्ट का बटन लगाओ...",
+    "[excited] याद करना, इसकी कहानी पाँच हज़ार साल पहले, सिंधु घाटी से शुरू हुई!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] दुनिया के सबसे पुराने बटनों में से एक, सिंधु घाटी में मिला!",
+   "en": "One of the oldest buttons: from the Indus Valley!",
+   "card": [
+    "5,000 SAAL PURAANA",
+    "BUTTON!"
+   ]
+  },
+  {
+   "hi": "[curious] पहले बटन, कपड़े बंद करने के लिए नहीं थे!",
+   "en": "The first buttons didn't close clothes!",
+   "card": [
+    "PEHLE BUTTON",
+    "SAJAAVAT KE LIYE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "5,000 SAAL PURAANA",
+  "stamp": "BUTTON!",
+  "line": "From the Indus Valley",
+  "badge": "KISNE BANAYA?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Ancient-meets-everyday underscore: earthy clay percussion, a soft bansuri melody and gentle plucked strings, curious and warm through the discovery, a sparkling jewellery-like chime lift at the 'button began as jewellery' reveal around 22 seconds, light and charming for the loop. No vocals."
+ },
+ "avoid": [
+  "'the first button ever' as fact",
+  "exact dates"
+ ],
+ "verify_note": "~5,000-yr Mohenjo-daro shell button, ornamental use, buttonholes later in Europe, provisional 'oldest' (Wikipedia/McNeil, AramcoWorld, Young Scientist India).",
+ "caption": "Duniya ke sabse puraane buttonon mein se ek lagbhag 5,000 saal purana hai, aur woh mila Sindhu ghaati mein! 🔘\n\nMohenjo-daro mein seep ka button mila, jismein chhed kiye gaye hain. Sarprise: shaayad yeh kapde band karne ke liye nahi, sajaavat ke liye tha! Yaani button ki shuruaat ek gehne ki tarah hui. Kaaj waale button bahut baad mein madhyakaaleen Europe mein aam hue.\n\nSources: Wikipedia (Ian McNeil), AramcoWorld, Young Scientist India.\n\nComment karo: tumhari shirt mein kitne button hain? 👇",
+ "youtube_title": "5,000 Saal Puraana Button! Sindhu Ghaati 🔘 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Shirt mein kitne button? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KisneBanaya",
+  "#IndusValley",
+  "#MohenjoDaro",
+  "#History",
+  "#HindiFacts"
+ ],
+ "media": []
+}
