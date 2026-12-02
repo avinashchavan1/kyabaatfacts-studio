@@ -1,0 +1,200 @@
+{
+ "reel": "R087",
+ "title": "Kisi number ko zero se bhaag kyun nahi kar sakte?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Basic arithmetic · MacTutor (St Andrews)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Basic arithmetic · MacTutor (St Andrews)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Numbers Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Division is the inverse of multiplication; a/0 would need a number x with x×0 = a, impossible for a ≠ 0; 0/0 is indeterminate since every x works; division by zero is undefined",
+   "ref": "Basic arithmetic; MacTutor",
+   "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Brahmagupta's Brahmasphutasiddhanta (628 CE) was the first book giving arithmetic rules for zero; he stated 0/0 = 0, which is wrong",
+   "ref": "MacTutor (St Andrews); Wikipedia (Brahmasphutasiddhanta)",
+   "sources": [
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+    "https://en.wikipedia.org/wiki/Br%C4%81hmasphu%E1%B9%ADasiddh%C4%81nta"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कैलकुलेटर में दस भाग ज़ीरो डालो, तो लिखता है 'Error'! क्यों? जवाब बड़ा आसान है!",
+   "en": "Type '10 divided by 0' into a calculator and it says 'Error'! Why? The answer is surprisingly simple!",
+   "units": [
+    "[excited] कैलकुलेटर में दस भाग ज़ीरो डालो, तो लिखता है 'Error'!",
+    "[curious] क्यों? जवाब बड़ा आसान है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "10 ÷ 0 = ?",
+     null
+    ],
+    [
+     "ERROR! KYUN?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "भाग, गुणा का उल्टा है. दस भाग दो, पाँच... क्योंकि पाँच गुणा दो, दस!",
+   "en": "Division is just multiplication backwards. 10 divided by 2 is 5, because 5 times 2 is 10.",
+   "units": [
+    "[curious] भाग, गुणा का उल्टा है.",
+    "[playfully] दस भाग दो, पाँच... क्योंकि पाँच गुणा दो, दस!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Basic arithmetic"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "तो दस भाग ज़ीरो के लिए, ऐसा नंबर चाहिए जिसे ज़ीरो से गुणा करो, तो दस आए. पर किसी भी नंबर को ज़ीरो से गुणा करो, जवाब हमेशा ज़ीरो!",
+   "en": "So 10 divided by 0 would need a number that, times 0, gives 10. But anything times 0 is always 0!",
+   "units": [
+    "[curious] तो दस भाग ज़ीरो के लिए, ऐसा नंबर चाहिए जिसे ज़ीरो से गुणा करो, तो दस आए.",
+    "[amazed] पर किसी भी नंबर को ज़ीरो से गुणा करो, जवाब हमेशा ज़ीरो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Basic arithmetic"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "ऐसा कोई नंबर है ही नहीं... इसलिए गणित कहता है, ज़ीरो से भाग 'अपरिभाषित' है. और ज़ीरो भाग ज़ीरो? हर नंबर फ़िट हो जाता है... तो वो भी अपरिभाषित! क्या बात है!",
+   "en": "No such number exists... so maths says: dividing by zero is 'undefined'. And 0 divided by 0? Every number would work, so that's undefined too! Kya baat hai!",
+   "units": [
+    "[curious] ऐसा कोई नंबर है ही नहीं... इसलिए गणित कहता है, ज़ीरो से भाग 'अपरिभाषित' है.",
+    "[amazed] और ज़ीरो भाग ज़ीरो? हर नंबर फ़िट हो जाता है... तो वो भी अपरिभाषित!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "MacTutor (St Andrews)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "भारत के महान गणितज्ञ ब्रह्मगुप्त ने, छह सौ अट्ठाईस में, ज़ीरो के नियम पहली बार लिखे... पर उन्होंने कहा, ज़ीरो भाग ज़ीरो बराबर ज़ीरो... और वो हिस्सा ग़लत निकला!",
+   "en": "Even India's great mathematician Brahmagupta, who first wrote rules for zero in 628, said 0 divided by 0 is 0... and that part was wrong!",
+   "units": [
+    "[curious] भारत के महान गणितज्ञ ब्रह्मगुप्त ने, छह सौ अट्ठाईस में, ज़ीरो के नियम पहली बार लिखे...",
+    "[playfully] पर उन्होंने कहा, ज़ीरो भाग ज़ीरो बराबर ज़ीरो... और वो हिस्सा ग़लत निकला!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "MacTutor (St Andrews) · Wikipedia (Brahmasphutasiddhanta)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कैलकुलेटर 'Error' दिखाए... वो ख़राब नहीं, बस ईमानदार है!",
+   "en": "So next time the calculator says 'Error'... it's not broken, it's just being honest!",
+   "units": [
+    "[playfully] तो अगली बार कैलकुलेटर 'Error' दिखाए...",
+    "[excited] वो ख़राब नहीं, बस ईमानदार है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] कैलकुलेटर में दस भाग ज़ीरो डालो, तो लिखता है 'Error'! क्यों?",
+   "en": "10 ÷ 0 gives 'Error'. Why?",
+   "card": [
+    "10 ÷ 0 = ?",
+    "ERROR! KYUN?"
+   ]
+  },
+  {
+   "hi": "[curious] ज़ीरो से भाग देना, गणित में मना क्यों है?",
+   "en": "Why does maths forbid dividing by zero?",
+   "card": [
+    "ZERO SE BHAAG",
+    "MANA KYUN?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "10 ÷ 0 = ?",
+  "stamp": "ERROR! KYUN?",
+  "line": "Why you can't divide by zero",
+  "badge": "NUMBERS KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Clever, puzzle-like underscore: ticking calculator blips, plucky pizzicato and a curious bass walk, a satisfying 'click' lift at the 'undefined' reveal around 30 seconds, playful for the loop. No vocals."
+ },
+ "avoid": [
+  "'infinity' as the answer"
+ ],
+ "verify_note": "Division as inverse of multiplication → undefined; 0/0 indeterminate; Brahmagupta 628 rules incl. wrong 0/0=0 (MacTutor, Wikipedia).",
+ "caption": "Calculator mein 10 ÷ 0 daalo toh likhta hai 'Error'! Kyun? 🧮⚠️\n\nBhaag, guna ka ulta hai: 10 ÷ 2 = 5 kyunki 5 × 2 = 10. Toh 10 ÷ 0 ke liye aisa number chahiye jise 0 se guna karo toh 10 aaye, par kuch bhi × 0 = 0! Isliye ganit kehta hai: 'undefined'. Aur 0 ÷ 0? Har number fit, toh woh bhi undefined! Brahmagupta ne 628 mein zero ke niyam pehli baar likhe, par 0 ÷ 0 = 0 wala hissa galat tha.\n\nSources: MacTutor (University of St Andrews) + basic maths.\n\nComment karo: school mein maths pasand tha? 👇",
+ "youtube_title": "Zero Se Bhaag Kyun Nahi Kar Sakte? 🧮 | Kya Baat Facts #Shorts",
+ "comment_prompt": "School mein maths pasand tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#NumbersKaJaadu",
+  "#Maths",
+  "#Zero",
+  "#Brahmagupta",
+  "#HindiFacts"
+ ],
+ "media": []
+}
