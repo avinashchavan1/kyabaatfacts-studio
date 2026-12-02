@@ -131,7 +131,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R135 | Shuturmurg ret mein sar chhupata hai? | Myth or Fact? | **prepared** (photos TODO: ostrich) |
 | R136 | Takshashila: duniya ki sabse purani universities mein se ek | Itihaas Ke Raaz | **prepared** (photos TODO: taxila) |
 | R137 | Barren Island: India ka ikloota active jwalamukhi | Desh Ke Ajoobe | **prepared** (art done) |
-| R138 | Insaan ke sirf 5 senses hain? | Myth or Fact? | todo |
+| R138 | Insaan ke sirf 5 senses hain? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R139 | Ek company jiske paas apni army thi - East India Company | Itihaas Ke Raaz | todo |
 | R140 | Konark ke pahiye: kya ye ghadi hain? | Desh Ke Ajoobe | todo |
 | R141 | Cheeni bachchon ko hyper banati hai? | Myth or Fact? | todo |

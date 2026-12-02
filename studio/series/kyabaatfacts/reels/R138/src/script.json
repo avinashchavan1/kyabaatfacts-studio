@@ -1,0 +1,219 @@
+{
+ "reel": "R138",
+ "title": "Insaan ke sirf 5 senses hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Johns Hopkins University Press · Science News Explores · Vice (The Conversation)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Johns Hopkins University Press · Science News Explores · Vic",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Myth or Fact?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Scientists count many more than five senses; estimates range from about 9 to 22-33 depending on definitions",
+   "ref": "Johns Hopkins University Press; Vice (The Conversation, Charles Spence)",
+   "sources": [
+    "https://press.jhu.edu/newsroom/how-many-senses-do-we-have",
+    "https://www.vice.com/en/article/humans-dont-have-5-senses-they-have-as-many-as-33/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Proprioception senses limb position without looking; the vestibular system (inner ear) handles balance",
+   "ref": "Science News Explores; Johns Hopkins Press",
+   "sources": [
+    "https://www.snexplores.org/article/explainer-human-senses-brain-body",
+    "https://press.jhu.edu/newsroom/how-many-senses-do-we-have"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Touch includes separate senses of pressure, temperature, pain and itch",
+   "ref": "Vice (The Conversation); Johns Hopkins Press",
+   "sources": [
+    "https://www.vice.com/en/article/humans-dont-have-5-senses-they-have-as-many-as-33/",
+    "https://press.jhu.edu/newsroom/how-many-senses-do-we-have"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Interoception tracks internal signals like hunger, fullness and heartbeat",
+   "ref": "Science News Explores",
+   "sources": [
+    "https://www.snexplores.org/article/explainer-human-senses-brain-body"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "इंसान की सिर्फ़ पाँच इंद्रियाँ हैं? नहीं! वैज्ञानिक कहीं ज़्यादा गिनते हैं, कुछ तो तैंतीस तक!",
+   "en": "Humans have only 5 senses? Nope! Scientists count far more. Some say up to 33!",
+   "units": [
+    "[excited] इंसान की सिर्फ़ पाँच इंद्रियाँ हैं? नहीं!",
+    "[amazed] वैज्ञानिक कहीं ज़्यादा गिनते हैं, कुछ तो तैंतीस तक!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SIRF 5 SENSES?",
+     null
+    ],
+    [
+     "NAHI! 33 TAK!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "देखना, सुनना, सूँघना, चखना, छूना, ये मशहूर पाँच हैं. पर आँखें बंद करके, अपनी नाक छुओ. नाक मिली कैसे?",
+   "en": "Sight, hearing, smell, taste and touch are the famous five. But close your eyes and touch your nose. How did you find it?",
+   "units": [
+    "[curious] देखना, सुनना, सूँघना, चखना, छूना, ये मशहूर पाँच हैं.",
+    "[playfully] पर आँखें बंद करके, अपनी नाक छुओ. नाक मिली कैसे?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Science News Explores"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "वो है, प्रोप्रियोसेप्शन: बिना देखे, ये जानना कि शरीर के हिस्से कहाँ हैं! और कान के अंदर, संतुलन की भी एक इंद्रिय है.",
+   "en": "That's proprioception: the sense of where your body parts are, without looking. And your inner ear has a sense of balance too.",
+   "units": [
+    "[excited] वो है, प्रोप्रियोसेप्शन: बिना देखे, ये जानना कि शरीर के हिस्से कहाँ हैं!",
+    "[curious] और कान के अंदर, संतुलन की भी एक इंद्रिय है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Science News Explores · Johns Hopkins Press"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और 'छूना' भी, असल में कई इंद्रियाँ हैं... दबाव, तापमान, दर्द, और खुजली! क्या बात है!",
+   "en": "Even 'touch' is really several senses: pressure, temperature, pain and itch! Kya baat hai!",
+   "units": [
+    "[curious] और 'छूना' भी, असल में कई इंद्रियाँ हैं...",
+    "[amazed] दबाव, तापमान, दर्द, और खुजली!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "The Conversation via Vice · Johns Hopkins Press",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इंटरोसेप्शन भी है: भूख, भरा पेट, या दिल की धड़कन महसूस करना. गिनती पर वैज्ञानिक एकमत नहीं: नौ से तैंतीस तक, इस पर निर्भर कि 'इंद्रिय' किसे कहें.",
+   "en": "There's even interoception: sensing hunger, a full stomach, or your heartbeat. Scientists disagree on the count, from about 9 to 33, depending on how you define a sense.",
+   "units": [
+    "[curious] इंटरोसेप्शन भी है: भूख, भरा पेट, या दिल की धड़कन महसूस करना.",
+    "[serious] गिनती पर वैज्ञानिक एकमत नहीं: नौ से तैंतीस तक, इस पर निर्भर कि 'इंद्रिय' किसे कहें."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Science News Explores · Johns Hopkins Press · Vice"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो तुम्हारी सिर्फ़ पाँच इंद्रियाँ नहीं... पूरी एक टीम है!",
+   "en": "So you don't have just 5 senses... you have a whole team!",
+   "units": [
+    "[playfully] तो तुम्हारी सिर्फ़ पाँच इंद्रियाँ नहीं...",
+    "[excited] पूरी एक टीम है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] इंसान की सिर्फ़ पाँच इंद्रियाँ हैं? नहीं! तैंतीस तक!",
+   "en": "Humans have way more than 5 senses!",
+   "card": [
+    "SIRF 5 SENSES?",
+    "NAHI! 33 TAK!"
+   ]
+  },
+  {
+   "hi": "[curious] आँखें बंद करके नाक छुओ. ये कौन सी इंद्रिय है?",
+   "en": "Close your eyes, touch your nose. Which sense is that?",
+   "card": [
+    "AANKH BAND",
+    "NAAK CHHUO!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SIRF 5 SENSES?",
+  "stamp": "NAHI! 33 TAK!",
+  "line": "Your hidden senses",
+  "badge": "MYTH OR FACT?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Curious sensory underscore: layered textures that build one by one (a chime, a breath, a pulse, a shimmer), playful and intriguing under the 'touch your nose' test, a dazzling lift at the 'touch is really several senses' reveal around 27 seconds, rich and upbeat for the loop. No vocals."
+ },
+ "avoid": [
+  "one exact number of senses"
+ ],
+ "verify_note": "9–33 depending on definition, proprioception, balance, touch subdivisions, interoception (JHU Press, Vice/Conversation, Science News Explores).",
+ "caption": "Insaan ki sirf 5 indriyaan hain? Nahi! Vaigyanik kahin zyaada ginte hain, kuch toh 33 tak 🖐️\n\nAankhein band karke apni naak chhuo: naak mili kaise? Yeh hai proprioception! Kaan ke andar santulan ki bhi indriya hai. \"Chhoona\" bhi asal mein kai indriyaan hain: dabaav, taapmaan, dard aur khujli. Aur interoception: bhookh aur dil ki dhadkan mahsoos karna. Ginti 9 se 33 tak, is par nirbhar ki indriya kise kahein.\n\nSources: Johns Hopkins University Press, Vice (The Conversation), Science News Explores.\n\nComment karo: tumhe kitne senses lagte the? 👇",
+ "youtube_title": "Insaan Ke Sirf 5 Senses? Nahi, 33 Tak! 🖐️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kitne lagte the? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#MythOrFact",
+  "#Senses",
+  "#HumanBody",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}
