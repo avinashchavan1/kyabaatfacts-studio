@@ -1,0 +1,227 @@
+{
+ "reel": "R086",
+ "title": "Blue whale: duniya ka sabse bada jaanwar, kabhi ka bhi",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Britannica · Guinness World Records · Natural History Museum",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Britannica · Guinness World Records · Natural History Museum",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Samundar Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The blue whale is the largest animal known to have ever existed",
+   "ref": "Britannica; WWF; Guinness World Records",
+   "sources": [
+    "https://www.britannica.com/animal/blue-whale",
+    "https://www.worldwildlife.org/resources/facts/whats-the-biggest-animal-that-has-ever-lived-and-other-blue-whale-facts/",
+    "https://guinnessworldrecords.com/world-records/115537-largest-animal"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Blue whales can exceed 30 m in length",
+   "ref": "Britannica; Natural History Museum",
+   "sources": [
+    "https://www.britannica.com/animal/blue-whale",
+    "https://nhm.ac.uk/bluewhale/ocean/record-breaker"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "They can weigh up to roughly 190-199 tonnes",
+   "ref": "Guinness World Records; WWF",
+   "sources": [
+    "https://guinnessworldrecords.com/world-records/115537-largest-animal"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A female measured in 1909 was 110 ft 1.6 in (~33.6 m)",
+   "ref": "Natural History Museum; WWF",
+   "sources": [
+    "https://nhm.ac.uk/bluewhale/ocean/record-breaker"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Blue whales feed on krill, filtering them from large gulps of water",
+   "ref": "Britannica; Natural History Museum",
+   "sources": [
+    "https://www.britannica.com/animal/blue-whale"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "अब तक का सबसे बड़ा जानवर, कोई डायनासोर नहीं... वो आज भी ज़िंदा है, समुंदर में!",
+   "en": "The biggest animal that has ever lived isn't a dinosaur... it's alive right now, in the ocean!",
+   "units": [
+    "[excited] अब तक का सबसे बड़ा जानवर, कोई डायनासोर नहीं...",
+    "[amazed] वो आज भी ज़िंदा है, समुंदर में!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SABSE BADA JAANWAR?",
+     null
+    ],
+    [
+     "DINO NAHI, BLUE WHALE!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ब्लू व्हेल, तीस मीटर से भी लंबी हो सकती है. यानी दो बसें आगे-पीछे खड़ी करो, उससे भी लंबी!",
+   "en": "The blue whale can grow over 30 metres long. That's longer than two buses parked end to end!",
+   "units": [
+    "[curious] ब्लू व्हेल, तीस मीटर से भी लंबी हो सकती है.",
+    "[excited] यानी दो बसें आगे-पीछे खड़ी करो, उससे भी लंबी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Natural History Museum, London"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और इसका वज़न, करीब एक सौ नब्बे टन तक हो सकता है... दर्जनों हाथियों को मिलाकर, उतना!",
+   "en": "And it can weigh up to about 190 tonnes, as much as dozens of elephants put together!",
+   "units": [
+    "[curious] और इसका वज़न, करीब एक सौ नब्बे टन तक हो सकता है...",
+    "[amazed] दर्जनों हाथियों को मिलाकर, उतना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Guinness World Records · WWF"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "अब तक मापी गई सबसे लंबी, उन्नीस सौ नौ में, तैंतीस मीटर से भी ज़्यादा थी! हमारी जानकारी में, कोई डायनासोर इतना भारी नहीं था! क्या बात है!",
+   "en": "The longest one ever measured, in 1909, was over 33 metres long! No dinosaur we know of was as heavy. Kya baat hai!",
+   "units": [
+    "[curious] अब तक मापी गई सबसे लंबी, उन्नीस सौ नौ में, तैंतीस मीटर से भी ज़्यादा थी!",
+    "[amazed] हमारी जानकारी में, कोई डायनासोर इतना भारी नहीं था!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Natural History Museum, London · WWF",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और ये विशालकाय, खाता है छोटे-छोटे झींगे जैसे जीव, क्रिल... मुँह भर-भर के पानी लेता है, और उन्हें छान लेता है!",
+   "en": "And this giant eats tiny shrimp-like animals called krill, gulping huge mouthfuls of water and filtering them out.",
+   "units": [
+    "[curious] और ये विशालकाय, खाता है छोटे-छोटे झींगे जैसे जीव, क्रिल...",
+    "[playfully] मुँह भर-भर के पानी लेता है, और उन्हें छान लेता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Natural History Museum"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो धरती के इतिहास का सबसे बड़ा जानवर... अभी हमारे समुंदर में तैर रहा है!",
+   "en": "So the biggest animal in Earth's history... is swimming in our oceans right now!",
+   "units": [
+    "[playfully] तो धरती के इतिहास का सबसे बड़ा जानवर...",
+    "[excited] अभी हमारे समुंदर में तैर रहा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] अब तक का सबसे बड़ा जानवर, आज भी ज़िंदा है!",
+   "en": "The biggest animal ever is alive today!",
+   "card": [
+    "SABSE BADA JAANWAR?",
+    "DINO NAHI, BLUE WHALE!"
+   ]
+  },
+  {
+   "hi": "[amazed] एक जानवर, जो दो बसों से भी लंबा है... और समुंदर में तैरता है!",
+   "en": "An animal longer than two buses swims in the sea!",
+   "card": [
+    "2 BUS SE LAMBA",
+    "JAANWAR!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SABSE BADA JAANWAR?",
+  "stamp": "BLUE WHALE!",
+  "line": "The biggest animal ever lived",
+  "badge": "SAMUNDAR KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Majestic, oceanic underscore: deep whale-song-like synth swells, slow powerful orchestral pulses and shimmering water textures, growing grandeur as the sizes stack up, a huge awe-filled lift at the 'no dinosaur as heavy' reveal around 30 seconds, serene for the loop. No vocals."
+ },
+ "avoid": [
+  "'heart the size of a car'",
+  "absolute claim vs every dinosaur (say 'as far as we know')"
+ ],
+ "verify_note": "Largest animal ever (Britannica, WWF, Guinness); >30 m, 1909 33.6 m (NHM); ~190–199 t (Guinness); krill filter feeder (Britannica).",
+ "caption": "Ab tak ka sabse bada jaanwar koi dinosaur nahi, woh aaj bhi zinda hai: Blue Whale! 🐋\n\nYeh 30 meter se lambi ho sakti hai (do bus se bhi lambi!) aur ~190 ton tak bhaari. 1909 mein naapi gayi sabse lambi 33 meter se zyada thi! Hamaari jaankaari mein koi dinosaur itna bhaari nahi tha. Aur yeh vishaalkaay khaata hai chhote-chhote krill, munh bhar-bhar ke paani chhaan ke!\n\nSources: Britannica, Natural History Museum (London), WWF, Guinness World Records.\n\nComment karo: tumne kabhi whale dekhi hai? 👇",
+ "youtube_title": "Duniya Ka Sabse Bada Jaanwar Abhi Zinda Hai! Blue Whale 🐋 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kabhi whale dekhi hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SamundarKeRaaz",
+  "#BlueWhale",
+  "#Ocean",
+  "#Animals",
+  "#HindiFacts"
+ ],
+ "media": []
+}
