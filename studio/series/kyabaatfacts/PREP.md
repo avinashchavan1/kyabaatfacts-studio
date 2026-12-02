@@ -78,7 +78,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R082 | Aryabhata ne 1,500 saal pehle bataya ki dharti ghoomti hai | Antriksh | **prepared** (no photos) |
 | R083 | Bhutan sirf GDP nahi, khushi bhi naapta hai | Ajeeb Duniya | **prepared** (photos TODO: dzong) |
 | R084 | Gulab jamun mein na gulab, na jamun! | Khaane Ka Itihaas | **prepared** (photos TODO: jamun) |
-| R085 | Gaana dimaag mein atak kyun jaata hai? (earworm) | Dimaag Ka Khel | todo |
+| R085 | Gaana dimaag mein atak kyun jaata hai? (earworm) | Dimaag Ka Khel | **prepared** (no photos needed) |
 | R086 | Blue whale: duniya ka sabse bada jaanwar, kabhi ka bhi | Samundar Ke Raaz | todo |
 | R087 | Kisi number ko zero se bhaag kyun nahi kar sakte? | Numbers Ka Jaadu | todo |
 | R088 | PIN code 1972 mein kyun aaya? | Bharat Ka Pehla | todo |

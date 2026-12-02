@@ -1,0 +1,218 @@
+{
+ "reel": "R085",
+ "title": "Gaana dimaag mein atak kyun jaata hai? (earworm)",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Psychonomic Bulletin & Review (2020) · University of Reading · University of Reading (Beaman, 2015)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Psychonomic Bulletin & Review (2020) · University of Reading",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Dimaag Ka Khel",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Earworms are involuntary musical imagery: music experienced in the mind without deliberate effort",
+   "ref": "Psychonomic Bulletin & Review (2020)",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7704448"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Earworm segments tend to be short, simple and repetitive, and people report earworms of songs they know well",
+   "ref": "University of Reading; research review citing Kellaris",
+   "sources": [
+    "https://archive.reading.ac.uk/news-events/2015/April/pr631000.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10585939/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In a 2015 University of Reading study (98 volunteers, Dr Phil Beaman), chewing gum reduced how much people 'heard' a catchy song by about one third",
+   "ref": "University of Reading (Beaman, 2015)",
+   "sources": [
+    "https://archive.reading.ac.uk/news-events/2015/April/pr631000.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Gum is thought to work by blocking the sub-vocal rehearsal part of auditory working memory",
+   "ref": "University of Reading",
+   "sources": [
+    "https://archive.reading.ac.uk/news-events/2015/April/pr631000.html",
+    "https://core.ac.uk/download/161395982.pdf"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कोई गाना दिमाग़ में अटक गया, बार-बार बज रहा है? वैज्ञानिकों के पास इसका नाम भी है... और इलाज भी: च्युइंग गम!",
+   "en": "A song stuck in your head on repeat? Scientists have a name for it... and a cure: chewing gum!",
+   "units": [
+    "[excited] कोई गाना दिमाग़ में अटक गया, बार-बार बज रहा है?",
+    "[amazed] वैज्ञानिकों के पास इसका नाम भी है... और इलाज भी: च्युइंग गम!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "GAANA DIMAAG MEIN ATKA?",
+     null
+    ],
+    [
+     "ILAAJ: CHEWING GUM!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "इसे कहते हैं 'ईयरवर्म'... यानी कान का कीड़ा! वैज्ञानिक भाषा में: दिमाग़ में अपने आप बजता संगीत, बिना तुम्हारी मर्ज़ी के.",
+   "en": "It's called an 'earworm'. Scientists call it involuntary musical imagery: music playing in your mind without you wanting it.",
+   "units": [
+    "[curious] इसे कहते हैं 'ईयरवर्म'... यानी कान का कीड़ा!",
+    "[playfully] वैज्ञानिक भाषा में: दिमाग़ में अपने आप बजता संगीत, बिना तुम्हारी मर्ज़ी के."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Psychonomic Bulletin & Review (2020)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "जो गाने अटकते हैं, वो अक्सर छोटे, सीधे, और बार-बार दोहराने वाले होते हैं... और वो गाने, जो तुम पहले से अच्छे से जानते हो!",
+   "en": "The songs that stick are usually short, simple and repetitive... and songs you already know well.",
+   "units": [
+    "[curious] जो गाने अटकते हैं, वो अक्सर छोटे, सीधे, और बार-बार दोहराने वाले होते हैं...",
+    "[excited] और वो गाने, जो तुम पहले से अच्छे से जानते हो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "University of Reading · research review (Kellaris)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "दो हज़ार पंद्रह में, यूनिवर्सिटी ऑफ़ रीडिंग की स्टडी में, जिन लोगों ने च्युइंग गम चबाई... उनके दिमाग़ में अटका गाना, करीब एक तिहाई कम बजा! क्या बात है!",
+   "en": "In a 2015 University of Reading study, people who chewed gum 'heard' the stuck song about one third less! Kya baat hai!",
+   "units": [
+    "[curious] दो हज़ार पंद्रह में, यूनिवर्सिटी ऑफ़ रीडिंग की स्टडी में, जिन लोगों ने च्युइंग गम चबाई...",
+    "[amazed] उनके दिमाग़ में अटका गाना, करीब एक तिहाई कम बजा!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "University of Reading (Beaman, 2015)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "क्यों? क्योंकि चबाना, दिमाग़ के उसी 'मन में गुनगुनाने' वाले सिस्टम को बिज़ी कर देता है... जिससे गाना दोबारा बजता है!",
+   "en": "Why? Chewing keeps busy the same inner 'silent singing' system the brain uses to replay the song.",
+   "units": [
+    "[curious] क्यों? क्योंकि चबाना, दिमाग़ के उसी 'मन में गुनगुनाने' वाले सिस्टम को बिज़ी कर देता है...",
+    "[playfully] जिससे गाना दोबारा बजता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "University of Reading"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई गाना दिमाग़ से ना निकले... एक च्युइंग गम ट्राई करना!",
+   "en": "So next time a song won't leave your head... try a piece of chewing gum!",
+   "units": [
+    "[playfully] तो अगली बार कोई गाना दिमाग़ से ना निकले...",
+    "[excited] एक च्युइंग गम ट्राई करना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] कोई गाना दिमाग़ में अटक गया? इसका इलाज है, च्युइंग गम!",
+   "en": "Song stuck in your head? Chew gum!",
+   "card": [
+    "GAANA DIMAAG MEIN ATKA?",
+    "ILAAJ: CHEWING GUM!"
+   ]
+  },
+  {
+   "hi": "[curious] दिमाग़ में अटके गाने को, वैज्ञानिक 'कान का कीड़ा' कहते हैं!",
+   "en": "Scientists call a stuck song an 'earworm'!",
+   "card": [
+    "ATKA GAANA =",
+    "'KAAN KA KEEDA'!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "GAANA DIMAAG MEIN ATKA?",
+  "stamp": "ILAAJ: CHEWING GUM!",
+  "line": "Why songs get stuck in your head",
+  "badge": "DIMAAG KA KHEL",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Catchy, looping playful underscore built on a deliberately sticky four-note hook that repeats and mutates, light claps and synth plucks, a pop-sparkle lift at the 'one third less' reveal around 30 seconds, ending with the hook cut off mid-phrase for the loop. Original melody, no vocals."
+ },
+ "avoid": [
+  "unsourced percentages",
+  "naming copyrighted songs"
+ ],
+ "verify_note": "INMI (PB&R 2020); short/simple/familiar (Reading, review); gum cut earworm 'hearing' by ~1/3 (Reading 2015, Beaman); sub-vocal rehearsal mechanism.",
+ "caption": "Koi gaana dimaag mein atak gaya? Iska naam bhi hai aur ilaaj bhi: chewing gum! 🎵🍬\n\nIse kehte hain 'earworm': dimaag mein apne aap bajta sangeet. Atakne waale gaane aksar chhote, seedhe, baar-baar dohraane waale aur jaane-pehchaane hote hain. 2015 mein University of Reading ki study mein chewing gum chabaane waalon ke dimaag mein gaana ~1/3 kam baja! Kyunki chabaana 'man mein gungunaane' waale system ko busy kar deta hai.\n\nSources: University of Reading, Psychonomic Bulletin & Review.\n\nComment karo: abhi tumhaare dimaag mein kaun sa gaana atka hai? 👇",
+ "youtube_title": "Gaana Dimaag Mein Atak Kyun Jaata Hai? Ilaaj: Chewing Gum! 🎵 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kaun sa gaana atka hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DimaagKaKhel",
+  "#Earworm",
+  "#Brain",
+  "#Music",
+  "#HindiFacts"
+ ],
+ "media": []
+}
