@@ -1,0 +1,43 @@
+R001: lines to generate with the new voice
+Generate each line separately and save it into voicestudio/ with the file name shown (WAV or MP3).
+The word in brackets is the feeling for that line: don't type it in.
+
+s01_0.wav   (excited)
+जो बिजली तुम देखते हो...
+
+s01_1.wav   (amazed)
+वो सूरज की सतह से पाँच गुना ज़्यादा गरम होती है!
+
+s02_0.wav   (curious)
+यकीन नहीं होता?
+
+s02_1.wav   (excited)
+चलो, नंबर देखते हैं!
+
+s03_0.wav   (curious)
+सूरज की सतह का तापमान है... लगभग पाँच हज़ार पाँच सौ डिग्री सेल्सियस।
+
+s04_0.wav   (excited)
+और बिजली? जब वो गिरती है, तो अपने आसपास की हवा को... लगभग अट्ठाईस हज़ार डिग्री तक गरम कर देती है!
+
+s05_0.wav   (amazed)
+यानी सूरज की सतह से... पाँच गुना ज़्यादा!
+
+s06_0.wav   (curious)
+और पता है, बादल गरजते क्यों हैं?
+
+s06_1.wav   (excited)
+इतनी गरमी से हवा एक झटके में फैलती है... और फिर सिकुड़ती है। यही धमाका गड़गड़ाहट बनकर हमें सुनाई देता है!
+
+s07_0.wav   (playfully)
+लेकिन सूरज को कम मत समझना।
+
+s07_1.wav   (excited)
+उसके अंदर, core में... तापमान है डेढ़ करोड़ डिग्री!
+
+s07_2.wav   (laughs)
+तो असली बॉस... अभी भी सूरज ही है।
+
+s08_0.wav   (excited)
+ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!
+

@@ -24,3 +24,7 @@ studio/series/*/cast/audition/
 supabase/.temp/
 # replaced voice takes kept aside locally (audio lives in the Hugging Face audio packs, not git)
 studio/**/audio/*old_takes*/
+
+# voice-engine comparison: re-rendered reel copies and videos stay local
+studio/series/*/voice_test/*/reel/
+studio/series/*/voice_test/*/*.mp4
