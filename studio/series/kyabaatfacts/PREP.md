@@ -13,7 +13,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R017 | Chand Baori: 13 manzil neeche, 3,500 seedhiyan | Desh Ke Ajoobe | from L01 |
 | R018 | Bijli ek jagah do baar nahi girti? | Myth or Fact? | **prepared** (art done) |
 | R019 | UPI payment 2 second mein kaise pahunch jaata hai? | Tech Ka Jaadu | **prepared** (art done) |
-| R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (photos TODO: soda, pig) |
+| R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (photos TODO: soda) |
 | R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | **prepared** (art done) |
 | R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | **prepared** (photos TODO: knup) |
 | R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | **prepared** (photos TODO: onion) |
@@ -27,7 +27,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R031 | Samundar ki zameen ka 70% hissa ab tak naapa hi nahi gaya | Samundar Ke Raaz | **prepared** (art done) |
 | R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | Paise Ki Kahani | **prepared** (photos TODO: (added 2 Dec: some installed) cotton) |
 | R033 | Sirf 23 log, aur 50% chance ki do ka birthday same! | Numbers Ka Jaadu | **prepared** (no photos: maths diagram) |
-| R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | **prepared** (photos TODO: (added 2 Dec: some installed) csmt, steam) |
+| R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | **prepared** (art done) |
 | R035 | Agar suraj achanak bujh jaaye toh? 8 minute tak pata hi nahi chalega | Agar Aisa Ho Toh? | **prepared** (art done) |
 | R036 | Sharks are older than trees | Jaanwaron Ki Duniya | **prepared** (photos TODO: fossil) |
 | R037 | Howrah Bridge: ek bhi nut-bolt nahi! | Desh Ke Ajoobe | **prepared** (photos TODO: rivets) |

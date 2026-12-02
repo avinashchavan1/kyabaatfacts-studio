@@ -236,5 +236,14 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_pig.jpg",
+   "what": "A pig on a farm (Charles Osborne's hiccups began in 1922 while he was weighing a hog) (cropped)",
+   "source": "https://www.flickr.com/photos/67574009@N00/6838171573",
+   "license": "CC BY 2.0",
+   "credit": "Kelly Hau Photography / Flickr",
+   "shot": 5
+  }
+ ]
 }

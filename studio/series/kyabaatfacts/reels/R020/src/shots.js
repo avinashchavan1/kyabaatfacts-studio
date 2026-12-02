@@ -13,7 +13,7 @@ const VIS = {
   4: { bg: 'sky', hero: { emoji: ['🍛', '🥤', '🥶'], anim: 'bob', y: 1110 }, labels: [{ text: 'JHATKA KYUN?', at: 0.2, until: 's2' }],
        list: { items: ['ZYADA KHANA', 'COLD DRINK', 'HAWA NIGALNA', 'THANDA-GARAM', 'EXCITEMENT'], at: 's2+0.1', gap: 0.75, y: 380 },
        proof: { key: 'soda', at: 'end-4.2', len: 4.0, label: 'BUBBLES = HAWA', credit: '', focus: [0.5, 0.5], zoom: 1.4 } },
-  5: { bg: 'night', proof: { key: 'pig', at: 0.3, len: 's2-0.1', label: '1922: SUAR TAULTE HUE SHURU HUI', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  5: { bg: 'night', proof: { key: 'pig', at: 0.3, len: 's2-0.1', label: '1922: SUAR TAULTE HUE SHURU HUI', credit: 'Kelly Hau Photography · Flickr · CC BY 2.0', focus: [0.62, 0.55], zoom: 1.3 },
        hero: { emoji: '⏳', anim: 'pulse' }, counter: { to: 43, unit: 'CRORE HICHKIYAN', at: 's2', dur: 1.3, col: KB.Y }, kya: 's3' },
   6: { bg: 'yellow', hero: { emoji: '🩺', anim: 'bob' }, labels: [{ text: '48 GHANTE+ ? DOCTOR!', at: 0.2, until: 's2', fill: KB.Y }],
        hero2: { emoji: '😮', at: 's2', anim: 'shake' }, stamp: { text: '"68 SAAL JHELI THI!"', at: 's2+0.3' } },
