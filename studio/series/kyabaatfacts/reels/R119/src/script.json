@@ -1,0 +1,227 @@
+{
+ "reel": "R119",
+ "title": "Duniya ka sabse purana zinda ped - 4,800 saal!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia · AOL · WorldAtlas · History.com",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia · AOL · WorldAtlas · History.com",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Duniya Ke Record",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Methuselah, a Great Basin bristlecone pine in California's White Mountains, is over 4,800 years old, the oldest confirmed non-clonal tree",
+   "ref": "Wikipedia; Guinness World Records",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)",
+    "https://guinnessworldrecords.com/world-records/oldest-living-individual-tree"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It is older than the Great Pyramid of Giza",
+   "ref": "AOL; Wikipedia",
+   "sources": [
+    "https://www.aol.com/lifestyle/4-800-years-old-worlds-000700829.html",
+    "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Its age was found by counting rings in a core sample",
+   "ref": "Wikipedia; Live Science",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)",
+    "https://www.livescience.com/planet-earth/plants/the-oldest-tree-in-the-world-and-the-7-runner-ups"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Its exact location is kept secret to protect it from vandalism",
+   "ref": "WorldAtlas; Wikipedia",
+   "sources": [
+    "https://www.worldatlas.com/forests/how-old-the-oldest-tree-in-america-really-is.html",
+    "https://en.wikipedia.org/wiki/Methuselah_(pine_tree)"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Prometheus, a bristlecone on Wheeler Peak, Nevada, was cut down in 1964; it was later found to be about 4,844-4,900 years old",
+   "ref": "History.com; Wikipedia",
+   "sources": [
+    "https://www.history.com/articles/oldest-tree"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एक पेड़, जो आज भी ज़िंदा है, चार हज़ार आठ सौ साल से भी पुराना है! मिस्र के महान पिरामिड से भी पुराना!",
+   "en": "There's a tree alive today that's over 4,800 years old! It's older than the Great Pyramid of Egypt.",
+   "units": [
+    "[excited] एक पेड़, जो आज भी ज़िंदा है, चार हज़ार आठ सौ साल से भी पुराना है!",
+    "[amazed] मिस्र के महान पिरामिड से भी पुराना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "4,800 SAAL PURANA",
+     null
+    ],
+    [
+     "ZINDA PED!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "इसका नाम है, मेथुसेलाह. अमेरिका के कैलिफ़ोर्निया के, व्हाइट माउंटेन्स में, एक ब्रिसलकोन पाइन.",
+   "en": "Its name is Methuselah: a Great Basin bristlecone pine in the White Mountains of California, in the USA.",
+   "units": [
+    "[curious] इसका नाम है, मेथुसेलाह.",
+    "[curious] अमेरिका के कैलिफ़ोर्निया के, व्हाइट माउंटेन्स में, एक ब्रिसलकोन पाइन."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Guinness World Records"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "वैज्ञानिकों ने, पेड़ काटे बिना, एक पतले नमूने में, उसके छल्ले गिनकर उम्र निकाली.",
+   "en": "Scientists dated it by counting its growth rings in a thin core sample, without cutting the tree down.",
+   "units": [
+    "[curious] वैज्ञानिकों ने, पेड़ काटे बिना, एक पतले नमूने में, उसके छल्ले गिनकर उम्र निकाली."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Live Science"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और इसकी असली जगह, गुप्त रखी जाती है, ताकि कोई नुक़सान न पहुँचाए. लोग जंगल में घूमते हैं, पर पता नहीं होता, कौन सा पेड़ है! क्या बात है!",
+   "en": "And its exact location is kept secret, to protect it from vandals. Visitors walk through the grove without knowing which one it is! Kya baat hai!",
+   "units": [
+    "[curious] और इसकी असली जगह, गुप्त रखी जाती है, ताकि कोई नुक़सान न पहुँचाए.",
+    "[amazed] लोग जंगल में घूमते हैं, पर पता नहीं होता, कौन सा पेड़ है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "WorldAtlas · Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इतनी गोपनीयता क्यों? उन्नीस सौ चौंसठ में, नेवाडा में एक और प्राचीन पेड़ काट दिया गया. बाद में पता चला, वो लगभग चार हज़ार नौ सौ साल पुराना था.",
+   "en": "Why the secrecy? In 1964, another ancient bristlecone, later called Prometheus, was cut down in Nevada. Only then did people learn it was nearly 4,900 years old.",
+   "units": [
+    "[serious] इतनी गोपनीयता क्यों? उन्नीस सौ चौंसठ में, नेवाडा में एक और प्राचीन पेड़ काट दिया गया.",
+    "[serious] बाद में पता चला, वो लगभग चार हज़ार नौ सौ साल पुराना था."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "History.com · Wikipedia"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो कैलिफ़ोर्निया में कहीं, पिरामिड से पुराना पेड़ खड़ा है... और बहुत कम लोग जानते हैं, कौन सा!",
+   "en": "So somewhere in California stands a tree older than the pyramids... and only a few people know which one!",
+   "units": [
+    "[playfully] तो कैलिफ़ोर्निया में कहीं, पिरामिड से पुराना पेड़ खड़ा है...",
+    "[excited] और बहुत कम लोग जानते हैं, कौन सा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक पेड़, जो आज भी ज़िंदा है, चार हज़ार आठ सौ साल से भी पुराना है!",
+   "en": "A living tree older than 4,800 years!",
+   "card": [
+    "4,800 SAAL PURANA",
+    "ZINDA PED!"
+   ]
+  },
+  {
+   "hi": "[curious] दुनिया के सबसे पुराने पेड़ की जगह, गुप्त रखी जाती है!",
+   "en": "The oldest tree's location is a secret!",
+   "card": [
+    "SABSE PURANA PED",
+    "JAGAH GUPT!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "4,800 SAAL PURANA",
+  "stamp": "ZINDA PED!",
+  "line": "Methuselah, the bristlecone pine",
+  "badge": "DUNIYA KE RECORD",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Ancient, windswept mountain underscore: slow wooden flute, deep cello drones and soft wind textures, timeless and mysterious under the setup, a hushed, magical lift at the 'location kept secret' reveal around 28 seconds, a sombre beat for the felled tree, then wondrous for the loop. No vocals."
+ },
+ "avoid": [
+  "'oldest living thing' (clonal colonies are older)",
+  "unverified 5,000+ year trees"
+ ],
+ "verify_note": "Methuselah 4,800+ yrs, White Mountains, secret location, ring count, Prometheus 1964 (Wikipedia, Guinness, WorldAtlas, History.com, Live Science).",
+ "caption": "Ek ped jo aaj bhi zinda hai, 4,800 saal se bhi purana hai! Misr ke mahaan pyramid se bhi purana 🌲\n\nNaam: Methuselah, California (USA) ke White Mountains mein ek bristlecone pine. Vaigyanikon ne ped kaate bina chhalle gin kar umr nikaali. Iski asli jagah gupt rakhi jaati hai, kyunki 1964 mein Nevada mein ek aur ~4,900 saal purana ped kaat diya gaya tha!\n\nSources: Wikipedia, Guinness World Records, WorldAtlas, History.com, Live Science.\n\nComment karo: tumhare shehar ka sabse purana ped kaunsa hai? 👇",
+ "youtube_title": "4,800 Saal Purana Zinda Ped! 🌲 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhare shehar ka sabse purana ped? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DuniyaKeRecord",
+  "#OldestTree",
+  "#Nature",
+  "#Trees",
+  "#HindiFacts"
+ ],
+ "media": []
+}
