@@ -121,7 +121,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R125 | Ungliyan chatkaane se arthritis hota hai? | Myth or Fact? | **prepared** (no photos: hands are people; drawn art) |
 | R126 | Ek cell mein 2 meter lamba DNA! | Sharir Ka Sach | **prepared** (no photos: drawn art) |
 | R127 | Shivaji Maharaj ne samundar ke beech kila kaise banaya? (Sindhudurg) | Itihaas Ke Raaz | **prepared** (photos TODO: fort) |
-| R128 | Railway patri ke beech pathar kyun bichhe hote hain? | Aisa Kyun? | todo |
+| R128 | Railway patri ke beech pathar kyun bichhe hote hain? | Aisa Kyun? | **prepared** (photos TODO: ballast) |
 | R129 | Button 5,000 saal pehle Sindhu ghaati mein! | Kisne Banaya? | todo |
 | R130 | Mattur: the village where people still speak Sanskrit | Desh Ke Ajoobe | from L01 |
 | R131 | Chewing gum 7 saal pet mein rehti hai? | Myth or Fact? | todo |

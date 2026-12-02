@@ -1,0 +1,219 @@
+{
+ "reel": "R128",
+ "title": "Railway patri ke beech pathar kyun bichhe hote hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Track ballast) · Wikipedia · US patent 6216958 text",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Track ballast) · Wikipedia · US patent 6216958 te",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Aisa Kyun?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Track ballast spreads the load from sleepers over the trackbed",
+   "ref": "Wikipedia (Track ballast); Designing Buildings Wiki",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Track_ballast",
+    "https://www.designingbuildings.co.uk/wiki/Ballast"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Ballast holds sleepers in position against lateral movement",
+   "ref": "Wikipedia; Futura Sciences",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Track_ballast",
+    "https://www.futura-sciences.com/en/why-are-railroad-tracks-covered-in-crushed-stone-the-answer-is-smarter-than-it-looks_35457/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Angular crushed stone is preferred because it interlocks; rounded stones don't",
+   "ref": "US patent 6216958 text; Wikipedia",
+   "sources": [
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6216958",
+    "https://en.wikipedia.org/wiki/Track_ballast"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Ballast allows drainage and discourages vegetation",
+   "ref": "Wikipedia; Futura Sciences",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Track_ballast",
+    "https://www.futura-sciences.com/en/why-are-railroad-tracks-covered-in-crushed-stone-the-answer-is-smarter-than-it-looks_35457/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "रेलवे पटरी के नीचे, ये पत्थर कभी ध्यान से देखे? ये ऐसे ही नहीं पड़े. इनका बड़ा काम है!",
+   "en": "Ever noticed the stones under railway tracks? They're not there by accident. They have a big job!",
+   "units": [
+    "[excited] रेलवे पटरी के नीचे, ये पत्थर कभी ध्यान से देखे?",
+    "[curious] ये ऐसे ही नहीं पड़े. इनका बड़ा काम है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "PATRI KE PATTHAR",
+     null
+    ],
+    [
+     "KYUN?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "इन पत्थरों को कहते हैं, बैलास्ट. पहला काम: ट्रेन बहुत भारी होती है, और ये पत्थर उस वज़न को ज़मीन पर फैला देते हैं!",
+   "en": "These stones are called ballast. First job: a train is incredibly heavy, and the stones spread that weight over a wide area of ground.",
+   "units": [
+    "[curious] इन पत्थरों को कहते हैं, बैलास्ट.",
+    "[excited] पहला काम: ट्रेन बहुत भारी होती है, और ये पत्थर उस वज़न को ज़मीन पर फैला देते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Track ballast) · Designing Buildings"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "दूसरा: ये स्लीपर्स को, यानी पटरी के नीचे की बीमों को, कसकर पकड़े रखते हैं... ताकि पटरी इधर-उधर न खिसके.",
+   "en": "Second: they hold the sleepers, the beams under the rails, firmly in place, so the track doesn't slide sideways.",
+   "units": [
+    "[curious] दूसरा: ये स्लीपर्स को, यानी पटरी के नीचे की बीमों को, कसकर पकड़े रखते हैं...",
+    "[playfully] ताकि पटरी इधर-उधर न खिसके."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Futura Sciences"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और ये जानबूझकर, नुकीले टूटे पत्थर होते हैं. नुकीले किनारे एक-दूसरे में फँस जाते हैं, गोल कंकड़ तो लुढ़क जाते! क्या बात है!",
+   "en": "And they're crushed, sharp-edged stones on purpose. Sharp edges lock into each other, round pebbles would just roll! Kya baat hai!",
+   "units": [
+    "[curious] और ये जानबूझकर, नुकीले टूटे पत्थर होते हैं.",
+    "[amazed] नुकीले किनारे एक-दूसरे में फँस जाते हैं, गोल कंकड़ तो लुढ़क जाते!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "US patent text · Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तीसरा: बारिश का पानी, बीच की जगह से तुरंत निकल जाता है. और वहाँ पौधे मुश्किल से उगते हैं, तो जड़ें पटरी को नुक़सान नहीं पहुँचातीं!",
+   "en": "Third: rainwater drains straight through the gaps. And plants struggle to grow there, so roots don't damage the track.",
+   "units": [
+    "[curious] तीसरा: बारिश का पानी, बीच की जगह से तुरंत निकल जाता है.",
+    "[excited] और वहाँ पौधे मुश्किल से उगते हैं, तो जड़ें पटरी को नुक़सान नहीं पहुँचातीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Futura Sciences"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो ये मामूली दिखने वाले पत्थर... वज़न उठाते हैं, पटरी पकड़ते हैं, और पानी बहाते हैं!",
+   "en": "So those plain-looking stones... carry the weight, hold the track, and drain the rain!",
+   "units": [
+    "[playfully] तो ये मामूली दिखने वाले पत्थर...",
+    "[excited] वज़न उठाते हैं, पटरी पकड़ते हैं, और पानी बहाते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] रेलवे पटरी के नीचे, ये पत्थर ऐसे ही नहीं पड़े!",
+   "en": "Those stones under the tracks have a big job!",
+   "card": [
+    "PATRI KE PATTHAR",
+    "KYUN?"
+   ]
+  },
+  {
+   "hi": "[curious] रेलवे के पत्थर, जानबूझकर नुकीले होते हैं! क्यों?",
+   "en": "Why are railway stones sharp on purpose?",
+   "card": [
+    "RAILWAY KE PATTHAR",
+    "NUKEELE KYUN?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "PATRI KE PATTHAR",
+  "stamp": "KYUN?",
+  "line": "The job of track ballast",
+  "badge": "AISA KYUN?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Rhythmic railway underscore: chugging train-like percussion, clacking rhythm on the rails, a cheerful harmonica-style melody, curious build, a bright locking 'click' lift at the 'sharp edges lock together' reveal around 27 seconds, driving and fun for the loop. No vocals."
+ },
+ "avoid": [
+  "noise-reduction claims"
+ ],
+ "verify_note": "Ballast: load spreading, holds sleepers, angular interlock, drainage, weeds (Wikipedia, Designing Buildings, Futura Sciences, US patent).",
+ "caption": "Railway patri ke neeche yeh patthar kabhi dhyaan se dekhe? Yeh aise hi nahi pade, inka bada kaam hai! 🚆\n\nInhe kehte hain ballast. Yeh train ka bhaari vazan zameen par phailaate hain, sleepers ko kaskar pakde rakhte hain, aur jaanboojhkar nukeele hote hain taaki ek-doosre mein phans jaayein (gol kankad toh ludhak jaate!). Baarish ka paani turant nikal jaata hai aur paudhe mushkil se ugte hain.\n\nSources: Wikipedia (Track ballast), Designing Buildings Wiki, Futura Sciences.\n\nComment karo: tumhe yeh pata tha? 👇",
+ "youtube_title": "Railway Patri Ke Neeche Patthar Kyun? 🚆 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Yeh pata tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AisaKyun",
+  "#IndianRailways",
+  "#Trains",
+  "#Engineering",
+  "#HindiFacts"
+ ],
+ "media": []
+}
