@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'night', hero: { emoji: '🎵', anim: 'shake' }, hero2: { emoji: '🍬', at: 's2', anim: 'pulse' }, card: true },
   2: { bg: 'night', hero: { emoji: '🐛', anim: 'bob' }, labels: [{ text: "'EARWORM' = KAAN KA KEEDA", at: 0.2, until: 's2', fill: KB.Y }],
        hero2: { emoji: '🧠', at: 's2', anim: 'pulse' }, stamp: { text: 'APNE AAP BAJTA SANGEET!', at: 's2+0.3', y: 560, size: 64 } },
-  3: { bg: 'night', hero: { emoji: '🔁', anim: 'pulse' }, list: { items: ['CHHOTA', 'SEEDHA', 'BAAR-BAAR', 'JAANA-PEHCHAANA'], at: 0.4, gap: 1.0, y: 360 } },
+  3: { bg: 'night', hero: { emoji: '🔁', anim: 'pulse' }, list: { items: ['CHHOTA · SEEDHA', 'BAAR-BAAR', 'JAANA-PEHCHAANA'], at: 0.4, gap: 1.2, y: 360 } },
   4: { bg: 'night', hero: { emoji: '🍬', anim: 'shake' }, labels: [{ text: 'READING UNIVERSITY · 2015', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: '1/3 KAM BAJA!', at: 's2+0.3', y: 560, size: 96 }, kya: 's3' },
   5: { bg: 'night', hero: { emoji: '🤐', anim: 'bob' }, labels: [{ text: "'MAN MEIN GUNGUNAANA' BUSY", at: 0.2, until: 's2', fill: KB.Y }],

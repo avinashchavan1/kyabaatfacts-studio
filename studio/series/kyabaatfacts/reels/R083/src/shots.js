@@ -6,7 +6,7 @@ const CAT = { label: "AJEEB DUNIYA", col: '#5C6BC0' };
 const PHOTOS = { dzong: 'proof_dzong.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
-  1: { bg: 'sky', hero: { emoji: '🏛️', anim: 'shake' }, hero2: { emoji: '😊', at: 's2', anim: 'pulse' }, card: true },
+  1: { bg: 'sky', hero: { emoji: '📈', anim: 'shake' }, hero2: { emoji: '😊', at: 's2', anim: 'pulse' }, card: true },
   2: { bg: 'sky', hero: { emoji: '👑', anim: 'bob' }, labels: [{ text: 'CHAUTHE RAJA · 1970s', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'KHUSHI > GDP!', at: 's2+0.6', y: 560, size: 96 } },
   3: { bg: 'sky', hero: { emoji: '📜', anim: 'bob' }, labels: [{ text: 'BHUTAN KA SAMVIDHAAN · 2008', at: 0.2, until: 's2', fill: KB.Y }],

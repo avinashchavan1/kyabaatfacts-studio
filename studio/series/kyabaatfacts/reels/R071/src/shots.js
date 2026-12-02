@@ -11,7 +11,7 @@ const VIS = {
        stamp: { text: 'KAM UMAR MEIN SHAADI', at: 's2+0.2', y: 560, size: 70 } },
   3: { bg: 'sea', hero: { emoji: '🚢', anim: 'fly' }, labels: [{ text: '1883 · JAHAAZ SE AMERICA', at: 0.2, until: 's2', fill: KB.Y }],
        hero2: { emoji: '🏫', at: 's2', anim: 'bob' }, stamp: { text: "WOMAN'S MEDICAL COLLEGE", at: 's2+0.3', y: 560, size: 64 } },
-  4: { bg: 'sky', hero: { emoji: '🎓', anim: 'pulse' }, big: { text: '11 MARCH 1886', at: 0.4, until: 's2', y: 520, size: 96, col: KB.RED },
+  4: { bg: 'sky', hero: { emoji: '🎓', anim: 'pulse' }, big: { text: '11 MARCH 1886', at: 0.4, until: 's2', y: 520, size: 96, col: KB.Y, stroke: 10 },
        stamp: { text: 'MD DOCTOR · SIRF 21 SAAL!', at: 's2+0.3', y: 560, size: 64 }, kya: 's3' },
   5: { bg: 'night', hero: { emoji: '🕯️', anim: 'bob' }, labels: [{ text: 'FEB 1887', at: 0.2, until: 's2', fill: KB.Y }],
        hero2: { emoji: '🚪', at: 's2', anim: 'pulse' }, stamp: { text: 'LAAKHON KE LIYE RAASTA KHOLA', at: 's2+0.3', y: 560, size: 58 } },

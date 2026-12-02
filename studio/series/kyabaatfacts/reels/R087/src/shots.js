@@ -13,7 +13,7 @@ const VIS = {
        stamp: { text: 'KUCH BHI × 0 = 0!', at: 's2+0.3', y: 560, size: 84 } },
   4: { bg: 'night', hero: { emoji: '🚫', anim: 'pulse' }, labels: [{ text: 'AISA KOI NUMBER NAHI', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'UNDEFINED!', at: 's2+0.3', y: 560, size: 100 }, kya: 's3' },
-  5: { bg: 'yellow', hero: { emoji: '📜', anim: 'bob' }, labels: [{ text: 'BRAHMAGUPTA · 628', at: 0.2, until: 's2', fill: KB.Y }],
+  5: { bg: 'yellow', hero: { emoji: '📜', anim: 'bob' }, labels: [{ text: 'BRAHMAGUPTA · 628', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: '0 ÷ 0 = 0? GALAT!', at: 's2+0.3', y: 560, size: 84 } },
   6: { bg: 'night', hero: { emoji: '🧮', anim: 'bob' }, labels: [{ text: "CALCULATOR: 'ERROR'", at: 0.2, until: 's2' }],
        stamp: { text: 'BAS IMAANDAAR HAI!', at: 's2+0.3' } },
