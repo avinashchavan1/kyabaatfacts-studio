@@ -100,7 +100,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R104 | Ullu apni gardan 270 degree ghuma sakta hai | Jaanwaron Ki Duniya | **prepared** (photos TODO: owl) |
 | R105 | Shani Shingnapur: jahan gharon mein darwaze nahi | Desh Ke Ajoobe | **prepared** (photos TODO: shani) |
 | R106 | Chamgadad andhe hote hain? | Myth or Fact? | **prepared** (photos TODO: bat) |
-| R107 | Microwave khaana andar se kaise garam karta hai? | Tech Ka Jaadu | todo |
+| R107 | Microwave khaana andar se garam nahi karta! | Tech Ka Jaadu | **prepared** (no photos: brand logos on ovens; drawn art) |
 | R108 | Neend mein jhatka kyun lagta hai? | Sharir Ka Sach | todo |
 | R109 | Nalanda: kya library sach mein 3 mahine jali? | Itihaas Ke Raaz | todo |
 | R110 | Insaan ka khoda sabse gehra gaddha: 12 km (Kola) | Duniya Ke Record | todo |

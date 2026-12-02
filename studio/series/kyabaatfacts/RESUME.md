@@ -1,0 +1,25 @@
+# Resume point: reel prep (scripts + art + photos for unrecorded reels)
+
+Last checkpoint: 2 Dec 2026. Status of every reel is in `PREP.md`; this file says how to carry on.
+
+## Where things stand
+- Prepared (script.json, shots.js, draft timeline, research notes): see `PREP.md` (`**prepared**` rows), up to **R107**.
+- **Next to script:** R108 onward from `PLAN.md` (skip rows marked `from L01`, e.g. R115, R130). End of batch: R146.
+- **Photos still open:** rows in `PREP.md` that say `photos TODO`.
+- **Recording blocked:** ElevenLabs credits are low (~684 chars). The owner will add a new key; then record with
+  2 takes per line (`make_reel.py narration` / `pick` / `audio`) and a score per reel (`engine/py/gen_score.py R 2`).
+- **Voice decision (owner, 2 Dec 2026):** stay on ElevenLabs (Bunty). The local VoxCPM2 test was rejected (`CHANNEL.md`).
+
+## How one reel is prepared (repeat per reel)
+1. Research by web search; read the results; drop or honestly frame anything not confirmed.
+2. Write `prep_src/rNNN.py` (copy a recent one, e.g. `prep_src/r107.py`; it calls `scripts/prep_reel.py:reel(...)`), then run it:
+   `python3 studio/series/kyabaatfacts/prep_src/rNNN.py`
+3. `cd studio && python3 make_reel.py draft-timeline series/kyabaatfacts/reels/RNNN`
+4. Contact sheet: `CHECK_OUT=/tmp python3 series/kyabaatfacts/prep_src/check.py RNNN`, then look at `/tmp/RNNN_check.jpg`
+   (fix overlaps, emojis that mislead such as 🍥 🗽 📅 💰 🫐 🍮; counters round to integers, so use `big` for decimals).
+5. Update the reel's row in `PREP.md` (and the title in `PLAN.md` if it changed), then commit and push.
+
+## Photos
+- Find: `python3 scripts/photo_find.py search "<query>" 8` (Commons; retry on 429) or `nasa`/`nasaget`.
+- Add: `python3 scripts/photo_add.py <ID> <key> "File:<name>" <shot> "<what it shows>"`.
+- Look at every photo: no people you could recognise, no logos, no text or watermarks; crop if needed (PIL).

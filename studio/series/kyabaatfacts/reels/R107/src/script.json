@@ -1,0 +1,222 @@
+{
+ "reel": "R107",
+ "title": "Microwave khaana andar se garam nahi karta!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "McGill Office for Science and Society · USDA FSIS · Today I Found Out",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "McGill Office for Science and Society · USDA FSIS · Today I ",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Tech Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Microwave ovens operate at 2.45 GHz; the field rotates polar water molecules, whose collisions produce heat",
+   "ref": "McGill Office for Science and Society; IEEE; LSBU Water",
+   "sources": [
+    "https://www.mcgill.ca/oss/article/general/device-causes-water-molecules-flip-back-and-forth-some-245-billion-times-second-what-it",
+    "https://technav.ieee.org/topic/microwave-ovens/",
+    "https://water.lsbu.ac.uk/water/microwave_water.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Microwaves penetrate food only about 1 to 1.5 inches (2.5-3.8 cm); deeper parts heat by conduction",
+   "ref": "USDA FSIS; Virginia Tech Extension",
+   "sources": [
+    "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/microwave-ovens-and-food-safety",
+    "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Microwaves don't cook from the inside out",
+   "ref": "Today I Found Out; NC State Extension; Explain That Stuff",
+   "sources": [
+    "https://www.todayifoundout.com/index.php/2010/10/microwaves-dont-cook-from-the-inside-out/",
+    "https://brunswick.ces.ncsu.edu/news/microwave-mythbusters/",
+    "https://explainthatstuff.com/microwaveovens.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Stirring and standing time help even out cold spots",
+   "ref": "USDA FSIS",
+   "sources": [
+    "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/microwave-ovens-and-food-safety"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "माइक्रोवेव खाना अंदर से बाहर पकाता है? नहीं! ये एक मिथक है.",
+   "en": "Microwaves cook food from the inside out? No! That's a myth.",
+   "units": [
+    "[excited] माइक्रोवेव खाना अंदर से बाहर पकाता है? नहीं! ये एक मिथक है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "MICROWAVE ANDAR SE",
+     null
+    ],
+    [
+     "GARAM KARTA HAI? NAHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "माइक्रोवेव, दो दशमलव चार पाँच गीगाहर्ट्ज़ की अदृश्य तरंगें भेजता है. उसका इलेक्ट्रिक फ़ील्ड, हर सेकंड लगभग ढाई अरब बार पलटता है!",
+   "en": "A microwave sends out invisible waves at 2.45 gigahertz. The electric field flips about 2.45 billion times every second!",
+   "units": [
+    "[curious] माइक्रोवेव, दो दशमलव चार पाँच गीगाहर्ट्ज़ की अदृश्य तरंगें भेजता है.",
+    "[excited] उसका इलेक्ट्रिक फ़ील्ड, हर सेकंड लगभग ढाई अरब बार पलटता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "McGill OSS · IEEE"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "खाने के पानी के कण, उसके साथ-साथ घूमने लगते हैं. आपस में टकराते हैं, और इसी रगड़ से गर्मी बनती है!",
+   "en": "Water molecules in the food try to follow it, spinning back and forth. They bump into each other, and that friction makes heat.",
+   "units": [
+    "[curious] खाने के पानी के कण, उसके साथ-साथ घूमने लगते हैं.",
+    "[playfully] आपस में टकराते हैं, और इसी रगड़ से गर्मी बनती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "McGill OSS · LSBU Water"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर ये तरंगें, खाने में सिर्फ़ ढाई से चार सेंटीमीटर तक ही जाती हैं. बीच का हिस्सा बाद में गर्म होता है, जब गर्मी अंदर की तरफ़ फैलती है! क्या बात है!",
+   "en": "But the waves only reach about 2.5 to 4 centimetres into the food. The centre heats up later, as heat spreads inward! Kya baat hai!",
+   "units": [
+    "[serious] पर ये तरंगें, खाने में सिर्फ़ ढाई से चार सेंटीमीटर तक ही जाती हैं.",
+    "[amazed] बीच का हिस्सा बाद में गर्म होता है, जब गर्मी अंदर की तरफ़ फैलती है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "USDA FSIS · Virginia Tech Extension",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इसीलिए अक्सर बीच में खाना ठंडा रह जाता है... और इसीलिए कहते हैं: हिलाओ, या एक मिनट रुको.",
+   "en": "That's why the middle is often still cold, and why the instructions say: stir it, or let it stand for a minute.",
+   "units": [
+    "[playfully] इसीलिए अक्सर बीच में खाना ठंडा रह जाता है...",
+    "[curious] और इसीलिए कहते हैं: हिलाओ, या एक मिनट रुको."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "USDA FSIS"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो माइक्रोवेव अंदर से बाहर नहीं पकाता... बाहर की परत गरम करता है, और बाक़ी पीछे-पीछे!",
+   "en": "So microwaves don't cook from the inside out... they heat the outer layer, and the rest follows!",
+   "units": [
+    "[playfully] तो माइक्रोवेव अंदर से बाहर नहीं पकाता...",
+    "[excited] बाहर की परत गरम करता है, और बाक़ी पीछे-पीछे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] माइक्रोवेव खाना अंदर से बाहर पकाता है? नहीं! ये एक मिथक है.",
+   "en": "Microwaves don't cook from the inside out!",
+   "card": [
+    "MICROWAVE ANDAR SE",
+    "GARAM KARTA HAI? NAHI!"
+   ]
+  },
+  {
+   "hi": "[curious] माइक्रोवेव में खाना, बीच में ठंडा क्यों रह जाता है?",
+   "en": "Why is microwaved food cold in the middle?",
+   "card": [
+    "BEECH MEIN THANDA",
+    "KYUN REHTA HAI?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "MICROWAVE ANDAR SE?",
+  "stamp": "NAHI!",
+  "line": "How a microwave really heats",
+  "badge": "TECH KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Playful kitchen-tech underscore: humming synth drone like an appliance, ticking percussion, bubbly plucks, curious tension under the myth, a bright 'ding'-flavoured lift at the reveal around 27 seconds, upbeat and bouncy for the loop. No vocals."
+ },
+ "avoid": [
+  "'inside out' as fact",
+  "Percy Spencer chocolate story (unverified here)",
+  "brand logos on ovens"
+ ],
+ "verify_note": "2.45 GHz, water rotation/friction, 2.5–3.8 cm penetration, not inside-out, stir/stand (McGill, IEEE, USDA FSIS, VT Extension, NCSU).",
+ "caption": "Microwave khaana andar se bahar pakaata hai? Nahi! Yeh ek myth hai 🍲\n\nMicrowave 2.45 GHz ki tarangein bhejta hai. Khaane ke paani ke kan ghoomte hain, aapas mein takraate hain, aur ragad se garmi banti hai. Par tarangein sirf 2.5–4 cm andar tak jaati hain; beech ka hissa baad mein garam hota hai. Isliye hilao ya ek minute ruko!\n\nSources: McGill OSS, IEEE, USDA FSIS, Virginia Tech Extension.\n\nComment karo: tumhara khaana bhi beech mein thanda reh jaata hai? 👇",
+ "youtube_title": "Microwave Andar Se Garam Nahi Karta! 🍲 Myth Busted | Kya Baat Facts #Shorts",
+ "comment_prompt": "Beech mein thanda reh jaata hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#TechKaJaadu",
+  "#Microwave",
+  "#Science",
+  "#MythBusted",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}

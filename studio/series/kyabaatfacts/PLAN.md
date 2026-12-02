@@ -133,7 +133,7 @@ Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwa
 | R104 | Ullu apni gardan 270 degree ghuma sakta hai | R | Jaanwaron Ki Duniya |  | Turn 6 |
 | R105 | Shani Shingnapur: jahan gharon mein darwaze nahi | R | Desh Ke Ajoobe |  | Turn 6 |
 | R106 | Chamgadad andhe hote hain? | M | Myth or Fact? |  | Turn 6 · Myth |
-| R107 | Microwave khaana andar se kaise garam karta hai? | R | Tech Ka Jaadu |  | Turn 6 |
+| R107 | Microwave khaana andar se garam nahi karta! | R | Tech Ka Jaadu |  | Turn 6 |
 | R108 | Neend mein jhatka kyun lagta hai? | R | Sharir Ka Sach |  | Turn 6 · cause not fully known |
 | R109 | Nalanda: kya library sach mein 3 mahine jali? | R | Itihaas Ke Raaz |  | Turn 6 · disputed - frame as question |
 | R110 | Insaan ka khoda sabse gehra gaddha: 12 km (Kola) | R | Duniya Ke Record |  | Turn 6 |
