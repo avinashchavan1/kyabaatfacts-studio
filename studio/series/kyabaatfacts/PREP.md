@@ -81,7 +81,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R085 | Gaana dimaag mein atak kyun jaata hai? (earworm) | Dimaag Ka Khel | **prepared** (no photos needed) |
 | R086 | Blue whale: duniya ka sabse bada jaanwar, kabhi ka bhi | Samundar Ke Raaz | **prepared** (photos TODO: whale) |
 | R087 | Kisi number ko zero se bhaag kyun nahi kar sakte? | Numbers Ka Jaadu | **prepared** (no photos: the maths is the visual) |
-| R088 | PIN code 1972 mein kyun aaya? | Bharat Ka Pehla | todo |
+| R088 | PIN code 1972 mein kyun aaya? | Bharat Ka Pehla | **prepared** (no photos needed) |
 | R089 | Agar tum bina spacesuit ke space mein chale jao toh? | Agar Aisa Ho Toh? | todo |
 | R090 | King Cobra: the only snake that builds a nest | Jaanwaron Ki Duniya | todo |
 | R091 | Lonar Jheel: meteor ne banayi jheel | Desh Ke Ajoobe | from L01 |

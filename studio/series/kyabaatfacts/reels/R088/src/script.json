@@ -1,0 +1,218 @@
+{
+ "reel": "R088",
+ "title": "PIN code 1972 mein kyun aaya?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Postal Index Number) · Wikipedia",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Postal Index Number) · Wikipedia",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Bharat Ka Pehla",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "PIN was introduced to simplify sorting and delivery amid confusion over incorrect addresses, similar place names and different languages",
+   "ref": "Wikipedia (Postal Index Number); Business Standard",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Postal_Index_Number",
+    "https://www.business-standard.com/amp/about/what-is-pin-code"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The PIN system was introduced on 15 August 1972 by Shriram Bhikaji Velankar, additional secretary, Ministry of Communications",
+   "ref": "Wikipedia; The News Minute; Business Standard",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Postal_Index_Number",
+    "https://www.thenewsminute.com/amp/story/news/independence-day-postal-pin-codes-celebrate-their-46th-birthday-86588"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Digits: 1st zone, 2nd sub-zone, 3rd sorting district, last three the delivery post office",
+   "ref": "Wikipedia; BankBazaar",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Postal_Index_Number",
+    "https://bankbazaar.com/pin-code/how-india-pin-codes-works.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "There are nine PIN zones: eight regional and one (9) for the Army Postal Service",
+   "ref": "Wikipedia (Postal Index Number)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Postal_Index_Number"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुम्हारा छह अंकों का पिन कोड, ऐसे ही नहीं है... हर अंक, डाकिए को रास्ता बताता है!",
+   "en": "Your 6-digit PIN code isn't random... every digit tells the postman where to go!",
+   "units": [
+    "[excited] तुम्हारा छह अंकों का पिन कोड, ऐसे ही नहीं है...",
+    "[amazed] हर अंक, डाकिए को रास्ता बताता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "PIN CODE KE 6 ANK",
+     null
+    ],
+    [
+     "HAR ANK EK PATA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ बहत्तर से पहले, चिट्ठियाँ अक्सर भटक जाती थीं... कई जगहों के नाम मिलते-जुलते थे, और पते अलग-अलग भाषाओं में लिखे होते थे.",
+   "en": "Before 1972, letters often got lost: many places had similar names, and addresses were written in many languages.",
+   "units": [
+    "[curious] उन्नीस सौ बहत्तर से पहले, चिट्ठियाँ अक्सर भटक जाती थीं...",
+    "[serious] कई जगहों के नाम मिलते-जुलते थे, और पते अलग-अलग भाषाओं में लिखे होते थे."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Postal Index Number) · Business Standard"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "तो पंद्रह अगस्त उन्नीस सौ बहत्तर को, भारत में आया पिन... यानी पोस्टल इंडेक्स नंबर. इसका श्रेय दिया जाता है, संचार मंत्रालय के श्रीराम भीकाजी वेलणकर को!",
+   "en": "So on 15 August 1972, India introduced the PIN: the Postal Index Number. The idea is credited to Shriram Bhikaji Velankar of the Ministry of Communications.",
+   "units": [
+    "[curious] तो पंद्रह अगस्त उन्नीस सौ बहत्तर को, भारत में आया पिन... यानी पोस्टल इंडेक्स नंबर.",
+    "[excited] इसका श्रेय दिया जाता है, संचार मंत्रालय के श्रीराम भीकाजी वेलणकर को!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · The News Minute · Business Standard"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पहला अंक: ज़ोन. दूसरा: सब-ज़ोन. तीसरा: छँटाई वाला ज़िला... और आख़िरी तीन: तुम्हारा अपना डाकघर! क्या बात है!",
+   "en": "The first digit is the zone, the second a sub-zone, the third the sorting district... and the last three, your exact post office! Kya baat hai!",
+   "units": [
+    "[curious] पहला अंक: ज़ोन. दूसरा: सब-ज़ोन. तीसरा: छँटाई वाला ज़िला...",
+    "[amazed] और आख़िरी तीन: तुम्हारा अपना डाकघर!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · BankBazaar (PIN structure)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "भारत में पिन के नौ ज़ोन हैं: आठ इलाक़ों के लिए... और ज़ोन नौ, सिर्फ़ आर्मी पोस्टल सर्विस के लिए!",
+   "en": "India has nine PIN zones: eight for regions, and zone 9 is just for the Army Postal Service!",
+   "units": [
+    "[curious] भारत में पिन के नौ ज़ोन हैं: आठ इलाक़ों के लिए...",
+    "[excited] और ज़ोन नौ, सिर्फ़ आर्मी पोस्टल सर्विस के लिए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Postal Index Number)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार ऑर्डर पे पिन कोड डालो... याद रखना, ये छह अंकों का नक्शा है!",
+   "en": "So next time you type your PIN code for an order... remember, it's a 6-digit map!",
+   "units": [
+    "[playfully] तो अगली बार ऑर्डर पे पिन कोड डालो...",
+    "[excited] याद रखना, ये छह अंकों का नक्शा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तुम्हारा छह अंकों का पिन कोड, हर अंक डाकिए को रास्ता बताता है!",
+   "en": "Every PIN code digit guides the postman!",
+   "card": [
+    "PIN CODE KE 6 ANK",
+    "HAR ANK EK PATA!"
+   ]
+  },
+  {
+   "hi": "[curious] पिन कोड का ज़ोन नौ, किसी राज्य का नहीं... आर्मी का है!",
+   "en": "PIN zone 9 isn't a state: it's the Army!",
+   "card": [
+    "PIN ZONE 9 =",
+    "INDIAN ARMY!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "PIN CODE KE 6 ANK",
+  "stamp": "HAR ANK EK PATA!",
+  "line": "What your PIN code means",
+  "badge": "BHARAT KA PEHLA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Bright, nostalgic Indian post-office underscore: playful typewriter and rubber-stamp percussion, a cycling postman's bell motif, a light shehnai melody, a satisfying 'click into place' lift at the digit reveal around 30 seconds, cheerful for the loop. No vocals."
+ },
+ "avoid": [
+  "claiming each first digit = one state"
+ ],
+ "verify_note": "15 Aug 1972, Velankar, reasons, digit structure, 9 zones incl. Army (Wikipedia, News Minute, Business Standard, BankBazaar).",
+ "caption": "Tumhara 6 ankon ka PIN code aise hi nahi hai, har ank daakiye ko raasta bataata hai! 📮\n\n1972 se pehle chitthiyaan aksar bhatak jaati thin: naam milte-julte, pate alag-alag bhaashaon mein. Toh 15 August 1972 ko aaya PIN (Postal Index Number), jiska shrey Shriram Bhikaji Velankar ko diya jaata hai. Pehla ank zone, doosra sub-zone, teesra sorting zila, aur aakhri teen tumhaara daakghar! Aur zone 9 sirf Army Postal Service ke liye!\n\nSources: Wikipedia, The News Minute, Business Standard, BankBazaar.\n\nComment karo: tumhaare PIN ka pehla ank kya hai? 👇",
+ "youtube_title": "Tumhare PIN Code Ka Har Ank Ek Pata Hai! 📮 | Kya Baat Facts #Shorts",
+ "comment_prompt": "PIN ka pehla ank? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#BharatKaPehla",
+  "#PINCode",
+  "#IndiaPost",
+  "#India",
+  "#HindiFacts"
+ ],
+ "media": []
+}
