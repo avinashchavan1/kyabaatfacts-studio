@@ -1,0 +1,211 @@
+{
+ "reel": "R144",
+ "title": "Chanakya vs Nanda: one insult that changed history",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Chanakya, citing Trautmann) · World History Encyclopedia · Wikipedia",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Chanakya, citing Trautmann) · World History Encyc",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Itihaas Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "In all four main versions of the legend (Buddhist, Jain, Kashmiri, Mudrarakshasa), Chanakya is insulted by the Nanda king and vows to destroy him",
+   "ref": "Wikipedia (Chanakya, citing Trautmann)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chanakya"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Chanakya helped Chandragupta rise to power; around 321 BCE Chandragupta overthrew the Nandas and founded the Maurya Empire",
+   "ref": "World History Encyclopedia; Wikipedia",
+   "sources": [
+    "https://www.worldhistory.org/Chanakya/",
+    "https://en.wikipedia.org/wiki/Chanakya"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Little about Chanakya is historically documented; most comes from semi-legendary accounts",
+   "ref": "Wikipedia; World History Encyclopedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chanakya",
+    "https://www.worldhistory.org/Kautilya/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कहानी कहती है, एक राजदरबार में हुए एक अपमान ने, एक साम्राज्य ख़त्म कर दिया... और मौर्य साम्राज्य को जन्म दिया!",
+   "en": "Legend says one insult in a king's court led to the end of an empire, and the birth of the Maurya Empire!",
+   "units": [
+    "[excited] कहानी कहती है, एक राजदरबार में हुए एक अपमान ने, एक साम्राज्य ख़त्म कर दिया...",
+    "[amazed] और मौर्य साम्राज्य को जन्म दिया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "EK APMAAN NE",
+     null
+    ],
+    [
+     "ITIHAAS BADAL DIYA?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "कहानी: चाणक्य नाम के एक तेज़-तर्रार गुरु का, मगध के नंद राजा ने अपमान किया. चाणक्य ने क़सम खाई, कि वो उसे ख़त्म करके रहेंगे.",
+   "en": "The story: a brilliant teacher named Chanakya was insulted by the Nanda king, who ruled Magadha. Chanakya vowed to destroy him.",
+   "units": [
+    "[curious] कहानी: चाणक्य नाम के एक तेज़-तर्रार गुरु का, मगध के नंद राजा ने अपमान किया.",
+    "[serious] चाणक्य ने क़सम खाई, कि वो उसे ख़त्म करके रहेंगे."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Chanakya; Trautmann's four versions)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "उन्होंने एक नौजवान, चंद्रगुप्त को ढूँढा, उसे सिखाया... और सेना बनाने में उसकी मदद की.",
+   "en": "He found a young man, Chandragupta, trained him, and helped him build an army.",
+   "units": [
+    "[curious] उन्होंने एक नौजवान, चंद्रगुप्त को ढूँढा, उसे सिखाया...",
+    "[excited] और सेना बनाने में उसकी मदद की."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "World History Encyclopedia · Wikipedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "लगभग तीन सौ इक्कीस ईसा पूर्व, चंद्रगुप्त ने नंद वंश को हटाया... और मौर्य साम्राज्य की नींव रखी, भारत के सबसे बड़े साम्राज्यों में से एक! क्या बात है!",
+   "en": "Around 321 BCE, Chandragupta overthrew the Nandas and founded the Maurya Empire, one of the biggest empires in Indian history! Kya baat hai!",
+   "units": [
+    "[curious] लगभग तीन सौ इक्कीस ईसा पूर्व, चंद्रगुप्त ने नंद वंश को हटाया...",
+    "[amazed] और मौर्य साम्राज्य की नींव रखी, भारत के सबसे बड़े साम्राज्यों में से एक!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "World History Encyclopedia · Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर सच कहें तो: अपमान वाली कहानी, बाद की बौद्ध, जैन, और संस्कृत कथाओं से आती है. इतिहासकार कहते हैं, चाणक्य के बारे में पक्का दर्ज बहुत कम है.",
+   "en": "But honestly: the insult story comes from later Buddhist, Jain and Sanskrit tellings. Historians say very little about Chanakya is documented for certain.",
+   "units": [
+    "[serious] पर सच कहें तो: अपमान वाली कहानी, बाद की बौद्ध, जैन, और संस्कृत कथाओं से आती है.",
+    "[serious] इतिहासकार कहते हैं, चाणक्य के बारे में पक्का दर्ज बहुत कम है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Chanakya) · World History Encyclopedia"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "फिर भी, चंद्रगुप्त मौर्य का उदय, असली इतिहास है. और एक अपमान की वो कहानी, तेईस सौ साल बाद भी सुनाई जाती है!",
+   "en": "Still, the rise of Chandragupta Maurya is real history. And the legend of one insult... is still told 2,300 years later!",
+   "units": [
+    "[curious] फिर भी, चंद्रगुप्त मौर्य का उदय, असली इतिहास है.",
+    "[excited] और एक अपमान की वो कहानी, तेईस सौ साल बाद भी सुनाई जाती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक अपमान ने, एक साम्राज्य ख़त्म कर दिया? चाणक्य की कहानी!",
+   "en": "One insult that ended an empire?",
+   "card": [
+    "EK APMAAN NE",
+    "ITIHAAS BADAL DIYA?"
+   ]
+  },
+  {
+   "hi": "[curious] नंद राजा की एक ग़लती, जिसने मौर्य साम्राज्य को जन्म दिया!",
+   "en": "The Nanda king's mistake that created the Maurya Empire!",
+   "card": [
+    "NAND RAJA KI",
+    "EK GALTI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "EK APMAAN NE",
+  "stamp": "ITIHAAS BADAL DIYA?",
+  "line": "Chanakya vs the Nandas",
+  "badge": "ITIHAAS KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Ancient royal drama underscore: tense court drums, a brooding sarangi, then a determined rising motif as Chanakya plots, building strategy-game momentum, a triumphant imperial lift at 'Maurya Empire' around 30 seconds, reflective honest dip, then grand and legendary for the loop. No vocals."
+ },
+ "avoid": [
+  "presenting the insult story as documented fact",
+  "untied tuft detail",
+  "portraits"
+ ],
+ "verify_note": "Insult-and-vow legend in four traditions, Chandragupta founded Maurya ~321 BCE, Chanakya semi-legendary (Wikipedia/Trautmann, World History Encyclopedia).",
+ "caption": "Kahaani kehti hai, ek raajdarbaar mein hue ek apmaan ne ek saamraajya khatam kar diya, aur Maurya saamraajya ko janm diya! 👑\n\nMagadh ke Nand raja ne Chanakya ka apmaan kiya, aur Chanakya ne use khatam karne ki kasam khaayi. Unhone Chandragupta ko sikhaaya, aur ~321 BCE mein Chandragupta ne Nand vansh ko hata kar Maurya saamraajya ki neev rakhi! Par sach: apmaan wali kahaani baad ki Bauddh, Jain aur Sanskrit kathaon se aati hai; Chanakya ke baare mein pakka darj bahut kam hai.\n\nSources: Wikipedia (Chanakya), World History Encyclopedia.\n\nComment karo: Chanakya ki kaunsi baat tumhe yaad hai? 👇",
+ "youtube_title": "Ek Apmaan Ne Itihaas Badal Diya? Chanakya vs Nand 👑 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Chanakya ki kaunsi baat yaad hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ItihaasKeRaaz",
+  "#Chanakya",
+  "#Maurya",
+  "#Magadha",
+  "#HindiFacts"
+ ],
+ "media": []
+}
