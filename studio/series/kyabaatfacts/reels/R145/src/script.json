@@ -215,6 +215,15 @@
   "#Legends",
   "#HindiFacts"
  ],
- "media": [],
+ "media": [
+  {
+   "file": "src/proof_konark.jpg",
+   "what": "Konark Sun Temple",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=73447678",
+   "license": "CC BY-SA 4.0",
+   "credit": "Subhrajyoti07 / Wikimedia Commons",
+   "shot": 6
+  }
+ ],
  "kind_hint": "myth_buster"
 }

@@ -14,7 +14,7 @@ const VIS = {
   4: { bg: 'ocean', hero: { emoji: '📜', anim: 'pulse' }, stamp: { text: 'KOI RECORD NAHI!', at: 0.8, y: 560, size: 100 }, kya: 's2' },
   5: { bg: 'ocean', hero: { emoji: '⚖️', anim: 'bob' }, labels: [{ text: '52 TON? 53 TON?', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'KINVADANTI KI NISHAANI', at: 's2+0.3', y: 560, size: 70 } },
-  6: { bg: 'ocean', proof: { key: 'konark', at: 0.3, len: 's2+1', label: 'ASLI · KONARK SURYA MANDIR', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  6: { bg: 'ocean', proof: { key: 'konark', at: 0.3, len: 's2+1', label: 'ASLI · KONARK SURYA MANDIR', credit: 'Subhrajyoti07 · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '🛞', anim: 'bob' }, stamp: { text: 'ASLI JAADU: PATTHAR KI KALA!', at: 's2+1', y: 560, size: 60 } },
   7: { cta: true },
 };
