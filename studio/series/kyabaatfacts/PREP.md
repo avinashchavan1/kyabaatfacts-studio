@@ -77,7 +77,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R081 | Duniya ka pehla paper money - China | Kisne Banaya? | **prepared** (photos TODO: note) |
 | R082 | Aryabhata ne 1,500 saal pehle bataya ki dharti ghoomti hai | Antriksh | **prepared** (no photos) |
 | R083 | Bhutan sirf GDP nahi, khushi bhi naapta hai | Ajeeb Duniya | **prepared** (photos TODO: dzong) |
-| R084 | Gulab jamun ke naam mein 'gulab' kyun? | Khaane Ka Itihaas | todo |
+| R084 | Gulab jamun mein na gulab, na jamun! | Khaane Ka Itihaas | **prepared** (photos TODO: jamun) |
 | R085 | Gaana dimaag mein atak kyun jaata hai? (earworm) | Dimaag Ka Khel | todo |
 | R086 | Blue whale: duniya ka sabse bada jaanwar, kabhi ka bhi | Samundar Ke Raaz | todo |
 | R087 | Kisi number ko zero se bhaag kyun nahi kar sakte? | Numbers Ka Jaadu | todo |

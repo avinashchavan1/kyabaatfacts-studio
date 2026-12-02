@@ -1,0 +1,210 @@
+{
+ "reel": "R084",
+ "title": "Gulab jamun mein na gulab, na jamun!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Gulab jamun) · Wikipedia · Gulf News",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Gulab jamun) · Wikipedia · Gulf News",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Khaane Ka Itihaas",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "'Gulab' is from Persian gul (flower) + āb (water) = rose water; 'jamun' is the Indian black plum the sweet resembles in size and shape",
+   "ref": "Wikipedia (Gulab jamun)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gulab_jamun",
+    "https://en.wikipedia.org/wiki/Gulab"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The syrup is traditionally flavoured with rose water",
+   "ref": "Wikipedia; The Tribune",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gulab_jamun",
+    "https://m.tribuneindia.com/article/vignettes/716165"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Its invention is disputed: Persian influence (Michael Krondl) vs local Indian sweet-makers",
+   "ref": "Gulf News; Slurrp",
+   "sources": [
+    "https://gulfnews.com/food/find-out-what-connects-the-indian-gulab-jamun-to-the-emirati-luqaimat-1.1642692180983",
+    "https://www.slurrp.com/article/gulab-jamun-the-mughals-gift-to-india-1678429792387"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "गुलाब जामुन में, ना गुलाब होता है, ना जामुन! तो फिर ये नाम क्यों?",
+   "en": "Gulab jamun has no rose petals and no jamun fruit in it... so why the name?",
+   "units": [
+    "[excited] गुलाब जामुन में, ना गुलाब होता है, ना जामुन!",
+    "[curious] तो फिर ये नाम क्यों?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "GULAB JAMUN MEIN...",
+     null
+    ],
+    [
+     "NA GULAB, NA JAMUN!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "'गुलाब' फ़ारसी से आया है: 'गुल' यानी फूल, और 'आब' यानी पानी. गुल प्लस आब... गुलाब जल!",
+   "en": "'Gulab' comes from Persian: 'gul' means flower and 'aab' means water. Together: rose water!",
+   "units": [
+    "[curious] 'गुलाब' फ़ारसी से आया है: 'गुल' यानी फूल, और 'आब' यानी पानी.",
+    "[excited] गुल प्लस आब... गुलाब जल!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Gulab jamun) · Gulf News"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "इसकी चाशनी में, पारंपरिक रूप से गुलाब जल डाला जाता था... वही है 'गुलाब' वाला हिस्सा!",
+   "en": "Its syrup was traditionally flavoured with rose water. That's the 'gulab' part!",
+   "units": [
+    "[curious] इसकी चाशनी में, पारंपरिक रूप से गुलाब जल डाला जाता था...",
+    "[playfully] वही है 'गुलाब' वाला हिस्सा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · The Tribune"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और 'जामुन'? ये छोटी, गहरे रंग की मिठाई, बिल्कुल जामुन फल जैसी दिखती है... वही साइज़, वही आकार, वही गहरा रंग! क्या बात है!",
+   "en": "And 'jamun'? The little dark sweet looks just like the jamun fruit: same size, same shape, same dark colour! Kya baat hai!",
+   "units": [
+    "[curious] और 'जामुन'? ये छोटी, गहरे रंग की मिठाई, बिल्कुल जामुन फल जैसी दिखती है...",
+    "[amazed] वही साइज़, वही आकार, वही गहरा रंग!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Gulab jamun)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इसे किसने बनाया, ये अभी भी बहस है... कुछ इतिहासकार फ़ारसी असर बताते हैं, कुछ भारतीय हलवाई. पक्का कोई नहीं जानता!",
+   "en": "Who invented it is still debated: some food historians point to Persian influence, others to Indian sweet-makers. Nobody knows for sure!",
+   "units": [
+    "[serious] इसे किसने बनाया, ये अभी भी बहस है...",
+    "[playfully] कुछ इतिहासकार फ़ारसी असर बताते हैं, कुछ भारतीय हलवाई. पक्का कोई नहीं जानता!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Gulf News (Michael Krondl) · Slurrp"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार गुलाब जामुन खाओ... याद रखना, नाम का मतलब है, 'गुलाब जल वाला जामुन'!",
+   "en": "So next time you eat gulab jamun... remember, the name means 'rose-water jamun'!",
+   "units": [
+    "[playfully] तो अगली बार गुलाब जामुन खाओ...",
+    "[excited] याद रखना, नाम का मतलब है, 'गुलाब जल वाला जामुन'!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] गुलाब जामुन में, ना गुलाब होता है, ना जामुन!",
+   "en": "No rose and no jamun in gulab jamun!",
+   "card": [
+    "GULAB JAMUN MEIN...",
+    "NA GULAB, NA JAMUN!"
+   ]
+  },
+  {
+   "hi": "[curious] गुलाब जामुन का नाम, एक फ़ारसी शब्द और एक फल से बना है!",
+   "en": "Gulab jamun = a Persian word + a fruit!",
+   "card": [
+    "GULAB + JAMUN",
+    "= ?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "GULAB JAMUN MEIN...",
+  "stamp": "NA GULAB, NA JAMUN!",
+  "line": "Where gulab jamun got its name",
+  "badge": "KHAANE KA ITIHAAS",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Sweet, playful festive underscore: santoor and light dholak with a syrupy legato melody, a cheeky question motif, a delighted lift at the 'looks just like the jamun fruit' reveal around 30 seconds, warm for the loop. No vocals."
+ },
+ "avoid": [
+  "'invented by Shah Jahan's chef' as fact"
+ ],
+ "verify_note": "gul+āb, jamun lookalike, rose-water syrup (Wikipedia, Tribune); disputed origin (Gulf News/Krondl, Slurrp).",
+ "caption": "Gulab jamun mein na gulab hota hai, na jamun! Toh naam kyun? 🌹🫐\n\n'Gulab' Faarsi se aaya: 'gul' yaani phool, 'aab' yaani paani, matlab gulab jal! Iski chaashni mein paaramparik roop se gulab jal daala jaata tha. Aur 'jamun'? Yeh chhoti gehre rang ki mithaai bilkul jamun phal jaisi dikhti hai! Kisne banaayi? Abhi bhi bahas hai.\n\nSources: Wikipedia, The Tribune, Gulf News (Michael Krondl), Slurrp.\n\nComment karo: garam ya thanda gulab jamun? 👇",
+ "youtube_title": "Gulab Jamun Mein Na Gulab, Na Jamun! 🌹 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Garam ya thanda? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KhaaneKaItihaas",
+  "#GulabJamun",
+  "#IndianSweets",
+  "#Food",
+  "#HindiFacts"
+ ],
+ "media": []
+}
