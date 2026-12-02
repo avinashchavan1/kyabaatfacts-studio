@@ -1,0 +1,217 @@
+{
+ "reel": "R132",
+ "title": "Tumhara dil roz lagbhag 1 lakh baar dhadakta hai",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Live Science · Cleveland Clinic",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Live Science · Cleveland Clinic",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Sharir Ka Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Adult resting heart rate is 60-100 bpm; the heart beats about 100,000 times a day (~72 bpm average)",
+   "ref": "Live Science; Cleveland Clinic",
+   "sources": [
+    "https://www.livescience.com/34655-human-heart.html",
+    "https://health.clevelandclinic.org/facts-about-the-heart"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It pumps roughly 1.5 gallons (5.7 L) a minute, about 2,000 gallons (~7,000+ litres) a day",
+   "ref": "Cleveland Clinic; Inova",
+   "sources": [
+    "https://health.clevelandclinic.org/facts-about-the-heart",
+    "https://WWW.INOVA.ORG/sites/default/files/Services/ihvi/pdfs/fast-facts-about-the-heart.pdf"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Over a lifetime, more than 2.5 billion beats",
+   "ref": "Cleveland Clinic; Guthrie",
+   "sources": [
+    "https://health.clevelandclinic.org/facts-about-the-heart",
+    "https://www.guthrie.org/blog/10-interesting-facts-about-heart-you-may-not-know"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Exercise, diet and sleep support heart health",
+   "ref": "Cleveland Clinic",
+   "sources": [
+    "https://health.clevelandclinic.org/facts-about-the-heart"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुम्हारा दिल, हर दिन लगभग एक लाख बार धड़कता है! और तुम्हें उसे कहना भी नहीं पड़ता!",
+   "en": "Your heart beats about 100,000 times every single day, without you ever telling it to!",
+   "units": [
+    "[excited] तुम्हारा दिल, हर दिन लगभग एक लाख बार धड़कता है!",
+    "[amazed] और तुम्हें उसे कहना भी नहीं पड़ता!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "TUMHAARA DIL",
+     null
+    ],
+    [
+     "ROZ ~1 LAAKH BAAR!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "आराम में, बड़ों का दिल, एक मिनट में साठ से सौ बार धड़कता है. लगभग बहत्तर प्रति मिनट से, दिन भर में, क़रीब एक लाख धड़कनें!",
+   "en": "A resting adult heart beats about 60 to 100 times a minute. At around 72 a minute, that adds up to roughly 100,000 beats a day.",
+   "units": [
+    "[curious] आराम में, बड़ों का दिल, एक मिनट में साठ से सौ बार धड़कता है.",
+    "[excited] लगभग बहत्तर प्रति मिनट से, दिन भर में, क़रीब एक लाख धड़कनें!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science · Cleveland Clinic"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और हर दिन, ये लगभग सात हज़ार लीटर ख़ून, पूरे शरीर में पंप करता है!",
+   "en": "And every day, it pumps around 7,000 litres of blood around your body!",
+   "units": [
+    "[amazed] और हर दिन, ये लगभग सात हज़ार लीटर ख़ून, पूरे शरीर में पंप करता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Cleveland Clinic · Inova"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पूरी ज़िंदगी में... ये ढाई सौ करोड़ से भी ज़्यादा धड़कनें! क्या बात है!",
+   "en": "Over a lifetime, that's more than 2.5 billion heartbeats! Kya baat hai!",
+   "units": [
+    "[curious] पूरी ज़िंदगी में...",
+    "[amazed] ये ढाई सौ करोड़ से भी ज़्यादा धड़कनें!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Cleveland Clinic · Guthrie",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "एक ऐसी मांसपेशी, जो कभी छुट्टी नहीं लेती. तो कसरत, अच्छा खाना, और अच्छी नींद, इसे मज़बूत रखते हैं!",
+   "en": "That's a muscle that never takes a holiday. So exercise, good food and good sleep help keep it strong.",
+   "units": [
+    "[curious] एक ऐसी मांसपेशी, जो कभी छुट्टी नहीं लेती.",
+    "[playfully] तो कसरत, अच्छा खाना, और अच्छी नींद, इसे मज़बूत रखते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Cleveland Clinic"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो ये रील देखते-देखते... तुम्हारा दिल, दर्जनों बार धड़क गया!",
+   "en": "So while you watched this reel... your heart beat dozens of times!",
+   "units": [
+    "[playfully] तो ये रील देखते-देखते...",
+    "[excited] तुम्हारा दिल, दर्जनों बार धड़क गया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तुम्हारा दिल, हर दिन लगभग एक लाख बार धड़कता है!",
+   "en": "Your heart beats ~100,000 times a day!",
+   "card": [
+    "TUMHAARA DIL",
+    "ROZ ~1 LAAKH BAAR!"
+   ]
+  },
+  {
+   "hi": "[curious] तुम्हारा दिल, रोज़ सात हज़ार लीटर ख़ून पंप करता है!",
+   "en": "Your heart pumps 7,000 litres a day!",
+   "card": [
+    "ROZ 7,000 LITRE",
+    "KHOON PUMP!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "TUMHAARA DIL",
+  "stamp": "ROZ ~1 LAAKH BAAR!",
+  "line": "Your hardest-working muscle",
+  "badge": "SHARIR KA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Heartbeat-driven underscore: a steady kick-drum heartbeat pulse at about 72 bpm, warm pads and a hopeful piano line, building wonder through the numbers, a soaring emotional lift at the '2.5 billion beats' reveal around 25 seconds, energetic and uplifting for the loop. No vocals."
+ },
+ "avoid": [
+  "exact lifetime numbers beyond '2.5 billion+'"
+ ],
+ "verify_note": "60–100 bpm, ~100,000/day, ~7,000 L/day, >2.5 bn lifetime (Live Science, Cleveland Clinic, Inova, Guthrie).",
+ "caption": "Tumhaara dil har din lagbhag 1 laakh baar dhadakta hai! Aur tumhe use kehna bhi nahi padta ❤️\n\nAaraam mein dil ek minute mein 60–100 baar dhadakta hai. Har din yeh lagbhag 7,000 litre khoon pump karta hai! Poori zindagi mein 250 crore se bhi zyaada dhadkanein. Kasrat, achha khaana aur achhi neend ise mazboot rakhte hain.\n\nSources: Live Science, Cleveland Clinic, Inova, Guthrie.\n\nComment karo: abhi apni dhadkan gino! 👇",
+ "youtube_title": "Dil Roz 1 Laakh Baar Dhadakta Hai! ❤️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Apni dhadkan gino! 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SharirKaSach",
+  "#Heart",
+  "#HumanBody",
+  "#Health",
+  "#HindiFacts"
+ ],
+ "media": []
+}
