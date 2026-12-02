@@ -1,0 +1,218 @@
+{
+ "reel": "R111",
+ "title": "Samundar khaara kyun hai, nadiyaan meethi kyun?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "USGS Water Science School · USGS · WHOI",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "USGS Water Science School · USGS · WHOI",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Aisa Kyun?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Slightly acidic rainwater dissolves minerals from rocks and soil (weathering); rivers carry the ions to the sea",
+   "ref": "USGS Water Science School; WHOI",
+   "sources": [
+    "https://www.usgs.gov/water-science-school/science/why-ocean-salty",
+    "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "River water contains only small amounts of salt and is continually replenished, so it tastes fresh",
+   "ref": "USGS Water Science School",
+   "sources": [
+    "https://www.usgs.gov/water-science-school/science/why-ocean-salty"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Evaporation removes water but leaves the salts, which accumulated over geological time",
+   "ref": "USGS; WHOI",
+   "sources": [
+    "https://www.usgs.gov/water-science-school/science/why-ocean-salty",
+    "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Hydrothermal vents add minerals; seawater salinity is about 35 parts per thousand (~3.5%)",
+   "ref": "WHOI; USGS",
+   "sources": [
+    "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/",
+    "https://www.usgs.gov/water-science-school/science/why-ocean-salty"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "नदियाँ दिन-रात समुंदर में गिरती हैं. तो समुंदर खारा क्यों, और नदियाँ मीठी क्यों?",
+   "en": "Rivers flow into the sea all day long. So why is the sea salty, but rivers aren't?",
+   "units": [
+    "[excited] नदियाँ दिन-रात समुंदर में गिरती हैं.",
+    "[curious] तो समुंदर खारा क्यों, और नदियाँ मीठी क्यों?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SAMUNDAR KHAARA",
+     null
+    ],
+    [
+     "NADI MEETHI. KYUN?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "शुरुआत बारिश से होती है. बारिश का पानी हल्का सा अम्लीय होता है... और चट्टानों-मिट्टी पर बहते हुए, थोड़े-थोड़े खनिज घोल लेता है.",
+   "en": "It starts with rain. Rainwater is slightly acidic, and as it flows over rocks and soil, it dissolves tiny amounts of minerals.",
+   "units": [
+    "[curious] शुरुआत बारिश से होती है. बारिश का पानी हल्का सा अम्लीय होता है...",
+    "[curious] और चट्टानों-मिट्टी पर बहते हुए, थोड़े-थोड़े खनिज घोल लेता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "USGS · WHOI"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "नदियाँ ये नमक समुंदर तक ले जाती हैं, पर बहुत कम मात्रा में. और नदी में नई बारिश का पानी आता रहता है, तो वो मीठी लगती है!",
+   "en": "Rivers carry these salts to the sea, but in very small amounts. And river water keeps getting refreshed by new rain, so it tastes fresh.",
+   "units": [
+    "[curious] नदियाँ ये नमक समुंदर तक ले जाती हैं, पर बहुत कम मात्रा में.",
+    "[playfully] और नदी में नई बारिश का पानी आता रहता है, तो वो मीठी लगती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "USGS"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर समुंदर में, सूरज पानी को भाप बना देता है, और नमक वहीं रह जाता है. करोड़ों सालों से! क्या बात है!",
+   "en": "But in the sea, the sun evaporates the water, and the salt stays behind. For millions of years! Kya baat hai!",
+   "units": [
+    "[curious] पर समुंदर में, सूरज पानी को भाप बना देता है, और नमक वहीं रह जाता है.",
+    "[amazed] करोड़ों सालों से!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "USGS · WHOI",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "समुंदर के तल पर गर्म झरने भी, खनिज जोड़ते हैं. आज समुंदर के पानी का लगभग साढ़े तीन प्रतिशत, नमक है!",
+   "en": "Hot vents on the sea floor add minerals too. Today, about 3.5 percent of seawater's weight is salt.",
+   "units": [
+    "[curious] समुंदर के तल पर गर्म झरने भी, खनिज जोड़ते हैं.",
+    "[excited] आज समुंदर के पानी का लगभग साढ़े तीन प्रतिशत, नमक है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "WHOI · USGS"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो नदियाँ नमक लाती हैं... और समुंदर उसे रख लेता है! इसीलिए समुंदर खारा है!",
+   "en": "So rivers bring the salt... and the sea keeps it! That's why the sea is salty.",
+   "units": [
+    "[playfully] तो नदियाँ नमक लाती हैं...",
+    "[excited] और समुंदर उसे रख लेता है! इसीलिए समुंदर खारा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] नदियाँ दिन-रात समुंदर में गिरती हैं. तो समुंदर खारा क्यों?",
+   "en": "Why is the sea salty if rivers are fresh?",
+   "card": [
+    "SAMUNDAR KHAARA",
+    "NADI MEETHI. KYUN?"
+   ]
+  },
+  {
+   "hi": "[curious] समुंदर का नमक, असल में चट्टानों से आता है!",
+   "en": "The sea's salt comes from rocks!",
+   "card": [
+    "SAMUNDAR KA NAMAK",
+    "CHATTAANON SE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SAMUNDAR KHAARA",
+  "stamp": "NADI MEETHI. KYUN?",
+  "line": "Why the sea is salty",
+  "badge": "AISA KYUN?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Flowing water underscore: gentle rippling marimba and harp, soft rain textures, curious build as the river journeys, a bright sunny lift at the 'salt stays behind for millions of years' reveal around 27 seconds, breezy and upbeat for the loop. No vocals."
+ },
+ "avoid": [
+  "saying rivers have zero salt"
+ ],
+ "verify_note": "Weathering, rivers carry ions, evaporation concentrates, vents, ~35 ppt (USGS, WHOI).",
+ "caption": "Nadiyaan din-raat samundar mein girti hain. Toh samundar khaara kyun, aur nadiyaan meethi kyun? 🌊\n\nBaarish ka paani chattaanon se thode khanij ghol leta hai, aur nadiyaan unhe samundar tak le jaati hain. Nadi mein naya paani aata rehta hai, toh woh meethi lagti hai. Par samundar mein suraj paani udaa deta hai aur namak wahin reh jaata hai, karodon saalon se! Aaj samundar ka ~3.5% namak hai.\n\nSources: USGS Water Science School, WHOI.\n\nComment karo: tumne kabhi samundar ka paani chakha hai? 👇",
+ "youtube_title": "Samundar Khaara Kyun, Nadi Meethi Kyun? 🌊 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Samundar ka paani chakha hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AisaKyun",
+  "#Ocean",
+  "#Science",
+  "#Earth",
+  "#HindiFacts"
+ ],
+ "media": []
+}
