@@ -1,0 +1,217 @@
+{
+ "reel": "R106",
+ "title": "Chamgadad andhe hote hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Britannica · Live Science",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Britannica · Live Science",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Myth or Fact?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Bats are not blind; all bat species can see. The myth comes from their nocturnal life and reliance on hearing",
+   "ref": "Britannica; Live Science",
+   "sources": [
+    "https://www.britannica.com/story/are-bats-really-blind",
+    "https://www.livescience.com/55986-are-bats-really-blind.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Echolocation: bats emit calls and listen for echoes",
+   "ref": "Live Science",
+   "sources": [
+    "https://www.livescience.com/55986-are-bats-really-blind.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Many fruit bats don't echolocate and rely on sight and smell; some can see ultraviolet light",
+   "ref": "Live Science; National Geographic Kids",
+   "sources": [
+    "https://www.livescience.com/55986-are-bats-really-blind.html",
+    "https://kids.nationalgeographic.com/nature/article/bat-myths-busted"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Echolocating bats also use vision (e.g. Egyptian fruit bat uses both)",
+   "ref": "Live Science",
+   "sources": [
+    "https://www.livescience.com/55986-are-bats-really-blind.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "'चमगादड़ जैसा अंधा'? ग़लत! चमगादड़ अंधे नहीं होते!",
+   "en": "'Blind as a bat'? Wrong! Bats are not blind!",
+   "units": [
+    "[excited] 'चमगादड़ जैसा अंधा'? ग़लत! चमगादड़ अंधे नहीं होते!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "CHAMGADAD ANDHE?",
+     null
+    ],
+    [
+     "BILKUL NAHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "हर चमगादड़ की आँखें होती हैं, और वो देख सकते हैं. ये मिथक इसलिए बना, क्योंकि वो रात में उड़ते हैं, और आवाज़ से रास्ता ढूँढते हैं.",
+   "en": "Every bat species has eyes, and they can see. The myth came from them flying at night and finding their way by sound.",
+   "units": [
+    "[curious] हर चमगादड़ की आँखें होती हैं, और वो देख सकते हैं.",
+    "[curious] ये मिथक इसलिए बना, क्योंकि वो रात में उड़ते हैं, और आवाज़ से रास्ता ढूँढते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Live Science"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "इस आवाज़ वाली तरकीब को कहते हैं, इकोलोकेशन. वो क्लिक करते हैं, और लौटती गूँज सुनते हैं!",
+   "en": "That sound trick is called echolocation: they make clicks and listen for the echo bouncing back.",
+   "units": [
+    "[excited] इस आवाज़ वाली तरकीब को कहते हैं, इकोलोकेशन.",
+    "[playfully] वो क्लिक करते हैं, और लौटती गूँज सुनते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर कई फल खाने वाले चमगादड़, इकोलोकेशन करते ही नहीं. वो आँख और नाक से खाना ढूँढते हैं, और कुछ तो अल्ट्रावायलेट रोशनी भी देख लेते हैं! क्या बात है!",
+   "en": "But many fruit bats don't echolocate at all. They find food with their eyes and nose, and some can even see ultraviolet light! Kya baat hai!",
+   "units": [
+    "[curious] पर कई फल खाने वाले चमगादड़, इकोलोकेशन करते ही नहीं.",
+    "[amazed] वो आँख और नाक से खाना ढूँढते हैं, और कुछ तो अल्ट्रावायलेट रोशनी भी देख लेते हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Live Science · National Geographic Kids",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और जो इकोलोकेशन करते हैं, वो भी आँखों का इस्तेमाल करते हैं. दोनों को मिलाकर रास्ता पकड़ते हैं!",
+   "en": "And even bats that use echolocation keep using their eyes too. They mix both senses to get around.",
+   "units": [
+    "[curious] और जो इकोलोकेशन करते हैं, वो भी आँखों का इस्तेमाल करते हैं.",
+    "[excited] दोनों को मिलाकर रास्ता पकड़ते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Live Science · Britannica"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई बोले, 'चमगादड़ जैसा अंधा'... बताना, चमगादड़ अच्छे से देख सकते हैं!",
+   "en": "So next time someone says 'blind as a bat'... tell them: bats can see just fine!",
+   "units": [
+    "[playfully] तो अगली बार कोई बोले, 'चमगादड़ जैसा अंधा'...",
+    "[excited] बताना, चमगादड़ अच्छे से देख सकते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] 'चमगादड़ जैसा अंधा'? ग़लत! चमगादड़ अंधे नहीं होते!",
+   "en": "Bats are NOT blind!",
+   "card": [
+    "CHAMGADAD ANDHE?",
+    "BILKUL NAHI!"
+   ]
+  },
+  {
+   "hi": "[curious] कुछ चमगादड़, अल्ट्रावायलेट रोशनी तक देख लेते हैं!",
+   "en": "Some bats can see ultraviolet light!",
+   "card": [
+    "CHAMGADAD DEKHTE HAIN",
+    "ULTRAVIOLET BHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "CHAMGADAD ANDHE?",
+  "stamp": "BILKUL NAHI!",
+  "line": "Bats can see!",
+  "badge": "MYTH OR FACT?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Spooky-playful night underscore: pizzicato strings, soft sonar-like synth pings and fluttering percussion, curious tension under the myth, a bright magical lift at the 'they see ultraviolet' reveal around 25 seconds, bouncy and confident for the loop. No vocals."
+ },
+ "avoid": [
+  "'bats see better than humans' as a universal fact"
+ ],
+ "verify_note": "Bats not blind, echolocation, fruit bats use sight/smell + some see UV, echolocators also use vision (Britannica, Live Science, NatGeo Kids).",
+ "caption": "\"Chamgadad jaisa andha\"? Galat! Chamgadad andhe nahi hote 🦇\n\nHar chamgadad ki aankhein hoti hain. Myth isliye bana kyunki woh raat mein udte hain aur echolocation (click + goonj) se rasta dhoondhte hain. Par kai fruit bats echolocation karte hi nahi: aankh aur naak se khaana dhoondhte hain, aur kuch toh ultraviolet bhi dekhte hain!\n\nSources: Britannica, Live Science, National Geographic Kids.\n\nComment karo: yeh myth tumne bhi suna tha? 👇",
+ "youtube_title": "Kya Chamgadad Andhe Hote Hain? 🦇 Myth Busted | Kya Baat Facts #Shorts",
+ "comment_prompt": "Yeh myth suna tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#MythOrFact",
+  "#Bats",
+  "#Animals",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}
