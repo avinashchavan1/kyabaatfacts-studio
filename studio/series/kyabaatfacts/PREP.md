@@ -15,7 +15,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R019 | UPI payment 2 second mein kaise pahunch jaata hai? | Tech Ka Jaadu | **prepared** (art done) |
 | R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (art done) |
 | R021 | Kohinoor: India se London tak ka safar | Itihaas Ke Raaz | **prepared** (art done) |
-| R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | **prepared** (photos TODO: knup) |
+| R022 | Mawsynram: duniya ki sabse geeli jagah | Duniya Ke Record | **prepared** (art done; knup: no openly licensed photo found, slot left empty) |
 | R023 | Pyaaz kaatne pe aansu kyun aate hain? | Aisa Kyun? | **prepared** (art done) |
 | R024 | ₹ symbol kisne banaya? | Kisne Banaya? | **prepared** (no photos: the sign is drawn) |
 | R025 | Chandrayaan-3: India first at the Moon's south pole | Antriksh | **prepared** (art done) |
@@ -25,13 +25,13 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R029 | Kela ek berry hai, strawberry nahi! | Science Wala Sach | **prepared** (art done) |
 | R030 | Dimaag sharir ki 20% energy kha jaata hai | Dimaag Ka Khel | **prepared** (art done) |
 | R031 | Samundar ki zameen ka 70% hissa ab tak naapa hi nahi gaya | Samundar Ke Raaz | **prepared** (art done) |
-| R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | Paise Ki Kahani | **prepared** (photos TODO: (added 2 Dec: some installed) cotton) |
+| R032 | Notes kaagaz ke nahi, cotton ke bane hote hain | Paise Ki Kahani | **prepared** (art done) |
 | R033 | Sirf 23 log, aur 50% chance ki do ka birthday same! | Numbers Ka Jaadu | **prepared** (no photos: maths diagram) |
 | R034 | Bharat ki pehli train: 1853, Bombay se Thane | Bharat Ka Pehla | **prepared** (art done) |
 | R035 | Agar suraj achanak bujh jaaye toh? 8 minute tak pata hi nahi chalega | Agar Aisa Ho Toh? | **prepared** (art done) |
 | R036 | Sharks are older than trees | Jaanwaron Ki Duniya | **prepared** (art done) |
 | R037 | Howrah Bridge: ek bhi nut-bolt nahi! | Desh Ke Ajoobe | **prepared** (art done) |
-| R038 | Brihadeeswarar ki parchhai zameen pe nahi padti? | Myth or Fact? | **prepared** (photos TODO: (added 2 Dec: some installed) temple, shadow; find newspaper original) |
+| R038 | Brihadeeswarar ki parchhai zameen pe nahi padti? | Myth or Fact? | **prepared** (art done; shadow: no open photo shows it, slot left empty) |
 | R039 | QR code thoda phat jaaye phir bhi scan kyun ho jaata hai? | Tech Ka Jaadu | **prepared** (own QR demo, tested) |
 | R040 | Khud ko gudgudi kyun nahi kar sakte? | Sharir Ka Sach | **prepared** (no photos: illustrated) |
 | R041 | Lothal: duniya ka sabse purana dockyard Gujarat mein | Itihaas Ke Raaz | **prepared** (art done) |
