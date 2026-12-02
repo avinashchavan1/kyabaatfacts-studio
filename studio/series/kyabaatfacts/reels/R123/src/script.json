@@ -1,0 +1,227 @@
+{
+ "reel": "R123",
+ "title": "Cockroach bina sar ke hafte bhar zinda!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Science Focus · ScienceABC",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Science Focus · ScienceABC",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Jaanwaron Ki Duniya",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "A cockroach can survive about a week without its head",
+   "ref": "Science Focus; Discover Wildlife; Today I Found Out",
+   "sources": [
+    "https://www.sciencefocus.com/nature/can-a-cockroach-really-live-without-its-head",
+    "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/how-long-can-a-cockroach-live-without-its-head",
+    "https://www.todayifoundout.com/index.php/2011/01/a-cockroach-can-live-without-its-head/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It breathes through spiracles along the body, which don't need the brain",
+   "ref": "Science Focus; ScienceABC",
+   "sources": [
+    "https://www.sciencefocus.com/nature/can-a-cockroach-really-live-without-its-head",
+    "https://www.scienceabc.com/nature/animals/how-can-a-cockroach-survive-without-its-head.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Open circulatory system at low pressure: little bleeding, the wound clots",
+   "ref": "Science Focus; Discover Wildlife",
+   "sources": [
+    "https://www.sciencefocus.com/nature/can-a-cockroach-really-live-without-its-head",
+    "https://www.discoverwildlife.com/animal-facts/insects-invertebrates/how-long-can-a-cockroach-live-without-its-head"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Nerve centres (ganglia) are spread through the body, so basic functions continue",
+   "ref": "ScienceABC; Science Focus",
+   "sources": [
+    "https://www.scienceabc.com/nature/animals/how-can-a-cockroach-survive-without-its-head.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It eventually dies of dehydration because it can't drink",
+   "ref": "Science Focus; Today I Found Out",
+   "sources": [
+    "https://www.sciencefocus.com/nature/can-a-cockroach-really-live-without-its-head",
+    "https://www.todayifoundout.com/index.php/2011/01/a-cockroach-can-live-without-its-head/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कॉकरोच, बिना सिर के, लगभग एक हफ़्ता ज़िंदा रह सकता है!",
+   "en": "A cockroach can live for about a week without its head!",
+   "units": [
+    "[excited] कॉकरोच, बिना सिर के, लगभग एक हफ़्ता ज़िंदा रह सकता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "BINA SIR KE",
+     null
+    ],
+    [
+     "1 HAFTA ZINDA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "कैसे? पहली बात, वो मुँह या नाक से साँस नहीं लेता. हवा, उसके शरीर पर छोटे-छोटे छेदों से जाती है, जिन्हें स्पाइरेकल्स कहते हैं!",
+   "en": "How? First, it doesn't breathe through its mouth or nose. Air enters through tiny holes along its body, called spiracles.",
+   "units": [
+    "[curious] कैसे? पहली बात, वो मुँह या नाक से साँस नहीं लेता.",
+    "[excited] हवा, उसके शरीर पर छोटे-छोटे छेदों से जाती है, जिन्हें स्पाइरेकल्स कहते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Science Focus · ScienceABC"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "दूसरी बात, उसका ख़ून हमारी तरह तेज़ दबाव में नहीं बहता. तो कटी गर्दन से, ज़्यादा ख़ून नहीं निकलता, और वो बंद हो जाती है.",
+   "en": "Second, its blood isn't under high pressure like ours. So a cut neck doesn't bleed much, and it seals up.",
+   "units": [
+    "[curious] दूसरी बात, उसका ख़ून हमारी तरह तेज़ दबाव में नहीं बहता.",
+    "[playfully] तो कटी गर्दन से, ज़्यादा ख़ून नहीं निकलता, और वो बंद हो जाती है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Science Focus · Discover Wildlife"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और साँस लेने या चलने के लिए, उसे सिर की ज़रूरत नहीं... क्योंकि उसका नर्वस सिस्टम, पूरे शरीर में फैला होता है! क्या बात है!",
+   "en": "And it doesn't need its head to breathe or move, because its nervous system is spread through its body! Kya baat hai!",
+   "units": [
+    "[curious] और साँस लेने या चलने के लिए, उसे सिर की ज़रूरत नहीं...",
+    "[amazed] क्योंकि उसका नर्वस सिस्टम, पूरे शरीर में फैला होता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "ScienceABC · Science Focus",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तो आख़िर में उसे मारता क्या है? प्यास! बिना मुँह के, वो पानी पी ही नहीं सकता!",
+   "en": "So what finally kills it? Thirst! Without a mouth, it can't drink water.",
+   "units": [
+    "[serious] तो आख़िर में उसे मारता क्या है?",
+    "[playfully] प्यास! बिना मुँह के, वो पानी पी ही नहीं सकता!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Science Focus · Today I Found Out"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो बिना सिर का कॉकरोच, चोट से नहीं मरता... प्यास से मरता है!",
+   "en": "So a headless cockroach doesn't die from the injury... it dies of thirst!",
+   "units": [
+    "[playfully] तो बिना सिर का कॉकरोच, चोट से नहीं मरता...",
+    "[excited] प्यास से मरता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] कॉकरोच, बिना सिर के, लगभग एक हफ़्ता ज़िंदा रह सकता है!",
+   "en": "A cockroach can live a week without its head!",
+   "card": [
+    "BINA SIR KE",
+    "1 HAFTA ZINDA!"
+   ]
+  },
+  {
+   "hi": "[curious] बिना सिर का कॉकरोच, आख़िर में प्यास से मरता है!",
+   "en": "A headless cockroach dies of thirst!",
+   "card": [
+    "BINA SIR KA COCKROACH",
+    "PYAAS SE MARTA HAI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "BINA SIR KE",
+  "stamp": "1 HAFTA ZINDA!",
+  "line": "The headless cockroach",
+  "badge": "JAANWARON KI DUNIYA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Creepy-comic underscore: skittering pizzicato strings, ticking clicks and a sneaky bassoon line, eerie playful tension under the setup, a quirky triumphant lift at the 'nervous system spread through its body' reveal around 25 seconds, mischievous and bouncy for the loop. No vocals."
+ },
+ "avoid": [
+  "exact day counts beyond 'about a week'"
+ ],
+ "verify_note": "~1 week headless, spiracles, low-pressure open circulation, distributed ganglia, dies of thirst (Science Focus, ScienceABC, Discover Wildlife, TIFO).",
+ "caption": "Cockroach bina sir ke lagbhag ek hafta zinda reh sakta hai! 🪳\n\nWoh munh ya naak se saans nahi leta: hawa shareer ke chhote chhedon (spiracles) se jaati hai. Uska khoon tez dabaav mein nahi behta, toh kati gardan se zyaada khoon nahi nikalta. Aur uska nervous system poore shareer mein phaila hai! Aakhir mein use maarta hai... pyaas, kyunki bina munh ke woh paani nahi pee sakta.\n\nSources: BBC Science Focus, ScienceABC, Discover Wildlife, Today I Found Out.\n\nComment karo: cockroach se darr lagta hai? 👇",
+ "youtube_title": "Cockroach Bina Sir Ke 1 Hafta Zinda! 🪳 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Cockroach se darr lagta hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#JaanwaronKiDuniya",
+  "#Cockroach",
+  "#Insects",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
