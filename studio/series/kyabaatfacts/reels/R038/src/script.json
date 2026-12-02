@@ -225,6 +225,15 @@
   "#Temple",
   "#HindiFacts"
  ],
- "media": [],
+ "media": [
+  {
+   "file": "src/proof_temple.jpg",
+   "what": "The vimana of the Brihadeeswarar Temple, Thanjavur",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=73219303",
+   "license": "CC BY-SA 4.0",
+   "credit": "Stories Through Lense / Wikimedia Commons",
+   "shot": 2
+  }
+ ],
  "kind_hint": "myth_buster"
 }

@@ -8,7 +8,7 @@ function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'yellow', hero: { emoji: '🛕', anim: 'bob' }, card: true },
   2: { bg: 'sky', hero: { emoji: '👑', anim: 'pulse' }, labels: [{ text: 'RAJARAJA CHOLA · 1010', at: 0.2, until: 's2', fill: KB.Y }],
-       proof: { key: 'temple', at: 0.9, len: 's2+1', label: 'ASLI BRIHADEESWARAR, THANJAVUR', credit: '', focus: [0.5, 0.4], zoom: 1.3 },
+       proof: { key: 'temple', at: 0.9, len: 's2+1', label: 'ASLI BRIHADEESWARAR, THANJAVUR', credit: 'Stories Through Lense · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.4], zoom: 1.3 },
        counter: { to: 66, unit: 'METER UNCHA!', at: 's2+1.2', dur: 1.0, col: KB.Y, y: 640 } },
   3: { bg: 'yellow', hero: { emoji: '☀️', anim: 'pulse' }, labels: [{ text: 'VIGYAAN KA NIYAM', at: 0.2, until: 's2' }],
        stamp: { text: 'HAR CHEEZ KI PARCHHAAI!', at: 's2+0.1', y: 560, size: 70 } },
