@@ -1,0 +1,220 @@
+{
+ "reel": "R100",
+ "title": "Duniya ka sabse chhota desh: Vatican City",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Guinness World Records · Britannica · Vatican City State",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Guinness World Records · Britannica · Vatican City State",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Ajeeb Duniya",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Vatican City is the smallest independent state by area, about 0.44 km² (44 ha)",
+   "ref": "Guinness World Records; Britannica",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/smallest-country",
+    "https://www.britannica.com/summary/Vatican-City"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Rashtrapati Bhavan estate covers about 320-380 acres (130-154 ha), roughly three times the Vatican's area",
+   "ref": "Britannica; Wikipedia; calculation",
+   "sources": [
+    "https://britannica.com/topic/Rashtrapati-Bhavan",
+    "https://en.wikipedia.org/wiki/Rashtrapati_Bhavan"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Population around 800 (764 in 2023, ~882 in 2024); enclaved within Rome, Italy",
+   "ref": "Vatican City State; Wikipedia",
+   "sources": [
+    "https://vaticanstate.va/en/state-and-government/history/vatican-city-today.html",
+    "https://en.wikipedia.org/wiki/Vatican_City"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It arose from the Lateran Treaty between the Holy See and Italy, 11 February 1929",
+   "ref": "Vatican City State; Guinness",
+   "sources": [
+    "https://vaticanstate.va/en/state-and-government/history/vatican-city-today.html",
+    "https://www.guinnessworldrecords.com/world-records/smallest-country"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एक पूरा देश है, जो हमारे राष्ट्रपति भवन के परिसर से भी छोटा है! नाम है, वैटिकन सिटी!",
+   "en": "There's a whole country that's smaller than the grounds of India's Rashtrapati Bhavan!",
+   "units": [
+    "[excited] एक पूरा देश है, जो हमारे राष्ट्रपति भवन के परिसर से भी छोटा है!",
+    "[amazed] नाम है, वैटिकन सिटी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "RASHTRAPATI BHAVAN SE CHHOTA",
+     null
+    ],
+    [
+     "EK POORA DESH!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "वैटिकन सिटी, दुनिया का सबसे छोटा आज़ाद देश है... सिर्फ़ करीब चवालीस हेक्टेयर... यानी शून्य दशमलव चार चार वर्ग किलोमीटर!",
+   "en": "Vatican City is the world's smallest independent country: just about 44 hectares, or 0.44 square kilometres.",
+   "units": [
+    "[curious] वैटिकन सिटी, दुनिया का सबसे छोटा आज़ाद देश है...",
+    "[playfully] सिर्फ़ करीब चवालीस हेक्टेयर... यानी शून्य दशमलव चार चार वर्ग किलोमीटर!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Guinness World Records · Britannica"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "दिल्ली का राष्ट्रपति भवन परिसर, करीब एक सौ तीस हेक्टेयर या उससे ज़्यादा है. यानी पूरे वैटिकन से, लगभग तीन गुना बड़ा!",
+   "en": "The Rashtrapati Bhavan estate in Delhi covers about 130 hectares or more. That's roughly three times bigger than the whole Vatican!",
+   "units": [
+    "[curious] दिल्ली का राष्ट्रपति भवन परिसर, करीब एक सौ तीस हेक्टेयर या उससे ज़्यादा है.",
+    "[amazed] यानी पूरे वैटिकन से, लगभग तीन गुना बड़ा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Britannica · Wikipedia (Rashtrapati Bhavan) · calculation"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और वहाँ रहते हैं, बस करीब आठ सौ लोग! ये देश, पूरी तरह इटली के शहर रोम से घिरा हुआ है! क्या बात है!",
+   "en": "And only around 800 people live there! It's a country entirely surrounded by the city of Rome, in Italy! Kya baat hai!",
+   "units": [
+    "[curious] और वहाँ रहते हैं, बस करीब आठ सौ लोग!",
+    "[amazed] ये देश, पूरी तरह इटली के शहर रोम से घिरा हुआ है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Vatican City State · Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ये आज़ाद देश बना, इटली के साथ लैटरन संधि से... ग्यारह फ़रवरी उन्नीस सौ उनतीस को.",
+   "en": "It became an independent state through the Lateran Treaty with Italy, on 11 February 1929.",
+   "units": [
+    "[curious] ये आज़ाद देश बना, इटली के साथ लैटरन संधि से...",
+    "[serious] ग्यारह फ़रवरी उन्नीस सौ उनतीस को."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Vatican City State · Guinness World Records"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो दुनिया का सबसे छोटा देश... राष्ट्रपति भवन परिसर में, तीन बार समा जाए!",
+   "en": "So the world's smallest country... could fit inside the Rashtrapati Bhavan estate three times!",
+   "units": [
+    "[playfully] तो दुनिया का सबसे छोटा देश...",
+    "[excited] राष्ट्रपति भवन परिसर में, तीन बार समा जाए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक पूरा देश, जो राष्ट्रपति भवन के परिसर से भी छोटा है!",
+   "en": "A country smaller than Rashtrapati Bhavan's grounds!",
+   "card": [
+    "EK DESH, RASHTRAPATI BHAVAN SE CHHOTA!",
+    "VATICAN CITY!"
+   ]
+  },
+  {
+   "hi": "[amazed] दुनिया का सबसे छोटा देश, जिसमें बस आठ सौ लोग रहते हैं!",
+   "en": "The smallest country, home to just ~800 people!",
+   "card": [
+    "SIRF ~800 LOG",
+    "EK POORA DESH!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "RASHTRAPATI BHAVAN SE CHHOTA",
+  "stamp": "EK POORA DESH!",
+  "line": "The world's smallest country",
+  "badge": "AJEEB DUNIYA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Light, elegant European-flavoured underscore: plucked mandolin and soft strings, a stately but playful march, a charming lift at the 'only about 800 people, surrounded by Rome' reveal around 30 seconds, whimsical for the loop. No vocals."
+ },
+ "avoid": [
+  "religious commentary",
+  "a single 'exact' area (sources give 0.44-0.49)"
+ ],
+ "verify_note": "0.44 km² (Guinness, Britannica); Rashtrapati Bhavan 130+ ha (Britannica, Wikipedia) → ~3×; ~800 people, enclave in Rome, Lateran Treaty 1929 (Vatican State).",
+ "caption": "Ek poora desh, jo hamaare Rashtrapati Bhavan parisar se bhi chhota hai: Vatican City! 🇻🇦\n\nYeh duniya ka sabse chhota aazaad desh hai, bas ~44 hectare (0.44 km²). Delhi ka Rashtrapati Bhavan parisar ~130 hectare ya usse zyaada hai, yaani ~3 guna bada! Wahaan rehte hain bas ~800 log, aur yeh desh poori tarah Rome shehar se ghira hai. Lateran sandhi se 11 Feb 1929 ko aazaad bana.\n\nSources: Guinness World Records, Britannica, Vatican City State, Wikipedia.\n\nComment karo: tum kaun sa chhota desh ghoomna chahoge? 👇",
+ "youtube_title": "Ek Desh Jo Rashtrapati Bhavan Se Bhi Chhota Hai! 🇻🇦 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kaun sa chhota desh ghoomoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AjeebDuniya",
+  "#VaticanCity",
+  "#SmallestCountry",
+  "#Facts",
+  "#HindiFacts"
+ ],
+ "media": []
+}
