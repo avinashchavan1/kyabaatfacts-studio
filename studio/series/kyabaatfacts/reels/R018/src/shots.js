@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'night', hero: { emoji: '⚡', anim: 'shake' }, card: true, stamp: { text: 'BILKUL GALAT!', at: 's2+0.1', y: 690, size: 76 } },
   2: { bg: 'night', hero: { emoji: '🏙️', anim: 'bob' }, labels: [{ text: 'EMPIRE STATE BUILDING', at: 0.2 }],
        counter: { to: 23, unit: 'BAAR / SAAL', at: 's2', dur: 1.3, col: KB.Y } },
-  3: { bg: 'sky', hero: { emoji: ['🏢', '📡', '🌳'], anim: 'bob' }, labels: [{ text: 'LAMBI · NUKEELI · AKELI', at: 0.2, fill: KB.Y }],
+  3: { bg: 'sky', hero: { emoji: ['🏢', '📡', '🌳'], anim: 'bob' }, labels: [{ text: 'LAMBI · NUKEELI · AKELI', at: 0.2, until: 's2+0.3', fill: KB.Y }],
        stamp: { text: 'BAAR-BAAR NISHANA!', at: 's2+0.3', y: 640, size: 72 } },
   4: { bg: 'night', proof: [
          { key: 'l2014', at: 0.3, len: 's2-0.1', label: 'ASLI · NASA PAD 39B · 2014', credit: 'NASA · public domain', focus: [0.45, 0.55], zoom: 1.3,

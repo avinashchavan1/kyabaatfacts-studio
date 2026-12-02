@@ -10,7 +10,7 @@ const VIS = {
   2: { bg: 'sky', hero: { emoji: '🌸', anim: 'pulse' }, labels: [{ text: 'BERRY = EK ANDASHAY + GOODA + BEEJ ANDAR', at: 0.2, until: 's2', size: 40 }],
        hero2: { emoji: '🍌', at: 's2', anim: 'bob' }, stamp: { text: 'KELA = BERRY ✓', at: 's2+0.2', y: 560, size: 80, col: KB.INK },
        proof: { key: 'banana', at: 'end-3.9', len: 3.7, label: 'ASLI KELA · ANDAR SE', credit: 'Mohanramus · Wikimedia · CC BY 4.0', focus: [0.5, 0.5], zoom: 1.4 } },
-  3: { bg: 'yellow', hero: { emoji: ['🍇', '🍊', '🍅'], anim: 'bob' }, labels: [{ text: 'YE BHI BERRY!', at: 0.2, fill: KB.Y }],
+  3: { bg: 'yellow', hero: { emoji: ['🍇', '🍊', '🍅'], anim: 'bob' }, labels: [{ text: 'YE BHI BERRY!', at: 0.2, until: 's2+0.1', fill: KB.Y }],
        stamp: { text: 'TAMATAR BHI!', at: 's2+0.1', y: 620, size: 90 } },
   4: { bg: 'night', proof: { key: 'straw', at: 0.4, len: 's2+1.4', label: 'ASLI STRAWBERRY · CLOSE-UP', credit: 'atramos · Wikimedia · CC BY 2.0', focus: [0.5, 0.5], zoom: 1.7,
          notes: [{ x: 0.5, y: 0.5, r: 0.06, at: 1.2, text: 'BEEJ NAHI · FAL!', tx: 0.5, ty: 0.12 }] },

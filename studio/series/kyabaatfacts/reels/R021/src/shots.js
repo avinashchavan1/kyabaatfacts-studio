@@ -14,7 +14,7 @@ const VIS = {
   4: { bg: 'sky', hero: { emoji: '🐎', anim: 'fly' }, labels: [{ text: 'AFGHAN SHASAK', at: 0.2, until: 's2' }, { text: '1813 · MAHARAJA RANJIT SINGH, LAHORE', at: 's2+0.1', fill: KB.Y, size: 46 }],
        hero2: { emoji: '👑', at: 's2', anim: 'pulse' } },
   5: { bg: 'night', hero: { emoji: '📜', anim: 'pulse', size: 200, y: 1090 }, labels: [{ text: '1849 · SANDHI, ARTICLE III', at: 0.2, until: 's2', fill: KB.Y }],
-       stamp: { text: '"RANI KO SAUNPA JAAYEGA"', at: 1.6, until: 's2', y: 620, size: 60 },
+       stamp: { text: '"RANI KO SAUNPA JAAYEGA"', at: 1.6, until: 's2', y: 670, size: 60 },
        proof: { key: 'replica', at: 's2-0.1', len: 's3-0.1', label: 'REPLICA · ASLI JAISA', credit: 'aiva. · Wikimedia · CC BY 2.0', focus: [0.5, 0.5], zoom: 1.3 },
        compare: { a: ['PEHLE', 186], b: ['AB', 105.6], unit: 'CARAT', at: 's2+0.3', y: 540 }, kya: 's3' },
   6: { bg: 'sky', proof: { key: 'tower', at: 0.3, len: 's2', label: 'TOWER OF LONDON', credit: 'Dietmar Rabich · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.3 },

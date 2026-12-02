@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'space', hero: { emoji: '🌕', anim: 'pulse' }, hero2: { emoji: '🇮🇳', at: 's2-0.8', anim: 'bob' }, card: true },
   2: { bg: 'space', proof: { key: 'sp', at: 0.3, len: 's2+1.8', label: 'ASLI PHOTO · CHAAND KA SOUTH POLE', credit: 'NASA · LRO · public domain', focus: [0.5, 0.57], zoom: 1.6,
          notes: [{ x: 0.5, y: 0.57, r: 0.14, at: 1.0, text: 'YAHAN KABHI DHOOP NAHI', tx: 0.5, ty: 0.1 }] },
-       hero: { emoji: '🧊', anim: 'pulse' }, big: { text: '-248°C', at: 1.2, until: 's2+2', y: 1330, size: 70, col: KB.Y }, stamp: { text: 'BARF MEIN PAANI?', at: 'end-2.2', y: 600, size: 76 } },
+       hero: { emoji: '🧊', anim: 'pulse' }, big: { text: '-248°C', at: 1.2, until: 's2+2', y: 440, size: 84, col: KB.Y }, stamp: { text: 'BARF MEIN PAANI?', at: 'end-2.2', y: 600, size: 76 } },
   3: { bg: 'space', hero: { emoji: '💥', anim: 'shake' }, labels: [{ text: 'AASAAN NAHI THA', at: 0.2, until: 's2' }],
        stamp: { text: 'LUNA-25 CRASH!', at: 's2+0.3', y: 560, size: 80 } },
   4: { bg: 'space', hero: { emoji: '🛰️', anim: 'fly', size: 180, y: 1120 }, labels: [{ text: 'VIKRAM UTRA · PRAGYAN NIKLA!', at: 0.3, until: 's2', fill: KB.Y }],
