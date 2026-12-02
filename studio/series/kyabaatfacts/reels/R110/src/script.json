@@ -1,0 +1,231 @@
+{
+ "reel": "R110",
+ "title": "Insaan ka khoda sabse gehra gaddha: 12 km (Kola)",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia · Atlas Obscura · Smithsonian via Snopes · Nautilus",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia · Atlas Obscura · Smithsonian via Snopes · Nautilu",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Duniya Ke Record",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The Kola Superdeep Borehole (northern Russia), drilled by the Soviet Union from 1970, is the deepest human-made hole",
+   "ref": "Wikipedia; Atlas Obscura",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+    "https://www.atlasobscura.com/places/kola-superdeep-borehole"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It reached 12,262 m in 1989; boreholes 23 cm in diameter",
+   "ref": "Wikipedia; Guinness World Records",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+    "https://www.guinnessworldrecords.com/world-records/66177-deepest-penetration-into-the-earths-crust"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Microscopic plankton fossils found about 6 km (4 miles) down, encased in organic compounds",
+   "ref": "Atlas Obscura; ZME Science",
+   "sources": [
+    "https://www.atlasobscura.com/places/kola-superdeep-borehole",
+    "https://www.zmescience.com/science/geology/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Bottom temperature ~180 °C, higher than expected (~100 °C), which ended drilling",
+   "ref": "Smithsonian via Snopes; Atlas Obscura",
+   "sources": [
+    "https://www.snopes.com/fact-check/deepest-hole-earth-fossil/",
+    "https://www.atlasobscura.com/places/kola-superdeep-borehole"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The 'Well to Hell' story is a hoax; the hole is capped with a rusty metal cap",
+   "ref": "Nautilus; ZME Science; Wikipedia",
+   "sources": [
+    "https://nautil.us/the-soviets-drilled-the-deepest-hole-ever-1283561",
+    "https://www.zmescience.com/science/geology/worlds-deepest-hole-lies-beneath-rusty-metal-cap-kola-superdeep-borehole"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "इंसान का खोदा सबसे गहरा गड्ढा, बारह किलोमीटर से भी गहरा है! और चौड़ाई? बस एक प्लेट जितनी!",
+   "en": "The deepest hole humans have ever dug is over 12 kilometres deep! And it's only as wide as a dinner plate.",
+   "units": [
+    "[excited] इंसान का खोदा सबसे गहरा गड्ढा, बारह किलोमीटर से भी गहरा है!",
+    "[playfully] और चौड़ाई? बस एक प्लेट जितनी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SABSE GEHRA GADDHA",
+     null
+    ],
+    [
+     "12 KM+!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है, उत्तर रूस का कोला सुपरडीप बोरहोल. सोवियत वैज्ञानिकों ने, धरती की परत को समझने के लिए, इसे खोदना शुरू किया.",
+   "en": "It's the Kola Superdeep Borehole in northern Russia. Soviet scientists started drilling it in 1970 to study the Earth's crust.",
+   "units": [
+    "[curious] ये है, उत्तर रूस का कोला सुपरडीप बोरहोल.",
+    "[curious] सोवियत वैज्ञानिकों ने, धरती की परत को समझने के लिए, इसे खोदना शुरू किया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Atlas Obscura"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ नवासी में, ये पहुँचा, बारह हज़ार दो सौ बासठ मीटर! और छेद सिर्फ़ तेईस सेंटीमीटर चौड़ा है.",
+   "en": "In 1989, it reached 12,262 metres. The hole is just 23 centimetres across.",
+   "units": [
+    "[excited] उन्नीस सौ नवासी में, ये पहुँचा, बारह हज़ार दो सौ बासठ मीटर!",
+    "[curious] और छेद सिर्फ़ तेईस सेंटीमीटर चौड़ा है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Guinness World Records"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और वहाँ, लगभग छह किलोमीटर नीचे, छोटे-छोटे प्लैंकटन के फ़ॉसिल मिले... जिनमें उनका ऑर्गैनिक पदार्थ अब तक बचा था! क्या बात है!",
+   "en": "Down there, they found tiny plankton fossils about 6 kilometres deep, still holding their organic material! Kya baat hai!",
+   "units": [
+    "[curious] और वहाँ, लगभग छह किलोमीटर नीचे, छोटे-छोटे प्लैंकटन के फ़ॉसिल मिले...",
+    "[amazed] जिनमें उनका ऑर्गैनिक पदार्थ अब तक बचा था!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Atlas Obscura · ZME Science",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर गर्मी ने रोक दिया. नीचे लगभग एक सौ अस्सी डिग्री सेल्सियस था... उम्मीद से बहुत ज़्यादा. तो खुदाई रोकनी पड़ी.",
+   "en": "But the heat was the problem. At the bottom it was about 180 °C, much hotter than they expected. So they had to stop.",
+   "units": [
+    "[serious] पर गर्मी ने रोक दिया. नीचे लगभग एक सौ अस्सी डिग्री सेल्सियस था...",
+    "[serious] उम्मीद से बहुत ज़्यादा. तो खुदाई रोकनी पड़ी."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Smithsonian via Snopes · Atlas Obscura"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और नहीं, ये नरक तक नहीं पहुँचा, वो एक झूठी कहानी है! आज इस पर, एक जंग लगा लोहे का ढक्कन है!",
+   "en": "And no, it didn't reach hell, that's a hoax! Today it's sealed with a rusty metal cap.",
+   "units": [
+    "[playfully] और नहीं, ये नरक तक नहीं पहुँचा, वो एक झूठी कहानी है!",
+    "[excited] आज इस पर, एक जंग लगा लोहे का ढक्कन है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Nautilus · ZME Science"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] इंसान का खोदा सबसे गहरा गड्ढा, बारह किलोमीटर से भी गहरा है!",
+   "en": "The deepest hole ever dug: 12+ km!",
+   "card": [
+    "SABSE GEHRA GADDHA",
+    "12 KM+!"
+   ]
+  },
+  {
+   "hi": "[curious] बारह किलोमीटर गहरा गड्ढा, पर चौड़ाई सिर्फ़ एक प्लेट जितनी!",
+   "en": "12 km deep, but only plate-wide!",
+   "card": [
+    "12 KM GEHRA",
+    "PLATE JITNA CHAUDA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SABSE GEHRA GADDHA",
+  "stamp": "12 KM+!",
+  "line": "The Kola Superdeep Borehole",
+  "badge": "DUNIYA KE RECORD",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Deep, rumbling descent underscore: low drilling-like synth pulses, metallic percussion and an ever-deepening bass, suspense through the dig, a wondrous lift at the 'fossils 6 km down' reveal around 28 seconds, heavy heat-tension, then playful energy for the loop. No vocals."
+ },
+ "avoid": [
+  "'well to hell' as real",
+  "a single stop year",
+  "'longest hole' (Kola is deepest by vertical depth)"
+ ],
+ "verify_note": "12,262 m 1989, 23 cm, plankton fossils ~6 km, ~180 °C, hoax, cap (Wikipedia, Guinness, Atlas Obscura, ZME, Snopes, Nautilus).",
+ "caption": "Insaan ka khoda sabse gehra gaddha 12 km se bhi gehra hai! Aur chaudai? Bas ek plate jitni 🕳️\n\nRussia ka Kola Superdeep Borehole 1989 mein 12,262 metre tak pahuncha, sirf 23 cm chauda. ~6 km neeche plankton ke fossil mile! Par neeche ~180 °C garmi thi, umeed se bahut zyada, toh khudai rokni padi. Aur nahi, yeh narak tak nahi pahuncha: woh hoax hai!\n\nSources: Wikipedia, Guinness World Records, Atlas Obscura, ZME Science, Snopes, Nautilus.\n\nComment karo: tum 12 km neeche jaana chahoge? 👇",
+ "youtube_title": "Duniya Ka Sabse Gehra Gaddha: 12 KM! 🕳️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "12 km neeche jaoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DuniyaKeRecord",
+  "#KolaBorehole",
+  "#Earth",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": []
+}
