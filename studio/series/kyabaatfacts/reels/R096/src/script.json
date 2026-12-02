@@ -1,0 +1,208 @@
+{
+ "reel": "R096",
+ "title": "Duniya ki sabse thandi jagah: −89.2°C",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "World Meteorological Organization · Calculation · National Geographic",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "World Meteorological Organization · Calculation · National G",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Duniya Ke Record",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The lowest temperature ever recorded on Earth is −89.2 °C, at Vostok Station, Antarctica (3,420 m), on 21 July 1983; WMO-verified",
+   "ref": "World Meteorological Organization",
+   "sources": [
+    "https://wmo.int/asu-map?map=Temp_020",
+    "https://www.guinnessworldrecords.com/world-records/66137-lowest-temperature-recorded-on-earth"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A home freezer is about −18 °C; −89.2 is over 70 degrees colder",
+   "ref": "Calculation",
+   "sources": [],
+   "verified": true
+  },
+  {
+   "claim": "Satellite data indicate snow-surface temperatures of about −93 °C on the East Antarctic plateau; this is surface (not 2 m air) temperature and not the official record",
+   "ref": "National Geographic",
+   "sources": [
+    "https://www.nationalgeographic.com/science/article/131210-coldest-place-on-earth-antarctica-science",
+    "https://www.scientificamerican.com/blog/observations/found-the-coldest-place-on-earth/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "धरती पे अब तक का सबसे कम तापमान... माइनस नवासी दशमलव दो डिग्री सेल्सियस!",
+   "en": "The coldest temperature ever recorded on Earth: minus 89.2 degrees Celsius!",
+   "units": [
+    "[excited] धरती पे अब तक का सबसे कम तापमान...",
+    "[amazed] माइनस नवासी दशमलव दो डिग्री सेल्सियस!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SABSE THANDI JAGAH?",
+     null
+    ],
+    [
+     "−89.2°C!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये दर्ज हुआ, इक्कीस जुलाई उन्नीस सौ तिरासी को, अंटार्कटिका के वोस्तोक स्टेशन पे... एक रूसी रिसर्च बेस, बर्फ़ पे करीब तीन हज़ार चार सौ मीटर ऊँचाई पे.",
+   "en": "It was recorded on 21 July 1983 at Vostok Station, a Russian research base in Antarctica, about 3,400 metres up on the ice.",
+   "units": [
+    "[curious] ये दर्ज हुआ, इक्कीस जुलाई उन्नीस सौ तिरासी को, अंटार्कटिका के वोस्तोक स्टेशन पे...",
+    "[serious] एक रूसी रिसर्च बेस, बर्फ़ पे करीब तीन हज़ार चार सौ मीटर ऊँचाई पे."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "World Meteorological Organization (WMO)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "तुम्हारे घर का फ़्रीज़र, करीब माइनस अठारह डिग्री का होता है. वोस्तोक उससे भी, सत्तर डिग्री से ज़्यादा ठंडा था!",
+   "en": "Your home freezer is about minus 18. Vostok was over 70 degrees colder than that!",
+   "units": [
+    "[curious] तुम्हारे घर का फ़्रीज़र, करीब माइनस अठारह डिग्री का होता है.",
+    "[amazed] वोस्तोक उससे भी, सत्तर डिग्री से ज़्यादा ठंडा था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "WMO · calculation"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और सैटेलाइट बताते हैं, पूर्वी अंटार्कटिका के पठार पे, कुछ जगहों की ज़मीनी सतह और भी ठंडी होती है... करीब माइनस तिरानवे! क्या बात है!",
+   "en": "And satellites suggest some spots on the East Antarctic plateau get even colder at the surface: around minus 93! Kya baat hai!",
+   "units": [
+    "[curious] और सैटेलाइट बताते हैं, पूर्वी अंटार्कटिका के पठार पे, कुछ जगहों की ज़मीनी सतह और भी ठंडी होती है...",
+    "[amazed] करीब माइनस तिरानवे!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "National Geographic (satellite study)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर वो बर्फ़ की सतह है, स्पेस से नापी हुई. हवा के तापमान का सरकारी रिकॉर्ड, अभी भी वोस्तोक का माइनस नवासी दशमलव दो ही है, WMO की जाँच के बाद.",
+   "en": "But that's the snow surface, measured from space. The official air-temperature record is still Vostok's minus 89.2, reviewed by the WMO.",
+   "units": [
+    "[serious] पर वो बर्फ़ की सतह है, स्पेस से नापी हुई.",
+    "[curious] हवा के तापमान का सरकारी रिकॉर्ड, अभी भी वोस्तोक का माइनस नवासी दशमलव दो ही है, WMO की जाँच के बाद."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "WMO · National Geographic"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार भारत में सर्दी लगे... याद रखना, वोस्तोक में माइनस नवासी था!",
+   "en": "So next time you feel winter in India... remember, Vostok was minus 89!",
+   "units": [
+    "[playfully] तो अगली बार भारत में सर्दी लगे...",
+    "[excited] याद रखना, वोस्तोक में माइनस नवासी था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] धरती पे अब तक का सबसे कम तापमान, माइनस नवासी दशमलव दो!",
+   "en": "Earth's coldest ever: −89.2 °C!",
+   "card": [
+    "SABSE THANDI JAGAH?",
+    "−89.2°C!"
+   ]
+  },
+  {
+   "hi": "[amazed] एक जगह, जो तुम्हारे फ़्रीज़र से सत्तर डिग्री ज़्यादा ठंडी है!",
+   "en": "A place 70 degrees colder than your freezer!",
+   "card": [
+    "FREEZER SE",
+    "70° ZYAADA THANDA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SABSE THANDI JAGAH?",
+  "stamp": "−89.2°C!",
+  "line": "The coldest temperature on Earth",
+  "badge": "DUNIYA KE RECORD",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Icy, vast polar underscore: howling wind textures, crystalline chimes and slow deep strings, a shivering tremolo build, a breathtaking frozen lift at the 'satellites say even colder' reveal around 30 seconds, chilly and playful for the loop. No vocals."
+ },
+ "avoid": [
+  "claiming the satellite −93 is the official record",
+  "unverified −98 figure"
+ ],
+ "verify_note": "WMO record −89.2 °C Vostok 21 Jul 1983; satellite ~−93 °C surface (NatGeo) framed as surface, not official.",
+ "caption": "Dharti pe ab tak ka sabse kam taapmaan: −89.2°C! 🥶\n\nYeh darj hua 21 July 1983 ko Antarctica ke Vostok Station pe, barf pe ~3,400 m oonchaai par. Ghar ka freezer ~−18°C hota hai, Vostok usse 70° se zyaada thanda tha! Satellite batate hain Poorvi Antarctica ki kuch jagahon ki barf ki satah ~−93°C tak jaati hai, par hawa ka sarkaari record abhi bhi −89.2°C hai (WMO).\n\nSources: World Meteorological Organization, Guinness, National Geographic.\n\nComment karo: tumhare shehar ka sabse kam taapmaan kitna gaya? 👇",
+ "youtube_title": "Duniya Ki Sabse Thandi Jagah: −89.2°C! 🥶 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Shehar ka sabse kam taapmaan? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DuniyaKeRecord",
+  "#Antarctica",
+  "#Coldest",
+  "#Weather",
+  "#HindiFacts"
+ ],
+ "media": []
+}
