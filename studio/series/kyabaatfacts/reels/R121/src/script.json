@@ -217,5 +217,14 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_fibre.jpg",
+   "what": "Optical fibre patch cord",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=104663425",
+   "license": "CC BY 4.0",
+   "credit": "Sunmosk / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }

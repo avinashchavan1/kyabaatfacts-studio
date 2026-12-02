@@ -9,7 +9,7 @@ const VIS = {
   1: { bg: 'sunset', hero: { emoji: '🪶', anim: 'shake' }, card: true },
   2: { bg: 'sunset', hero: { emoji: '🥚', anim: 'bob' }, labels: [{ text: 'PED PE GHONSLA? NAHI', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'ZAMEEN MEIN GADDHA', at: 's2+0.3', y: 560, size: 84 } },
-  3: { bg: 'sunset', proof: { key: 'ostrich', at: 0.3, len: 's2+1.5', label: 'ASLI · SHUTURMURG', credit: '', focus: [0.5, 0.6], zoom: 1.2 },
+  3: { bg: 'sunset', proof: { key: 'ostrich', at: 0.3, len: 's2+1.5', label: 'ASLI · SHUTURMURG', credit: 'Fischchen · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.6], zoom: 1.2 },
        hero: { emoji: '🔄', anim: 'shake' }, stamp: { text: 'ANDE PALATNA!', at: 's2+1.2', y: 560, size: 96 } },
   4: { bg: 'sunset', hero: { emoji: '🔭', anim: 'bob' }, stamp: { text: 'DOOR SE: "SIR RET MEIN!"', at: 0.8, y: 560, size: 70 }, kya: 's2' },
   5: { bg: 'sunset', hero: { emoji: '🏃', anim: 'shake' }, labels: [{ text: 'LET KAR CHHUPNA', at: 0.2, until: 's2', fill: KB.Y }],

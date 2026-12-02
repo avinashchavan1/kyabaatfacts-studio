@@ -215,6 +215,15 @@
   "#Birds",
   "#HindiFacts"
  ],
- "media": [],
+ "media": [
+  {
+   "file": "src/proof_ostrich.jpg",
+   "what": "An ostrich",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=2175529",
+   "license": "CC BY-SA 3.0",
+   "credit": "Fischchen / Wikimedia Commons",
+   "shot": 3
+  }
+ ],
  "kind_hint": "myth_buster"
 }

@@ -214,5 +214,14 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_bolt.jpg",
+   "what": "A lightning strike",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=7336941",
+   "license": "CC BY-SA 3.0",
+   "credit": "Hansueli Krapf / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
 }

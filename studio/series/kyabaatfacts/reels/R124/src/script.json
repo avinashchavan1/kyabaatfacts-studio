@@ -224,5 +224,14 @@
   "#Rajasthan",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_samrat.jpg",
+   "what": "Vrihat Samrat Yantra, Jaipur",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=32829508",
+   "license": "CC BY-SA 3.0",
+   "credit": "Sujay25 / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }
