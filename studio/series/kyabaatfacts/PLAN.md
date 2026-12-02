@@ -125,7 +125,7 @@ Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwa
 | R096 | Duniya ki sabse thandi jagah: -89.2°C | R | Duniya Ke Record |  | Turn 5 · WMO record |
 | R097 | Hawai jahaz zyaadatar safed kyun hote hain? | R | Aisa Kyun? |  | Turn 5 |
 | R098 | Zero kisne diya? Brahmagupta ke rules | R | Kisne Banaya? |  | Turn 5 |
-| R099 | Chand pe footprints laakhon saal tak rahenge - kyun? | R | Antriksh |  | Turn 5 |
+| R099 | Chand pe footprints hazaaron saal tak rahenge - kyun? | R | Antriksh |  | Turn 5 · title corrected: NASA 2016 says tens of thousands of years, not millions |
 | R100 | Duniya ka sabse chhota desh: Vatican City | R | Ajeeb Duniya |  | Turn 5 |
 | R101 | Biryani ki asli kahani | R | Khaane Ka Itihaas |  | Turn 5 · origin debated - say so |
 | R102 | Phone vibrate hua... par hua hi nahi! (phantom vibration) | R | Dimaag Ka Khel |  | Turn 5 · studies - frame as common, cause not certain |

@@ -1,0 +1,220 @@
+{
+ "reel": "R099",
+ "title": "Chand pe footprints hazaaron saal tak rahenge - kyun?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Space.com · NASA (LRO, 2016)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Space.com · NASA (LRO, 2016)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Antriksh",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The Moon has no atmosphere, so no wind or water erosion",
+   "ref": "Space.com; NBC News",
+   "sources": [
+    "https://www.space.com/12846-apollo-moon-landing-sites-flags-footprints.html",
+    "https://www.nbcnews.com/id/wbna44429642"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Older estimates said the footprints would last millions of years; a 2016 LRO study found more small impacts than predicted",
+   "ref": "NASA (LRO, 2016)",
+   "sources": [
+    "https://www.nasa.gov/news-release/earths-moon-hit-by-surprising-number-of-meteoroids",
+    "https://www.nasa.gov/press-release/goddard/2016/lro-lunar-cratering"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Impact churning means the Apollo tracks will be gone in tens of thousands of years rather than millions (Mark Robinson, LRO camera PI)",
+   "ref": "NASA (LRO, 2016); Big Think",
+   "sources": [
+    "https://www.nasa.gov/news-release/earths-moon-hit-by-surprising-number-of-meteoroids",
+    "https://bigthink.com/starts-with-a-bang/astronaut-footprints-disappearing-moon/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "अंतरिक्ष यात्रियों ने उन्नीस सौ उनहत्तर में चाँद पे जो पैरों के निशान छोड़े... वो शायद आज भी वैसे के वैसे हैं!",
+   "en": "The footprints astronauts left on the Moon in 1969... are probably still there today!",
+   "units": [
+    "[excited] अंतरिक्ष यात्रियों ने उन्नीस सौ उनहत्तर में चाँद पे जो पैरों के निशान छोड़े...",
+    "[amazed] वो शायद आज भी वैसे के वैसे हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "CHAAND PE PAIRON KE NISHAAN",
+     null
+    ],
+    [
+     "AAJ BHI WAHIN!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "धरती पे हवा और बारिश, निशान कुछ ही दिनों में मिटा देते हैं. पर चाँद पे हवा ही नहीं... तो ना आँधी, ना बारिश!",
+   "en": "On Earth, wind and rain wipe footprints away in days. But the Moon has no air... so no wind, no rain!",
+   "units": [
+    "[curious] धरती पे हवा और बारिश, निशान कुछ ही दिनों में मिटा देते हैं.",
+    "[playfully] पर चाँद पे हवा ही नहीं... तो ना आँधी, ना बारिश!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Space.com · NBC News"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पहले वैज्ञानिक सोचते थे, ये निशान लाखों साल रहेंगे. पर दो हज़ार सोलह में, NASA के LRO यान ने पाया, चाँद पे छोटे-छोटे उल्कापिंड, उम्मीद से कहीं ज़्यादा गिरते हैं.",
+   "en": "Scientists used to think the prints would last millions of years. But in 2016, NASA's Lunar Reconnaissance Orbiter found far more tiny meteoroids hitting the Moon than expected.",
+   "units": [
+    "[curious] पहले वैज्ञानिक सोचते थे, ये निशान लाखों साल रहेंगे.",
+    "[serious] पर दो हज़ार सोलह में, NASA के LRO यान ने पाया, चाँद पे छोटे-छोटे उल्कापिंड, उम्मीद से कहीं ज़्यादा गिरते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA (LRO, 2016)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "ये छोटी-छोटी टक्करें, धूल को धीरे-धीरे उलटती-पलटती हैं. अब NASA का अंदाज़ा: अपोलो के निशान, दसियों हज़ार साल में मिटेंगे! क्या बात है!",
+   "en": "Those tiny hits slowly churn the dust. NASA's estimate now: the Apollo footprints will fade in tens of thousands of years! Kya baat hai!",
+   "units": [
+    "[curious] ये छोटी-छोटी टक्करें, धूल को धीरे-धीरे उलटती-पलटती हैं.",
+    "[amazed] अब NASA का अंदाज़ा: अपोलो के निशान, दसियों हज़ार साल में मिटेंगे!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NASA (LRO, 2016) · Big Think",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "फिर भी, ये लिखे हुए इंसानी इतिहास से भी कहीं लंबा समय है! ये निशान, बहुत लंबे वक़्त तक रहेंगे!",
+   "en": "Still, that's far longer than all of human history with writing! Those footprints will outlast us for a very long time.",
+   "units": [
+    "[curious] फिर भी, ये लिखे हुए इंसानी इतिहास से भी कहीं लंबा समय है!",
+    "[excited] ये निशान, बहुत लंबे वक़्त तक रहेंगे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA · Big Think"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो चाँद पे इंसान के पहले क़दम... आज भी वहीं इंतज़ार कर रहे हैं!",
+   "en": "So the first human footprints on the Moon... are still waiting there!",
+   "units": [
+    "[playfully] तो चाँद पे इंसान के पहले क़दम...",
+    "[excited] आज भी वहीं इंतज़ार कर रहे हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] चाँद पे उन्नीस सौ उनहत्तर के पैरों के निशान, शायद आज भी वहीं हैं!",
+   "en": "1969's Moon footprints are probably still there!",
+   "card": [
+    "CHAAND PE PAIRON KE NISHAAN",
+    "AAJ BHI WAHIN!"
+   ]
+  },
+  {
+   "hi": "[curious] चाँद पे निशान मिटते क्यों नहीं?",
+   "en": "Why don't footprints fade on the Moon?",
+   "card": [
+    "CHAAND PE NISHAAN",
+    "MITTE KYUN NAHI?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "CHAAND PE NISHAAN",
+  "stamp": "AAJ BHI WAHIN!",
+  "line": "Why Moon footprints last so long",
+  "badge": "ANTRIKSH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Quiet, awe-filled lunar underscore: silent-space pads, a soft heartbeat-like pulse and gentle piano, a sense of stillness, a wondrous swell at the 'tens of thousands of years' reveal around 30 seconds, reflective for the loop. No vocals."
+ },
+ "avoid": [
+  "'millions of years' as the current estimate",
+  "flags (they've likely bleached; different topic)"
+ ],
+ "verify_note": "No erosion (Space.com, NBC); 2016 LRO: more impacts → tens of thousands of years (NASA, Big Think).",
+ "caption": "1969 mein chaand pe chhode gaye pairon ke nishaan shaayad aaj bhi waise ke waise hain! 👣🌕\n\nDharti pe hawa aur baarish nishaan kuch dinon mein mita dete hain, par chaand pe hawa hi nahi! Pehle vaigyanik sochte the yeh laakhon saal rahenge. Par 2016 mein NASA ke LRO yaan ne paaya ki chaand pe chhote ulkaapind ummeed se kahin zyaada girte hain, toh ab andaaza: dasiyon hazaar saal! Phir bhi likhe insaani itihaas se kahin lamba.\n\nSources: NASA (LRO), Space.com, NBC News, Big Think.\nPhoto: NASA (public domain).\n\nComment karo: tum chaand pe jaana chahoge? 👇",
+ "youtube_title": "Chaand Pe Pairon Ke Nishaan Aaj Bhi Wahin Hain! 👣 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Chaand pe jaoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#Antriksh",
+  "#Moon",
+  "#Apollo11",
+  "#NASA",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_boot.jpg",
+   "what": "Buzz Aldrin's bootprint, Apollo 11, July 1969",
+   "source": "https://images.nasa.gov/details/as11-40-5878",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 2
+  }
+ ]
+}

@@ -92,7 +92,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R096 | Duniya ki sabse thandi jagah: −89.2°C | Duniya Ke Record | **prepared** (photos TODO: vostok) |
 | R097 | Hawai jahaz zyaadatar safed kyun hote hain? | Aisa Kyun? | **prepared** (no photos: airline logos) |
 | R098 | Zero kisne diya? Brahmagupta ke niyam | Kisne Banaya? | **prepared** (photos TODO: bakhshali) |
-| R099 | Chand pe footprints laakhon saal tak rahenge - kyun? | Antriksh | todo |
+| R099 | Chand pe footprints hazaaron saal tak rahenge - kyun? | Antriksh | **prepared** (art done) |
 | R100 | Duniya ka sabse chhota desh: Vatican City | Ajeeb Duniya | todo |
 | R101 | Biryani ki asli kahani | Khaane Ka Itihaas | todo |
 | R102 | Phone vibrate hua... par hua hi nahi! (phantom vibration) | Dimaag Ka Khel | todo |
