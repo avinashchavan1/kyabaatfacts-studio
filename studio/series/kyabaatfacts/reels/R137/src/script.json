@@ -1,0 +1,230 @@
+{
+ "reel": "R137",
+ "title": "Barren Island: India ka ikloota active jwalamukhi",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Barren Island (Andaman and Nicobar Islands) is the only confirmed active volcano in South Asia / the Indian subcontinent",
+   "ref": "Wikipedia; Free Press Journal",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+    "https://www.freepressjournal.in/lifestyle/active-volcano-in-andaman-nicobar-islands-erupts-twice-in-eight-days-why-it-matters"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "First recorded eruption in 1787, followed by a long dormancy",
+   "ref": "Wikipedia; Nature India",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+    "https://www.nature.com/articles/nindia.2009.131"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Erupted in 1991 for about six months",
+   "ref": "Wikipedia; NASA Earth Observatory",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+    "https://science.nasa.gov/earth/earth-observatory/eruption-on-barren-island-15448/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Further eruptions including 2017, 2022 and minor eruptions in September 2025; island uninhabited",
+   "ref": "Wikipedia; The Print; VolcanoDiscovery",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+    "https://theprint.in/india/minor-volcanic-eruptions-noticed-in-andamans-barren-island/2748550",
+    "https://www.volcanodiscovery.com/barren-island.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "भारत में एक ज़िंदा ज्वालामुखी है! अंडमान सागर के एक द्वीप पर, और ये आज भी फटता है!",
+   "en": "India has an active volcano! It's on an island in the Andaman Sea, and it's still erupting.",
+   "units": [
+    "[excited] भारत में एक ज़िंदा ज्वालामुखी है!",
+    "[amazed] अंडमान सागर के एक द्वीप पर, और ये आज भी फटता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "BHAARAT KA",
+     null
+    ],
+    [
+     "ZINDA JWAALAAMUKHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है, बैरन आइलैंड, अंडमान-निकोबार द्वीपों का हिस्सा. इसे दक्षिण एशिया का, अकेला पक्का सक्रिय ज्वालामुखी कहा जाता है!",
+   "en": "It's Barren Island, part of the Andaman and Nicobar Islands. It's described as the only confirmed active volcano in South Asia.",
+   "units": [
+    "[curious] ये है, बैरन आइलैंड, अंडमान-निकोबार द्वीपों का हिस्सा.",
+    "[excited] इसे दक्षिण एशिया का, अकेला पक्का सक्रिय ज्वालामुखी कहा जाता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Free Press Journal"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "इसका पहला दर्ज विस्फोट, सत्रह सौ सत्तासी में हुआ. फिर ये बहुत लंबे समय तक शांत रहा.",
+   "en": "Its first recorded eruption was in 1787. Then it went quiet for a very long time.",
+   "units": [
+    "[curious] इसका पहला दर्ज विस्फोट, सत्रह सौ सत्तासी में हुआ.",
+    "[curious] फिर ये बहुत लंबे समय तक शांत रहा."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Nature India"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "फिर उन्नीस सौ इक्यानवे में, ये फिर से जागा... और विस्फोट, लगभग छह महीने चला! क्या बात है!",
+   "en": "Then in 1991, it woke up again, with an eruption lasting about six months! Kya baat hai!",
+   "units": [
+    "[curious] फिर उन्नीस सौ इक्यानवे में, ये फिर से जागा...",
+    "[amazed] और विस्फोट, लगभग छह महीने चला!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · NASA Earth Observatory",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तब से, ये बार-बार फटा है: दो हज़ार सत्रह, दो हज़ार बाईस, और दो हज़ार पच्चीस में छोटे विस्फोट. इस द्वीप पर, कोई इंसान नहीं रहता.",
+   "en": "Since then it has erupted again and again, including in 2017, 2022, and small eruptions in 2025. No people live on the island.",
+   "units": [
+    "[curious] तब से, ये बार-बार फटा है: दो हज़ार सत्रह, दो हज़ार बाईस, और दो हज़ार पच्चीस में छोटे विस्फोट.",
+    "[serious] इस द्वीप पर, कोई इंसान नहीं रहता."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · The Print · VolcanoDiscovery"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो भारत का अकेला ज़िंदा ज्वालामुखी... समुंदर के बीच, चुपचाप धुआँ छोड़ रहा है!",
+   "en": "So India's only active volcano... is quietly smoking in the middle of the sea!",
+   "units": [
+    "[playfully] तो भारत का अकेला ज़िंदा ज्वालामुखी...",
+    "[excited] समुंदर के बीच, चुपचाप धुआँ छोड़ रहा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] भारत में एक ज़िंदा ज्वालामुखी है, जो आज भी फटता है!",
+   "en": "India has an active volcano!",
+   "card": [
+    "BHAARAT KA",
+    "ZINDA JWAALAAMUKHI!"
+   ]
+  },
+  {
+   "hi": "[curious] अंडमान का एक द्वीप, जहाँ कोई नहीं रहता, पर आग निकलती है!",
+   "en": "An uninhabited Andaman island that breathes fire!",
+   "card": [
+    "ANDAMAN KA DWEEP",
+    "AAG UGALTA HAI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "BHAARAT KA",
+  "stamp": "ZINDA JWAALAAMUKHI!",
+  "line": "Barren Island, Andaman",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Volcanic island underscore: deep rumbling bass, crackling fire textures, ocean waves and tribal-style drums, smouldering tension under the setup, an explosive powerful lift at the '1991 six-month eruption' reveal around 25 seconds, brooding then energetic for the loop. No vocals."
+ },
+ "avoid": [
+  "feral goats (unverified)",
+  "exact number of eruptions"
+ ],
+ "verify_note": "Only confirmed active volcano in South Asia, 1787 first recorded, 1991 six months, 2017/2022/2025 activity, uninhabited (Wikipedia, Nature India, NASA, The Print, VolcanoDiscovery).",
+ "caption": "Bhaarat mein ek zinda jwaalaamukhi hai! Andaman saagar ke ek dweep par, aur yeh aaj bhi phat-ta hai 🌋\n\nBarren Island ko Dakshin Asia ka akela pakka sakriya jwaalaamukhi kaha jaata hai. Pehla darj visphot 1787 mein hua, phir lambi neend. 1991 mein yeh phir jaaga aur visphot lagbhag 6 mahine chala! Tab se 2017, 2022 aur 2025 mein bhi activity hui. Is dweep par koi insaan nahi rehta.\n\nSources: Wikipedia, Nature India, NASA Earth Observatory, The Print, VolcanoDiscovery.\n\nComment karo: tum yeh jwaalaamukhi dekhna chahoge? 👇",
+ "youtube_title": "Bhaarat Ka Zinda Jwaalaamukhi! Barren Island 🌋 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Dekhna chahoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#BarrenIsland",
+  "#Andaman",
+  "#Volcano",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_barren.jpg",
+   "what": "Barren Island, Andaman Sea, seen from Space Shuttle Endeavour (STS-67)",
+   "source": "https://images.nasa.gov/details/sts067-721a-052",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 2
+  }
+ ]
+}
