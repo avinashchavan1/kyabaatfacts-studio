@@ -139,7 +139,7 @@ Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwa
 | R110 | Insaan ka khoda sabse gehra gaddha: 12 km (Kola) | R | Duniya Ke Record |  | Turn 6 |
 | R111 | Samundar khaara kyun hai, nadiyaan meethi kyun? | R | Aisa Kyun? |  | Turn 6 |
 | R112 | USB banane wali team mein ek Indian - Ajay Bhatt | R | Kisne Banaya? |  | Turn 6 |
-| R113 | Ek chammach neutron star = arabon ton! | R | Antriksh |  | Turn 6 |
+| R113 | Sugar cube jitna neutron star = 1 arab ton! | R | Antriksh |  | Turn 6 |
 | R114 | Sher ki dhaariyan skin pe bhi hoti hain | R | Jaanwaron Ki Duniya |  | Turn 7 |
 | R115 | Loktak: tairte huye islands aur floating national park | R | Desh Ke Ajoobe |  | Turn 7 · derived from L01 (cut from the long video, not made separately) |
 | R116 | Shave karne se baal ghane aate hain? | M | Myth or Fact? |  | Turn 7 · Myth |
