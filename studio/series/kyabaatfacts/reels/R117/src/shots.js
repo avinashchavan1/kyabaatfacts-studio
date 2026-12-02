@@ -7,13 +7,13 @@ const PHOTOS = {  };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'yellow', hero: { emoji: '🧪', anim: 'shake' }, card: true },
-  2: { bg: 'yellow', hero: { emoji: '⚗️', anim: 'bob' }, labels: [{ text: 'HYDROCHLORIC ACID · pH ~1', at: 0.2, until: 's2', fill: KB.Y }],
+  2: { bg: 'yellow', hero: { emoji: '⚗️', anim: 'bob' }, labels: [{ text: 'HYDROCHLORIC ACID · pH ~1', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'ZINC BHI GHUL JAAYE!', at: 's2+0.3', y: 560, size: 72 } },
-  3: { bg: 'yellow', hero: { emoji: '🛡️', anim: 'pulse' }, labels: [{ text: 'BALGAM KI MOTI PARAT', at: 0.2, until: 's2', fill: KB.Y }],
+  3: { bg: 'yellow', hero: { emoji: '🛡️', anim: 'pulse' }, labels: [{ text: 'BALGAM KI MOTI PARAT', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'BICARBONATE = DHAAL', at: 's2+0.3', y: 560, size: 72 } },
-  4: { bg: 'yellow', hero: { emoji: '🔄', anim: 'shake' }, labels: [{ text: 'PARAT BADALTI RAHTI', at: 0.2, until: 's2', fill: KB.Y }],
+  4: { bg: 'yellow', hero: { emoji: '🔄', anim: 'shake' }, labels: [{ text: 'PARAT BADALTI RAHTI', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: '3 DIN MEIN NAYI!', at: 's2+0.3', y: 560, size: 90 }, kya: 's3' },
-  5: { bg: 'yellow', hero: { emoji: '🔒', anim: 'bob' }, labels: [{ text: 'ENZYME: BAND ROOP MEIN', at: 0.2, until: 's2', fill: KB.Y }],
+  5: { bg: 'yellow', hero: { emoji: '🔒', anim: 'bob' }, labels: [{ text: 'ENZYME: BAND ROOP MEIN', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'SURAKSHA TOOTI = ULCER', at: 's2+0.3', y: 560, size: 66 } },
   6: { bg: 'yellow', hero: { emoji: '💪', anim: 'bob' }, labels: [{ text: 'DHAATU GALAANE WALA ACID...', at: 0.2, until: 's2' }],
        stamp: { text: 'PHIR BHI SAFE!', at: 's2+0.3', size: 90 } },

@@ -7,7 +7,7 @@ const PHOTOS = { owl: 'proof_owl.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'night', hero: { emoji: '🦉', anim: 'shake' }, card: true },
-  2: { bg: 'night', proof: { key: 'owl', at: 0.3, len: 's2+1', label: 'ASLI · ULLU', credit: 'Dominic Schulz -&gt; flamedominic@web.de · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.45], zoom: 1.3 },
+  2: { bg: 'night', proof: { key: 'owl', at: 0.3, len: 's2+1', label: 'ASLI · ULLU', credit: 'Dominic Schulz · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.45], zoom: 1.3 },
        hero: { emoji: '👀', anim: 'bob' }, stamp: { text: 'AANKHEIN FIX, SIR GHOOMTA!', at: 's2+1', y: 560, size: 66 } },
   3: { bg: 'night', hero: { emoji: '🔬', anim: 'bob' }, labels: [{ text: 'JOHNS HOPKINS · 2013', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: '3D SCAN!', at: 's2+0.3', y: 560, size: 96 } },

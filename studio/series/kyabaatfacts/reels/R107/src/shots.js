@@ -7,11 +7,11 @@ const PHOTOS = {  };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'kitchen', hero: { emoji: '🍲', anim: 'shake' }, card: true },
-  2: { bg: 'kitchen', hero: { emoji: '〰️', anim: 'pulse' }, labels: [{ text: '2.45 GHz', at: 0.2, until: 's2', fill: KB.Y }],
+  2: { bg: 'kitchen', hero: { emoji: '〰️', anim: 'pulse' }, labels: [{ text: '2.45 GHz', at: 0.2, until: 's2', fill: KB.W }],
        big: { text: '2.45 ARAB / SEC', at: 's2+0.3', y: 560, size: 90 } },
-  3: { bg: 'kitchen', hero: { emoji: '💧', anim: 'shake' }, labels: [{ text: 'PAANI KE KAN GHOOMTE', at: 0.2, until: 's2', fill: KB.Y }],
+  3: { bg: 'kitchen', hero: { emoji: '💧', anim: 'shake' }, labels: [{ text: 'PAANI KE KAN GHOOMTE', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'RAGAD = GARMI!', at: 's2+0.3', y: 560, size: 84 } },
-  4: { bg: 'kitchen', hero: { emoji: '📏', anim: 'bob' }, labels: [{ text: 'SIRF 2.5–4 CM ANDAR', at: 0.2, until: 's2', fill: KB.Y }],
+  4: { bg: 'kitchen', hero: { emoji: '📏', anim: 'bob' }, labels: [{ text: 'SIRF 2.5–4 CM ANDAR', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'BEECH BAAD MEIN!', at: 's2+0.3', y: 560, size: 84 }, kya: 's3' },
   5: { bg: 'kitchen', hero: { emoji: '🥄', anim: 'shake' }, labels: [{ text: 'BEECH MEIN THANDA?', at: 0.2, until: 's2', fill: KB.P }],
        stamp: { text: 'HILAO YA 1 MIN RUKO', at: 's2+0.3', y: 560, size: 72 } },

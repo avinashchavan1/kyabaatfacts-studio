@@ -20,12 +20,12 @@ function r116Hair(c, u, at, blunt) {
 }
 const VIS = {
   1: { bg: 'yellow', hero: { emoji: '🪒', anim: 'shake' }, card: true },
-  2: { bg: 'yellow', hero: { emoji: '🔬', anim: 'bob' }, labels: [{ text: 'MILDRED TROTTER · 1928', at: 0.2, until: 's2', fill: KB.Y }],
+  2: { bg: 'yellow', hero: { emoji: '🔬', anim: 'bob' }, labels: [{ text: 'MILDRED TROTTER · 1928', at: 0.2, until: 's2', fill: KB.W }],
        list: { items: ['RANG: SAME', 'BANAWAT: SAME', 'RAFTAAR: SAME'], at: 's2+0.3', y: 400 } },
-  3: { bg: 'yellow', hero: { emoji: '📖', anim: 'bob' }, labels: [{ text: 'BAAD KI RESEARCH BHI', at: 0.2, until: 1.3, fill: KB.Y }], stamp: { text: 'PAKKA!', at: 1.4, y: 560, size: 110 } },
-  4: { bg: 'yellow', draw: (c, u, t, sh) => r116Hair(c, u, 0.1, u > kbT('s2', sh)), labels: [{ text: 'PATLI NOK...', at: 0.2, until: 's2', fill: KB.Y }],
+  3: { bg: 'yellow', hero: { emoji: '📖', anim: 'bob' }, labels: [{ text: 'BAAD KI RESEARCH BHI', at: 0.2, until: 1.3, fill: KB.W }], stamp: { text: 'PAKKA!', at: 1.4, y: 560, size: 110 } },
+  4: { bg: 'yellow', draw: (c, u, t, sh) => r116Hair(c, u, 0.1, u > kbT('s2', sh)), labels: [{ text: 'PATLI NOK...', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'MOTA KATA SIRA!', at: 's2+0.3', y: 560, size: 84 }, kya: 's3' },
-  5: { bg: 'yellow', hero: { emoji: '🌱', anim: 'bob' }, labels: [{ text: 'RAZOR = SIRF UPAR', at: 0.2, until: 's2', fill: KB.Y }],
+  5: { bg: 'yellow', hero: { emoji: '🌱', anim: 'bob' }, labels: [{ text: 'RAZOR = SIRF UPAR', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'JAD KO CHHUA TAK NAHI', at: 's2+0.3', y: 560, size: 66 } },
   6: { bg: 'yellow', hero: { emoji: '🪒', anim: 'bob' }, labels: [{ text: 'GHANE? NAHI', at: 0.2, until: 's2' }],
        stamp: { text: 'BAS NOK BADLI!', at: 's2+0.3', size: 84 } },

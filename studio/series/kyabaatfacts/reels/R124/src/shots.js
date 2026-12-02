@@ -7,11 +7,11 @@ const PHOTOS = { samrat: 'proof_samrat.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sunset', hero: { emoji: '⏱️', anim: 'shake' }, card: true },
-  2: { bg: 'sunset', hero: { emoji: '👑', anim: 'bob' }, labels: [{ text: 'SAMRAT YANTRA · JAIPUR', at: 0.2, until: 's2', fill: KB.Y }],
+  2: { bg: 'sunset', hero: { emoji: '👑', anim: 'bob' }, labels: [{ text: 'SAMRAT YANTRA · JAIPUR', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'SAWAI JAI SINGH II', at: 's2+0.3', y: 560, size: 84 } },
   3: { bg: 'sunset', proof: { key: 'samrat', at: 0.3, len: 's2+1.5', label: 'ASLI · SAMRAT YANTRA', credit: 'Sujay25 · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '☀️', anim: 'pulse' }, stamp: { text: 'DHOOP-GHADI!', at: 's2+1.5', y: 560, size: 96 } },
-  4: { bg: 'sunset', hero: { emoji: '📏', anim: 'shake' }, labels: [{ text: 'PARCHHAAIN TEZ CHALTI', at: 0.2, until: 's2', fill: KB.Y }],
+  4: { bg: 'sunset', hero: { emoji: '📏', anim: 'shake' }, labels: [{ text: 'PARCHHAAIN TEZ CHALTI', at: 0.2, until: 's2', fill: KB.W }],
        big: { text: '~2 SECOND!', at: 's2+0.3', y: 560, size: 120, col: KB.RED, stroke: 10 }, kya: 's3' },
   5: { bg: 'sunset', hero: { emoji: '🌫️', anim: 'bob' }, labels: [{ text: 'KINAARA THODA DHUNDHLA', at: 0.2, until: 's2' }],
        stamp: { text: 'UNESCO · 2010', at: 's2+0.3', y: 560, size: 96 } },

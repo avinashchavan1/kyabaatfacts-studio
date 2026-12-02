@@ -7,13 +7,13 @@ const PHOTOS = {  };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'yellow', hero: { emoji: '✋', anim: 'shake' }, card: true },
-  2: { bg: 'yellow', hero: { emoji: '🫲', anim: 'shake' }, hero2: { emoji: '🫱', anim: 'bob', at: 's2' }, labels: [{ text: 'DR DONALD UNGER', at: 0.2, until: 's2', fill: KB.Y }],
+  2: { bg: 'yellow', hero: { emoji: '🫲', anim: 'shake' }, hero2: { emoji: '🫱', anim: 'bob', at: 's2' }, labels: [{ text: 'DR DONALD UNGER', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'DAAYAN: KABHI NAHI!', at: 's2+0.3', y: 560, size: 76 } },
-  3: { bg: 'yellow', hero: { emoji: '🏆', anim: 'pulse' }, labels: [{ text: 'GATHIYA? DONO MEIN NAHI', at: 0.2, until: 's2', fill: KB.Y }],
+  3: { bg: 'yellow', hero: { emoji: '🏆', anim: 'pulse' }, labels: [{ text: 'GATHIYA? DONO MEIN NAHI', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'IG NOBEL · 2009', at: 's2+0.3', y: 560, size: 90 } },
-  4: { bg: 'yellow', hero: { emoji: '📊', anim: 'shake' }, labels: [{ text: '2011 · 215 LOG', at: 0.2, until: 's2', fill: KB.Y }],
+  4: { bg: 'yellow', hero: { emoji: '📊', anim: 'shake' }, labels: [{ text: '2011 · 215 LOG', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'GATHIYA UTNA HI!', at: 's2+0.3', y: 560, size: 84 }, kya: 's3' },
-  5: { bg: 'yellow', hero: { emoji: '🫧', anim: 'pulse' }, labels: [{ text: '"CHAT" = GAS KA BULBULA', at: 0.2, until: 's2', fill: KB.Y }],
+  5: { bg: 'yellow', hero: { emoji: '🫧', anim: 'pulse' }, labels: [{ text: '"CHAT" = GAS KA BULBULA', at: 0.2, until: 's2', fill: KB.W }],
        stamp: { text: 'PAR SOOJAN ZYAADA', at: 's2+0.3', y: 560, size: 76 } },
   6: { bg: 'yellow', hero: { emoji: '✋', anim: 'bob' }, labels: [{ text: 'GATHIYA? NAHI LAGTA', at: 0.2, until: 's2' }],
        stamp: { text: 'ZYAADA MAT KARO!', at: 's2+0.3', size: 84 } },
