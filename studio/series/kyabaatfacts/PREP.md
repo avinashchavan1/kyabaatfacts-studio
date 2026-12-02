@@ -107,7 +107,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R111 | Samundar khaara kyun hai, nadiyaan meethi kyun? | Aisa Kyun? | **prepared** (photos TODO: delta) |
 | R112 | USB banane wali team mein ek Indian - Ajay Bhatt | Kisne Banaya? | **prepared** (photos TODO: usb) |
 | R113 | Sugar cube jitna neutron star = 1 arab ton! | Antriksh | **prepared** (photos TODO: crab) |
-| R114 | Sher ki dhaariyan skin pe bhi hoti hain | Jaanwaron Ki Duniya | todo |
+| R114 | Sher ki dhaariyan skin pe bhi hoti hain | Jaanwaron Ki Duniya | **prepared** (photos TODO: tiger) |
 | R115 | Loktak: tairte huye islands aur floating national park | Desh Ke Ajoobe | from L01 |
 | R116 | Shave karne se baal ghane aate hain? | Myth or Fact? | todo |
 | R117 | Pet ka acid pet ko hi kyun nahi gala deta? | Sharir Ka Sach | todo |

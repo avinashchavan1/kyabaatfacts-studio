@@ -7,7 +7,7 @@ const PHOTOS = { shani: 'proof_shani.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
   1: { bg: 'sunset', hero: { emoji: '🏠', anim: 'shake' }, card: true },
-  2: { bg: 'sunset', proof: { key: 'shani', at: 0.3, len: 's2+1', label: 'ASLI · SHANI SHINGNAPUR', credit: '', focus: [0.5, 0.5], zoom: 1.2 },
+  2: { bg: 'sunset', proof: { key: 'shani', at: 0.3, len: 's2+1', label: 'ASLI · SHANI SHINGNAPUR', credit: 'K.Venkataramana · Wikimedia · CC0', focus: [0.5, 0.5], zoom: 1.2 },
        hero: { emoji: '🛕', anim: 'bob' }, labels: [{ text: 'AHMEDNAGAR, MAHARASHTRA', at: 's2+1', fill: KB.Y }] },
   3: { bg: 'sunset', hero: { emoji: '🔓', anim: 'shake' }, labels: [{ text: 'SHANI DEV KI RAKSHA (MAANYATA)', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'NA DARWAZE, NA TAALE!', at: 's2+0.3', y: 560, size: 72 } },

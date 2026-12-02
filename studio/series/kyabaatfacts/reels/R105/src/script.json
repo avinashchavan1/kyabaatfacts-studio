@@ -216,5 +216,14 @@
   "#India",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_shani.jpg",
+   "what": "The Shani temple at Shani Shingnapur",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=163249600",
+   "license": "CC0",
+   "credit": "K.Venkataramana / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }
