@@ -1,0 +1,228 @@
+{
+ "reel": "R124",
+ "title": "Jantar Mantar: pathar ki ghadi jo 2 second tak sahi time batati hai",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "UNESCO · jantarmantar.org · Wikipedia",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "UNESCO · jantarmantar.org · Wikipedia",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The Samrat Yantra at Jantar Mantar, Jaipur, built under Maharaja Sawai Jai Singh II in the 18th century",
+   "ref": "UNESCO; Wikipedia",
+   "sources": [
+    "https://whc.unesco.org/en/list/1338",
+    "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It is a giant sundial: a triangular gnomon casts its shadow on curved quadrant scales",
+   "ref": "jantarmantar.org",
+   "sources": [
+    "https://jantarmantar.org/learn/observatories/instruments/samrat/index.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It can give the time to an accuracy of about two seconds",
+   "ref": "jantarmantar.org; Sky at Night",
+   "sources": [
+    "https://jantarmantar.org/learn/observatories/instruments/samrat/index.html",
+    "https://www.skyatnightmagazine.com/space-science/jantar-mantar-jaipur"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The sun's penumbra can be up to ~30 mm wide, limiting practical precision",
+   "ref": "Wikipedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Inscribed as a UNESCO World Heritage Site in 2010",
+   "ref": "UNESCO",
+   "sources": [
+    "https://whc.unesco.org/en/decisions/3996",
+    "https://whc.unesco.org/en/list/1338"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "जयपुर में, पत्थर की एक विशाल घड़ी है! ना बैटरी, ना पुर्ज़े, और कहते हैं, ये दो सेकंड तक सही टाइम बताती है!",
+   "en": "In Jaipur, there's a giant clock made of stone. No battery, no gears, and it's said to tell time to within 2 seconds!",
+   "units": [
+    "[excited] जयपुर में, पत्थर की एक विशाल घड़ी है!",
+    "[amazed] ना बैटरी, ना पुर्ज़े, और कहते हैं, ये दो सेकंड तक सही टाइम बताती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "PATTHAR KI GHADI",
+     null
+    ],
+    [
+     "2 SECOND TAK SAHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है, सम्राट यंत्र, जयपुर के जंतर मंतर में. अठारहवीं सदी में, महाराजा सवाई जय सिंह द्वितीय ने बनवाया.",
+   "en": "It's the Samrat Yantra, at Jantar Mantar in Jaipur, built for Maharaja Sawai Jai Singh II in the 1700s.",
+   "units": [
+    "[curious] ये है, सम्राट यंत्र, जयपुर के जंतर मंतर में.",
+    "[curious] अठारहवीं सदी में, महाराजा सवाई जय सिंह द्वितीय ने बनवाया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "UNESCO · Wikipedia"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "ये एक बहुत बड़ी धूप-घड़ी है. एक विशाल तिकोनी दीवार की परछाईं, दोनों तरफ़ की घुमावदार पत्थर की पट्टियों पर पड़ती है!",
+   "en": "It's a huge sundial. A giant triangular wall casts a shadow on curved stone scales on both sides.",
+   "units": [
+    "[curious] ये एक बहुत बड़ी धूप-घड़ी है.",
+    "[excited] एक विशाल तिकोनी दीवार की परछाईं, दोनों तरफ़ की घुमावदार पत्थर की पट्टियों पर पड़ती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Jantar Mantar (jantarmantar.org)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "इतनी बड़ी होने से, परछाईं इतनी चलती है, कि छोटे-छोटे निशान पढ़े जा सकें... तो ये, लगभग दो सेकंड तक का समय बता सकती है! क्या बात है!",
+   "en": "Because it's so big, the shadow moves fast enough to read very small steps, so it can give time to about 2 seconds! Kya baat hai!",
+   "units": [
+    "[curious] इतनी बड़ी होने से, परछाईं इतनी चलती है, कि छोटे-छोटे निशान पढ़े जा सकें...",
+    "[amazed] तो ये, लगभग दो सेकंड तक का समय बता सकती है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "jantarmantar.org · Sky at Night",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "सच कहें तो, परछाईं का किनारा थोड़ा धुँधला होता है, तो इतना सटीक पढ़ना आसान नहीं. फिर भी कमाल है! और दो हज़ार दस से, ये यूनेस्को वर्ल्ड हेरिटेज साइट है.",
+   "en": "To be honest, the sun's shadow edge is a bit blurry, so reading it that precisely isn't easy. But it's still amazing. And since 2010, it's a UNESCO World Heritage Site.",
+   "units": [
+    "[serious] सच कहें तो, परछाईं का किनारा थोड़ा धुँधला होता है, तो इतना सटीक पढ़ना आसान नहीं.",
+    "[excited] फिर भी कमाल है! और दो हज़ार दस से, ये यूनेस्को वर्ल्ड हेरिटेज साइट है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · UNESCO"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो जयपुर की, लगभग तीन सौ साल पुरानी पत्थर की घड़ी... आज भी सूरज से टाइम बताती है!",
+   "en": "So a 300-year-old stone clock in Jaipur... still tells time with the sun!",
+   "units": [
+    "[playfully] तो जयपुर की, लगभग तीन सौ साल पुरानी पत्थर की घड़ी...",
+    "[excited] आज भी सूरज से टाइम बताती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] जयपुर में, पत्थर की एक विशाल घड़ी है, जो दो सेकंड तक सही टाइम बताती है!",
+   "en": "A stone clock accurate to 2 seconds!",
+   "card": [
+    "PATTHAR KI GHADI",
+    "2 SECOND TAK SAHI!"
+   ]
+  },
+  {
+   "hi": "[curious] तीन सौ साल पुरानी घड़ी, ना बैटरी, ना पुर्ज़े, फिर भी चलती है!",
+   "en": "A 300-year-old clock with no battery!",
+   "card": [
+    "300 SAAL PURAANI",
+    "GHADI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "PATTHAR KI GHADI",
+  "stamp": "2 SECOND TAK SAHI!",
+  "line": "Jantar Mantar, Jaipur",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Royal Rajasthani underscore: ticking clock percussion blended with dholak and a sarangi melody, regal and curious under the setup, a bright sunlit lift at the '2 seconds' reveal around 27 seconds, a thoughtful honest beat, then proud and rhythmic for the loop. No vocals."
+ },
+ "avoid": [
+  "'world's largest sundial' as fact",
+  "exact height",
+  "exact construction years"
+ ],
+ "verify_note": "Samrat Yantra, Jai Singh II, sundial design, ~2 s accuracy with penumbra caveat, UNESCO 2010 (UNESCO, jantarmantar.org, Sky at Night, Wikipedia).",
+ "caption": "Jaipur mein patthar ki ek vishaal ghadi hai! Na battery, na purze, aur kehte hain yeh 2 second tak sahi time bataati hai ⏱️\n\nYeh hai Samrat Yantra, Jantar Mantar mein, Maharaja Sawai Jai Singh II ne 1700s mein banwaaya. Ek vishaal tikoni deewaar ki parchhaain ghumaavdaar patthar ki pattiyon par padti hai. Itni badi hone se lagbhag 2 second tak ka samay padha ja sakta hai! (Sach: parchhaain ka kinaara thoda dhundhla hota hai.) 2010 se UNESCO World Heritage Site.\n\nSources: UNESCO, jantarmantar.org, Sky at Night, Wikipedia.\n\nComment karo: tum Jantar Mantar gaye ho? 👇",
+ "youtube_title": "Patthar Ki Ghadi Jo 2 Second Tak Sahi! ⏱️ Jantar Mantar | Kya Baat Facts #Shorts",
+ "comment_prompt": "Jantar Mantar gaye ho? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#JantarMantar",
+  "#Jaipur",
+  "#Rajasthan",
+  "#HindiFacts"
+ ],
+ "media": []
+}
