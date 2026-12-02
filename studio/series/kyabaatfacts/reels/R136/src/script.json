@@ -1,0 +1,227 @@
+{
+ "reel": "R136",
+ "title": "Takshashila: duniya ki sabse purani universities mein se ek",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia · Wikipedia (Taxila) · Wikipedia (University of ancient Taxila)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia · Wikipedia (Taxila) · Wikipedia (University of an",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Itihaas Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Taxila (Takshashila) was an ancient city of Gandhara; its ruins are near Islamabad, Pakistan",
+   "ref": "Wikipedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taxila"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Jatakas describe it as a great centre of learning with world-famous teachers",
+   "ref": "Wikipedia (Taxila)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taxila"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Chanakya is said to have studied and taught at Taxila",
+   "ref": "Wikipedia (University of ancient Taxila)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_of_Taxila"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Scholars disagree whether it was a 'university' in the modern sense",
+   "ref": "Wikipedia (University of ancient Taxila)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_of_Taxila"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "UNESCO World Heritage Site since 1980",
+   "ref": "Wikipedia; UNESCO",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Taxila",
+    "https://whc.unesco.org/en/list/139"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "ऑक्सफ़र्ड से बहुत पहले, तक्षशिला था! दूर-दूर से विद्यार्थी, यहाँ पढ़ने आते थे. पर क्या ये सच में, यूनिवर्सिटी था?",
+   "en": "Long before Oxford, there was Takshashila. Students travelled from far away to study there. But was it really a university?",
+   "units": [
+    "[excited] ऑक्सफ़र्ड से बहुत पहले, तक्षशिला था! दूर-दूर से विद्यार्थी, यहाँ पढ़ने आते थे.",
+    "[curious] पर क्या ये सच में, यूनिवर्सिटी था?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "TAKSHASHILA",
+     null
+    ],
+    [
+     "SABSE PURAANI UNIVERSITY?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "तक्षशिला, यानी टैक्सिला, गांधार राज्य का एक प्राचीन शहर था. आज इसके खंडहर, पाकिस्तान में, इस्लामाबाद के पास हैं.",
+   "en": "Takshashila, or Taxila, was an ancient city of the Gandhara kingdom. Today its ruins are near Islamabad, in Pakistan.",
+   "units": [
+    "[curious] तक्षशिला, यानी टैक्सिला, गांधार राज्य का एक प्राचीन शहर था.",
+    "[curious] आज इसके खंडहर, पाकिस्तान में, इस्लामाबाद के पास हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Britannica (via Wikipedia)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "प्राचीन बौद्ध कहानियाँ, जातक कथाएँ, इसे शिक्षा का बड़ा केंद्र बताती हैं... जहाँ दुनिया भर में मशहूर गुरु थे!",
+   "en": "Ancient Buddhist stories, the Jatakas, describe it as a great centre of learning, with world-famous teachers.",
+   "units": [
+    "[curious] प्राचीन बौद्ध कहानियाँ, जातक कथाएँ, इसे शिक्षा का बड़ा केंद्र बताती हैं...",
+    "[excited] जहाँ दुनिया भर में मशहूर गुरु थे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Taxila)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "कहा जाता है, मौर्य साम्राज्य के रणनीतिकार चाणक्य ने भी... यहीं पढ़ाई की, और पढ़ाया भी! क्या बात है!",
+   "en": "Even Chanakya, the strategist behind the Maurya Empire, is said to have studied and taught there! Kya baat hai!",
+   "units": [
+    "[curious] कहा जाता है, मौर्य साम्राज्य के रणनीतिकार चाणक्य ने भी...",
+    "[amazed] यहीं पढ़ाई की, और पढ़ाया भी!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (University of ancient Taxila)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर सच कहें तो, इतिहासकार 'यूनिवर्सिटी' शब्द पर बहस करते हैं. लगता है, गुरु अपने-अपने शिष्यों को पढ़ाते थे, नालंदा जैसे एक संगठित कैंपस में नहीं.",
+   "en": "But honestly, historians debate the word 'university'. Teachers seem to have taught students on their own, not in one organised campus like Nalanda.",
+   "units": [
+    "[serious] पर सच कहें तो, इतिहासकार 'यूनिवर्सिटी' शब्द पर बहस करते हैं.",
+    "[curious] लगता है, गुरु अपने-अपने शिष्यों को पढ़ाते थे, नालंदा जैसे एक संगठित कैंपस में नहीं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (University of ancient Taxila)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ अस्सी से, टैक्सिला यूनेस्को वर्ल्ड हेरिटेज साइट है. यूनिवर्सिटी हो या नहीं, ये दुनिया की बड़ी शिक्षा-भूमियों में से एक था!",
+   "en": "Since 1980, Taxila is a UNESCO World Heritage Site. University or not... it was one of the world's great places of learning!",
+   "units": [
+    "[curious] उन्नीस सौ अस्सी से, टैक्सिला यूनेस्को वर्ल्ड हेरिटेज साइट है.",
+    "[excited] यूनिवर्सिटी हो या नहीं, ये दुनिया की बड़ी शिक्षा-भूमियों में से एक था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · UNESCO"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] ऑक्सफ़र्ड से बहुत पहले, तक्षशिला था! पर क्या ये यूनिवर्सिटी था?",
+   "en": "Long before Oxford, there was Takshashila!",
+   "card": [
+    "TAKSHASHILA",
+    "SABSE PURAANI UNIVERSITY?"
+   ]
+  },
+  {
+   "hi": "[curious] चाणक्य ने कहाँ पढ़ाई की थी? जवाब है, तक्षशिला!",
+   "en": "Where did Chanakya study? Takshashila!",
+   "card": [
+    "CHANAKYA KAHAN",
+    "PADHE THE?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "TAKSHASHILA",
+  "stamp": "SABSE PURAANI UNIVERSITY?",
+  "line": "What historians say",
+  "badge": "ITIHAAS KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Ancient scholarly underscore: soft sitar and tanpura, gentle chanting-like pads (no words), wise and curious under the setup, a bright lift at the 'Chanakya studied here' reveal around 25 seconds, a thoughtful dip for the debate, then warm and proud for the loop. No vocals."
+ },
+ "avoid": [
+  "'world's first university' as fact",
+  "student counts",
+  "Panini claims"
+ ],
+ "verify_note": "Gandhara city near Islamabad, Jataka centre of learning, Chanakya (said to), 'university' debate, UNESCO 1980 (Wikipedia, UNESCO).",
+ "caption": "Oxford se bahut pehle Takshashila tha! Door-door se vidyaarthi yahan padhne aate the. Par kya yeh sach mein university tha? 🎓\n\nTakshashila (Taxila) Gandhara ka praacheen shehar tha; aaj iske khandahar Pakistan mein Islamabad ke paas hain. Jaatak kathaayein ise shiksha ka bada kendra bataati hain, aur kaha jaata hai Chanakya ne bhi yahan padhaai ki aur padhaaya! Par itihaaskaar \"university\" shabd par bahas karte hain: guru apne-apne shishyon ko padhaate the. 1980 se UNESCO World Heritage Site.\n\nSources: Wikipedia, UNESCO.\n\nComment karo: Takshashila ya Nalanda, pehle kaunsa suna tha? 👇",
+ "youtube_title": "Takshashila: Sabse Puraani University? 🎓 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Takshashila ya Nalanda? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ItihaasKeRaaz",
+  "#Takshashila",
+  "#Taxila",
+  "#Chanakya",
+  "#HindiFacts"
+ ],
+ "media": []
+}

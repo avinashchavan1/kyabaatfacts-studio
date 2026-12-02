@@ -129,7 +129,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R133 | Rajendra Chola: the Indian king whose navy crossed the sea | Itihaas Ke Raaz | **prepared** (photos TODO: temple) |
 | R134 | Rani ki Vav: ₹100 ke note wali baori | Desh Ke Ajoobe | **prepared** (photos TODO: vav) |
 | R135 | Shuturmurg ret mein sar chhupata hai? | Myth or Fact? | **prepared** (photos TODO: ostrich) |
-| R136 | Takshashila: duniya ki sabse purani universities mein se ek | Itihaas Ke Raaz | todo |
+| R136 | Takshashila: duniya ki sabse purani universities mein se ek | Itihaas Ke Raaz | **prepared** (photos TODO: taxila) |
 | R137 | Barren Island: India ka ikloota active jwalamukhi | Desh Ke Ajoobe | todo |
 | R138 | Insaan ke sirf 5 senses hain? | Myth or Fact? | todo |
 | R139 | Ek company jiske paas apni army thi - East India Company | Itihaas Ke Raaz | todo |
