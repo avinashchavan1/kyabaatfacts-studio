@@ -215,5 +215,14 @@
   "#GNH",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_dzong.jpg",
+   "what": "Punakha Dzong, Bhutan",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=71971026",
+   "license": "CC BY-SA 4.0",
+   "credit": "Bernard Gagnon / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
 }

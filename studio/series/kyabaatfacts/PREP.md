@@ -72,11 +72,11 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R076 | Wi-Fi ka 'Fi' kisi cheez ka short form nahi hai! | Tech Ka Jaadu | **prepared** (no photos: logos are trademarks) |
 | R077 | Paani mein ungliyan sikud kyun jaati hain? | Sharir Ka Sach | **prepared** (art done) |
 | R078 | Sher Shah Suri: 5 saal ka raja, sadiyon ki virasat | Itihaas Ke Raaz | **prepared** (art done) |
-| R079 | Mariana Trench mein Everest daal do, phir bhi upar 2 km paani! | Duniya Ke Record | **prepared** (photos TODO: trieste) |
+| R079 | Mariana Trench mein Everest daal do, phir bhi upar 2 km paani! | Duniya Ke Record | **prepared** (art done) |
 | R080 | Machhar kuch logon ko zyada kyun kaatte hain? | Aisa Kyun? | **prepared** (no photos needed) |
 | R081 | Duniya ka pehla paper money - China | Kisne Banaya? | **prepared** (art done) |
 | R082 | Aryabhata ne 1,500 saal pehle bataya ki dharti ghoomti hai | Antriksh | **prepared** (no photos) |
-| R083 | Bhutan sirf GDP nahi, khushi bhi naapta hai | Ajeeb Duniya | **prepared** (photos TODO: dzong) |
+| R083 | Bhutan sirf GDP nahi, khushi bhi naapta hai | Ajeeb Duniya | **prepared** (art done) |
 | R084 | Gulab jamun mein na gulab, na jamun! | Khaane Ka Itihaas | **prepared** (photos TODO: jamun) |
 | R085 | Gaana dimaag mein atak kyun jaata hai? (earworm) | Dimaag Ka Khel | **prepared** (no photos needed) |
 | R086 | Blue whale: duniya ka sabse bada jaanwar, kabhi ka bhi | Samundar Ke Raaz | **prepared** (art done) |

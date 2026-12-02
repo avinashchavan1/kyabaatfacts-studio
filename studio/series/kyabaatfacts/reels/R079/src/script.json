@@ -220,5 +220,14 @@
   "#Everest",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_trieste.jpg",
+   "what": "Bathyscaphe Trieste",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=209622",
+   "license": "Public domain",
+   "credit": "Unknown authorUnknown author / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
 }

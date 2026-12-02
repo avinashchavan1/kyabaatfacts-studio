@@ -11,7 +11,7 @@ const VIS = {
        stamp: { text: 'KHUSHI > GDP!', at: 's2+0.6', y: 560, size: 96 } },
   3: { bg: 'sky', hero: { emoji: '📜', anim: 'bob' }, labels: [{ text: 'BHUTAN KA SAMVIDHAAN · 2008', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'KHUSHI = SARKAAR KA LAKSHYA', at: 's2+0.3', y: 560, size: 58 } },
-  4: { bg: 'sky', proof: { key: 'dzong', at: 0.3, len: 's2', label: 'ASLI · BHUTAN', credit: '', focus: [0.5, 0.5], zoom: 1.3 },
+  4: { bg: 'sky', proof: { key: 'dzong', at: 0.3, len: 's2', label: 'ASLI · BHUTAN', credit: 'Bernard Gagnon · Wikimedia · CC BY-SA 4.0', focus: [0.5, 0.5], zoom: 1.3 },
        hero: { emoji: '📋', anim: 'pulse' }, list: { items: ['SEHAT · PADHAAI', 'SAMAY · SAMAAJ', 'PARYAAVARAN ...'], at: 's2', gap: 0.7, y: 380 }, kya: 's3' },
   5: { bg: 'sky', hero: { emoji: '⚖️', anim: 'bob' }, labels: [{ text: 'GDP BHI NAAPTA HAI', at: 0.2, until: 's2', fill: KB.Y }],
        stamp: { text: 'KHUSHI BHI TAULI JAATI!', at: 's2+0.3', y: 560, size: 66 } },
