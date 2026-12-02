@@ -215,5 +215,14 @@
   "#Science",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_owl.jpg",
+   "what": "An owl",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=831189",
+   "license": "CC BY-SA 3.0",
+   "credit": "Dominic Schulz -&gt; flamedominic@web.de / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
 }
