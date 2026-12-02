@@ -1,0 +1,222 @@
+{
+ "reel": "R134",
+ "title": "Rani ki Vav: Rs 100 ke note wali baori",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia · UNESCO",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia · UNESCO",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Rani ki Vav is a stepwell in Patan, Gujarat, on the Saraswati; it is on the reverse of the lavender Rs 100 note (from 2018)",
+   "ref": "Wikipedia; Business Standard",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "https://en.wikipedia.org/wiki/Indian_100-rupee_note",
+    "https://business-standard.com/article/current-affairs/all-you-need-to-know-about-rani-ki-vav-photos-the-motif-of-new-rs-100-banknote-118072000441_1.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Built in the 11th century as a memorial to a king; traditionally credited to Queen Udayamati",
+   "ref": "UNESCO; Atlas Obscura",
+   "sources": [
+    "https://whc.unesco.org/en/list/922/",
+    "https://www.atlasobscura.com/places/rani-ki-vav"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Flooded and silted by the Saraswati; revealed by excavations in the 1940s; restored 1981-87",
+   "ref": "UNESCO; Wikipedia",
+   "sources": [
+    "https://whc.unesco.org/en/list/922/",
+    "https://en.wikipedia.org/wiki/Rani_ki_Vav"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "More than 500 principal and over 1,000 minor sculptures; UNESCO World Heritage Site since 2014",
+   "ref": "Wikipedia; UNESCO",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "https://whc.unesco.org/en/list/922/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "सौ रुपये का लैवेंडर नोट निकालो, और पलटो! ये एक असली जगह है, जो सदियों तक, मिट्टी में दबी रही!",
+   "en": "Take out a lavender 100-rupee note and flip it over. That's a real place, and it was buried under mud for centuries!",
+   "units": [
+    "[excited] सौ रुपये का लैवेंडर नोट निकालो, और पलटो!",
+    "[amazed] ये एक असली जगह है, जो सदियों तक, मिट्टी में दबी रही!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "100 RUPAYE KE NOTE PE",
+     null
+    ],
+    [
+     "YEH KAHAN HAI?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है, रानी की वाव, गुजरात के पाटन में, सरस्वती नदी के किनारे. दो हज़ार अठारह में, ये सौ रुपये के नए नोट पर आई.",
+   "en": "It's Rani ki Vav, the Queen's Stepwell, in Patan, Gujarat, on the banks of the Saraswati river. It appeared on the new 100-rupee note in 2018.",
+   "units": [
+    "[curious] ये है, रानी की वाव, गुजरात के पाटन में, सरस्वती नदी के किनारे.",
+    "[curious] दो हज़ार अठारह में, ये सौ रुपये के नए नोट पर आई."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Business Standard"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "ग्यारहवीं सदी में, एक राजा की याद में बनी. परंपरा के अनुसार, इसे रानी उदयमती ने बनवाया.",
+   "en": "It was built in the 11th century as a memorial to a king. Tradition credits Queen Udayamati with building it.",
+   "units": [
+    "[curious] ग्यारहवीं सदी में, एक राजा की याद में बनी.",
+    "[curious] परंपरा के अनुसार, इसे रानी उदयमती ने बनवाया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "UNESCO · Atlas Obscura"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "बाद में, सरस्वती की बाढ़ ने इसे गाद से भर दिया. और ये छुपी रही, उन्नीस सौ चालीस के दशक की खुदाई तक! क्या बात है!",
+   "en": "Later, the Saraswati flooded it and filled it with silt. It stayed hidden until excavations in the 1940s! Kya baat hai!",
+   "units": [
+    "[serious] बाद में, सरस्वती की बाढ़ ने इसे गाद से भर दिया.",
+    "[amazed] और ये छुपी रही, उन्नीस सौ चालीस के दशक की खुदाई तक!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "UNESCO · Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "अंदर, पाँच सौ से ज़्यादा बड़ी मूर्तियाँ, और हज़ार से ज़्यादा छोटी! दो हज़ार चौदह से, ये यूनेस्को वर्ल्ड हेरिटेज साइट है.",
+   "en": "Inside are more than 500 main sculptures, and over a thousand smaller ones. Since 2014, it's a UNESCO World Heritage Site.",
+   "units": [
+    "[excited] अंदर, पाँच सौ से ज़्यादा बड़ी मूर्तियाँ, और हज़ार से ज़्यादा छोटी!",
+    "[curious] दो हज़ार चौदह से, ये यूनेस्को वर्ल्ड हेरिटेज साइट है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · UNESCO"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो तुम्हारे बटुए की वो तस्वीर... कभी मिट्टी में दबी थी!",
+   "en": "So that picture in your wallet... was once buried under mud!",
+   "units": [
+    "[playfully] तो तुम्हारे बटुए की वो तस्वीर...",
+    "[excited] कभी मिट्टी में दबी थी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] सौ रुपये का नोट पलटो! ये असली जगह, सदियों तक मिट्टी में दबी रही!",
+   "en": "The place on the Rs 100 note was buried for centuries!",
+   "card": [
+    "100 RUPAYE KE NOTE PE",
+    "YEH KAHAN HAI?"
+   ]
+  },
+  {
+   "hi": "[curious] एक बावड़ी, जो सदियों तक, पूरी मिट्टी में छुपी रही!",
+   "en": "A stepwell hidden under mud for centuries!",
+   "card": [
+    "EK BAAVDI",
+    "SADIYON TAK CHHUPI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "100 RUPAYE KE NOTE PE",
+  "stamp": "YEH KAHAN HAI?",
+  "line": "Rani ki Vav, Patan",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Elegant Gujarati heritage underscore: santoor and soft dholak, echoing water drips like a deep well, a sense of discovery under the setup, a shimmering revelatory lift at the 'hidden until the 1940s' reveal around 28 seconds, graceful and proud for the loop. No vocals."
+ },
+ "avoid": [
+  "rupee symbol on screen",
+  "'seven storeys' (unverified)",
+  "banknote images"
+ ],
+ "verify_note": "Patan, Rs 100 note 2018, 11th c. memorial, Udayamati (tradition), flood/silt, 1940s excavation, 500+ sculptures, UNESCO 2014 (Wikipedia, Business Standard, UNESCO, Atlas Obscura).",
+ "caption": "100 rupaye ka lavender note nikaalo aur palto! Yeh ek asli jagah hai, jo sadiyon tak mitti mein dabi rahi 🪜\n\nYeh hai Rani ki Vav, Patan (Gujarat), Saraswati nadi ke kinaare. 11vi sadi mein ek raja ki yaad mein bani, parampara ke anusaar Rani Udayamati ne banwaayi. Baadh ne ise gaad se bhar diya, aur yeh 1940s ki khudaai tak chhupi rahi! Andar 500+ badi moortiyaan. 2014 se UNESCO World Heritage, aur 2018 se 100 rupaye ke note par.\n\nSources: Wikipedia, Business Standard, UNESCO, Atlas Obscura.\n\nComment karo: tumne apne note par yeh dekha tha? 👇",
+ "youtube_title": "100 Rupaye Ke Note Wali Baori! Rani Ki Vav 🪜 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Note par dekha tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#RaniKiVav",
+  "#Gujarat",
+  "#Patan",
+  "#HindiFacts"
+ ],
+ "media": []
+}

@@ -127,7 +127,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R131 | Chewing gum 7 saal pet mein rehti hai? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R132 | Tumhara dil roz lagbhag 1 lakh baar dhadakta hai | Sharir Ka Sach | **prepared** (no photos: drawn art) |
 | R133 | Rajendra Chola: the Indian king whose navy crossed the sea | Itihaas Ke Raaz | **prepared** (photos TODO: temple) |
-| R134 | Rani ki Vav: ₹100 ke note wali baori | Desh Ke Ajoobe | todo |
+| R134 | Rani ki Vav: ₹100 ke note wali baori | Desh Ke Ajoobe | **prepared** (photos TODO: vav) |
 | R135 | Shuturmurg ret mein sar chhupata hai? | Myth or Fact? | todo |
 | R136 | Takshashila: duniya ki sabse purani universities mein se ek | Itihaas Ke Raaz | todo |
 | R137 | Barren Island: India ka ikloota active jwalamukhi | Desh Ke Ajoobe | todo |
