@@ -135,7 +135,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R139 | Ek company jiske paas apni army thi - East India Company | Itihaas Ke Raaz | **prepared** (art done) |
 | R140 | Konark ke pahiye: kya ye ghadi hain? | Desh Ke Ajoobe | **prepared** (art done) |
 | R141 | Cheeni bachchon ko hyper banati hai? | Myth or Fact? | **prepared** (no photos: drawn art) |
-| R142 | Rani Lakshmibai: 1857 ki sherni | Itihaas Ke Raaz | **prepared** (photos TODO: fort) |
+| R142 | Rani Lakshmibai: 1857 ki sherni | Itihaas Ke Raaz | **prepared** |
 | R143 | Dinosaurs aur insaan saath rehte the? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R144 | Chanakya vs Nanda: one insult that changed history | Itihaas Ke Raaz | **prepared** (no photos: no authentic portraits; drawn art) |
 | R145 | Konark mein chumbak tha? | Myth or Fact? | **prepared** (art done) |

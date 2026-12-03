@@ -3,7 +3,7 @@ const KB_SAFE = true;                                   // safe-zone layout (the
 const KB_MOTION = true;                                 // motion kit
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
 const CAT = { label: 'DESH KE AJOOBE', col: '#E8743B' };
-const PHOTOS = { barren: 'proof_barren.jpg', vav: 'proof_vav.jpg', samrat: 'proof_samrat.jpg', pillar: 'proof_pillar.jpg', kailasa: 'proof_kailasa_top.jpg', scarp: 'proof_kailasa_scarp.jpg', loktak: 'proof_loktak.jpg', lonar: 'proof_lonar.jpg', bridge: 'proof_bridge.jpg', baori: 'proof_baori.jpg' };
+const PHOTOS = { barren: 'proof_barren.jpg', vav: 'proof_vav.jpg', samrat: 'proof_samrat.jpg', pillar: 'proof_pillar.jpg', kailasa: 'proof_kailasa_top.jpg', scarp: 'proof_kailasa_scarp.jpg', loktak: 'proof_loktak.jpg', lonar: 'proof_lonar.jpg', bridge: 'proof_bridge.jpg', baori: 'proof_baori.jpg', tunga: 'proof_tunga.jpg' };
 function buildScenes() { return kbAutoScenes(); }
 // big countdown number sticker (drawn, top of the hero area)
 function l01Num(n) { return (c, u, t) => { const q = kbPop(u, 0.05, 0.45); if (q <= 0) return; c.save(); c.translate(330, 960); c.rotate(-0.08 + Math.sin(t * 2) * 0.03); c.scale(q * 0.72, q * 0.72);
@@ -14,7 +14,7 @@ const VIS = {
   1: { bg: 'yellow', hero: { emoji: ['🗣️', '🏝️', '🛕'], anim: 'bob', y: 1040 }, card: true },
   2: { bg: 'yellow', hero: { emoji: '📚', anim: 'shake' }, labels: [{ text: 'SCHOOL BOOKS MEIN NAHI!', at: 0.2, until: 's2' }], big: { text: '10 → 1', at: 's2+0.2', y: 600, size: 150, col: KB.RED, stroke: 10 } },
   // #10 Mattur
-  3: NUM(10, { bg: 'yellow', hero: { emoji: '🏡', anim: 'bob' }, card: true }),
+  3: NUM(10, { bg: 'yellow', hero: { emoji: '🏡', anim: 'bob' }, card: true, proof: { key: 'tunga', at: 1.6, len: 4.2, label: 'ASLI · TUNGA NADI, SHIVAMOGGA', credit: 'Ashwatham · Wikimedia · public domain', focus: [0.5, 0.6], zoom: 1.15 } }),
   4: { bg: 'yellow', hero: { emoji: '🗣️', anim: 'pulse' }, labels: [{ text: 'GHAR KI BHASHA: SANKETHI', at: 0.2, until: 's2', fill: KB.W }], stamp: { text: '1980s: SANSKRIT SHURU!', at: 's2+0.2', y: 520, size: 80 } },
   5: { bg: 'yellow', hero: { emoji: ['🏡', '🌊', '🏡'], anim: 'bob' }, labels: [{ text: 'HOSAHALLI · NADI KE PAAR', at: 0.2, until: 's2', fill: KB.W }], stamp: { text: 'GAMAKA: GAAKAR KAHAANI', at: 's2+0.2', y: 520, size: 70 } },
   6: { bg: 'yellow', hero: { emoji: '📜', anim: 'bob' }, hero2: { emoji: '🤔', at: 's2', anim: 'shake' }, big: { text: '30+ PROFESSORS!', at: 0.4, until: 's2', y: 560, size: 100, col: KB.RED, stroke: 10 },

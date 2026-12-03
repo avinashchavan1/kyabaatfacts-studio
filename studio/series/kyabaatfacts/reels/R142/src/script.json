@@ -218,5 +218,14 @@
   "#1857",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_fort.jpg",
+   "what": "Jhansi fort walls, Uttar Pradesh",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=122602973",
+   "license": "CC BY-SA 4.0",
+   "credit": "Bangakhiladi / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }
