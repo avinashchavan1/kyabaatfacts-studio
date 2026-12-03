@@ -188,6 +188,19 @@ script = {
   "hashtags": ["#KyaBaatFacts", "#IndiaFacts", "#Hindi", "#WondersOfIndia", "#Travel"],
   "thumbnail": {"hook": "10 WONDERS", "stamp": "NOBODY TOLD YOU!", "line": "Desh Ke Ajoobe", "badge": "DESH KE AJOOBE"},
 }
+# ---- media (every photo on screen, with source + licence; reused ones come from the reels they were found for) ----
+def _reuse(rid, fname, shot):
+    for m in json.load(open(os.path.join(HERE, "..", "..", "reels", rid, "src", "script.json"))).get("media", []):
+        if m["file"].endswith(fname): return {**m, "file": "src/" + fname, "shot": shot}
+    raise SystemExit(f"no media record for {fname} in {rid}")
+script["media"] = [
+    _reuse("R137", "proof_barren.jpg", 8), _reuse("R134", "proof_vav.jpg", 14), _reuse("R124", "proof_samrat.jpg", 17),
+    _reuse("R010", "proof_pillar.jpg", 27), _reuse("R004", "proof_kailasa_top.jpg", 29),
+    {"file": "src/proof_loktak.jpg", "what": "Loktak Lake, Manipur, from orbit (ASTER, 19 Mar 2018): phumdis visible", "source": "https://images.nasa.gov/details/PIA22369", "license": "public domain", "credit": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team", "shot": 10},
+    {"file": "src/proof_lonar.jpg", "what": "Lonar crater, Maharashtra, aerial/satellite view", "source": "https://commons.wikimedia.org/w/index.php?curid=30193751", "license": "public domain", "credit": "NASA", "shot": 19},
+    {"file": "src/proof_bridge.jpg", "what": "Double-decker living root bridge, Meghalaya, Dec 2011 (cropped)", "source": "https://commons.wikimedia.org/w/index.php?curid=18808200", "license": "CC BY 2.0", "credit": "Vinayak Hegde", "shot": 22},
+    {"file": "src/proof_baori.jpg", "what": "Chand Baori stepwell, Abhaneri (2018)", "source": "https://commons.wikimedia.org/w/index.php?curid=162275373", "license": "CC BY 4.0", "credit": "Gerd Eichmann", "shot": 25},
+]
 json.dump(script, open(os.path.join(HERE, "src", "script.json"), "w"), ensure_ascii=False, indent=1)
 chars = sum(len(u) for s in S for u in s["units"])
 print("L01 script:", len(S), "shots,", chars, "narration chars (x2 takes =", chars * 2, ")")

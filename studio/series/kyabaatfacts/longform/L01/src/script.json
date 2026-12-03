@@ -1230,5 +1230,79 @@
   "stamp": "NOBODY TOLD YOU!",
   "line": "Desh Ke Ajoobe",
   "badge": "DESH KE AJOOBE"
- }
+ },
+ "media": [
+  {
+   "file": "src/proof_barren.jpg",
+   "what": "Barren Island, Andaman Sea, seen from Space Shuttle Endeavour (STS-67)",
+   "source": "https://images.nasa.gov/details/sts067-721a-052",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 8
+  },
+  {
+   "file": "src/proof_vav.jpg",
+   "what": "Rani ki Vav, Patan",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=31340661",
+   "license": "CC BY-SA 3.0",
+   "credit": "Bernard Gagnon / Wikimedia Commons",
+   "shot": 14
+  },
+  {
+   "file": "src/proof_samrat.jpg",
+   "what": "Vrihat Samrat Yantra, Jaipur",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=32829508",
+   "license": "CC BY-SA 3.0",
+   "credit": "Sujay25 / Wikimedia Commons",
+   "shot": 17
+  },
+  {
+   "file": "src/proof_pillar.jpg",
+   "what": "Delhi Iron Pillar framed in the Quwwat-ul-Islam arch (cropped, no people)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=146843829",
+   "license": "CC BY-SA 4.0",
+   "credit": "03Ani03 / Wikimedia Commons",
+   "shot": 27
+  },
+  {
+   "file": "src/proof_kailasa_top.jpg",
+   "what": "Kailasa temple (Ellora cave 16) seen from the top of the rock",
+   "source": "https://www.flickr.com/photos/arianzwegers/6360162391",
+   "license": "CC BY 2.0",
+   "credit": "Arian Zwegers / Flickr",
+   "shot": 29
+  },
+  {
+   "file": "src/proof_loktak.jpg",
+   "what": "Loktak Lake, Manipur, from orbit (ASTER, 19 Mar 2018): phumdis visible",
+   "source": "https://images.nasa.gov/details/PIA22369",
+   "license": "public domain",
+   "credit": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+   "shot": 10
+  },
+  {
+   "file": "src/proof_lonar.jpg",
+   "what": "Lonar crater, Maharashtra, aerial/satellite view",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=30193751",
+   "license": "public domain",
+   "credit": "NASA",
+   "shot": 19
+  },
+  {
+   "file": "src/proof_bridge.jpg",
+   "what": "Double-decker living root bridge, Meghalaya, Dec 2011 (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=18808200",
+   "license": "CC BY 2.0",
+   "credit": "Vinayak Hegde",
+   "shot": 22
+  },
+  {
+   "file": "src/proof_baori.jpg",
+   "what": "Chand Baori stepwell, Abhaneri (2018)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=162275373",
+   "license": "CC BY 4.0",
+   "credit": "Gerd Eichmann",
+   "shot": 25
+  }
+ ]
 }

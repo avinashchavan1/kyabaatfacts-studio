@@ -252,11 +252,11 @@ kbFact = function (c, u, F, y = 330, at = 0.2, col = KB.RED) {
 kbProof = function (c, key, u, at, len, label, credit, rot, o) {
   if (!KB_S()) return _kbProof0(c, key, u, at, len, label, credit, rot, o);
   // dim the WHOLE frame here, outside the 0.72 scale (inside it the dimming shrank into a grey box around the photo)
-  if (KB_IMG[key] && u >= at && u <= at + len) {
+  if (!KB_WIDE && KB_IMG[key] && u >= at && u <= at + len) {   // wide: the 16:9 wrapper dims the full frame
     const q = Math.min(backOut(map(u, at, at + 0.3)), 1) * (1 - easeOut(map(u, at + len - 0.25, at + len)));
     c.save(); c.fillStyle = rgba(KB.INK, Math.min(1, q * 1.4)); c.fillRect(0, 0, W, H); c.restore();
   }
-  c.save(); c.translate(540, 860); c.scale(0.72, 0.72); c.translate(-540, -860); c._kbNoDim = true;
+  const ps = KB_WIDE ? 0.8 : 0.72; c.save(); c.translate(540, 860); c.scale(ps, ps); c.translate(-540, -860); c._kbNoDim = true;
   let r; try { r = _kbProof0(c, key, u, at, len, label, credit, rot, o); } finally { c._kbNoDim = false; c.restore(); }
   return r;
 };
@@ -360,7 +360,7 @@ function FX_UI(c, sh, u, t, i, TL) {
 // (frame = tall*0.8 + (528, -180)); the background fills the whole width, logo + badge sit top-left, subtitles below (engine, y 958).
 // Derived reels are made as normal tall reels from the same VIS + recorded beats.
 const KB_WIDE = typeof FRAME_ !== 'undefined' && FRAME_ === 'wide';
-const KB_WM = { s: 0.8, ax: 960 - 540 * 0.8, ay: 60 - 300 * 0.8 };
+const KB_WM = { s: 0.8, ax: 960 - 540 * 0.8, ay: 100 - 300 * 0.8 };
 // wraps post.ui so a tall-layout UI lands in the wide frame; st() → { dim, kya } paints full-frame overlays the tall code can't reach
 function kbWideUI(post, st) {
   if (!KB_WIDE) return;
