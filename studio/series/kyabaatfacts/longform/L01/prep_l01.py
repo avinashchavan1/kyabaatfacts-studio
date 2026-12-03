@@ -34,11 +34,11 @@ add(1, ["[excited] नंबर दस! कर्नाटक में, शि�
     "Number 10! In Karnataka, near Shivamogga, on the Tunga river, there's a village called Mattur. It's called the Sanskrit village!",
     beat=10, card=[["#10 · MATTUR", None], ["THE SANSKRIT VILLAGE", "#FF4B3E"]], cite="Wikipedia")
 add(1, ["[curious] पर मज़े की बात, यहाँ के कई घरों की अपनी भाषा संकेती है, संस्कृत नहीं.",
-        "[storytelling] अस्सी के दशक की शुरुआत में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."],
+        "[warmly] अस्सी के दशक की शुरुआत में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."],
     "But here's the fun part: many homes here speak Sankethi, not Sanskrit. In the early 1980s, after a Sanskrit workshop, the village began trying to bring Sanskrit into daily talk.",
     beat=10, cite="Wikipedia · Outlook")
 add(1, ["[curious] और नदी के उस पार, इसका जुड़वाँ गाँव होसहल्ली, वहाँ भी यही परंपरा है.",
-        "[storytelling] दोनों गाँव, गमक के लिए भी जाने जाते हैं, यानी पुरानी कन्नड़ कथाओं को गाकर सुनाने की कला."],
+        "[warmly] दोनों गाँव, गमक के लिए भी जाने जाते हैं, यानी पुरानी कन्नड़ कथाओं को गाकर सुनाने की कला."],
     "And across the river, its twin village Hosahalli shares the same tradition. Both are also known for gamaka: the art of singing old Kannada epics as stories.",
     beat=10, cite="The Better India · Wikipedia")
 add(1, ["[excited] और इस गाँव से, तीस से ज़्यादा संस्कृत प्रोफ़ेसर निकले हैं!",
@@ -50,7 +50,7 @@ add(1, ["[excited] नंबर नौ! अंडमान के समुद�
         "[dramatically] ये दक्षिण एशिया का इकलौता पक्का सक्रिय ज्वालामुखी है!"],
     "Number 9! In the Andaman Sea, a small island called Barren Island. It's the only confirmed active volcano in South Asia!",
     beat=9, card=[["#9 · BARREN ISLAND", None], ["ACTIVE VOLCANO!", "#FF4B3E"]], cite="Wikipedia · Free Press Journal")
-add(1, ["[storytelling] इसका पहला दर्ज विस्फोट सत्रह सौ सत्तासी में हुआ.",
+add(1, ["[warmly] इसका पहला दर्ज विस्फोट सत्रह सौ सत्तासी में हुआ.",
         "[excited] फिर उन्नीस सौ इक्यानवे में, ये लगभग छह महीने तक फटता रहा!",
         "[curious] दो हज़ार सत्रह और दो हज़ार बाईस में भी. और यहाँ, कोई इंसान नहीं रहता."],
     "Its first recorded eruption was in 1787. Then in 1991 it kept erupting for about six months! Again in 2017 and 2022. And no people live there.",
@@ -60,7 +60,7 @@ add(1, ["[excited] नंबर आठ! मणिपुर की लोकट�
     "Number 8! Manipur's Loktak Lake, the largest freshwater lake in Northeast India. Floating on it are phumdis: thick mats of grass, soil and rotting plants!",
     beat=8, card=[["#8 · LOKTAK LAKE", None], ["FLOATING ISLANDS!", "#FF4B3E"]], cite="Loktak Development Authority · Wikipedia")
 add(1, ["[amazed] और इन्हीं फुमदियों पर है, केइबुल लामजाओ, जिसे दुनिया का इकलौता तैरता नेशनल पार्क माना जाता है!",
-        "[storytelling] यहाँ रहता है संगाई हिरण. नरम फुमदी पर इसके खुर धँसते हैं, तो लगता है, जैसे ये नाच रहा हो! इसलिए नाम पड़ा, डांसिंग डियर."],
+        "[warmly] यहाँ रहता है संगाई हिरण. नरम फुमदी पर इसके खुर धँसते हैं, तो लगता है, जैसे ये नाच रहा हो! इसलिए नाम पड़ा, डांसिंग डियर."],
     "And on these phumdis is Keibul Lamjao, considered the world's only floating national park! The sangai deer lives here. Its hooves sink into the soft phumdi, so it looks like it's dancing. Hence the name: dancing deer.",
     beat=8, cite="Incredible India · Mongabay · Wikipedia")
 add(1, ["[serious] उन्नीस सौ पचास तक ये लगभग ख़त्म हो चुका था. उन्नीस सौ तिरेपन में, सिर्फ़ छह हिरण मिले!",
@@ -75,7 +75,7 @@ add(1, ["[excited] नंबर सात! गुजरात के पाट�
         "[curious] ग्यारहवीं सदी की ये बावड़ी, एक राजा की याद में बनी, और परंपरा कहती है, रानी उदयमती ने बनवाई."],
     "Number 7! Rani ki Vav in Patan, Gujarat. This 11th-century stepwell was built in memory of a king, and tradition says Queen Udayamati had it made.",
     beat=7, card=[["#7 · RANI KI VAV", None], ["ON THE 100 RUPEE NOTE", "#FF4B3E"]], cite="UNESCO · Wikipedia")
-add(1, ["[storytelling] सरस्वती नदी की बाढ़ में ये मिट्टी में दब गई, और सदियों बाद खोदकर निकाली गई.",
+add(1, ["[warmly] सरस्वती नदी की बाढ़ में ये मिट्टी में दब गई, और सदियों बाद खोदकर निकाली गई.",
         "[curious] उन्नीस सौ चालीस के दशक में खुदाई हुई, और अस्सी के दशक में इसे फिर से सँवारा गया.",
         "[amazed] इसकी दीवारों पर पाँच सौ से ज़्यादा बड़ी मूर्तियाँ हैं! दो हज़ार चौदह से यूनेस्को साइट."],
     "Floods of the Saraswati buried it in silt, and it was dug out centuries later: excavated in the 1940s and restored in the 1980s. Its walls carry more than 500 major sculptures! A UNESCO site since 2014.",
@@ -109,7 +109,7 @@ add(2, ["[excited] और दो हज़ार बीस में, कुछ 
     "And in 2020, within days, the lake turned pink! The reason: tiny salt-loving microbes. After the rains, the colour faded again. Kya baat hai!",
     beat=5, cite="Wikipedia (Times of India, Hindustan Times)")
 add(2, ["[excited] नंबर चार! मेघालय के पुल, जो बनाए नहीं गए, उगाए गए हैं!",
-        "[storytelling] खासी और जयंतिया लोग, रबर के पेड़ की हवाई जड़ों को, नदी के ऊपर धीरे-धीरे दूसरी तरफ़ ले जाते हैं."],
+        "[warmly] खासी और जयंतिया लोग, रबर के पेड़ की हवाई जड़ों को, नदी के ऊपर धीरे-धीरे दूसरी तरफ़ ले जाते हैं."],
     "Number 4! Meghalaya's bridges that weren't built, they were grown! The Khasi and Jaintia people slowly guide the aerial roots of the rubber fig across the stream.",
     beat=4, card=[["#4 · LIVING ROOT BRIDGES", None], ["GROWN, NOT BUILT!", "#FF4B3E"]], cite="UNESCO tentative list · Scientific Reports (2019)")
 add(2, ["[curious] एक पुल को चलने लायक बनने में, दस से तीस साल लगते हैं.",
@@ -117,7 +117,7 @@ add(2, ["[curious] एक पुल को चलने लायक बनन�
         "[excited] नोंग्रियात में तो, एक के ऊपर एक, दो मंज़िला पुल भी है! क्या बात है!"],
     "A bridge takes 10 to 30 years to become usable. And the older it gets, the thicker the roots and the stronger the bridge! In Nongriat there's even a double-decker bridge! Kya baat hai!",
     beat=4, cite="UNESCO tentative list · Wikipedia")
-add(2, ["[storytelling] इनका पहला लिखित ज़िक्र, अठारह सौ चवालीस में, एक अंग्रेज़ अफ़सर, हेनरी यूल ने किया.",
+add(2, ["[warmly] इनका पहला लिखित ज़िक्र, अठारह सौ चवालीस में, एक अंग्रेज़ अफ़सर, हेनरी यूल ने किया.",
         "[curious] आज सौ से ज़्यादा ऐसे पुल गिने जा चुके हैं, और दो हज़ार बाईस में, इन्हें यूनेस्को की संभावित सूची में जगह मिली."],
     "Their first written mention was in 1844, by a British officer, Henry Yule. Today more than 100 such bridges have been mapped, and in 2022 they were added to UNESCO's tentative list.",
     beat=4, cite="Wikipedia · Mongabay India")
@@ -127,7 +127,7 @@ add(3, ["[excited] नंबर तीन! राजस्थान के आ�
         "[amazed] लगभग साढ़े तीन हज़ार सीढ़ियाँ, तेरह मंज़िल नीचे तक, एकदम ज्यामिति वाले पैटर्न में!"],
     "Number 3! Chand Baori in Abhaneri, Rajasthan. About 3,500 steps, going down 13 levels, in a perfect geometric pattern!",
     beat=3, card=[["#3 · CHAND BAORI", None], ["~3,500 STEPS!", "#FF4B3E"]], cite="Ministry of Culture · Wikipedia")
-add(3, ["[storytelling] इसके सबसे पुराने हिस्से, आठवीं-नौवीं सदी के माने जाते हैं, और परंपरा में इसे राजा चंदा से जोड़ा जाता है.",
+add(3, ["[warmly] इसके सबसे पुराने हिस्से, आठवीं-नौवीं सदी के माने जाते हैं, और परंपरा में इसे राजा चंदा से जोड़ा जाता है.",
         "[curious] ऊपर का महल जैसा हिस्सा, बहुत बाद में जोड़ा गया. और ठीक बगल में है, हर्षत माता का मंदिर.",
         "[curious] पानी बचाने के लिए बनी इस बावड़ी के नीचे, कहते हैं, ऊपर से काफ़ी ठंडक रहती है. क्या बात है!"],
     "Its oldest parts are dated to the 8th–9th century, and tradition links it to a Raja Chanda. The palace-like upper part was added much later, and right next door is the Harshat Mata temple. Built to store water, it's said to stay much cooler at the bottom. Kya baat hai!",
@@ -137,7 +137,7 @@ add(3, ["[excited] नंबर दो! दिल्ली में, क़ु�
     "Number 2! The Iron Pillar in Delhi's Qutub complex. More than 1,600 years old, standing in the open, yet almost free of rust!",
     beat=2, card=[["#2 · IRON PILLAR", None], ["1,600 YEARS, BARELY RUSTED", "#FF4B3E"]], cite="Britannica")
 add(3, ["[curious] इस पर एक राजा 'चंद्र' का नाम है, शायद चंद्रगुप्त द्वितीय.",
-        "[storytelling] राज़ है इसके लोहे में ज़्यादा फ़ॉस्फ़ोरस. उससे सतह पर एक बहुत पतली परत बनती है, जो लोहे को बचाती है. ये बात आई आई टी कानपुर की रिसर्च ने समझाई.",
+        "[warmly] राज़ है इसके लोहे में ज़्यादा फ़ॉस्फ़ोरस. उससे सतह पर एक बहुत पतली परत बनती है, जो लोहे को बचाती है. ये बात आई आई टी कानपुर की रिसर्च ने समझाई.",
         "[amazed] सोचो, सोलह सौ साल में, ये परत बस एक मिलीमीटर के बीसवें हिस्से जितनी मोटी हुई है!",
         "[serious] ज़ंग लगती है, पर बहुत ही धीरे. क्या बात है!"],
     "It names a king 'Chandra', probably Chandragupta II. The secret is extra phosphorus in its iron: it forms a very thin protective film on the surface, as research at IIT Kanpur explained. In 1,600 years, that film has grown just one-twentieth of a millimetre thick! It does rust, but very slowly. Kya baat hai!",
@@ -146,7 +146,7 @@ add(3, ["[excited] और नंबर एक! एलोरा का कैल�
         "[dramatically] ये ईंट-पत्थर जोड़कर नहीं बना. एक ही चट्टान को, ऊपर से नीचे काटकर, पूरा मंदिर निकाला गया!"],
     "And number 1! The Kailasa temple at Ellora. It wasn't built by stacking stones. One single rock was carved from the top down to bring out the whole temple!",
     beat=1, card=[["#1 · KAILASA, ELLORA", None], ["CARVED TOP-DOWN!", "#FF4B3E"]], cite="UNESCO · Ministry of Culture")
-add(3, ["[storytelling] कारीगरों ने चट्टान को ऊपर से काटना शुरू किया, और नीचे तक, पूरा मंदिर तराश दिया. ये बत्तीस मीटर से भी ऊँचा है!",
+add(3, ["[warmly] कारीगरों ने चट्टान को ऊपर से काटना शुरू किया, और नीचे तक, पूरा मंदिर तराश दिया. ये बत्तीस मीटर से भी ऊँचा है!",
         "[curious] इसका श्रेय राष्ट्रकूट राजा कृष्ण प्रथम को दिया जाता है, आठवीं सदी में. मंदिर पर कोई शिलालेख नहीं, ये बात बाद के एक ताम्रपत्र से पता चलती है.",
         "[amazed] एलोरा की चौंतीस गुफाओं में, ये सबसे बड़ी है. एक पहाड़ से निकला पूरा मंदिर... क्या बात है!"],
     "The carvers started at the top of the rock and carved the whole temple down to the bottom. It's more than 32 metres tall! It's credited to the Rashtrakuta king Krishna I, in the 8th century; there's no inscription on the temple, we know it from a later copper plate. It's the largest of Ellora's 34 caves. A whole temple out of one mountain... kya baat hai!",
@@ -202,6 +202,7 @@ script["media"] = [
     {"file": "src/proof_bridge.jpg", "what": "Double-decker living root bridge, Meghalaya, Dec 2011 (cropped)", "source": "https://commons.wikimedia.org/w/index.php?curid=18808200", "license": "CC BY 2.0", "credit": "Vinayak Hegde", "shot": 22},
     {"file": "src/proof_baori.jpg", "what": "Chand Baori stepwell, Abhaneri (2018)", "source": "https://commons.wikimedia.org/w/index.php?curid=162275373", "license": "CC BY 4.0", "credit": "Gerd Eichmann", "shot": 25},
 ]
+for _s in script["shots"]: _s.setdefault("hi", " ".join(re.sub(r"\[[^\]]*\]\s*", "", u) for u in _s["units"]))
 json.dump(script, open(os.path.join(HERE, "src", "script.json"), "w"), ensure_ascii=False, indent=1)
 chars = sum(len(u) for s in S for u in s["units"])
 print("L01 script:", len(S), "shots,", chars, "narration chars (x2 takes =", chars * 2, ")")

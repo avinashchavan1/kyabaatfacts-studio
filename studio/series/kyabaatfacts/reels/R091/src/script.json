@@ -1,0 +1,248 @@
+{
+ "reel": "R091",
+ "title": "Lonar Jheel: meteor ne banayi jheel",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — derived from L01 (beat lines reused; hook, loop and CTA are new recordings)",
+ "derived_from": "L01",
+ "source": "UNESCO · Wikipedia · Britannica · Ministry of Culture · research papers",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "UNESCO · Britannica · Ministry of Culture · papers",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "METEOR NE",
+  "stamp": "BANAYI JHEEL!",
+  "line": "Lonar, Maharashtra",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Cosmic impact underscore: deep synth drones and distant thunder for a meteor arriving, mysterious and curious under the crater facts, a bright shimmering lift when the lake turns pink, punchy energetic beat for the loop. No vocals."
+ },
+ "avoid": [],
+ "verify_note": "Claims of L01 beat 5, each read in its source for L01 (see longform/L01/research).",
+ "claims": [
+  {
+   "claim": "Lonar (Buldhana district, Maharashtra) is a crater made by a **meteorite impact**, not a volcano: shocked rock and melted/vesiculated plagioclase (maskelynite) found on the rim proved it in the 1970s",
+   "ref": "Fredriksson et al., \"Lonar Lake, India: An impact crater in basalt\", Science (1973), USGS record  ; NASA Earth Observatory, \"Lonar Lake Tries on a Rosy Color\" (",
+   "sources": [
+    "https://pubs.usgs.gov/publication/70010158",
+    "https://earthobservatory.nasa.gov/images/146859/lonar-lake-tries-on-a-rosy-color"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It is punched into the Deccan Traps flood **basalt** (~65-66 million years old) and is called the best-preserved hypervelocity impact crater in basaltic rock; Wikipedia: one of only four known impact craters in basalt (the other three are in southern Brazil)",
+   "ref": "Jourdan & Koeberl, EGU 2013 abstract EGU2013-8225 (\"1.88-km diameter, Quaternary age crater located on the ~66 Ma old Deccan basaltic traps\"),  ; Earth-Science ",
+   "sources": [
+    "https://meetingorganizer.copernicus.org/EGU2013/EGU2013-8225.pdf",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0012825223001976",
+    "https://en.wikipedia.org/wiki/Lonar_Lake"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Age (honest version, scientists disagree): early thermoluminescence ~**52,000 years**; argon-argon dating of impact melt gave **570,000 ± 47,000 years** (Jourdan, Moynier, Koeberl, Eroglu, *Geology* 2011), and glass ejecta later gave 573 ± 130 ka (EGU 2013); but cosmogenic ¹⁰Be + radiocarbon of pre-",
+   "ref": "Curtin University repository, \"40Ar/39Ar age of the Lonar crater and consequence for the geochronology of planetary impacts\",  ; EGU2013-8225 (link above) ; Nak",
+   "sources": [
+    "https://espace.curtin.edu.au/handle/20.500.11937/23456",
+    "https://www2.jpgu.org/meeting/2013/session/PDF/H-GM22/HGM22-06_E.pdf",
+    "https://ricerca.unich.it/retrieve/e4233f15-09e0-2860-e053-6605fe0a460a/Lonar_age_2014_g-cubed_standard.pdf"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The water is both **saline and alkaline** (pH roughly 9-10.5, varying by place and season), because the lake has no outflow and evaporation concentrates the salts",
+   "ref": "Ramsar Sites Information Service, \"Lonar Lake\" (site 2441),  ; Wikipedia \"Lonar Lake\" (pH ~9 to 10.5) ; Incredible India, \"Lonar Crater Lake\",  · **page read**:",
+   "sources": [
+    "https://rsis.ramsar.org/ris/2441",
+    "https://www.incredibleindia.gov.in/en/maharashtra/nagpur/lonar-crater-lake"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In **June 2020** the lake turned **pink** within days (Landsat 8 images of 25 May and 10 June 2020). The Agharkar Research Institute, Pune, traced it to a bloom of salt-loving microbes, **Haloarchaea**, which make a pink pigment; low water, heat and high salinity/pH favoured them. Monsoon rain dilut",
+   "ref": "NASA Earth Observatory (link above) ; Deccan Herald (PTI), \"Lonar lake turned pink due to Haloarchaea microbes: probe\",  ; Tribune India, same report,  ; Spring",
+   "sources": [
+    "https://www.deccanherald.com/science/lonar-lake-turned-pink-due-to-haloarchaea-microbes-probe-864228.html",
+    "https://www.tribuneindia.com/news/schools/lonar-lake-turned-pink-due-to-haloarchaea-microbes-probe-116397",
+    "https://link.springer.com/doi/10.1007/s12524-020-01219-z",
+    "https://science.nasa.gov/earth/earth-observatory/pink-lake-loses-its-rosy-hue-150419"
+   ],
+   "verified": true
+  }
+ ],
+ "media": [
+  {
+   "file": "src/proof_lonar.jpg",
+   "what": "Lonar crater, Maharashtra, aerial/satellite view",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=30193751",
+   "license": "public domain",
+   "credit": "NASA",
+   "shot": 3
+  }
+ ],
+ "caption": "Maharashtra ki ek jheel jo aasmaan se gire ek patthar ne banayi! ☄️\n\nLonar jheel ek ulkaapind (meteorite) ki takkar se bane gaddhe mein hai, aur woh bhi sakht basalt chattaan mein. Kinaare ki chattaanon mein takkar ke bhaari dabaav ke nishaan mile. Gaddha lagbhag 1.8 km chauda aur ~150 m gehra hai. Umar par vaigyaanik ek raay nahi: kuch study ~50,000 saal kehti hain, kuch 5 lakh saal se zyaada! Aur 2020 mein kuch hi dinon mein jheel gulaabi ho gayi thi.\n\nSources: Wikipedia, Geology (2011), NASA Earth Observatory, Incredible India. Photo: NASA (public domain).\n\nComment karo: tumne Lonar dekhi hai? 👇",
+ "youtube_title": "Meteor Ne Banayi Jheel! Lonar, Maharashtra ☄️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Lonar dekhi hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#Lonar",
+  "#Maharashtra",
+  "#Meteorite",
+  "#HindiFacts"
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "महाराष्ट्र में एक झील है, जिसे आसमान से गिरे एक पत्थर ने बनाया! लोनार झील.",
+   "en": "There's a lake in Maharashtra made by a rock that fell from the sky! Lonar Lake.",
+   "units": [
+    "[excited] महाराष्ट्र में एक झील है, जिसे आसमान से गिरे एक पत्थर ने बनाया!",
+    "[curious] लोनार झील."
+   ],
+   "reuse": [
+    null,
+    null
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "METEOR NE",
+     null
+    ],
+    [
+     "BANAYI JHEEL!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये झील एक उल्कापिंड के टकराने से बने गड्ढे में है, वो भी सख़्त बेसाल्ट चट्टान में! सबूत? किनारे की चट्टानों में, टक्कर के भारी दबाव के निशान मिले. बेसाल्ट में ऐसे गड्ढे, दुनिया में गिने-चुने हैं.",
+   "en": "This lake sits in a crater made by a meteorite impact, and in hard basalt rock! The proof? The rim rocks carry marks of the impact's huge pressure. Craters like this in basalt are very rare in the world.",
+   "units": [
+    "[dramatically] ये झील एक उल्कापिंड के टकराने से बने गड्ढे में है, वो भी सख़्त बेसाल्ट चट्टान में!",
+    "[curious] सबूत? किनारे की चट्टानों में, टक्कर के भारी दबाव के निशान मिले. बेसाल्ट में ऐसे गड्ढे, दुनिया में गिने-चुने हैं."
+   ],
+   "reuse": [
+    [
+     18,
+     1
+    ],
+    [
+     18,
+     2
+    ]
+   ],
+   "cite": "Science (1973) · Wikipedia",
+   "unit_gap": 0.3
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "en": "The crater is about 1.8 km wide and about 150 m deep. How old is it? Scientists disagree: some studies say about 50,000 years, others more than 500,000!",
+   "units": [
+    "[curious] गड्ढा लगभग एक दशमलव आठ किलोमीटर चौड़ा, और लगभग डेढ़ सौ मीटर गहरा है.",
+    "[serious] ये कितनी पुरानी है? वैज्ञानिक एक राय नहीं रखते. कुछ स्टडी कहती हैं, लगभग पचास हज़ार साल, कुछ कहती हैं, पाँच लाख साल से भी ज़्यादा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Geology (2011) · Incredible India",
+   "reuse": [
+    [
+     19,
+     0
+    ],
+    [
+     19,
+     1
+    ]
+   ],
+   "hi": "गड्ढा लगभग एक दशमलव आठ किलोमीटर चौड़ा, और लगभग डेढ़ सौ मीटर गहरा है. ये कितनी पुरानी है? वैज्ञानिक एक राय नहीं रखते. कुछ स्टडी कहती हैं, लगभग पचास हज़ार साल, कुछ कहती हैं, पाँच लाख साल से भी ज़्यादा!"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "en": "And in 2020, within days, the lake turned pink! The reason: tiny salt-loving microbes. After the rains, the colour faded again. Kya baat hai!",
+   "units": [
+    "[excited] और दो हज़ार बीस में, कुछ ही दिनों में, ये झील गुलाबी हो गई!",
+    "[curious] वजह थी, खारे पानी में पनपने वाले नन्हे जीव. बारिश के बाद रंग फिर उतर गया.",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true,
+   "cite": "Wikipedia (Times of India, Hindustan Times)",
+   "reuse": [
+    [
+     20,
+     0
+    ],
+    [
+     20,
+     1
+    ],
+    [
+     20,
+     2
+    ]
+   ],
+   "hi": "और दो हज़ार बीस में, कुछ ही दिनों में, ये झील गुलाबी हो गई! वजह थी, खारे पानी में पनपने वाले नन्हे जीव. बारिश के बाद रंग फिर उतर गया. क्या बात है!"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तो महाराष्ट्र की ये झील... एक उल्कापिंड की निशानी है!",
+   "en": "So this lake in Maharashtra... is the mark of a meteorite!",
+   "units": [
+    "[playfully] तो महाराष्ट्र की ये झील...",
+    "[excited] एक उल्कापिंड की निशानी है!"
+   ],
+   "reuse": [
+    null,
+    null
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ]
+}

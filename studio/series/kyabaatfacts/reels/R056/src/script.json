@@ -1,0 +1,260 @@
+{
+ "reel": "R056",
+ "title": "Meghalaya ke zinda pul - roots se bane bridge",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — derived from L01 (beat lines reused; hook, loop and CTA are new recordings)",
+ "derived_from": "L01",
+ "source": "UNESCO · Wikipedia · Britannica · Ministry of Culture · research papers",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "UNESCO · Britannica · Ministry of Culture · papers",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "UGAAYE GAYE",
+  "stamp": "PUL!",
+  "line": "Living root bridges, Meghalaya",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Rainforest underscore: rain and stream textures, wooden percussion and warm plucked strings, patient and organic under the growing roots, a strong uplifting lift at the 'double-decker bridge' reveal, lively rhythmic energy for the loop. No vocals."
+ },
+ "avoid": [],
+ "verify_note": "Claims of L01 beat 4, each read in its source for L01 (see longform/L01/research).",
+ "claims": [
+  {
+   "claim": "The bridges are grown (not built) from the aerial roots of the Indian rubber fig, *Ficus elastica*, by the Khasi and Jaintia people of Meghalaya",
+   "ref": "Ludwig, Middleton, Gallenmüller, Rogers, Speck, \"Living bridges using aerial roots of ficus elastica – an interdisciplinary perspective\", Scientific Reports 9:1",
+   "sources": [
+    "https://www.nature.com/articles/s41598-019-48652-w",
+    "https://www.smithsonianmag.com/travel/in-one-of-the-wettest-places-on-the-planet-indigenous-people-build-bridges-and-ladders-out-of-living-tree-roots-180988405/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Villagers guide the roots of trees on both banks across the stream; a bridge takes roughly 10-15 years (UNESCO entry wording reported by press) to 15-30 years (National Geographic) to become usable. Say \"10 se 30 saal\"",
+   "ref": "Outlook India / Deccan Herald on the UNESCO tentative entry,  ; National Geographic",
+   "sources": [
+    "https://www.deccanherald.com/india/the-living-root-bridge-of-meghalaya-in-unescos-tentative-list-for-world-heritage-site-1096176.html",
+    "https://www.nationalgeographic.com/history/article/india-living-tree-bridges-stand-hundreds-years"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Unlike a built bridge, they get stronger as they age: the roots keep growing and fuse together (inosculation)",
+   "ref": "National Geographic (link above: \"become more resilient with age and can survive centuries\") ; IDW press release on the TUM study,  ; TUM project page",
+   "sources": [
+    "https://idw-online.de/en/news727308",
+    "https://www.arc.ed.tum.de/ari/research/research-projects/structural-investigations-into-meghalayas-living-root-bridges/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Added to UNESCO's World Heritage **tentative** list in March 2022 as \"Jingkieng Jri: Living Root Bridge Cultural Landscapes\" (submitted 17 Feb 2022, criteria i, iii, vi); about 100 known bridges in 72 villages of East Khasi Hills and West Jaintia Hills",
+   "ref": "UNESCO tentative list entry,  (not opened; text via press) ; The Diplomat,  ; Deccan Herald (link above)",
+   "sources": [
+    "https://whc.unesco.org/en/tentativelists/6596/",
+    "https://thediplomat.com/2022/04/meghalayas-living-root-bridges-are-headed-for-global-recognition"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Full nomination dossier submitted to UNESCO in Jan 2026 (World Heritage status still pending; not inscribed as of these sources)",
+   "ref": "All India Radio News",
+   "sources": [
+    "https://www.newsonair.gov.in/india-submits-meghalayas-living-root-bridges-to-unesco-for-world-heritage-status"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The famous double-decker (two bridges stacked) is the Umshiang bridge at Nongriat village, East Khasi Hills; estimated about 200 years old (estimate, no record)",
+   "ref": "Wikipedia, \"Living root bridge\",  ; Wikipedia, \"Umshiang Double-Decker Root Bridge\",  ; Smithsonian (link above: \"approximately 200 years old\")",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Living_root_bridge",
+    "https://en.wikipedia.org/wiki/Umshiang_Double-Decker_Root_Bridge"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "TUM (Technical University of Munich) scientists studied them: the 2019 pilot study mapped ~74-76 bridges (CNN: 74, Smithsonian: 76; the authors say the list is not exhaustive)",
+   "ref": "CNN,  ; Smithsonian (link above) ; Scientific Reports paper (link above)",
+   "sources": [
+    "https://amp.cnn.com/cnn/style/article/living-bridges-india-scn/index.html"
+   ],
+   "verified": true
+  }
+ ],
+ "media": [
+  {
+   "file": "src/proof_bridge.jpg",
+   "what": "Double-decker living root bridge, Meghalaya, Dec 2011 (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=18808200",
+   "license": "CC BY 2.0",
+   "credit": "Vinayak Hegde",
+   "shot": 3
+  }
+ ],
+ "caption": "Bhaarat mein aise pul hain jo banaaye nahi gaye, ugaaye gaye hain! 🌳🌉\n\nMeghalaya mein Khasi aur Jaintia log rubber ke ped ki hawaai jadon ko nadi ke upar dheere-dheere doosri taraf le jaate hain. Ek pul ko chalne laayak banne mein 10 se 30 saal lagte hain, aur jitna puraana, utna mazboot! Nongriat mein to do manzila pul bhi hai. Pehla likhit zikr 1844 mein Henry Yule ne kiya; aaj 100+ pul gine ja chuke hain aur 2022 mein yeh UNESCO ki tentative list mein aaye.\n\nSources: UNESCO, Wikipedia, Mongabay India. Photo: Vinayak Hegde (Wikimedia, CC BY 2.0).\n\nComment karo: is pul par chaloge? 👇",
+ "youtube_title": "Ugaaye Gaye Pul! Meghalaya Root Bridges 🌳 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Is pul par chaloge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#Meghalaya",
+  "#RootBridge",
+  "#Nongriat",
+  "#HindiFacts"
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "भारत में ऐसे पुल हैं, जो बनाए नहीं गए, उगाए गए हैं! मेघालय के जड़ों वाले पुल.",
+   "en": "India has bridges that weren't built, they were grown! Meghalaya's living root bridges.",
+   "units": [
+    "[excited] भारत में ऐसे पुल हैं, जो बनाए नहीं गए, उगाए गए हैं!",
+    "[curious] मेघालय के जड़ों वाले पुल."
+   ],
+   "reuse": [
+    null,
+    null
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "UGAAYE GAYE",
+     null
+    ],
+    [
+     "PUL!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "खासी और जयंतिया लोग, रबर के पेड़ की हवाई जड़ों को, नदी के ऊपर धीरे-धीरे दूसरी तरफ़ ले जाते हैं.",
+   "en": "Khasi and Jaintia people slowly guide the aerial roots of rubber trees across the river to the other side.",
+   "units": [
+    "[warmly] खासी और जयंतिया लोग, रबर के पेड़ की हवाई जड़ों को, नदी के ऊपर धीरे-धीरे दूसरी तरफ़ ले जाते हैं."
+   ],
+   "reuse": [
+    [
+     21,
+     1
+    ]
+   ],
+   "cite": "UNESCO tentative list · Scientific Reports (2019)",
+   "unit_gap": 0.3
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "en": "A bridge takes 10 to 30 years to become usable. And the older it gets, the thicker the roots and the stronger the bridge! In Nongriat there's even a double-decker bridge! Kya baat hai!",
+   "units": [
+    "[curious] एक पुल को चलने लायक बनने में, दस से तीस साल लगते हैं.",
+    "[amazed] और जितना पुराना होता है, जड़ें उतनी मोटी, पुल उतना मज़बूत!",
+    "[excited] नोंग्रियात में तो, एक के ऊपर एक, दो मंज़िला पुल भी है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "signature_unit": 3,
+   "no_cut": [
+    3
+   ],
+   "reveal": true,
+   "cite": "UNESCO tentative list · Wikipedia",
+   "reuse": [
+    [
+     22,
+     0
+    ],
+    [
+     22,
+     1
+    ],
+    [
+     22,
+     2
+    ],
+    [
+     22,
+     3
+    ]
+   ],
+   "hi": "एक पुल को चलने लायक बनने में, दस से तीस साल लगते हैं. और जितना पुराना होता है, जड़ें उतनी मोटी, पुल उतना मज़बूत! नोंग्रियात में तो, एक के ऊपर एक, दो मंज़िला पुल भी है! क्या बात है!"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "en": "Their first written mention was in 1844, by a British officer, Henry Yule. Today more than 100 such bridges have been mapped, and in 2022 they were added to UNESCO's tentative list.",
+   "units": [
+    "[warmly] इनका पहला लिखित ज़िक्र, अठारह सौ चवालीस में, एक अंग्रेज़ अफ़सर, हेनरी यूल ने किया.",
+    "[curious] आज सौ से ज़्यादा ऐसे पुल गिने जा चुके हैं, और दो हज़ार बाईस में, इन्हें यूनेस्को की संभावित सूची में जगह मिली."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Mongabay India",
+   "reuse": [
+    [
+     23,
+     0
+    ],
+    [
+     23,
+     1
+    ]
+   ],
+   "hi": "इनका पहला लिखित ज़िक्र, अठारह सौ चवालीस में, एक अंग्रेज़ अफ़सर, हेनरी यूल ने किया. आज सौ से ज़्यादा ऐसे पुल गिने जा चुके हैं, और दो हज़ार बाईस में, इन्हें यूनेस्को की संभावित सूची में जगह मिली."
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तो जो पुल, हर साल और मज़बूत होता जाए... वो उगाया हुआ ही हो सकता है!",
+   "en": "So a bridge that gets stronger every year... has to be a grown one!",
+   "units": [
+    "[playfully] तो जो पुल, हर साल और मज़बूत होता जाए...",
+    "[excited] वो उगाया हुआ ही हो सकता है!"
+   ],
+   "reuse": [
+    null,
+    null
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ]
+}

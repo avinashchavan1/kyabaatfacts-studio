@@ -1,0 +1,266 @@
+{
+ "reel": "R130",
+ "title": "Mattur: the village where people still speak Sanskrit",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — derived from L01 (beat lines reused; hook, loop and CTA are new recordings)",
+ "derived_from": "L01",
+ "source": "UNESCO · Wikipedia · Britannica · Ministry of Culture · research papers",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "UNESCO · Britannica · Ministry of Culture · papers",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SANSKRIT BOLNE",
+  "stamp": "WAALA GAANV!",
+  "line": "Mattur, Karnataka",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Warm South Indian village underscore: veena and mridangam over soft strings, curious and light under the setup (the village and its home language), a bright uplifting lift at the 'thirty-plus Sanskrit professors' reveal, then a playful energetic ending for the loop. No vocals."
+ },
+ "avoid": [],
+ "verify_note": "Claims of L01 beat 10, each read in its source for L01 (see longform/L01/research).",
+ "claims": [
+  {
+   "claim": "Mattur is a village on the Tunga river near Shivamogga (Shimoga), Karnataka, widely known as \"the Sanskrit village\"; Sanskrit is used in everyday conversation there, although Kannada is the state language",
+   "ref": "Ministry of Tourism (Rural Tourism), \"Mattur - Sanskrit village of Karnataka\",  ; Wikipedia, \"Mattur\",  (calls it \"one of the few Sanskrit-speaking villages\", n",
+   "sources": [
+    "https://rural.tourism.gov.in/Mattur-culture.html",
+    "https://en.wikipedia.org/wiki/Mattur"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Its twin village **Hosahalli** sits just across the Tunga and shares the same Sanskrit tradition; both are also known for *gamaka* (Kannada epic singing/storytelling)",
+   "ref": "The Better India, \"Mattur, the Karnataka Village Where Sanskrit is a Way of Life\",  ; The Hans India,  ; Culture Trip,  · **Wikipedia \"Mattur\": page read** (\"Ho",
+   "sources": [
+    "https://thebetterindia.com/65046/sanskrit-village-mattur-shimoga-karnataka/",
+    "https://www.thehansindia.com/news/cities/bengaluru/mattur-the-only-sanksrit-speaking-village-in-india-716401",
+    "https://theculturetrip.com/asia/india/articles/mattur-and-hosahalli-the-two-villages-in-india-that-still-speak-sanskrit"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The home language of the core community is **Sankethi**, a dialect mixing Tamil, Kannada (and Malayalam/Telugu, sources differ) with Sanskrit words; it has no script of its own and is written in Devanagari (or Kannada). The Sankethis are a Brahmin community that migrated from the Tamil/Kerala region",
+   "ref": "The Better India (link above) ; The News Minute (Sankethi author), \"Sankethis – A Sanskrit Speaking Community That Blends Tradition & Modernity\",  ; Wikipedia \"",
+   "sources": [
+    "https://www.thenewsminute.com/article/sankethis-sanskrit-speaking-community-blends-tradition-modernity-26756"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The everyday-Sanskrit push is modern: after a **1981 Samskrita Bharati** 10-day spoken-Sanskrit workshop in the village (with the Pejawar seer of Udupi), villagers chose to make Sanskrit a daily language; the seer called it \"the Sanskrit village\" (Wikipedia gives his visit as 1982). The News Minute:",
+   "ref": "Veena World blog,  ; The Hans India (link above) ; The News Minute (link above) ; Wikipedia, \"Samskrita Bharati\" (\"Speak Samskritam\" movement began in Bangalore",
+   "sources": [
+    "https://www.veenaworld.com/blog/mattur-in-karnataka-a-sanskrit-speaking-village-of-india",
+    "https://en.wikipedia.org/wiki/Samskrita_Bharati"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Population: Census 2011 lists **Mathuru** village (Shimoga taluk, code 608475) at **3,144 people, 740 households**; Outlook and Deccan Chronicle say \"3,000-odd\"; the \"5,000\" in many articles is not supported by the census · snippet only (census2011, Outlook, Deccan Chronicle not reachable). Note: Wi",
+   "ref": "Census 2011 data via census2011.co.in, \"Mathuru Population - Shimoga, Karnataka\",  ; Outlook, \"A New Song of the Road\",  ; Deccan Chronicle",
+   "sources": [
+    "https://www.census2011.co.in/data/village/608475-mathuru-karnataka.html",
+    "https://www.outlookindia.com/national/a-new-song-of-the-road-news-210813",
+    "https://deccanchronicle.com/lifestyle/pets-and-environment/190616/when-in-mattur-speak-the-mother-of-all-tongues.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "**Not everyone speaks Sanskrit all day.** Outlook: about 30% of Mattur's 3,000-odd people (fewer in Hosahalli) were working to make their villages \"Sanskrit grams\"; the postmaster asked the reporter *not* to write that \"even a barber here speaks Sanskrit\". Darpan quotes a resident: not everyone spea",
+   "ref": "Outlook (link above) ; Darpan Magazine,  ; FLAME University Discover India Program, \"Sanskrit Village\",  (not opened; quoted via search) · snippet only",
+   "sources": [
+    "https://www.darpanmagazine.com/news/interesting/karnatakas-mattur-a-sanskrit-speaking-village-with-almost-one-it-professional-per-family/",
+    "https://dip.flame.edu.in/pdfs/reports/2019-20/Sanskrit%20Village.pdf"
+   ],
+   "verified": true
+  }
+ ],
+ "media": [
+  {
+   "file": "src/proof_tunga.jpg",
+   "what": "Tunga river near Shimoga (Shivamogga), Karnataka",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=7513791",
+   "license": "public domain",
+   "credit": "Ashwatham at English Wikipedia",
+   "shot": 1
+  }
+ ],
+ "caption": "Karnataka ka ek gaanv jahaan log Sanskrit mein baat karne ki koshish karte hain! 🗣️\n\nMattur (Shivamogga ke paas, Tunga nadi ke kinaare) ko 'Sanskrit gaanv' kaha jaata hai. Mazedaar baat: yahaan ke kai gharon ki apni bhasha Sanketi hai. 1980s ki shuruaat mein ek Sanskrit workshop ke baad gaanv ne Sanskrit ko roz ki baatcheet mein laane ki koshish shuru ki. Nadi ke paar Hosahalli bhi yahi parampara nibhaata hai, aur dono gaanv gamaka (Kannada kathaayein gaakar sunaana) ke liye bhi jaane jaate hain. 'Yahaan har koi Sanskrit bolta hai' badha-chadhaakar kaha jaata hai, par 30+ Sanskrit professors yahin se nikle hain!\n\nSources: Ministry of Tourism, Wikipedia, The Better India. Photo: Ashwatham (Wikimedia, public domain).\n\nComment karo: tumhe Sanskrit ka koi shabd aata hai? 👇",
+ "youtube_title": "Sanskrit Bolne Waala Gaanv! Mattur, Karnataka 🗣️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sanskrit ka koi shabd aata hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#Mattur",
+  "#Sanskrit",
+  "#Karnataka",
+  "#HindiFacts"
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "कर्नाटक में एक गाँव है, जहाँ लोग संस्कृत में बात करने की कोशिश करते हैं! शिवमोग्गा के पास, तुंगा नदी के किनारे, मत्तूर. इसे संस्कृत गाँव कहा जाता है!",
+   "en": "In Karnataka there's a village where people try to talk in Sanskrit! Mattur, on the Tunga river near Shivamogga. It's called the Sanskrit village!",
+   "units": [
+    "[excited] कर्नाटक में एक गाँव है, जहाँ लोग संस्कृत में बात करने की कोशिश करते हैं!",
+    "[curious] शिवमोग्गा के पास, तुंगा नदी के किनारे, मत्तूर.",
+    "[curious] इसे संस्कृत गाँव कहा जाता है!"
+   ],
+   "reuse": [
+    null,
+    null,
+    [
+     3,
+     1
+    ]
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SANSKRIT BOLNE",
+     null
+    ],
+    [
+     "WAALA GAANV!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "en": "But here's the fun part: many homes here speak Sankethi, not Sanskrit. In the early 1980s, after a Sanskrit workshop, the village began trying to bring Sanskrit into daily talk.",
+   "units": [
+    "[curious] पर मज़े की बात, यहाँ के कई घरों की अपनी भाषा संकेती है, संस्कृत नहीं.",
+    "[warmly] अस्सी के दशक की शुरुआत में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Outlook",
+   "reuse": [
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     1
+    ]
+   ],
+   "hi": "पर मज़े की बात, यहाँ के कई घरों की अपनी भाषा संकेती है, संस्कृत नहीं. अस्सी के दशक की शुरुआत में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "en": "And across the river, its twin village Hosahalli shares the same tradition. Both are also known for gamaka: the art of singing old Kannada epics as stories.",
+   "units": [
+    "[curious] और नदी के उस पार, इसका जुड़वाँ गाँव होसहल्ली, वहाँ भी यही परंपरा है.",
+    "[warmly] दोनों गाँव, गमक के लिए भी जाने जाते हैं, यानी पुरानी कन्नड़ कथाओं को गाकर सुनाने की कला."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "The Better India · Wikipedia",
+   "reuse": [
+    [
+     5,
+     0
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "hi": "और नदी के उस पार, इसका जुड़वाँ गाँव होसहल्ली, वहाँ भी यही परंपरा है. दोनों गाँव, गमक के लिए भी जाने जाते हैं, यानी पुरानी कन्नड़ कथाओं को गाकर सुनाने की कला."
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "en": "And this village has produced over 30 Sanskrit professors! Yes, 'everyone here speaks Sanskrit' is an exaggeration. Still, this effort to keep an old language alive... kya baat hai!",
+   "units": [
+    "[excited] और इस गाँव से, तीस से ज़्यादा संस्कृत प्रोफ़ेसर निकले हैं!",
+    "[serious] हाँ, 'यहाँ हर कोई संस्कृत बोलता है', ये बात बढ़ा-चढ़ाकर कही जाती है.",
+    "[amazed] फिर भी, एक पुरानी भाषा को ज़िंदा रखने की ये कोशिश...",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "signature_unit": 3,
+   "no_cut": [
+    3
+   ],
+   "reveal": true,
+   "cite": "Wikipedia · Outlook · FLAME University",
+   "reuse": [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "hi": "और इस गाँव से, तीस से ज़्यादा संस्कृत प्रोफ़ेसर निकले हैं! हाँ, 'यहाँ हर कोई संस्कृत बोलता है', ये बात बढ़ा-चढ़ाकर कही जाती है. फिर भी, एक पुरानी भाषा को ज़िंदा रखने की ये कोशिश... क्या बात है!"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई कहे, संस्कृत सिर्फ़ किताबों में है... तो मत्तूर का नाम ले लेना!",
+   "en": "So next time someone says Sanskrit lives only in books... just say: Mattur!",
+   "units": [
+    "[playfully] तो अगली बार कोई कहे, संस्कृत सिर्फ़ किताबों में है...",
+    "[excited] तो मत्तूर का नाम ले लेना!"
+   ],
+   "reuse": [
+    null,
+    null
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ]
+}

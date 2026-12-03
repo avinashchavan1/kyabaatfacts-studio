@@ -575,7 +575,8 @@
      "NOBODY TOLD YOU ABOUT",
      "#FF4B3E"
     ]
-   ]
+   ],
+   "hi": "एक गाँव, जहाँ लोग संस्कृत में बात करने की कोशिश करते हैं! एक झील, जिसमें पूरा नेशनल पार्क तैरता है! और एक मंदिर, जिसे पहाड़ को ऊपर से नीचे काटकर बनाया गया!"
   },
   {
    "id": 2,
@@ -588,7 +589,8 @@
    ],
    "lead": 0.15,
    "tail": 0.3,
-   "unit_gap": 0.3
+   "unit_gap": 0.3,
+   "hi": "स्कूल की किताबों में ये शायद ही मिलें. तो आज गिनते हैं, भारत के दस अजूबे, नंबर दस से, नंबर एक तक! चलो!"
   },
   {
    "id": 3,
@@ -613,7 +615,8 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "Wikipedia"
+   "cite": "Wikipedia",
+   "hi": "नंबर दस! कर्नाटक में, शिवमोग्गा के पास, तुंगा नदी के किनारे, एक गाँव है, मत्तूर. इसे संस्कृत गाँव कहा जाता है!"
   },
   {
    "id": 4,
@@ -622,13 +625,14 @@
    "en": "But here's the fun part: many homes here speak Sankethi, not Sanskrit. In the early 1980s, after a Sanskrit workshop, the village began trying to bring Sanskrit into daily talk.",
    "units": [
     "[curious] पर मज़े की बात, यहाँ के कई घरों की अपनी भाषा संकेती है, संस्कृत नहीं.",
-    "[storytelling] अस्सी के दशक की शुरुआत में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."
+    "[warmly] अस्सी के दशक की शुरुआत में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
    "beat": 10,
-   "cite": "Wikipedia · Outlook"
+   "cite": "Wikipedia · Outlook",
+   "hi": "पर मज़े की बात, यहाँ के कई घरों की अपनी भाषा संकेती है, संस्कृत नहीं. अस्सी के दशक की शुरुआत में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."
   },
   {
    "id": 5,
@@ -637,13 +641,14 @@
    "en": "And across the river, its twin village Hosahalli shares the same tradition. Both are also known for gamaka: the art of singing old Kannada epics as stories.",
    "units": [
     "[curious] और नदी के उस पार, इसका जुड़वाँ गाँव होसहल्ली, वहाँ भी यही परंपरा है.",
-    "[storytelling] दोनों गाँव, गमक के लिए भी जाने जाते हैं, यानी पुरानी कन्नड़ कथाओं को गाकर सुनाने की कला."
+    "[warmly] दोनों गाँव, गमक के लिए भी जाने जाते हैं, यानी पुरानी कन्नड़ कथाओं को गाकर सुनाने की कला."
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
    "beat": 10,
-   "cite": "The Better India · Wikipedia"
+   "cite": "The Better India · Wikipedia",
+   "hi": "और नदी के उस पार, इसका जुड़वाँ गाँव होसहल्ली, वहाँ भी यही परंपरा है. दोनों गाँव, गमक के लिए भी जाने जाते हैं, यानी पुरानी कन्नड़ कथाओं को गाकर सुनाने की कला."
   },
   {
    "id": 6,
@@ -665,7 +670,8 @@
    ],
    "reveal": true,
    "beat": 10,
-   "cite": "Wikipedia · Outlook · FLAME University"
+   "cite": "Wikipedia · Outlook · FLAME University",
+   "hi": "और इस गाँव से, तीस से ज़्यादा संस्कृत प्रोफ़ेसर निकले हैं! हाँ, 'यहाँ हर कोई संस्कृत बोलता है', ये बात बढ़ा-चढ़ाकर कही जाती है. फिर भी, एक पुरानी भाषा को ज़िंदा रखने की ये कोशिश... क्या बात है!"
   },
   {
    "id": 7,
@@ -690,7 +696,8 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "Wikipedia · Free Press Journal"
+   "cite": "Wikipedia · Free Press Journal",
+   "hi": "नंबर नौ! अंडमान के समुद्र में, एक छोटा सा द्वीप, बैरन आइलैंड. ये दक्षिण एशिया का इकलौता पक्का सक्रिय ज्वालामुखी है!"
   },
   {
    "id": 8,
@@ -698,7 +705,7 @@
    "voice": "narrator",
    "en": "Its first recorded eruption was in 1787. Then in 1991 it kept erupting for about six months! Again in 2017 and 2022. And no people live there.",
    "units": [
-    "[storytelling] इसका पहला दर्ज विस्फोट सत्रह सौ सत्तासी में हुआ.",
+    "[warmly] इसका पहला दर्ज विस्फोट सत्रह सौ सत्तासी में हुआ.",
     "[excited] फिर उन्नीस सौ इक्यानवे में, ये लगभग छह महीने तक फटता रहा!",
     "[curious] दो हज़ार सत्रह और दो हज़ार बाईस में भी. और यहाँ, कोई इंसान नहीं रहता."
    ],
@@ -706,7 +713,8 @@
    "tail": 0.3,
    "unit_gap": 0.3,
    "beat": 9,
-   "cite": "Wikipedia · NASA Earth Observatory"
+   "cite": "Wikipedia · NASA Earth Observatory",
+   "hi": "इसका पहला दर्ज विस्फोट सत्रह सौ सत्तासी में हुआ. फिर उन्नीस सौ इक्यानवे में, ये लगभग छह महीने तक फटता रहा! दो हज़ार सत्रह और दो हज़ार बाईस में भी. और यहाँ, कोई इंसान नहीं रहता."
   },
   {
    "id": 9,
@@ -731,7 +739,8 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "Loktak Development Authority · Wikipedia"
+   "cite": "Loktak Development Authority · Wikipedia",
+   "hi": "नंबर आठ! मणिपुर की लोकटक झील, पूर्वोत्तर भारत की सबसे बड़ी मीठे पानी की झील. इसमें तैरते हैं, फुमदी, यानी घास, मिट्टी और सड़ी पत्तियों की मोटी चटाइयाँ!"
   },
   {
    "id": 10,
@@ -740,13 +749,14 @@
    "en": "And on these phumdis is Keibul Lamjao, considered the world's only floating national park! The sangai deer lives here. Its hooves sink into the soft phumdi, so it looks like it's dancing. Hence the name: dancing deer.",
    "units": [
     "[amazed] और इन्हीं फुमदियों पर है, केइबुल लामजाओ, जिसे दुनिया का इकलौता तैरता नेशनल पार्क माना जाता है!",
-    "[storytelling] यहाँ रहता है संगाई हिरण. नरम फुमदी पर इसके खुर धँसते हैं, तो लगता है, जैसे ये नाच रहा हो! इसलिए नाम पड़ा, डांसिंग डियर."
+    "[warmly] यहाँ रहता है संगाई हिरण. नरम फुमदी पर इसके खुर धँसते हैं, तो लगता है, जैसे ये नाच रहा हो! इसलिए नाम पड़ा, डांसिंग डियर."
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
    "beat": 8,
-   "cite": "Incredible India · Mongabay · Wikipedia"
+   "cite": "Incredible India · Mongabay · Wikipedia",
+   "hi": "और इन्हीं फुमदियों पर है, केइबुल लामजाओ, जिसे दुनिया का इकलौता तैरता नेशनल पार्क माना जाता है! यहाँ रहता है संगाई हिरण. नरम फुमदी पर इसके खुर धँसते हैं, तो लगता है, जैसे ये नाच रहा हो! इसलिए नाम पड़ा, डांसिंग डियर."
   },
   {
    "id": 11,
@@ -767,7 +777,8 @@
    ],
    "reveal": true,
    "beat": 8,
-   "cite": "Wikipedia · Mongabay India"
+   "cite": "Wikipedia · Mongabay India",
+   "hi": "उन्नीस सौ पचास तक ये लगभग ख़त्म हो चुका था. उन्नीस सौ तिरेपन में, सिर्फ़ छह हिरण मिले! आज भी ये बहुत कम बचे हैं. तैरता जंगल, नाचता हिरण... क्या बात है!"
   },
   {
    "id": 12,
@@ -782,7 +793,8 @@
    "tail": 0.3,
    "unit_gap": 0.3,
    "beat": 8,
-   "cite": "Mongabay India · Wikipedia"
+   "cite": "Mongabay India · Wikipedia",
+   "hi": "पर ख़तरा भी है. इथाई बराज बनने के बाद से, झील का पानी साल भर ऊँचा रहता है, और फुमदी पतली होती जा रही हैं. इसीलिए लोकटक, ख़तरे वाले वेटलैंड्स की लिस्ट में भी है."
   },
   {
    "id": 13,
@@ -807,7 +819,8 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "UNESCO · Wikipedia"
+   "cite": "UNESCO · Wikipedia",
+   "hi": "नंबर सात! गुजरात के पाटन में, रानी की वाव. ग्यारहवीं सदी की ये बावड़ी, एक राजा की याद में बनी, और परंपरा कहती है, रानी उदयमती ने बनवाई."
   },
   {
    "id": 14,
@@ -815,7 +828,7 @@
    "voice": "narrator",
    "en": "Floods of the Saraswati buried it in silt, and it was dug out centuries later: excavated in the 1940s and restored in the 1980s. Its walls carry more than 500 major sculptures! A UNESCO site since 2014.",
    "units": [
-    "[storytelling] सरस्वती नदी की बाढ़ में ये मिट्टी में दब गई, और सदियों बाद खोदकर निकाली गई.",
+    "[warmly] सरस्वती नदी की बाढ़ में ये मिट्टी में दब गई, और सदियों बाद खोदकर निकाली गई.",
     "[curious] उन्नीस सौ चालीस के दशक में खुदाई हुई, और अस्सी के दशक में इसे फिर से सँवारा गया.",
     "[amazed] इसकी दीवारों पर पाँच सौ से ज़्यादा बड़ी मूर्तियाँ हैं! दो हज़ार चौदह से यूनेस्को साइट."
    ],
@@ -823,7 +836,8 @@
    "tail": 0.3,
    "unit_gap": 0.3,
    "beat": 7,
-   "cite": "UNESCO · Wikipedia"
+   "cite": "UNESCO · Wikipedia",
+   "hi": "सरस्वती नदी की बाढ़ में ये मिट्टी में दब गई, और सदियों बाद खोदकर निकाली गई. उन्नीस सौ चालीस के दशक में खुदाई हुई, और अस्सी के दशक में इसे फिर से सँवारा गया. इसकी दीवारों पर पाँच सौ से ज़्यादा बड़ी मूर्तियाँ हैं! दो हज़ार चौदह से यूनेस्को साइट."
   },
   {
    "id": 15,
@@ -844,7 +858,8 @@
    ],
    "reveal": true,
    "beat": 7,
-   "cite": "RBI (2018) · Business Standard"
+   "cite": "RBI (2018) · Business Standard",
+   "hi": "और ये आपकी जेब में भी है! सौ रुपये के लैवेंडर नोट के पीछे, यही रानी की वाव छपी है! क्या बात है!"
   },
   {
    "id": 16,
@@ -869,7 +884,8 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "UNESCO · jantarmantar.org"
+   "cite": "UNESCO · jantarmantar.org",
+   "hi": "नंबर छह! जयपुर के जंतर मंतर में, सम्राट यंत्र. महाराजा सवाई जय सिंह द्वितीय ने अठारहवीं सदी में बनवाया, ये एक विशाल धूप-घड़ी है."
   },
   {
    "id": 17,
@@ -891,7 +907,8 @@
    ],
    "reveal": true,
    "beat": 6,
-   "cite": "jantarmantar.org · Sky at Night · Wikipedia"
+   "cite": "jantarmantar.org · Sky at Night · Wikipedia",
+   "hi": "इसकी तिकोनी दीवार की परछाईं, घुमावदार पत्थर की पट्टियों पर चलती है. इतनी बड़ी है, कि इससे लगभग दो सेकंड तक का समय पढ़ा जा सकता है! सच कहें तो, परछाईं का किनारा धुँधला होता है, तो इतना सटीक पढ़ना आसान नहीं. फिर भी, क्या बात है!"
   },
   {
    "id": 18,
@@ -917,7 +934,8 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "Science (1973) · Wikipedia"
+   "cite": "Science (1973) · Wikipedia",
+   "hi": "नंबर पाँच! महाराष्ट्र में लोनार झील. ये झील एक उल्कापिंड के टकराने से बने गड्ढे में है, वो भी सख़्त बेसाल्ट चट्टान में! सबूत? किनारे की चट्टानों में, टक्कर के भारी दबाव के निशान मिले. बेसाल्ट में ऐसे गड्ढे, दुनिया में गिने-चुने हैं."
   },
   {
    "id": 19,
@@ -932,7 +950,8 @@
    "tail": 0.3,
    "unit_gap": 0.3,
    "beat": 5,
-   "cite": "Wikipedia · Geology (2011) · Incredible India"
+   "cite": "Wikipedia · Geology (2011) · Incredible India",
+   "hi": "गड्ढा लगभग एक दशमलव आठ किलोमीटर चौड़ा, और लगभग डेढ़ सौ मीटर गहरा है. ये कितनी पुरानी है? वैज्ञानिक एक राय नहीं रखते. कुछ स्टडी कहती हैं, लगभग पचास हज़ार साल, कुछ कहती हैं, पाँच लाख साल से भी ज़्यादा!"
   },
   {
    "id": 20,
@@ -953,7 +972,8 @@
    ],
    "reveal": true,
    "beat": 5,
-   "cite": "Wikipedia (Times of India, Hindustan Times)"
+   "cite": "Wikipedia (Times of India, Hindustan Times)",
+   "hi": "और दो हज़ार बीस में, कुछ ही दिनों में, ये झील गुलाबी हो गई! वजह थी, खारे पानी में पनपने वाले नन्हे जीव. बारिश के बाद रंग फिर उतर गया. क्या बात है!"
   },
   {
    "id": 21,
@@ -962,7 +982,7 @@
    "en": "Number 4! Meghalaya's bridges that weren't built, they were grown! The Khasi and Jaintia people slowly guide the aerial roots of the rubber fig across the stream.",
    "units": [
     "[excited] नंबर चार! मेघालय के पुल, जो बनाए नहीं गए, उगाए गए हैं!",
-    "[storytelling] खासी और जयंतिया लोग, रबर के पेड़ की हवाई जड़ों को, नदी के ऊपर धीरे-धीरे दूसरी तरफ़ ले जाते हैं."
+    "[warmly] खासी और जयंतिया लोग, रबर के पेड़ की हवाई जड़ों को, नदी के ऊपर धीरे-धीरे दूसरी तरफ़ ले जाते हैं."
    ],
    "lead": 0.15,
    "tail": 0.3,
@@ -978,7 +998,8 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "UNESCO tentative list · Scientific Reports (2019)"
+   "cite": "UNESCO tentative list · Scientific Reports (2019)",
+   "hi": "नंबर चार! मेघालय के पुल, जो बनाए नहीं गए, उगाए गए हैं! खासी और जयंतिया लोग, रबर के पेड़ की हवाई जड़ों को, नदी के ऊपर धीरे-धीरे दूसरी तरफ़ ले जाते हैं."
   },
   {
    "id": 22,
@@ -1000,7 +1021,8 @@
    ],
    "reveal": true,
    "beat": 4,
-   "cite": "UNESCO tentative list · Wikipedia"
+   "cite": "UNESCO tentative list · Wikipedia",
+   "hi": "एक पुल को चलने लायक बनने में, दस से तीस साल लगते हैं. और जितना पुराना होता है, जड़ें उतनी मोटी, पुल उतना मज़बूत! नोंग्रियात में तो, एक के ऊपर एक, दो मंज़िला पुल भी है! क्या बात है!"
   },
   {
    "id": 23,
@@ -1008,14 +1030,15 @@
    "voice": "narrator",
    "en": "Their first written mention was in 1844, by a British officer, Henry Yule. Today more than 100 such bridges have been mapped, and in 2022 they were added to UNESCO's tentative list.",
    "units": [
-    "[storytelling] इनका पहला लिखित ज़िक्र, अठारह सौ चवालीस में, एक अंग्रेज़ अफ़सर, हेनरी यूल ने किया.",
+    "[warmly] इनका पहला लिखित ज़िक्र, अठारह सौ चवालीस में, एक अंग्रेज़ अफ़सर, हेनरी यूल ने किया.",
     "[curious] आज सौ से ज़्यादा ऐसे पुल गिने जा चुके हैं, और दो हज़ार बाईस में, इन्हें यूनेस्को की संभावित सूची में जगह मिली."
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
    "beat": 4,
-   "cite": "Wikipedia · Mongabay India"
+   "cite": "Wikipedia · Mongabay India",
+   "hi": "इनका पहला लिखित ज़िक्र, अठारह सौ चवालीस में, एक अंग्रेज़ अफ़सर, हेनरी यूल ने किया. आज सौ से ज़्यादा ऐसे पुल गिने जा चुके हैं, और दो हज़ार बाईस में, इन्हें यूनेस्को की संभावित सूची में जगह मिली."
   },
   {
    "id": 24,
@@ -1040,7 +1063,8 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "Ministry of Culture · Wikipedia"
+   "cite": "Ministry of Culture · Wikipedia",
+   "hi": "नंबर तीन! राजस्थान के आभानेरी में, चाँद बावड़ी. लगभग साढ़े तीन हज़ार सीढ़ियाँ, तेरह मंज़िल नीचे तक, एकदम ज्यामिति वाले पैटर्न में!"
   },
   {
    "id": 25,
@@ -1048,7 +1072,7 @@
    "voice": "narrator",
    "en": "Its oldest parts are dated to the 8th–9th century, and tradition links it to a Raja Chanda. The palace-like upper part was added much later, and right next door is the Harshat Mata temple. Built to store water, it's said to stay much cooler at the bottom. Kya baat hai!",
    "units": [
-    "[storytelling] इसके सबसे पुराने हिस्से, आठवीं-नौवीं सदी के माने जाते हैं, और परंपरा में इसे राजा चंदा से जोड़ा जाता है.",
+    "[warmly] इसके सबसे पुराने हिस्से, आठवीं-नौवीं सदी के माने जाते हैं, और परंपरा में इसे राजा चंदा से जोड़ा जाता है.",
     "[curious] ऊपर का महल जैसा हिस्सा, बहुत बाद में जोड़ा गया. और ठीक बगल में है, हर्षत माता का मंदिर.",
     "[curious] पानी बचाने के लिए बनी इस बावड़ी के नीचे, कहते हैं, ऊपर से काफ़ी ठंडक रहती है.",
     "क्या बात है!"
@@ -1062,7 +1086,8 @@
    ],
    "reveal": true,
    "beat": 3,
-   "cite": "Ministry of Culture · Atlas Obscura"
+   "cite": "Ministry of Culture · Atlas Obscura",
+   "hi": "इसके सबसे पुराने हिस्से, आठवीं-नौवीं सदी के माने जाते हैं, और परंपरा में इसे राजा चंदा से जोड़ा जाता है. ऊपर का महल जैसा हिस्सा, बहुत बाद में जोड़ा गया. और ठीक बगल में है, हर्षत माता का मंदिर. पानी बचाने के लिए बनी इस बावड़ी के नीचे, कहते हैं, ऊपर से काफ़ी ठंडक रहती है. क्या बात है!"
   },
   {
    "id": 26,
@@ -1087,7 +1112,8 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "Britannica"
+   "cite": "Britannica",
+   "hi": "नंबर दो! दिल्ली में, क़ुतुब परिसर का लौह स्तंभ. सोलह सौ साल से भी पुराना, और खुले आसमान में खड़ा, फिर भी ज़ंग से लगभग बचा हुआ!"
   },
   {
    "id": 27,
@@ -1096,7 +1122,7 @@
    "en": "It names a king 'Chandra', probably Chandragupta II. The secret is extra phosphorus in its iron: it forms a very thin protective film on the surface, as research at IIT Kanpur explained. In 1,600 years, that film has grown just one-twentieth of a millimetre thick! It does rust, but very slowly. Kya baat hai!",
    "units": [
     "[curious] इस पर एक राजा 'चंद्र' का नाम है, शायद चंद्रगुप्त द्वितीय.",
-    "[storytelling] राज़ है इसके लोहे में ज़्यादा फ़ॉस्फ़ोरस. उससे सतह पर एक बहुत पतली परत बनती है, जो लोहे को बचाती है. ये बात आई आई टी कानपुर की रिसर्च ने समझाई.",
+    "[warmly] राज़ है इसके लोहे में ज़्यादा फ़ॉस्फ़ोरस. उससे सतह पर एक बहुत पतली परत बनती है, जो लोहे को बचाती है. ये बात आई आई टी कानपुर की रिसर्च ने समझाई.",
     "[amazed] सोचो, सोलह सौ साल में, ये परत बस एक मिलीमीटर के बीसवें हिस्से जितनी मोटी हुई है!",
     "[serious] ज़ंग लगती है, पर बहुत ही धीरे.",
     "क्या बात है!"
@@ -1110,7 +1136,8 @@
    ],
    "reveal": true,
    "beat": 2,
-   "cite": "Wikipedia · Current Science (2002, IIT Kanpur)"
+   "cite": "Wikipedia · Current Science (2002, IIT Kanpur)",
+   "hi": "इस पर एक राजा 'चंद्र' का नाम है, शायद चंद्रगुप्त द्वितीय. राज़ है इसके लोहे में ज़्यादा फ़ॉस्फ़ोरस. उससे सतह पर एक बहुत पतली परत बनती है, जो लोहे को बचाती है. ये बात आई आई टी कानपुर की रिसर्च ने समझाई. सोचो, सोलह सौ साल में, ये परत बस एक मिलीमीटर के बीसवें हिस्से जितनी मोटी हुई है! ज़ंग लगती है, पर बहुत ही धीरे. क्या बात है!"
   },
   {
    "id": 28,
@@ -1135,7 +1162,8 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "UNESCO · Ministry of Culture"
+   "cite": "UNESCO · Ministry of Culture",
+   "hi": "और नंबर एक! एलोरा का कैलाश मंदिर. ये ईंट-पत्थर जोड़कर नहीं बना. एक ही चट्टान को, ऊपर से नीचे काटकर, पूरा मंदिर निकाला गया!"
   },
   {
    "id": 29,
@@ -1143,7 +1171,7 @@
    "voice": "narrator",
    "en": "The carvers started at the top of the rock and carved the whole temple down to the bottom. It's more than 32 metres tall! It's credited to the Rashtrakuta king Krishna I, in the 8th century; there's no inscription on the temple, we know it from a later copper plate. It's the largest of Ellora's 34 caves. A whole temple out of one mountain... kya baat hai!",
    "units": [
-    "[storytelling] कारीगरों ने चट्टान को ऊपर से काटना शुरू किया, और नीचे तक, पूरा मंदिर तराश दिया. ये बत्तीस मीटर से भी ऊँचा है!",
+    "[warmly] कारीगरों ने चट्टान को ऊपर से काटना शुरू किया, और नीचे तक, पूरा मंदिर तराश दिया. ये बत्तीस मीटर से भी ऊँचा है!",
     "[curious] इसका श्रेय राष्ट्रकूट राजा कृष्ण प्रथम को दिया जाता है, आठवीं सदी में. मंदिर पर कोई शिलालेख नहीं, ये बात बाद के एक ताम्रपत्र से पता चलती है.",
     "[amazed] एलोरा की चौंतीस गुफाओं में, ये सबसे बड़ी है. एक पहाड़ से निकला पूरा मंदिर...",
     "क्या बात है!"
@@ -1157,7 +1185,8 @@
    ],
    "reveal": true,
    "beat": 1,
-   "cite": "Wikipedia"
+   "cite": "Wikipedia",
+   "hi": "कारीगरों ने चट्टान को ऊपर से काटना शुरू किया, और नीचे तक, पूरा मंदिर तराश दिया. ये बत्तीस मीटर से भी ऊँचा है! इसका श्रेय राष्ट्रकूट राजा कृष्ण प्रथम को दिया जाता है, आठवीं सदी में. मंदिर पर कोई शिलालेख नहीं, ये बात बाद के एक ताम्रपत्र से पता चलती है. एलोरा की चौंतीस गुफाओं में, ये सबसे बड़ी है. एक पहाड़ से निकला पूरा मंदिर... क्या बात है!"
   },
   {
    "id": 30,
@@ -1170,7 +1199,8 @@
    ],
    "lead": 0.15,
    "tail": 0.3,
-   "unit_gap": 0.3
+   "unit_gap": 0.3,
+   "hi": "तो ये थे, भारत के दस अजूबे, जो किताबों में कम ही मिलते हैं! आपको सबसे ज़्यादा किसने हैरान किया? कमेंट में नंबर बताओ!"
   },
   {
    "id": 31,
@@ -1184,7 +1214,8 @@
    "tail": 0.8,
    "unit_gap": 0.3,
    "cta": true,
-   "min": 4.0
+   "min": 4.0,
+   "hi": "ऐसी और हैरान कर देने वाली बातों के लिए... सब्सक्राइब करो!"
   }
  ],
  "derived": {

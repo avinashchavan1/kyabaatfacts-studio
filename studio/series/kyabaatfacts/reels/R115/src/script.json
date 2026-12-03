@@ -1,0 +1,285 @@
+{
+ "reel": "R115",
+ "title": "Loktak: tairte huye islands aur floating national park",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — derived from L01 (beat lines reused; hook, loop and CTA are new recordings)",
+ "derived_from": "L01",
+ "source": "UNESCO · Wikipedia · Britannica · Ministry of Culture · research papers",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "UNESCO · Britannica · Ministry of Culture · papers",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "TAIRTA HUA",
+  "stamp": "NATIONAL PARK!",
+  "line": "Loktak Lake, Manipur",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Misty lake underscore from Northeast India: soft bamboo flute, gentle plucked strings and water textures, floating and curious under the setup, a lifting joyful swell at the 'dancing deer' and 'only six deer' reveal, light energetic percussion for the loop. No vocals."
+ },
+ "avoid": [],
+ "verify_note": "Claims of L01 beat 8, each read in its source for L01 (see longform/L01/research).",
+ "claims": [
+  {
+   "claim": "Loktak, in Manipur, is the largest freshwater lake in Northeast India; the Loktak Development Authority gives its area as **287 sq km** (studies measure ~247 sq km; it swings with the season)",
+   "ref": "Loktak Development Authority (Govt of Manipur),  ; NASA JPL Photojournal PIA22369 \"Loktak Lake, India\" (\"largest freshwater lake in northeast India\"),  ; SCIRP ",
+   "sources": [
+    "https://loktaklake.mn.gov.in/",
+    "https://photojournal.jpl.nasa.gov/catalog/PIA22369",
+    "https://www.scirp.org/journal/paperinformation?paperid=145100"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It is dotted with **phumdis**: floating masses of vegetation, soil and organic matter, thick enough to walk on; roughly a fifth of a phumdi's thickness rides above the water",
+   "ref": "NASA PIA22369 (link above: \"floating 'phumdis', masses of vegetation, soil and organic material\") ; Wikipedia, \"Phumdi\",  ; Down To Earth, \"The floating islands",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Phumdi",
+    "https://www.downtoearth.org.in/environment/the-floating-islands-22835"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "**Keibul Lamjao National Park** (~40 sq km, southern part of Loktak) is made largely of floating phumdi (~22 sq km of floating biomass is the deer's habitat). Mongabay calls it \"the only known floating national park in the world\"; Incredible India (Govt of India) and Wikipedia call it the world's on",
+   "ref": "Mongabay, \"Saving the world's only floating national park and its dancing deer\" (2018),  ; Incredible India, \"Keibul Lamjao National Park\",  ; Wikipedia,  ; Dow",
+   "sources": [
+    "https://india.mongabay.com/2018/07/27/saving-the-worlds-only-floating-national-park-and-its-dancing-deer/",
+    "https://www.incredibleindia.gov.in/en/manipur/imphal/keibul-lamjao-national-park",
+    "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park",
+    "https://www.downtoearth.org.in/wildlife-biodiversity/drowning-in-its-home"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Loktak is a **Ramsar wetland** (designated 23 March 1990) and was put on the **Montreux Record** (wetlands under threat) in 1993",
+   "ref": "Loktak Development Authority (link above) ; Drishti IAS, \"Loktak Lake\",  ; Springer review of NE Ramsar sites,  · snippet only (Wikipedia, page read, confirms L",
+   "sources": [
+    "https://www.drishtiias.com/daily-updates/daily-news-analysis/loktak-lake",
+    "https://link.springer.com/article/10.1007/s43832-025-00266-2"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The park is the only natural home of the **sangai** (Manipur brow-antlered deer, *Rucervus eldii eldii*), Manipur's state animal. It is called the \"dancing deer\" because its hooves sink into the spongy phumdi, so from afar it seems to dance",
+   "ref": "WWF-India, \"Brow-antlered deer\",  ; Morung Express, \"The Dancing Deer of Manipur\",  ; Wikipedia, \"Sangai\",  · **Wikipedia \"Sangai\": page read** (endemic subspec",
+   "sources": [
+    "https://www.wwfindia.org/about_wwf/priority_species/threatened_species/brow_antlered_deer",
+    "https://www.morungexpress.com/the-dancing-deer-of-manipur",
+    "https://en.wikipedia.org/wiki/Sangai"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Comeback story: the sangai was thought extinct in **1951**, a remnant herd was found in **1953**, and only **14** were counted in **1975**; the park was made a national park in 1977 to protect it",
+   "ref": "WorldAtlas, \"Tracing the Footsteps of the Sangai\",  ; Eastern Mirror (PTI, 4 Jul 2016: \"just 14 in 1975\"),  ; Wikipedia \"Sangai\" (1953: six found; 14 in the 197",
+   "sources": [
+    "https://www.worldatlas.com/news/tracing-the-footsteps-of-the-sangai.html",
+    "https://www.easternmirrornagaland.com/brow-antler-deer-on-rise-in-manipur"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Population: Forest Department counts were 204 (2013) and **260 (2016)**; the newest Forest Department census, the **Sangai Census Report 2026** (released at the 77th Van Mahotsav, Imphal), estimates **172 sangai** and 375 hog deer and warns of few fawns. Wildlife Institute of India monitoring gives ",
+   "ref": "Eastern Mirror, \"Hog deer outnumber Sangai in Keibul Lamjao National Park\" (2026),  ; Eastern Mirror 2016 (link above) ; Indian Masterminds, \"Endangered Sangai ",
+   "sources": [
+    "https://www.easternmirrornagaland.com/hog-deer-outnumber-sangai-in-keibul-lamjao-national-park",
+    "https://indianmasterminds.com/news/bureaucracy-news/endangered-sangai-deer-population-declining-in-manipur-park-wii"
+   ],
+   "verified": true
+  }
+ ],
+ "media": [
+  {
+   "file": "src/proof_loktak.jpg",
+   "what": "Loktak Lake, Manipur, from orbit (ASTER, 19 Mar 2018): phumdis visible",
+   "source": "https://images.nasa.gov/details/PIA22369",
+   "license": "public domain",
+   "credit": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+   "shot": 3
+  }
+ ],
+ "caption": "Bhaarat mein ek national park hai jo paani par tairta hai! 🌿🦌\n\nManipur ki Loktak jheel mein phumdi tairti hain: ghaas, mitti aur sadi pattiyon ki moti chataaiyaan. Inhi par hai Keibul Lamjao, jise duniya ka ikloota tairta national park maana jaata hai. Yahaan rehta hai sangai hiran, 'dancing deer': naram phumdi par iske khur dhanste hain to lagta hai naach raha hai. 1953 mein sirf 6 hiran mile the! Par khatra bhi hai: Ithai barrage ke baad paani saal bhar ooncha rehta hai.\n\nSources: Incredible India, Mongabay India, Wikipedia, NASA. Photo: NASA/METI/AIST (public domain).\n\nComment karo: tum yahaan jaana chahoge? 👇",
+ "youtube_title": "Tairta Hua National Park! Loktak, Manipur 🌿 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Yahaan jaana chahoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#Loktak",
+  "#Manipur",
+  "#Sangai",
+  "#HindiFacts"
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "भारत में एक नेशनल पार्क है, जो पानी पर तैरता है! मणिपुर की लोकटक झील, पूर्वोत्तर भारत की सबसे बड़ी मीठे पानी की झील.",
+   "en": "India has a national park that floats on water! Manipur's Loktak Lake, the largest freshwater lake in Northeast India.",
+   "units": [
+    "[excited] भारत में एक नेशनल पार्क है, जो पानी पर तैरता है!",
+    "[curious] मणिपुर की लोकटक झील, पूर्वोत्तर भारत की सबसे बड़ी मीठे पानी की झील."
+   ],
+   "reuse": [
+    null,
+    null
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "TAIRTA HUA",
+     null
+    ],
+    [
+     "NATIONAL PARK!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "इसमें तैरते हैं, फुमदी, यानी घास, मिट्टी और सड़ी पत्तियों की मोटी चटाइयाँ!",
+   "en": "In it float phumdis: thick mats of grass, soil and rotting leaves!",
+   "units": [
+    "[curious] इसमें तैरते हैं, फुमदी, यानी घास, मिट्टी और सड़ी पत्तियों की मोटी चटाइयाँ!"
+   ],
+   "reuse": [
+    [
+     9,
+     1
+    ]
+   ],
+   "cite": "Loktak Development Authority · Wikipedia",
+   "unit_gap": 0.3
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "en": "And on these phumdis is Keibul Lamjao, considered the world's only floating national park! The sangai deer lives here. Its hooves sink into the soft phumdi, so it looks like it's dancing. Hence the name: dancing deer.",
+   "units": [
+    "[amazed] और इन्हीं फुमदियों पर है, केइबुल लामजाओ, जिसे दुनिया का इकलौता तैरता नेशनल पार्क माना जाता है!",
+    "[warmly] यहाँ रहता है संगाई हिरण. नरम फुमदी पर इसके खुर धँसते हैं, तो लगता है, जैसे ये नाच रहा हो! इसलिए नाम पड़ा, डांसिंग डियर."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Incredible India · Mongabay · Wikipedia",
+   "reuse": [
+    [
+     10,
+     0
+    ],
+    [
+     10,
+     1
+    ]
+   ],
+   "hi": "और इन्हीं फुमदियों पर है, केइबुल लामजाओ, जिसे दुनिया का इकलौता तैरता नेशनल पार्क माना जाता है! यहाँ रहता है संगाई हिरण. नरम फुमदी पर इसके खुर धँसते हैं, तो लगता है, जैसे ये नाच रहा हो! इसलिए नाम पड़ा, डांसिंग डियर."
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "en": "By 1950 it was almost extinct. In 1953 only six deer were found! Even today very few are left. A floating forest and a dancing deer... kya baat hai!",
+   "units": [
+    "[serious] उन्नीस सौ पचास तक ये लगभग ख़त्म हो चुका था. उन्नीस सौ तिरेपन में, सिर्फ़ छह हिरण मिले!",
+    "[curious] आज भी ये बहुत कम बचे हैं. तैरता जंगल, नाचता हिरण...",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true,
+   "cite": "Wikipedia · Mongabay India",
+   "reuse": [
+    [
+     11,
+     0
+    ],
+    [
+     11,
+     1
+    ],
+    [
+     11,
+     2
+    ]
+   ],
+   "hi": "उन्नीस सौ पचास तक ये लगभग ख़त्म हो चुका था. उन्नीस सौ तिरेपन में, सिर्फ़ छह हिरण मिले! आज भी ये बहुत कम बचे हैं. तैरता जंगल, नाचता हिरण... क्या बात है!"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "en": "But there's a threat. Since the Ithai barrage was built, the lake stays high all year, and the phumdis are getting thinner. That's why Loktak is also on the list of threatened wetlands.",
+   "units": [
+    "[serious] पर ख़तरा भी है. इथाई बराज बनने के बाद से, झील का पानी साल भर ऊँचा रहता है, और फुमदी पतली होती जा रही हैं.",
+    "[curious] इसीलिए लोकटक, ख़तरे वाले वेटलैंड्स की लिस्ट में भी है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Mongabay India · Wikipedia",
+   "reuse": [
+    [
+     12,
+     0
+    ],
+    [
+     12,
+     1
+    ]
+   ],
+   "hi": "पर ख़तरा भी है. इथाई बराज बनने के बाद से, झील का पानी साल भर ऊँचा रहता है, और फुमदी पतली होती जा रही हैं. इसीलिए लोकटक, ख़तरे वाले वेटलैंड्स की लिस्ट में भी है."
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो जिसे दुनिया का इकलौता तैरता नेशनल पार्क माना जाता है... वो हमारे मणिपुर में है!",
+   "en": "So the park considered the world's only floating national park... is in our own Manipur!",
+   "units": [
+    "[playfully] तो जिसे दुनिया का इकलौता तैरता नेशनल पार्क माना जाता है...",
+    "[excited] वो हमारे मणिपुर में है!"
+   ],
+   "reuse": [
+    null,
+    null
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ]
+}

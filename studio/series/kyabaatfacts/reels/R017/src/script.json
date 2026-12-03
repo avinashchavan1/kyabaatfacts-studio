@@ -1,0 +1,234 @@
+{
+ "reel": "R017",
+ "title": "Chand Baori: 13 manzil neeche, 3,500 seedhiyan",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — derived from L01 (beat lines reused; hook, loop and CTA are new recordings)",
+ "derived_from": "L01",
+ "source": "UNESCO · Wikipedia · Britannica · Ministry of Culture · research papers",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "UNESCO · Britannica · Ministry of Culture · papers",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "AANKHEIN GHUMAA",
+  "stamp": "DE YEH BAORI!",
+  "line": "Chand Baori, Abhaneri",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Desert Rajasthani underscore: kamaicha-style bowed strings, dholak and hand claps, mysterious and echoing as we descend the steps, a bright royal lift at the 'cooler at the bottom' reveal, festive energy for the loop. No vocals."
+ },
+ "avoid": [],
+ "verify_note": "Claims of L01 beat 3, each read in its source for L01 (see longform/L01/research).",
+ "claims": [
+  {
+   "claim": "Chand Baori is a stepwell in Abhaneri village, Rajasthan, Dausa district, on the Jaipur-Agra highway",
+   "ref": "Wikipedia, \"Chand Baori\",  ; Incredible India (Ministry of Tourism), \"Chand Baori\"",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chand_Baori",
+    "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/chand-baori"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "About **3,500 narrow steps** arranged over **13 levels (storeys)**, in a criss-cross geometric pattern down three sides",
+   "ref": "Wikipedia (link above) ; Indian Culture portal (Ministry of Culture), \"Chand Baori, Abhaneri (Rajasthan)\" 3D walkthrough,  ; Outlook Traveller, \"Architectural M",
+   "sources": [
+    "https://www.indianculture.gov.in/3d-Explorations/virtual-walkthrough",
+    "https://www.outlooktraveller.com/destinations/india/architectural-marvel-of-chand-baori-geometry-design-and-highlights-for-visitors"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Oldest parts date to about the **8th-9th century** (by style; no inscription); the upper palace/pavilion was added later (Chauhan-era per Wikipedia \"Chand Baori\"; \"18th century\" per Wikipedia \"Abhaneri\")",
+   "ref": "Wikipedia (link above) ; Wikipedia, \"Abhaneri\",  ; Inditales",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abhaneri",
+    "https://inditales.com/chand-baori-stepwell-abhaneri/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Traditionally attributed to a local king, **Raja Chanda** of the Nikumbha dynasty; the well is named after him. No inscription records the builder or date, so this is tradition, not proof",
+   "ref": "Wikipedia (link above) ; Indian Culture portal (link above) ; Jio Institute exhibit \"Chand Baori: Exploring the architectural wonder of Abhaneri\",  (no epigraph",
+   "sources": [
+    "https://exhibits.jioinstitute.edu.in/spotlight/harshatmata-temple/feature/chand-baori-exploring-the-architectural-wonder-of-abhaneri"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "It was built to store water in a dry region; the bottom stays cooler than the surface, so people gathered there in the heat (commonly said 5-6 °C cooler)",
+   "ref": "Wikipedia (link above) ; History Hit, \"Chand Baori - History and Facts\"",
+   "sources": [
+    "https://www.historyhit.com/locations/chand-baori/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Next to it stands the **Harshat Mata temple** (goddess of joy/happiness), an early-medieval temple now partly ruined",
+   "ref": "Wikipedia, \"Harshat Mata Temple\",  ; Wikipedia \"Chand Baori\" (link above)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harshat_Mata_Temple"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "ASI cleared/excavated it from 1955 and opened it to visitors around 1960 (single source; use only if needed)",
+   "ref": "Deccan Herald, \"Water soul\"",
+   "sources": [
+    "https://www.deccanherald.com/features/water-soul-2299146"
+   ],
+   "verified": true
+  }
+ ],
+ "media": [
+  {
+   "file": "src/proof_baori.jpg",
+   "what": "Chand Baori stepwell, Abhaneri (2018)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=162275373",
+   "license": "CC BY 4.0",
+   "credit": "Gerd Eichmann",
+   "shot": 3
+  }
+ ],
+ "caption": "Rajasthan ki ek baori jiski seedhiyaan dekhkar aankhein ghoom jaayein! 🪜\n\nAbhaneri ki Chand Baori mein lagbhag 3,500 seedhiyaan hain, 13 manzil neeche tak, ekdam jyaamiti waale pattern mein. Sabse puraane hisse 8th-9th sadi ke maane jaate hain aur parampara mein ise Raja Chanda se joda jaata hai; upar ka mahal jaisa hissa bahut baad mein joda gaya. Bagal mein Harshat Mata ka mandir hai. Kehte hain neeche upar se kaafi thandak rehti hai.\n\nSources: Ministry of Culture, Atlas Obscura, Wikipedia. Photo: Gerd Eichmann (Wikimedia, CC BY 4.0).\n\nComment karo: kitni seedhiyaan utar paaoge? 👇",
+ "youtube_title": "3,500 Seedhiyaan! Chand Baori, Rajasthan 🪜 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kitni seedhiyaan utar paaoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#ChandBaori",
+  "#Rajasthan",
+  "#Stepwell",
+  "#HindiFacts"
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "राजस्थान की एक बावड़ी, जिसकी सीढ़ियाँ देखकर, आँखें घूम जाएँ! आभानेरी की चाँद बावड़ी.",
+   "en": "A stepwell in Rajasthan whose steps will make your eyes spin! Chand Baori in Abhaneri.",
+   "units": [
+    "[excited] राजस्थान की एक बावड़ी, जिसकी सीढ़ियाँ देखकर, आँखें घूम जाएँ!",
+    "[curious] आभानेरी की चाँद बावड़ी."
+   ],
+   "reuse": [
+    null,
+    null
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "AANKHEIN GHUMAA",
+     null
+    ],
+    [
+     "DE YEH BAORI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "लगभग साढ़े तीन हज़ार सीढ़ियाँ, तेरह मंज़िल नीचे तक, एकदम ज्यामिति वाले पैटर्न में!",
+   "en": "About 3,500 steps, 13 storeys down, in a perfect geometric pattern!",
+   "units": [
+    "[amazed] लगभग साढ़े तीन हज़ार सीढ़ियाँ, तेरह मंज़िल नीचे तक, एकदम ज्यामिति वाले पैटर्न में!"
+   ],
+   "reuse": [
+    [
+     24,
+     1
+    ]
+   ],
+   "cite": "Ministry of Culture · Wikipedia",
+   "unit_gap": 0.3
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "en": "Its oldest parts are dated to the 8th–9th century, and tradition links it to a Raja Chanda. The palace-like upper part was added much later, and right next door is the Harshat Mata temple. Built to store water, it's said to stay much cooler at the bottom. Kya baat hai!",
+   "units": [
+    "[warmly] इसके सबसे पुराने हिस्से, आठवीं-नौवीं सदी के माने जाते हैं, और परंपरा में इसे राजा चंदा से जोड़ा जाता है.",
+    "[curious] ऊपर का महल जैसा हिस्सा, बहुत बाद में जोड़ा गया. और ठीक बगल में है, हर्षत माता का मंदिर.",
+    "[curious] पानी बचाने के लिए बनी इस बावड़ी के नीचे, कहते हैं, ऊपर से काफ़ी ठंडक रहती है.",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "signature_unit": 3,
+   "no_cut": [
+    3
+   ],
+   "reveal": true,
+   "cite": "Ministry of Culture · Atlas Obscura",
+   "reuse": [
+    [
+     25,
+     0
+    ],
+    [
+     25,
+     1
+    ],
+    [
+     25,
+     2
+    ],
+    [
+     25,
+     3
+    ]
+   ],
+   "hi": "इसके सबसे पुराने हिस्से, आठवीं-नौवीं सदी के माने जाते हैं, और परंपरा में इसे राजा चंदा से जोड़ा जाता है. ऊपर का महल जैसा हिस्सा, बहुत बाद में जोड़ा गया. और ठीक बगल में है, हर्षत माता का मंदिर. पानी बचाने के लिए बनी इस बावड़ी के नीचे, कहते हैं, ऊपर से काफ़ी ठंडक रहती है. क्या बात है!"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "तो साढ़े तीन हज़ार सीढ़ियाँ... गिनने बैठोगे, तो आँखें घूम जाएँगी!",
+   "en": "So, 3,500 steps... try counting them and your eyes will spin!",
+   "units": [
+    "[playfully] तो साढ़े तीन हज़ार सीढ़ियाँ...",
+    "[excited] गिनने बैठोगे, तो आँखें घूम जाएँगी!"
+   ],
+   "reuse": [
+    null,
+    null
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ]
+}
