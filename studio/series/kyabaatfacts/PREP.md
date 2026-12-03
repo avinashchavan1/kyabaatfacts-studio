@@ -10,7 +10,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 |---|---|---|---|
 | R015 | Agar dharti ghoomna band kar de toh? | Agar Aisa Ho Toh? | **prepared** (art done) |
 | R016 | Kauwe tumhara chehra yaad rakhte hain | Jaanwaron Ki Duniya | **prepared** (art done) |
-| R017 | Chand Baori: 13 manzil neeche, 3,500 seedhiyan | Desh Ke Ajoobe | from L01 |
+| R017 | Chand Baori: 13 manzil neeche, 3,500 seedhiyan | Desh Ke Ajoobe | **prepared** (derived from L01: beat lines reuse L01 takes via `longform/L01/derive_l01.py --copy-takes`; only hook, loop, CTA to record) |
 | R018 | Bijli ek jagah do baar nahi girti? | Myth or Fact? | **prepared** (art done) |
 | R019 | UPI payment 2 second mein kaise pahunch jaata hai? | Tech Ka Jaadu | **prepared** (art done) |
 | R020 | Hichki kyun aati hai? | Sharir Ka Sach | **prepared** (art done) |
@@ -49,7 +49,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R053 | Bharat ki pehli film: Raja Harishchandra (1913) | Bharat Ka Pehla | **prepared** (no photos: stills show actors; drawn film strip) |
 | R054 | Agar duniya ke saare log ek saath jump karein toh? | Agar Aisa Ho Toh? | **prepared** (no photos: thought experiment) |
 | R055 | Flamingo gulabi kyun hote hain? Khaane ki wajah se! | Jaanwaron Ki Duniya | **prepared** (art done) |
-| R056 | Meghalaya ke zinda pul - roots se bane bridge | Desh Ke Ajoobe | from L01 |
+| R056 | Meghalaya ke zinda pul - roots se bane bridge | Desh Ke Ajoobe | **prepared** (derived from L01: beat lines reuse L01 takes via `longform/L01/derive_l01.py --copy-takes`; only hook, loop, CTA to record) |
 | R057 | Goldfish ki memory 3 second? Myth! | Myth or Fact? | **prepared** (art done) |
 | R058 | GPS ko sahi chalne ke liye Einstein ki theory chahiye! | Tech Ka Jaadu | **prepared** (no photos: none openly licensed found) |
 | R059 | Rongte kyun khade hote hain? | Sharir Ka Sach | **prepared** (art done) |
@@ -84,7 +84,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R088 | PIN code 1972 mein kyun aaya? | Bharat Ka Pehla | **prepared** (no photos needed) |
 | R089 | Agar tum bina spacesuit ke space mein chale jao toh? | Agar Aisa Ho Toh? | **prepared** (no photos needed) |
 | R090 | King Cobra: duniya ka akela saanp jo ghonsla banata hai | Jaanwaron Ki Duniya | **prepared** (art done) |
-| R091 | Lonar Jheel: meteor ne banayi jheel | Desh Ke Ajoobe | from L01 |
+| R091 | Lonar Jheel: meteor ne banayi jheel | Desh Ke Ajoobe | **prepared** (derived from L01: beat lines reuse L01 takes via `longform/L01/derive_l01.py --copy-takes`; only hook, loop, CTA to record) |
 | R092 | Oont kubad mein paani bharta hai? Myth! | Myth or Fact? | **prepared** (art done) |
 | R093 | Touchscreen dastaane pehen ke kyun nahi chalti? | Tech Ka Jaadu | **prepared** (no photos needed) |
 | R094 | Ubaasi kyun aati hai? Science ko bhi poora pata nahi! | Sharir Ka Sach | **prepared** (no photos: faces) |
@@ -108,7 +108,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R112 | USB banane wali team mein ek Indian - Ajay Bhatt | Kisne Banaya? | **prepared** (art done) |
 | R113 | Sugar cube jitna neutron star = 1 arab ton! | Antriksh | **prepared** (art done) |
 | R114 | Sher ki dhaariyan skin pe bhi hoti hain | Jaanwaron Ki Duniya | **prepared** (art done) |
-| R115 | Loktak: tairte huye islands aur floating national park | Desh Ke Ajoobe | from L01 |
+| R115 | Loktak: tairte huye islands aur floating national park | Desh Ke Ajoobe | **prepared** (derived from L01: beat lines reuse L01 takes via `longform/L01/derive_l01.py --copy-takes`; only hook, loop, CTA to record) |
 | R116 | Shave karne se baal ghane aate hain? | Myth or Fact? | **prepared** (no photos: drawn hair-tip art) |
 | R117 | Pet ka acid pet ko hi kyun nahi gala deta? | Sharir Ka Sach | **prepared** (no photos: drawn art) |
 | R118 | Hampi: kabhi duniya ke sabse bade shehron mein se ek | Itihaas Ke Raaz | **prepared** (art done) |
@@ -123,7 +123,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R127 | Shivaji Maharaj ne samundar ke beech kila kaise banaya? (Sindhudurg) | Itihaas Ke Raaz | **prepared** (art done) |
 | R128 | Railway patri ke beech pathar kyun bichhe hote hain? | Aisa Kyun? | **prepared** (art done) |
 | R129 | Button 5,000 saal pehle Sindhu ghaati mein! | Kisne Banaya? | **prepared** (art done) |
-| R130 | Mattur: the village where people still speak Sanskrit | Desh Ke Ajoobe | from L01 |
+| R130 | Mattur: the village where people still speak Sanskrit | Desh Ke Ajoobe | **prepared** (derived from L01: beat lines reuse L01 takes via `longform/L01/derive_l01.py --copy-takes`; only hook, loop, CTA to record) |
 | R131 | Chewing gum 7 saal pet mein rehti hai? | Myth or Fact? | **prepared** (no photos: drawn art) |
 | R132 | Tumhara dil roz lagbhag 1 lakh baar dhadakta hai | Sharir Ka Sach | **prepared** (no photos: drawn art) |
 | R133 | Rajendra Chola: the Indian king whose navy crossed the sea | Itihaas Ke Raaz | **prepared** (art done) |
