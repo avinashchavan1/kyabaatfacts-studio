@@ -2,7 +2,7 @@
  "code": "L01",
  "title": "10 Wonders of India Nobody Told You About",
  "subtitle": "Desh Ke Ajoobe · Dec 2026 · 10-12 min, 16:9",
- "stage": "idea",
+ "stage": "scripted",
  "category": "Desh Ke Ajoobe",
  "month": 1,
  "frame": "16:9",
@@ -27,19 +27,21 @@
  "progress": [
   {
    "step": "Research + sources",
-   "done": false
+   "done": true
   },
   {
    "step": "Script (acts and beats)",
-   "done": false
+   "done": true
   },
   {
    "step": "Narration",
-   "done": false
+   "done": false,
+   "note": "blocked: ElevenLabs credits (reset 24 Dec); ~12,056 chars for 2 takes + act scores"
   },
   {
    "step": "Art and sets",
-   "done": false
+   "done": true,
+   "note": "16:9 art via kbAuto wide mapping; 10 real photos; stills checked 3 Dec"
   },
   {
    "step": "Render 16:9 master",

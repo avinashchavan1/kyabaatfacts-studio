@@ -24,3 +24,8 @@ Last checkpoint: 2 Dec 2026. Status of every reel is in `PREP.md`; this file say
 - Find: `python3 scripts/photo_find.py search "<query>" 8` (Commons; retry on 429) or `nasa`/`nasaget`.
 - Add: `python3 scripts/photo_add.py <ID> <key> "File:<name>" <shot> "<what it shows>"`.
 - Look at every photo: no people you could recognise, no logos, no text or watermarks; crop if needed (PIL).
+
+## L01 pilot (16:9) — status 3 Dec
+- Research (`longform/L01/research/beat*.md`), script (`prep_l01.py` → `src/script.json`, 31 shots, 4 acts, 51 claims, 10 media), wide art (`src/shots.js`; the wide mapping lives in `art/brand.js`: `KB_WIDE`, `KB_WM`, `kbWideUI`) are done; stills checked.
+- Next: record narration (2 takes, ~12k chars) + act scores (`gen_score_acts.py`) once ElevenLabs credits reset (24 Dec) → `make_reel.py pick/audio/render` on `series/kyabaatfacts/longform/L01`.
+- Then derived tall reels from the same VIS: R130 (Mattur), R115 (Loktak), R091 (Lonar), R056 (root bridges), R017 (Chand Baori).
