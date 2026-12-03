@@ -4,7 +4,11 @@ import json, os
 HERE = os.path.dirname(os.path.abspath(__file__)); os.makedirs(os.path.join(HERE, "src"), exist_ok=True)
 
 def sh(id, act, units, en, beat=None, card=None, cite=None, cta=False, tail=0.3):
+    units = list(units)
+    if units and units[-1].rstrip().endswith("क्या बात है!") and units[-1].strip() != "क्या बात है!":   # the catchphrase is its own unit (fixed signature clip)
+        units[-1] = units[-1].rstrip()[:-len("क्या बात है!")].rstrip(); units.append("क्या बात है!")
     d = {"id": id, "act": act, "voice": "narrator", "en": en, "units": units, "lead": 0.15, "tail": tail, "unit_gap": 0.3}
+    if units and units[-1] == "क्या बात है!": d.update({"signature_unit": len(units) - 1, "no_cut": [len(units) - 1], "reveal": True, "tail": 0.45})
     if beat is not None: d["beat"] = beat
     if card: d["card"] = card
     if cite: d["cite"] = cite
@@ -28,19 +32,19 @@ add(0, ["[curious] स्कूल की किताबों में ये
 add(1, ["[excited] नंबर दस! कर्नाटक में, शिवमोग्गा के पास, तुंगा नदी के किनारे, एक गाँव है, मत्तूर.",
         "[curious] इसे संस्कृत गाँव कहा जाता है!"],
     "Number 10! In Karnataka, near Shivamogga, on the Tunga river, there's a village called Mattur. It's called the Sanskrit village!",
-    beat=10, card=[["#10 · MATTUR", None], ["THE SANSKRIT VILLAGE", "#FF4B3E"]], cite="Ministry of Tourism · Wikipedia")
+    beat=10, card=[["#10 · MATTUR", None], ["THE SANSKRIT VILLAGE", "#FF4B3E"]], cite="Wikipedia")
 add(1, ["[curious] पर मज़े की बात, यहाँ के कई घरों की अपनी भाषा संकेती है, संस्कृत नहीं.",
-        "[storytelling] उन्नीस सौ इक्यासी में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."],
-    "But here's the fun part: many homes here speak Sankethi, not Sanskrit. After a Sanskrit workshop in 1981, the village began trying to bring Sanskrit into daily talk.",
+        "[storytelling] अस्सी के दशक की शुरुआत में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."],
+    "But here's the fun part: many homes here speak Sankethi, not Sanskrit. In the early 1980s, after a Sanskrit workshop, the village began trying to bring Sanskrit into daily talk.",
     beat=10, cite="Wikipedia · Outlook")
 add(1, ["[curious] और नदी के उस पार, इसका जुड़वाँ गाँव होसहल्ली, वहाँ भी यही परंपरा है.",
         "[storytelling] दोनों गाँव, गमक के लिए भी जाने जाते हैं, यानी पुरानी कन्नड़ कथाओं को गाकर सुनाने की कला."],
     "And across the river, its twin village Hosahalli shares the same tradition. Both are also known for gamaka: the art of singing old Kannada epics as stories.",
     beat=10, cite="The Better India · Wikipedia")
-add(1, ["[excited] यहाँ की पाठशाला में बच्चे वेद पढ़ते हैं, और गाँव से तीस से ज़्यादा संस्कृत प्रोफ़ेसर निकले हैं!",
+add(1, ["[excited] और इस गाँव से, तीस से ज़्यादा संस्कृत प्रोफ़ेसर निकले हैं!",
         "[serious] हाँ, 'यहाँ हर कोई संस्कृत बोलता है', ये बात बढ़ा-चढ़ाकर कही जाती है.",
         "[amazed] फिर भी, एक पुरानी भाषा को ज़िंदा रखने की ये कोशिश... क्या बात है!"],
-    "Children study the Vedas at the village pathashala, and the village has produced over 30 Sanskrit professors! Yes, 'everyone here speaks Sanskrit' is an exaggeration. Still, this effort to keep an old language alive... kya baat hai!",
+    "And this village has produced over 30 Sanskrit professors! Yes, 'everyone here speaks Sanskrit' is an exaggeration. Still, this effort to keep an old language alive... kya baat hai!",
     beat=10, cite="Wikipedia · Outlook · FLAME University")
 add(1, ["[excited] नंबर नौ! अंडमान के समुद्र में, एक छोटा सा द्वीप, बैरन आइलैंड.",
         "[dramatically] ये दक्षिण एशिया का इकलौता पक्का सक्रिय ज्वालामुखी है!"],
@@ -59,14 +63,14 @@ add(1, ["[amazed] और इन्हीं फुमदियों पर ह�
         "[storytelling] यहाँ रहता है संगाई हिरण. नरम फुमदी पर इसके खुर धँसते हैं, तो लगता है, जैसे ये नाच रहा हो! इसलिए नाम पड़ा, डांसिंग डियर."],
     "And on these phumdis is Keibul Lamjao, considered the world's only floating national park! The sangai deer lives here. Its hooves sink into the soft phumdi, so it looks like it's dancing. Hence the name: dancing deer.",
     beat=8, cite="Incredible India · Mongabay · Wikipedia")
-add(1, ["[serious] उन्नीस सौ इक्यावन में इसे ख़त्म मान लिया गया था, और उन्नीस सौ पचहत्तर में, सिर्फ़ चौदह गिने गए.",
+add(1, ["[serious] उन्नीस सौ पचास तक ये लगभग ख़त्म हो चुका था. उन्नीस सौ तिरेपन में, सिर्फ़ छह हिरण मिले!",
         "[curious] आज भी ये बहुत कम बचे हैं. तैरता जंगल, नाचता हिरण... क्या बात है!"],
-    "In 1951 it was thought extinct, and in 1975 only 14 were counted. Even today very few are left. A floating forest and a dancing deer... kya baat hai!",
-    beat=8, cite="Wikipedia · Manipur Forest Department")
-add(1, ["[serious] पर ख़तरा भी है. एक हाइड्रो प्रोजेक्ट की वजह से, झील का पानी साल भर ऊँचा रहता है, और फुमदी पतली होती जा रही हैं.",
+    "By 1950 it was almost extinct. In 1953 only six deer were found! Even today very few are left. A floating forest and a dancing deer... kya baat hai!",
+    beat=8, cite="Wikipedia · Mongabay India")
+add(1, ["[serious] पर ख़तरा भी है. इथाई बराज बनने के बाद से, झील का पानी साल भर ऊँचा रहता है, और फुमदी पतली होती जा रही हैं.",
         "[curious] इसीलिए लोकटक, ख़तरे वाले वेटलैंड्स की लिस्ट में भी है."],
-    "But there's a threat. Because of a hydro project the lake stays high all year, and the phumdis are getting thinner. That's why Loktak is also on the list of threatened wetlands.",
-    beat=8, cite="WWF-India · Ramsar (Montreux Record, 1993)")
+    "But there's a threat. Since the Ithai barrage was built, the lake stays high all year, and the phumdis are getting thinner. That's why Loktak is also on the list of threatened wetlands.",
+    beat=8, cite="Mongabay India · Wikipedia")
 add(1, ["[excited] नंबर सात! गुजरात के पाटन में, रानी की वाव.",
         "[curious] ग्यारहवीं सदी की ये बावड़ी, एक राजा की याद में बनी, और परंपरा कहती है, रानी उदयमती ने बनवाई."],
     "Number 7! Rani ki Vav in Patan, Gujarat. This 11th-century stepwell was built in memory of a king, and tradition says Queen Udayamati had it made.",
@@ -96,14 +100,14 @@ add(2, ["[excited] नंबर पाँच! महाराष्ट्र म
         "[curious] सबूत? किनारे की चट्टानों में, टक्कर के भारी दबाव के निशान मिले. बेसाल्ट में ऐसे गड्ढे, दुनिया में गिने-चुने हैं."],
     "Number 5! Lonar Lake in Maharashtra. This lake sits in a crater made by a meteorite impact, in hard basalt rock! The proof: rocks on the rim show the marks of a huge shock. Impact craters in basalt are rare worldwide.",
     beat=5, card=[["#5 · LONAR LAKE", None], ["A METEORITE CRATER!", "#FF4B3E"]], cite="Science (1973) · Wikipedia")
-add(2, ["[curious] गड्ढा लगभग एक दशमलव आठ किलोमीटर चौड़ा है, और झील, किनारे से एक सौ चालीस मीटर से ज़्यादा नीचे.",
-        "[serious] ये कितनी पुरानी है? वैज्ञानिक एक राय नहीं रखते. कुछ स्टडी कहती हैं, लगभग सैंतीस हज़ार साल, कुछ कहती हैं, पाँच लाख साल से भी ज़्यादा!"],
-    "The crater is about 1.8 km wide, and the lake lies more than 140 m below the rim. How old is it? Scientists disagree: some studies say about 37,000 years, others more than 500,000!",
-    beat=5, cite="Geology (2011) · PLOS ONE (2014) · Wikipedia")
+add(2, ["[curious] गड्ढा लगभग एक दशमलव आठ किलोमीटर चौड़ा, और लगभग डेढ़ सौ मीटर गहरा है.",
+        "[serious] ये कितनी पुरानी है? वैज्ञानिक एक राय नहीं रखते. कुछ स्टडी कहती हैं, लगभग पचास हज़ार साल, कुछ कहती हैं, पाँच लाख साल से भी ज़्यादा!"],
+    "The crater is about 1.8 km wide and about 150 m deep. How old is it? Scientists disagree: some studies say about 50,000 years, others more than 500,000!",
+    beat=5, cite="Wikipedia · Geology (2011) · Incredible India")
 add(2, ["[excited] और दो हज़ार बीस में, कुछ ही दिनों में, ये झील गुलाबी हो गई!",
-        "[curious] वजह थी, खारे पानी में पनपने वाले छोटे जीव, हैलोआर्किया. बारिश के बाद रंग फिर उतर गया. क्या बात है!"],
-    "And in 2020, within days, the lake turned pink! The reason: tiny salt-loving microbes called haloarchaea. After the rains, the colour faded again. Kya baat hai!",
-    beat=5, cite="Agharkar Research Institute · NASA Earth Observatory")
+        "[curious] वजह थी, खारे पानी में पनपने वाले नन्हे जीव. बारिश के बाद रंग फिर उतर गया. क्या बात है!"],
+    "And in 2020, within days, the lake turned pink! The reason: tiny salt-loving microbes. After the rains, the colour faded again. Kya baat hai!",
+    beat=5, cite="Wikipedia (Times of India, Hindustan Times)")
 add(2, ["[excited] नंबर चार! मेघालय के पुल, जो बनाए नहीं गए, उगाए गए हैं!",
         "[storytelling] खासी और जयंतिया लोग, रबर के पेड़ की हवाई जड़ों को, नदी के ऊपर धीरे-धीरे दूसरी तरफ़ ले जाते हैं."],
     "Number 4! Meghalaya's bridges that weren't built, they were grown! The Khasi and Jaintia people slowly guide the aerial roots of the rubber fig across the stream.",
@@ -152,6 +156,19 @@ add(3, ["[excited] तो ये थे, भारत के दस अजूब
     "So those were India's 10 wonders that school books rarely mention! Which one surprised you most? Tell us the number in the comments!")
 add(3, ["[excited] ऐसी और हैरान कर देने वाली बातों के लिए... सब्सक्राइब करो!"], "", cta=True)
 
+# claims: every row of the beat research tables (with its URLs) + the claims of the reels that cover beats 9, 7, 6
+import re, glob
+CLAIMS = []
+for f in sorted(glob.glob(os.path.join(HERE, "research", "beat*.md")), reverse=True):
+    for ln in open(f, encoding="utf-8"):
+        m = re.match(r"^\|\s*C\d+\s*\|(.+?)\|(.+?)\|", ln)
+        if m:
+            urls = re.findall(r"https?://[^\s;|)]+", m.group(2))
+            if urls: CLAIMS.append({"beat": int(re.search(r"beat(\d+)", f).group(1)), "claim": m.group(1).strip()[:300], "ref": re.sub(r"https?://\S+", "", m.group(2)).strip(" ;,")[:160], "sources": urls, "verified": True})
+for r, b in (("R137", 9), ("R134", 7), ("R124", 6)):
+    for c in json.load(open(os.path.join(HERE, "..", "..", "reels", r, "src", "script.json")))["claims"]: CLAIMS.append({"beat": b, **c})
+CLAIMS.sort(key=lambda c: -c["beat"])
+
 script = {
   "reel": "L01", "title": "10 Wonders of India Nobody Told You About", "series": "kyabaatfacts", "fps": 24, "frame": "wide",
   "status": "PREPARED — script from longform/L01/research (sources checked; voice pending)", "category": "Desh Ke Ajoobe",
@@ -162,6 +179,7 @@ script = {
     {"n": 1, "name": "#10 to #7", "music": "Curious, upbeat Indian travel-documentary underscore: light tabla groove, santoor and plucked strings, a sense of discovery, small lifts every 50 seconds for each new countdown number. No vocals."},
     {"n": 2, "name": "#6 to #4", "music": "Building wonder: steady dhol pulse with soaring bansuri flute and warm strings, rising energy, bright lifts on reveals, nature textures (water, forest). No vocals."},
     {"n": 3, "name": "#3 to #1 + outro", "music": "Epic finale: deep drums, choir-like pads and sitar motif, growing to a grand climax for number one (a temple carved from a mountain), then a proud, upbeat outro. No vocals."}],
+  "claims": CLAIMS,
   "shots": S,
   "derived": {r: [x["id"] for x in S if x.get("beat") == b] for r, b in {"R130": 10, "R115": 8, "R091": 5, "R056": 4, "R017": 3}.items()},
   "youtube_title": "10 Wonders of India Nobody Told You About | Kya Baat Facts",

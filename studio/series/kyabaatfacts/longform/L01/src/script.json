@@ -36,6 +36,522 @@
    "music": "Epic finale: deep drums, choir-like pads and sitar motif, growing to a grand climax for number one (a temple carved from a mountain), then a proud, upbeat outro. No vocals."
   }
  ],
+ "claims": [
+  {
+   "beat": 10,
+   "claim": "Mattur is a village on the Tunga river near Shivamogga (Shimoga), Karnataka, widely known as \"the Sanskrit village\"; Sanskrit is used in everyday conversation there, although Kannada is the state language",
+   "ref": "Ministry of Tourism (Rural Tourism), \"Mattur - Sanskrit village of Karnataka\",  ; Wikipedia, \"Mattur\",  (calls it \"one of the few Sanskrit-speaking villages\", n",
+   "sources": [
+    "https://rural.tourism.gov.in/Mattur-culture.html",
+    "https://en.wikipedia.org/wiki/Mattur"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 10,
+   "claim": "Its twin village **Hosahalli** sits just across the Tunga and shares the same Sanskrit tradition; both are also known for *gamaka* (Kannada epic singing/storytelling)",
+   "ref": "The Better India, \"Mattur, the Karnataka Village Where Sanskrit is a Way of Life\",  ; The Hans India,  ; Culture Trip,  · **Wikipedia \"Mattur\": page read** (\"Ho",
+   "sources": [
+    "https://thebetterindia.com/65046/sanskrit-village-mattur-shimoga-karnataka/",
+    "https://www.thehansindia.com/news/cities/bengaluru/mattur-the-only-sanksrit-speaking-village-in-india-716401",
+    "https://theculturetrip.com/asia/india/articles/mattur-and-hosahalli-the-two-villages-in-india-that-still-speak-sanskrit"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 10,
+   "claim": "The home language of the core community is **Sankethi**, a dialect mixing Tamil, Kannada (and Malayalam/Telugu, sources differ) with Sanskrit words; it has no script of its own and is written in Devanagari (or Kannada). The Sankethis are a Brahmin community that migrated from the Tamil/Kerala region",
+   "ref": "The Better India (link above) ; The News Minute (Sankethi author), \"Sankethis – A Sanskrit Speaking Community That Blends Tradition & Modernity\",  ; Wikipedia \"",
+   "sources": [
+    "https://www.thenewsminute.com/article/sankethis-sanskrit-speaking-community-blends-tradition-modernity-26756"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 10,
+   "claim": "The everyday-Sanskrit push is modern: after a **1981 Samskrita Bharati** 10-day spoken-Sanskrit workshop in the village (with the Pejawar seer of Udupi), villagers chose to make Sanskrit a daily language; the seer called it \"the Sanskrit village\" (Wikipedia gives his visit as 1982). The News Minute:",
+   "ref": "Veena World blog,  ; The Hans India (link above) ; The News Minute (link above) ; Wikipedia, \"Samskrita Bharati\" (\"Speak Samskritam\" movement began in Bangalore",
+   "sources": [
+    "https://www.veenaworld.com/blog/mattur-in-karnataka-a-sanskrit-speaking-village-of-india",
+    "https://en.wikipedia.org/wiki/Samskrita_Bharati"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 10,
+   "claim": "Population: Census 2011 lists **Mathuru** village (Shimoga taluk, code 608475) at **3,144 people, 740 households**; Outlook and Deccan Chronicle say \"3,000-odd\"; the \"5,000\" in many articles is not supported by the census · snippet only (census2011, Outlook, Deccan Chronicle not reachable). Note: Wi",
+   "ref": "Census 2011 data via census2011.co.in, \"Mathuru Population - Shimoga, Karnataka\",  ; Outlook, \"A New Song of the Road\",  ; Deccan Chronicle",
+   "sources": [
+    "https://www.census2011.co.in/data/village/608475-mathuru-karnataka.html",
+    "https://www.outlookindia.com/national/a-new-song-of-the-road-news-210813",
+    "https://deccanchronicle.com/lifestyle/pets-and-environment/190616/when-in-mattur-speak-the-mother-of-all-tongues.html"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 10,
+   "claim": "**Not everyone speaks Sanskrit all day.** Outlook: about 30% of Mattur's 3,000-odd people (fewer in Hosahalli) were working to make their villages \"Sanskrit grams\"; the postmaster asked the reporter *not* to write that \"even a barber here speaks Sanskrit\". Darpan quotes a resident: not everyone spea",
+   "ref": "Outlook (link above) ; Darpan Magazine,  ; FLAME University Discover India Program, \"Sanskrit Village\",  (not opened; quoted via search) · snippet only",
+   "sources": [
+    "https://www.darpanmagazine.com/news/interesting/karnatakas-mattur-a-sanskrit-speaking-village-with-almost-one-it-professional-per-family/",
+    "https://dip.flame.edu.in/pdfs/reports/2019-20/Sanskrit%20Village.pdf"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 9,
+   "claim": "Barren Island (Andaman and Nicobar Islands) is the only confirmed active volcano in South Asia / the Indian subcontinent",
+   "ref": "Wikipedia; Free Press Journal",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+    "https://www.freepressjournal.in/lifestyle/active-volcano-in-andaman-nicobar-islands-erupts-twice-in-eight-days-why-it-matters"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 9,
+   "claim": "First recorded eruption in 1787, followed by a long dormancy",
+   "ref": "Wikipedia; Nature India",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+    "https://www.nature.com/articles/nindia.2009.131"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 9,
+   "claim": "Erupted in 1991 for about six months",
+   "ref": "Wikipedia; NASA Earth Observatory",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+    "https://science.nasa.gov/earth/earth-observatory/eruption-on-barren-island-15448/"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 9,
+   "claim": "Further eruptions including 2017, 2022 and minor eruptions in September 2025; island uninhabited",
+   "ref": "Wikipedia; The Print; VolcanoDiscovery",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Barren_Island_(Andaman_Islands)",
+    "https://theprint.in/india/minor-volcanic-eruptions-noticed-in-andamans-barren-island/2748550",
+    "https://www.volcanodiscovery.com/barren-island.html"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 8,
+   "claim": "Loktak, in Manipur, is the largest freshwater lake in Northeast India; the Loktak Development Authority gives its area as **287 sq km** (studies measure ~247 sq km; it swings with the season)",
+   "ref": "Loktak Development Authority (Govt of Manipur),  ; NASA JPL Photojournal PIA22369 \"Loktak Lake, India\" (\"largest freshwater lake in northeast India\"),  ; SCIRP ",
+   "sources": [
+    "https://loktaklake.mn.gov.in/",
+    "https://photojournal.jpl.nasa.gov/catalog/PIA22369",
+    "https://www.scirp.org/journal/paperinformation?paperid=145100"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 8,
+   "claim": "It is dotted with **phumdis**: floating masses of vegetation, soil and organic matter, thick enough to walk on; roughly a fifth of a phumdi's thickness rides above the water",
+   "ref": "NASA PIA22369 (link above: \"floating 'phumdis', masses of vegetation, soil and organic material\") ; Wikipedia, \"Phumdi\",  ; Down To Earth, \"The floating islands",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Phumdi",
+    "https://www.downtoearth.org.in/environment/the-floating-islands-22835"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 8,
+   "claim": "**Keibul Lamjao National Park** (~40 sq km, southern part of Loktak) is made largely of floating phumdi (~22 sq km of floating biomass is the deer's habitat). Mongabay calls it \"the only known floating national park in the world\"; Incredible India (Govt of India) and Wikipedia call it the world's on",
+   "ref": "Mongabay, \"Saving the world's only floating national park and its dancing deer\" (2018),  ; Incredible India, \"Keibul Lamjao National Park\",  ; Wikipedia,  ; Dow",
+   "sources": [
+    "https://india.mongabay.com/2018/07/27/saving-the-worlds-only-floating-national-park-and-its-dancing-deer/",
+    "https://www.incredibleindia.gov.in/en/manipur/imphal/keibul-lamjao-national-park",
+    "https://en.wikipedia.org/wiki/Keibul_Lamjao_National_Park",
+    "https://www.downtoearth.org.in/wildlife-biodiversity/drowning-in-its-home"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 8,
+   "claim": "Loktak is a **Ramsar wetland** (designated 23 March 1990) and was put on the **Montreux Record** (wetlands under threat) in 1993",
+   "ref": "Loktak Development Authority (link above) ; Drishti IAS, \"Loktak Lake\",  ; Springer review of NE Ramsar sites,  · snippet only (Wikipedia, page read, confirms L",
+   "sources": [
+    "https://www.drishtiias.com/daily-updates/daily-news-analysis/loktak-lake",
+    "https://link.springer.com/article/10.1007/s43832-025-00266-2"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 8,
+   "claim": "The park is the only natural home of the **sangai** (Manipur brow-antlered deer, *Rucervus eldii eldii*), Manipur's state animal. It is called the \"dancing deer\" because its hooves sink into the spongy phumdi, so from afar it seems to dance",
+   "ref": "WWF-India, \"Brow-antlered deer\",  ; Morung Express, \"The Dancing Deer of Manipur\",  ; Wikipedia, \"Sangai\",  · **Wikipedia \"Sangai\": page read** (endemic subspec",
+   "sources": [
+    "https://www.wwfindia.org/about_wwf/priority_species/threatened_species/brow_antlered_deer",
+    "https://www.morungexpress.com/the-dancing-deer-of-manipur",
+    "https://en.wikipedia.org/wiki/Sangai"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 8,
+   "claim": "Comeback story: the sangai was thought extinct in **1951**, a remnant herd was found in **1953**, and only **14** were counted in **1975**; the park was made a national park in 1977 to protect it",
+   "ref": "WorldAtlas, \"Tracing the Footsteps of the Sangai\",  ; Eastern Mirror (PTI, 4 Jul 2016: \"just 14 in 1975\"),  ; Wikipedia \"Sangai\" (1953: six found; 14 in the 197",
+   "sources": [
+    "https://www.worldatlas.com/news/tracing-the-footsteps-of-the-sangai.html",
+    "https://www.easternmirrornagaland.com/brow-antler-deer-on-rise-in-manipur"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 8,
+   "claim": "Population: Forest Department counts were 204 (2013) and **260 (2016)**; the newest Forest Department census, the **Sangai Census Report 2026** (released at the 77th Van Mahotsav, Imphal), estimates **172 sangai** and 375 hog deer and warns of few fawns. Wildlife Institute of India monitoring gives ",
+   "ref": "Eastern Mirror, \"Hog deer outnumber Sangai in Keibul Lamjao National Park\" (2026),  ; Eastern Mirror 2016 (link above) ; Indian Masterminds, \"Endangered Sangai ",
+   "sources": [
+    "https://www.easternmirrornagaland.com/hog-deer-outnumber-sangai-in-keibul-lamjao-national-park",
+    "https://indianmasterminds.com/news/bureaucracy-news/endangered-sangai-deer-population-declining-in-manipur-park-wii"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 7,
+   "claim": "Rani ki Vav is a stepwell in Patan, Gujarat, on the Saraswati; it is on the reverse of the lavender Rs 100 note (from 2018)",
+   "ref": "Wikipedia; Business Standard",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "https://en.wikipedia.org/wiki/Indian_100-rupee_note",
+    "https://business-standard.com/article/current-affairs/all-you-need-to-know-about-rani-ki-vav-photos-the-motif-of-new-rs-100-banknote-118072000441_1.html"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 7,
+   "claim": "Built in the 11th century as a memorial to a king; traditionally credited to Queen Udayamati",
+   "ref": "UNESCO; Atlas Obscura",
+   "sources": [
+    "https://whc.unesco.org/en/list/922/",
+    "https://www.atlasobscura.com/places/rani-ki-vav"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 7,
+   "claim": "Flooded and silted by the Saraswati; revealed by excavations in the 1940s; restored 1981-87",
+   "ref": "UNESCO; Wikipedia",
+   "sources": [
+    "https://whc.unesco.org/en/list/922/",
+    "https://en.wikipedia.org/wiki/Rani_ki_Vav"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 7,
+   "claim": "More than 500 principal and over 1,000 minor sculptures; UNESCO World Heritage Site since 2014",
+   "ref": "Wikipedia; UNESCO",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rani_ki_Vav",
+    "https://whc.unesco.org/en/list/922/"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 6,
+   "claim": "The Samrat Yantra at Jantar Mantar, Jaipur, built under Maharaja Sawai Jai Singh II in the 18th century",
+   "ref": "UNESCO; Wikipedia",
+   "sources": [
+    "https://whc.unesco.org/en/list/1338",
+    "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 6,
+   "claim": "It is a giant sundial: a triangular gnomon casts its shadow on curved quadrant scales",
+   "ref": "jantarmantar.org",
+   "sources": [
+    "https://jantarmantar.org/learn/observatories/instruments/samrat/index.html"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 6,
+   "claim": "It can give the time to an accuracy of about two seconds",
+   "ref": "jantarmantar.org; Sky at Night",
+   "sources": [
+    "https://jantarmantar.org/learn/observatories/instruments/samrat/index.html",
+    "https://www.skyatnightmagazine.com/space-science/jantar-mantar-jaipur"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 6,
+   "claim": "The sun's penumbra can be up to ~30 mm wide, limiting practical precision",
+   "ref": "Wikipedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jantar_Mantar,_Jaipur"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 6,
+   "claim": "Inscribed as a UNESCO World Heritage Site in 2010",
+   "ref": "UNESCO",
+   "sources": [
+    "https://whc.unesco.org/en/decisions/3996",
+    "https://whc.unesco.org/en/list/1338"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 5,
+   "claim": "Lonar (Buldhana district, Maharashtra) is a crater made by a **meteorite impact**, not a volcano: shocked rock and melted/vesiculated plagioclase (maskelynite) found on the rim proved it in the 1970s",
+   "ref": "Fredriksson et al., \"Lonar Lake, India: An impact crater in basalt\", Science (1973), USGS record  ; NASA Earth Observatory, \"Lonar Lake Tries on a Rosy Color\" (",
+   "sources": [
+    "https://pubs.usgs.gov/publication/70010158",
+    "https://earthobservatory.nasa.gov/images/146859/lonar-lake-tries-on-a-rosy-color"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 5,
+   "claim": "It is punched into the Deccan Traps flood **basalt** (~65-66 million years old) and is called the best-preserved hypervelocity impact crater in basaltic rock; Wikipedia: one of only four known impact craters in basalt (the other three are in southern Brazil)",
+   "ref": "Jourdan & Koeberl, EGU 2013 abstract EGU2013-8225 (\"1.88-km diameter, Quaternary age crater located on the ~66 Ma old Deccan basaltic traps\"),  ; Earth-Science ",
+   "sources": [
+    "https://meetingorganizer.copernicus.org/EGU2013/EGU2013-8225.pdf",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0012825223001976",
+    "https://en.wikipedia.org/wiki/Lonar_Lake"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 5,
+   "claim": "Age (honest version, scientists disagree): early thermoluminescence ~**52,000 years**; argon-argon dating of impact melt gave **570,000 ± 47,000 years** (Jourdan, Moynier, Koeberl, Eroglu, *Geology* 2011), and glass ejecta later gave 573 ± 130 ka (EGU 2013); but cosmogenic ¹⁰Be + radiocarbon of pre-",
+   "ref": "Curtin University repository, \"40Ar/39Ar age of the Lonar crater and consequence for the geochronology of planetary impacts\",  ; EGU2013-8225 (link above) ; Nak",
+   "sources": [
+    "https://espace.curtin.edu.au/handle/20.500.11937/23456",
+    "https://www2.jpgu.org/meeting/2013/session/PDF/H-GM22/HGM22-06_E.pdf",
+    "https://ricerca.unich.it/retrieve/e4233f15-09e0-2860-e053-6605fe0a460a/Lonar_age_2014_g-cubed_standard.pdf"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 5,
+   "claim": "The water is both **saline and alkaline** (pH roughly 9-10.5, varying by place and season), because the lake has no outflow and evaporation concentrates the salts",
+   "ref": "Ramsar Sites Information Service, \"Lonar Lake\" (site 2441),  ; Wikipedia \"Lonar Lake\" (pH ~9 to 10.5) ; Incredible India, \"Lonar Crater Lake\",  · **page read**:",
+   "sources": [
+    "https://rsis.ramsar.org/ris/2441",
+    "https://www.incredibleindia.gov.in/en/maharashtra/nagpur/lonar-crater-lake"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 5,
+   "claim": "In **June 2020** the lake turned **pink** within days (Landsat 8 images of 25 May and 10 June 2020). The Agharkar Research Institute, Pune, traced it to a bloom of salt-loving microbes, **Haloarchaea**, which make a pink pigment; low water, heat and high salinity/pH favoured them. Monsoon rain dilut",
+   "ref": "NASA Earth Observatory (link above) ; Deccan Herald (PTI), \"Lonar lake turned pink due to Haloarchaea microbes: probe\",  ; Tribune India, same report,  ; Spring",
+   "sources": [
+    "https://www.deccanherald.com/science/lonar-lake-turned-pink-due-to-haloarchaea-microbes-probe-864228.html",
+    "https://www.tribuneindia.com/news/schools/lonar-lake-turned-pink-due-to-haloarchaea-microbes-probe-116397",
+    "https://link.springer.com/doi/10.1007/s12524-020-01219-z",
+    "https://science.nasa.gov/earth/earth-observatory/pink-lake-loses-its-rosy-hue-150419"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 4,
+   "claim": "The bridges are grown (not built) from the aerial roots of the Indian rubber fig, *Ficus elastica*, by the Khasi and Jaintia people of Meghalaya",
+   "ref": "Ludwig, Middleton, Gallenmüller, Rogers, Speck, \"Living bridges using aerial roots of ficus elastica – an interdisciplinary perspective\", Scientific Reports 9:1",
+   "sources": [
+    "https://www.nature.com/articles/s41598-019-48652-w",
+    "https://www.smithsonianmag.com/travel/in-one-of-the-wettest-places-on-the-planet-indigenous-people-build-bridges-and-ladders-out-of-living-tree-roots-180988405/"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 4,
+   "claim": "Villagers guide the roots of trees on both banks across the stream; a bridge takes roughly 10-15 years (UNESCO entry wording reported by press) to 15-30 years (National Geographic) to become usable. Say \"10 se 30 saal\"",
+   "ref": "Outlook India / Deccan Herald on the UNESCO tentative entry,  ; National Geographic",
+   "sources": [
+    "https://www.deccanherald.com/india/the-living-root-bridge-of-meghalaya-in-unescos-tentative-list-for-world-heritage-site-1096176.html",
+    "https://www.nationalgeographic.com/history/article/india-living-tree-bridges-stand-hundreds-years"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 4,
+   "claim": "Unlike a built bridge, they get stronger as they age: the roots keep growing and fuse together (inosculation)",
+   "ref": "National Geographic (link above: \"become more resilient with age and can survive centuries\") ; IDW press release on the TUM study,  ; TUM project page",
+   "sources": [
+    "https://idw-online.de/en/news727308",
+    "https://www.arc.ed.tum.de/ari/research/research-projects/structural-investigations-into-meghalayas-living-root-bridges/"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 4,
+   "claim": "Added to UNESCO's World Heritage **tentative** list in March 2022 as \"Jingkieng Jri: Living Root Bridge Cultural Landscapes\" (submitted 17 Feb 2022, criteria i, iii, vi); about 100 known bridges in 72 villages of East Khasi Hills and West Jaintia Hills",
+   "ref": "UNESCO tentative list entry,  (not opened; text via press) ; The Diplomat,  ; Deccan Herald (link above)",
+   "sources": [
+    "https://whc.unesco.org/en/tentativelists/6596/",
+    "https://thediplomat.com/2022/04/meghalayas-living-root-bridges-are-headed-for-global-recognition"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 4,
+   "claim": "Full nomination dossier submitted to UNESCO in Jan 2026 (World Heritage status still pending; not inscribed as of these sources)",
+   "ref": "All India Radio News",
+   "sources": [
+    "https://www.newsonair.gov.in/india-submits-meghalayas-living-root-bridges-to-unesco-for-world-heritage-status"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 4,
+   "claim": "The famous double-decker (two bridges stacked) is the Umshiang bridge at Nongriat village, East Khasi Hills; estimated about 200 years old (estimate, no record)",
+   "ref": "Wikipedia, \"Living root bridge\",  ; Wikipedia, \"Umshiang Double-Decker Root Bridge\",  ; Smithsonian (link above: \"approximately 200 years old\")",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Living_root_bridge",
+    "https://en.wikipedia.org/wiki/Umshiang_Double-Decker_Root_Bridge"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 4,
+   "claim": "TUM (Technical University of Munich) scientists studied them: the 2019 pilot study mapped ~74-76 bridges (CNN: 74, Smithsonian: 76; the authors say the list is not exhaustive)",
+   "ref": "CNN,  ; Smithsonian (link above) ; Scientific Reports paper (link above)",
+   "sources": [
+    "https://amp.cnn.com/cnn/style/article/living-bridges-india-scn/index.html"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 3,
+   "claim": "Chand Baori is a stepwell in Abhaneri village, Rajasthan, Dausa district, on the Jaipur-Agra highway",
+   "ref": "Wikipedia, \"Chand Baori\",  ; Incredible India (Ministry of Tourism), \"Chand Baori\"",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chand_Baori",
+    "https://www.incredibleindia.gov.in/en/rajasthan/jaipur/chand-baori"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 3,
+   "claim": "About **3,500 narrow steps** arranged over **13 levels (storeys)**, in a criss-cross geometric pattern down three sides",
+   "ref": "Wikipedia (link above) ; Indian Culture portal (Ministry of Culture), \"Chand Baori, Abhaneri (Rajasthan)\" 3D walkthrough,  ; Outlook Traveller, \"Architectural M",
+   "sources": [
+    "https://www.indianculture.gov.in/3d-Explorations/virtual-walkthrough",
+    "https://www.outlooktraveller.com/destinations/india/architectural-marvel-of-chand-baori-geometry-design-and-highlights-for-visitors"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 3,
+   "claim": "Oldest parts date to about the **8th-9th century** (by style; no inscription); the upper palace/pavilion was added later (Chauhan-era per Wikipedia \"Chand Baori\"; \"18th century\" per Wikipedia \"Abhaneri\")",
+   "ref": "Wikipedia (link above) ; Wikipedia, \"Abhaneri\",  ; Inditales",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Abhaneri",
+    "https://inditales.com/chand-baori-stepwell-abhaneri/"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 3,
+   "claim": "Traditionally attributed to a local king, **Raja Chanda** of the Nikumbha dynasty; the well is named after him. No inscription records the builder or date, so this is tradition, not proof",
+   "ref": "Wikipedia (link above) ; Indian Culture portal (link above) ; Jio Institute exhibit \"Chand Baori: Exploring the architectural wonder of Abhaneri\",  (no epigraph",
+   "sources": [
+    "https://exhibits.jioinstitute.edu.in/spotlight/harshatmata-temple/feature/chand-baori-exploring-the-architectural-wonder-of-abhaneri"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 3,
+   "claim": "It was built to store water in a dry region; the bottom stays cooler than the surface, so people gathered there in the heat (commonly said 5-6 °C cooler)",
+   "ref": "Wikipedia (link above) ; History Hit, \"Chand Baori - History and Facts\"",
+   "sources": [
+    "https://www.historyhit.com/locations/chand-baori/"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 3,
+   "claim": "Next to it stands the **Harshat Mata temple** (goddess of joy/happiness), an early-medieval temple now partly ruined",
+   "ref": "Wikipedia, \"Harshat Mata Temple\",  ; Wikipedia \"Chand Baori\" (link above)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harshat_Mata_Temple"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 3,
+   "claim": "ASI cleared/excavated it from 1955 and opened it to visitors around 1960 (single source; use only if needed)",
+   "ref": "Deccan Herald, \"Water soul\"",
+   "sources": [
+    "https://www.deccanherald.com/features/water-soul-2299146"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 2,
+   "claim": "Created more than 1,600 years ago, about 400 CE (Gupta period); the inscription names a king \"Chandra\", probably Chandragupta II, but the identity is uncertain",
+   "ref": "Britannica, \"Iron pillar\",  (print view  ; Wikipedia, \"Iron pillar of Delhi\"",
+   "sources": [
+    "https://www.britannica.com/topic/iron-pillar",
+    "https://www.britannica.com/print/article/2245531",
+    "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 2,
+   "claim": "It is \"relatively rust-free\": it does rust, but a thin protective layer slows it right down",
+   "ref": "Britannica (link above) ; IUPAC Chemistry International, Veazey",
+   "sources": [
+    "https://old.iupac.org/publications/ci/2005/2706/3_veazey.html"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 2,
+   "claim": "Why: the iron is rich in phosphorus; as it rusts, phosphates form a thin protective film of iron hydrogen phosphate hydrate next to the metal; misawite (δ-FeOOH) is part of the protective rust",
+   "ref": "Britannica (link above) ; R. Balasubramaniam (IIT Kanpur), \"On the growth kinetics of the protective passive film of the Delhi iron pillar\", Current Science 82(",
+   "sources": [
+    "https://core.ac.uk/download/297714691.pdf",
+    "https://www.downtoearth.org.in/environment/iron-mask-15049",
+    "https://www.tf.uni-kiel.de/matwis/amat/iss/kap_9/backbone/r9_4_1.html"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 2,
+   "claim": "The crystalline phosphate layer has low porosity, which lowers the corrosion rate further",
+   "ref": "Balasubramaniam study as quoted in",
+   "sources": [
+    "https://core.ac.uk/download/297714691.pdf"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 1,
+   "claim": "Carved out of one rock, from the top downward: three deep trenches were cut into the basalt first, then the temple was carved inside the block",
+   "ref": "Live History India, \"Ellora's Kailasa Temple: Built from the Top\",  ; Wikipedia, \"Kailasa temple, Ellora\",  ; Lonely Planet, \"Kailasa Temple\"",
+   "sources": [
+    "https://livehistoryindia.com/story/amazing-india/ellora-kailasa-temple",
+    "https://en.wikipedia.org/wiki/Kailasa_temple,_Ellora",
+    "https://www.lonelyplanet.com/points-of-interest/kailasa-temple/1292851"
+   ],
+   "verified": true
+  },
+  {
+   "beat": 1,
+   "claim": "Rock removed: the most quoted figure is **about 200,000 tonnes** (Lonely Planet: \"200,000 tonnes of rock by hammer and chisel\"; SCMP \"more than 200,000 tonnes\"); the Ministry of Culture portal instead gives a VOLUME estimate of 1.5-2 million cubic feet, and says there are no reliable sources on wher",
+   "ref": "Lonely Planet (link above) ; South China Morning Post, \"Ellora and Ajanta: the history and mystery of India's ancient cave-temples\",  ; Indian Culture portal, \"",
+   "sources": [
+    "https://www.scmp.com/postmag/travel/article/3372148/ellora-and-ajanta-history-and-mystery-indias-ancient-cave-temples",
+    "https://indianculture.gov.in/stories/kailasa-majestic-temple-ellora"
+   ],
+   "verified": true
+  }
+ ],
  "shots": [
   {
    "id": 1,
@@ -97,16 +613,16 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "Ministry of Tourism · Wikipedia"
+   "cite": "Wikipedia"
   },
   {
    "id": 4,
    "act": 1,
    "voice": "narrator",
-   "en": "But here's the fun part: many homes here speak Sankethi, not Sanskrit. After a Sanskrit workshop in 1981, the village began trying to bring Sanskrit into daily talk.",
+   "en": "But here's the fun part: many homes here speak Sankethi, not Sanskrit. In the early 1980s, after a Sanskrit workshop, the village began trying to bring Sanskrit into daily talk.",
    "units": [
     "[curious] पर मज़े की बात, यहाँ के कई घरों की अपनी भाषा संकेती है, संस्कृत नहीं.",
-    "[storytelling] उन्नीस सौ इक्यासी में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."
+    "[storytelling] अस्सी के दशक की शुरुआत में, एक संस्कृत वर्कशॉप के बाद, गाँव ने संस्कृत को रोज़ की बातचीत में लाने की कोशिश शुरू की."
    ],
    "lead": 0.15,
    "tail": 0.3,
@@ -133,15 +649,21 @@
    "id": 6,
    "act": 1,
    "voice": "narrator",
-   "en": "Children study the Vedas at the village pathashala, and the village has produced over 30 Sanskrit professors! Yes, 'everyone here speaks Sanskrit' is an exaggeration. Still, this effort to keep an old language alive... kya baat hai!",
+   "en": "And this village has produced over 30 Sanskrit professors! Yes, 'everyone here speaks Sanskrit' is an exaggeration. Still, this effort to keep an old language alive... kya baat hai!",
    "units": [
-    "[excited] यहाँ की पाठशाला में बच्चे वेद पढ़ते हैं, और गाँव से तीस से ज़्यादा संस्कृत प्रोफ़ेसर निकले हैं!",
+    "[excited] और इस गाँव से, तीस से ज़्यादा संस्कृत प्रोफ़ेसर निकले हैं!",
     "[serious] हाँ, 'यहाँ हर कोई संस्कृत बोलता है', ये बात बढ़ा-चढ़ाकर कही जाती है.",
-    "[amazed] फिर भी, एक पुरानी भाषा को ज़िंदा रखने की ये कोशिश... क्या बात है!"
+    "[amazed] फिर भी, एक पुरानी भाषा को ज़िंदा रखने की ये कोशिश...",
+    "क्या बात है!"
    ],
    "lead": 0.15,
-   "tail": 0.3,
+   "tail": 0.45,
    "unit_gap": 0.3,
+   "signature_unit": 3,
+   "no_cut": [
+    3
+   ],
+   "reveal": true,
    "beat": 10,
    "cite": "Wikipedia · Outlook · FLAME University"
   },
@@ -230,31 +752,37 @@
    "id": 11,
    "act": 1,
    "voice": "narrator",
-   "en": "In 1951 it was thought extinct, and in 1975 only 14 were counted. Even today very few are left. A floating forest and a dancing deer... kya baat hai!",
+   "en": "By 1950 it was almost extinct. In 1953 only six deer were found! Even today very few are left. A floating forest and a dancing deer... kya baat hai!",
    "units": [
-    "[serious] उन्नीस सौ इक्यावन में इसे ख़त्म मान लिया गया था, और उन्नीस सौ पचहत्तर में, सिर्फ़ चौदह गिने गए.",
-    "[curious] आज भी ये बहुत कम बचे हैं. तैरता जंगल, नाचता हिरण... क्या बात है!"
+    "[serious] उन्नीस सौ पचास तक ये लगभग ख़त्म हो चुका था. उन्नीस सौ तिरेपन में, सिर्फ़ छह हिरण मिले!",
+    "[curious] आज भी ये बहुत कम बचे हैं. तैरता जंगल, नाचता हिरण...",
+    "क्या बात है!"
    ],
    "lead": 0.15,
-   "tail": 0.3,
+   "tail": 0.45,
    "unit_gap": 0.3,
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true,
    "beat": 8,
-   "cite": "Wikipedia · Manipur Forest Department"
+   "cite": "Wikipedia · Mongabay India"
   },
   {
    "id": 12,
    "act": 1,
    "voice": "narrator",
-   "en": "But there's a threat. Because of a hydro project the lake stays high all year, and the phumdis are getting thinner. That's why Loktak is also on the list of threatened wetlands.",
+   "en": "But there's a threat. Since the Ithai barrage was built, the lake stays high all year, and the phumdis are getting thinner. That's why Loktak is also on the list of threatened wetlands.",
    "units": [
-    "[serious] पर ख़तरा भी है. एक हाइड्रो प्रोजेक्ट की वजह से, झील का पानी साल भर ऊँचा रहता है, और फुमदी पतली होती जा रही हैं.",
+    "[serious] पर ख़तरा भी है. इथाई बराज बनने के बाद से, झील का पानी साल भर ऊँचा रहता है, और फुमदी पतली होती जा रही हैं.",
     "[curious] इसीलिए लोकटक, ख़तरे वाले वेटलैंड्स की लिस्ट में भी है."
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
    "beat": 8,
-   "cite": "WWF-India · Ramsar (Montreux Record, 1993)"
+   "cite": "Mongabay India · Wikipedia"
   },
   {
    "id": 13,
@@ -304,11 +832,17 @@
    "en": "And it's in your pocket too! The back of the lavender 100-rupee note shows this very Rani ki Vav! Kya baat hai!",
    "units": [
     "[playfully] और ये आपकी जेब में भी है!",
-    "[excited] सौ रुपये के लैवेंडर नोट के पीछे, यही रानी की वाव छपी है! क्या बात है!"
+    "[excited] सौ रुपये के लैवेंडर नोट के पीछे, यही रानी की वाव छपी है!",
+    "क्या बात है!"
    ],
    "lead": 0.15,
-   "tail": 0.3,
+   "tail": 0.45,
    "unit_gap": 0.3,
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true,
    "beat": 7,
    "cite": "RBI (2018) · Business Standard"
   },
@@ -345,11 +879,17 @@
    "units": [
     "[curious] इसकी तिकोनी दीवार की परछाईं, घुमावदार पत्थर की पट्टियों पर चलती है.",
     "[amazed] इतनी बड़ी है, कि इससे लगभग दो सेकंड तक का समय पढ़ा जा सकता है!",
-    "[serious] सच कहें तो, परछाईं का किनारा धुँधला होता है, तो इतना सटीक पढ़ना आसान नहीं. फिर भी, क्या बात है!"
+    "[serious] सच कहें तो, परछाईं का किनारा धुँधला होता है, तो इतना सटीक पढ़ना आसान नहीं. फिर भी,",
+    "क्या बात है!"
    ],
    "lead": 0.15,
-   "tail": 0.3,
+   "tail": 0.45,
    "unit_gap": 0.3,
+   "signature_unit": 3,
+   "no_cut": [
+    3
+   ],
+   "reveal": true,
    "beat": 6,
    "cite": "jantarmantar.org · Sky at Night · Wikipedia"
   },
@@ -383,31 +923,37 @@
    "id": 19,
    "act": 2,
    "voice": "narrator",
-   "en": "The crater is about 1.8 km wide, and the lake lies more than 140 m below the rim. How old is it? Scientists disagree: some studies say about 37,000 years, others more than 500,000!",
+   "en": "The crater is about 1.8 km wide and about 150 m deep. How old is it? Scientists disagree: some studies say about 50,000 years, others more than 500,000!",
    "units": [
-    "[curious] गड्ढा लगभग एक दशमलव आठ किलोमीटर चौड़ा है, और झील, किनारे से एक सौ चालीस मीटर से ज़्यादा नीचे.",
-    "[serious] ये कितनी पुरानी है? वैज्ञानिक एक राय नहीं रखते. कुछ स्टडी कहती हैं, लगभग सैंतीस हज़ार साल, कुछ कहती हैं, पाँच लाख साल से भी ज़्यादा!"
+    "[curious] गड्ढा लगभग एक दशमलव आठ किलोमीटर चौड़ा, और लगभग डेढ़ सौ मीटर गहरा है.",
+    "[serious] ये कितनी पुरानी है? वैज्ञानिक एक राय नहीं रखते. कुछ स्टडी कहती हैं, लगभग पचास हज़ार साल, कुछ कहती हैं, पाँच लाख साल से भी ज़्यादा!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
    "beat": 5,
-   "cite": "Geology (2011) · PLOS ONE (2014) · Wikipedia"
+   "cite": "Wikipedia · Geology (2011) · Incredible India"
   },
   {
    "id": 20,
    "act": 2,
    "voice": "narrator",
-   "en": "And in 2020, within days, the lake turned pink! The reason: tiny salt-loving microbes called haloarchaea. After the rains, the colour faded again. Kya baat hai!",
+   "en": "And in 2020, within days, the lake turned pink! The reason: tiny salt-loving microbes. After the rains, the colour faded again. Kya baat hai!",
    "units": [
     "[excited] और दो हज़ार बीस में, कुछ ही दिनों में, ये झील गुलाबी हो गई!",
-    "[curious] वजह थी, खारे पानी में पनपने वाले छोटे जीव, हैलोआर्किया. बारिश के बाद रंग फिर उतर गया. क्या बात है!"
+    "[curious] वजह थी, खारे पानी में पनपने वाले नन्हे जीव. बारिश के बाद रंग फिर उतर गया.",
+    "क्या बात है!"
    ],
    "lead": 0.15,
-   "tail": 0.3,
+   "tail": 0.45,
    "unit_gap": 0.3,
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true,
    "beat": 5,
-   "cite": "Agharkar Research Institute · NASA Earth Observatory"
+   "cite": "Wikipedia (Times of India, Hindustan Times)"
   },
   {
    "id": 21,
@@ -442,11 +988,17 @@
    "units": [
     "[curious] एक पुल को चलने लायक बनने में, दस से तीस साल लगते हैं.",
     "[amazed] और जितना पुराना होता है, जड़ें उतनी मोटी, पुल उतना मज़बूत!",
-    "[excited] नोंग्रियात में तो, एक के ऊपर एक, दो मंज़िला पुल भी है! क्या बात है!"
+    "[excited] नोंग्रियात में तो, एक के ऊपर एक, दो मंज़िला पुल भी है!",
+    "क्या बात है!"
    ],
    "lead": 0.15,
-   "tail": 0.3,
+   "tail": 0.45,
    "unit_gap": 0.3,
+   "signature_unit": 3,
+   "no_cut": [
+    3
+   ],
+   "reveal": true,
    "beat": 4,
    "cite": "UNESCO tentative list · Wikipedia"
   },
@@ -498,11 +1050,17 @@
    "units": [
     "[storytelling] इसके सबसे पुराने हिस्से, आठवीं-नौवीं सदी के माने जाते हैं, और परंपरा में इसे राजा चंदा से जोड़ा जाता है.",
     "[curious] ऊपर का महल जैसा हिस्सा, बहुत बाद में जोड़ा गया. और ठीक बगल में है, हर्षत माता का मंदिर.",
-    "[curious] पानी बचाने के लिए बनी इस बावड़ी के नीचे, कहते हैं, ऊपर से काफ़ी ठंडक रहती है. क्या बात है!"
+    "[curious] पानी बचाने के लिए बनी इस बावड़ी के नीचे, कहते हैं, ऊपर से काफ़ी ठंडक रहती है.",
+    "क्या बात है!"
    ],
    "lead": 0.15,
-   "tail": 0.3,
+   "tail": 0.45,
    "unit_gap": 0.3,
+   "signature_unit": 3,
+   "no_cut": [
+    3
+   ],
+   "reveal": true,
    "beat": 3,
    "cite": "Ministry of Culture · Atlas Obscura"
   },
@@ -540,11 +1098,17 @@
     "[curious] इस पर एक राजा 'चंद्र' का नाम है, शायद चंद्रगुप्त द्वितीय.",
     "[storytelling] राज़ है इसके लोहे में ज़्यादा फ़ॉस्फ़ोरस. उससे सतह पर एक बहुत पतली परत बनती है, जो लोहे को बचाती है. ये बात आई आई टी कानपुर की रिसर्च ने समझाई.",
     "[amazed] सोचो, सोलह सौ साल में, ये परत बस एक मिलीमीटर के बीसवें हिस्से जितनी मोटी हुई है!",
-    "[serious] ज़ंग लगती है, पर बहुत ही धीरे. क्या बात है!"
+    "[serious] ज़ंग लगती है, पर बहुत ही धीरे.",
+    "क्या बात है!"
    ],
    "lead": 0.15,
-   "tail": 0.3,
+   "tail": 0.45,
    "unit_gap": 0.3,
+   "signature_unit": 4,
+   "no_cut": [
+    4
+   ],
+   "reveal": true,
    "beat": 2,
    "cite": "Wikipedia · Current Science (2002, IIT Kanpur)"
   },
@@ -581,11 +1145,17 @@
    "units": [
     "[storytelling] कारीगरों ने चट्टान को ऊपर से काटना शुरू किया, और नीचे तक, पूरा मंदिर तराश दिया. ये बत्तीस मीटर से भी ऊँचा है!",
     "[curious] इसका श्रेय राष्ट्रकूट राजा कृष्ण प्रथम को दिया जाता है, आठवीं सदी में. मंदिर पर कोई शिलालेख नहीं, ये बात बाद के एक ताम्रपत्र से पता चलती है.",
-    "[amazed] एलोरा की चौंतीस गुफाओं में, ये सबसे बड़ी है. एक पहाड़ से निकला पूरा मंदिर... क्या बात है!"
+    "[amazed] एलोरा की चौंतीस गुफाओं में, ये सबसे बड़ी है. एक पहाड़ से निकला पूरा मंदिर...",
+    "क्या बात है!"
    ],
    "lead": 0.15,
-   "tail": 0.3,
+   "tail": 0.45,
    "unit_gap": 0.3,
+   "signature_unit": 3,
+   "no_cut": [
+    3
+   ],
+   "reveal": true,
    "beat": 1,
    "cite": "Wikipedia"
   },

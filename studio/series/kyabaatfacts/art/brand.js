@@ -331,7 +331,7 @@ function FX_UI(c, sh, u, t, i, TL) {
   c.save(); c.fillStyle = rgba(KB.INK, 0.45); c.fillRect(0, 0, FW, 12); c.fillStyle = KB.Y; c.fillRect(0, 0, FW * pr, 12);
   c.fillStyle = KB.RED; c.beginPath(); c.arc(FW * pr, 6, 9, 0, Math.PI * 2); c.fill(); c.restore();
   // 2. sparkle burst on each new sentence (small, around the art's centre, alternating sides)
-  if (!sh.cta) kbBeats(sh).forEach((b, j) => kbBurst(c, j % 2 ? 300 : 780, 1180, u, b, 8, 170, [KB.Y, KB.W, KB.RED], j + sh.id));
+  if (!sh.cta) kbBeats(sh).forEach((b, j) => kbBurst(c, FW > FH ? (j % 2 ? 640 : 1280) : (j % 2 ? 300 : 780), FW > FH ? 640 : 1180, u, b, 8, 170, [KB.Y, KB.W, KB.RED], j + sh.id));
   // 3. branded whip wipe at each cut: an ink band then a yellow band sweep diagonally across
   for (let j = 1; j < TL.shots.length; j++) {
     const d = t - TL.shots[j].start; if (Math.abs(d) > KB_WIPE) continue;
@@ -353,6 +353,29 @@ function FX_UI(c, sh, u, t, i, TL) {
     textFit(c, 'KYA BAAT HAI!', 540, 1180, { size: 104 * q1, weight: 900, color: KB.INK, shadow: 0 });
     kbBurst(c, 540, 820, u, at + 0.05, 14, 420, [KB.RED, KB.W, KB.INK], 3);
   };
+}
+
+// ---- Wide frame (16:9 long videos, script.json "frame": "wide"; 3 Dec 2026) ----
+// The same VIS as a reel, drawn as the reel's safe-zone column (tall y 300-1300) scaled 0.8 into the middle of the 1920x1080 frame
+// (frame = tall*0.8 + (528, -180)); the background fills the whole width, logo + badge sit top-left, subtitles below (engine, y 958).
+// Derived reels are made as normal tall reels from the same VIS + recorded beats.
+const KB_WIDE = typeof FRAME_ !== 'undefined' && FRAME_ === 'wide';
+const KB_WM = { s: 0.8, ax: 960 - 540 * 0.8, ay: 60 - 300 * 0.8 };
+// wraps post.ui so a tall-layout UI lands in the wide frame; st() → { dim, kya } paints full-frame overlays the tall code can't reach
+function kbWideUI(post, st) {
+  if (!KB_WIDE) return;
+  const inner = post.ui; if (!inner || inner._kbWide) return;
+  const f = c => { const S = st ? st() : {};
+    if (S.dim) { c.save(); c.fillStyle = rgba(KB.INK, 0.96); c.fillRect(0, 0, FW, FH); c.restore(); }
+    if (S.kya) { c.save(); c.fillStyle = rgba(KB.Y, 0.93); c.fillRect(0, 0, FW, FH); c.restore(); }
+    c.save(); c.translate(KB_WM.ax, KB_WM.ay); c.scale(KB_WM.s, KB_WM.s); try { inner(c); } finally { c.restore(); } };
+  f._kbWide = true; post.ui = f;
+}
+if (KB_WIDE) {
+  const _kbLogoW = logo, _kbBadgeW = kbBadge;
+  logo = function (ctx, a = 1) { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, -186); _kbLogoW(ctx, a); ctx.restore(); };
+  // the badge is drawn inside the scaled UI: undo that transform and put it on the logo row (top-left)
+  kbBadge = function (c, label, col, a = 1, y = 220) { c.save(); c.setTransform(1, 0, 0, 1, 0, -186); _kbBadgeW(c, label, col, a, y); c.restore(); };
 }
 
 // ---- kbAuto: data-driven reels (27 Nov 2026: prepare the whole plan ahead) ----
@@ -392,7 +415,7 @@ function kbHero(ctx, h, u, t, sh, from = 0.05) {
   const o = typeof h === 'string' || Array.isArray(h) ? { emoji: h } : h, list = Array.isArray(o.emoji) ? o.emoji : [o.emoji];
   const y0 = o.y ?? 1020, R = o.size ?? (list.length > 3 ? 100 : list.length > 2 ? 125 : list.length > 1 ? 170 : 260), s = backOut(map(u, kbT(o.at, sh, from), kbT(o.at, sh, from) + 0.45));
   list.forEach((e, i) => {
-    const x = list.length === 1 ? 540 : 540 + (i - (list.length - 1) / 2) * (R * (list.length > 2 ? 2.25 : 2.3));
+    const cx = o.x ?? 540, x = list.length === 1 ? cx : cx + (i - (list.length - 1) / 2) * (R * (list.length > 2 ? 2.25 : 2.3));
     let y = y0, rot = 0, k = s;
     const a = o.anim ?? 'bob';
     if (a === 'bob') y += Math.sin(t * 2.2 + i) * 14;
@@ -408,11 +431,15 @@ function kbAuto(VIS) {
   for (const id of Object.keys(VIS)) {
     const v = VIS[id];
     S[id] = function (ctx, u, p, sh, t, post) {
-      if (sh.cta || v.cta) return endCard(ctx, u, p, sh, t, post);
+      if (sh.cta || v.cta) { endCard(ctx, u, p, sh, t, post); return kbWideUI(post); }
       kbBg(ctx, t, v.bg);
+      if (KB_WIDE) { ctx.save(); ctx.translate(KB_WM.ax, KB_WM.ay + CROP.y); ctx.scale(KB_WM.s, KB_WM.s); }
       const swapAt = v.hero2 ? kbT(v.hero2.at, sh) : Infinity;
       if (u < swapAt) kbHero(ctx, v.hero, u, t, sh); else kbHero(ctx, { ...(typeof v.hero === 'object' && !Array.isArray(v.hero) ? v.hero : {}), ...v.hero2, at: swapAt }, u, t, sh, swapAt);
       if (v.draw) v.draw(ctx, u, t, sh);                           // optional custom art under the UI
+      if (KB_WIDE) ctx.restore();
+      const wst = () => { const pr = [].concat(v.proof || []).some(P => { const a = kbT(P.at, sh, 0.6), len = P.len !== undefined ? kbT(P.len, sh) : 4.2, L = Math.max(3.6, typeof P.len === 'string' ? len - a : len); return KB_IMG[P.key] && u >= a && u <= a + L; });
+        return { dim: pr, kya: v.kya !== undefined && u >= kbT(v.kya, sh) - 0.1 }; };
       post.ui = c => {
         kbBadge(c, CAT.label, CAT.col, ease(u, 0, 0.3));
         if (v.card) (sh.card || []).forEach(([s, col], i) => { const st = sentenceStarts(sh, 2), q = i ? ease(u, st[1] - 0.05, st[1] + 0.3) : 1; if (q > 0) textFit(c, s, 540, 430 + i * 120 + (1 - q) * 22, { size: 86, weight: 900, color: col || KB.W, alpha: q, stroke: 14, shadow: 0 }, 980); });
@@ -434,6 +461,7 @@ function kbAuto(VIS) {
         if (v.ui) v.ui(c, u, t, sh);
         if (v.kya) kbKyaBaat(c, u, t, kbT(v.kya, sh));
       };
+      kbWideUI(post, wst);
     };
   }
   return S;
