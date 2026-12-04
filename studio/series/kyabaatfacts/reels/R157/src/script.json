@@ -1,0 +1,268 @@
+{
+ "reel": "R157",
+ "title": "'I'm not a robot' tick se computer kaise pehchanta hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (CAPTCHA) · Wikipedia (reCAPTCHA) · Wikipedia (reCAPTCHA, CAPTCHA) · IEEE EuroS&P 2016 (Sivakorn et al.)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (CAPTCHA) · Wikipedia (reCAPTCHA) · Wikipedia (reC",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Tech Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "CAPTCHA = 'Completely Automated Public Turing test to tell Computers and Humans Apart', term coined in 2003 by von Ahn, Blum, Hopper and Langford",
+   "ref": "Wikipedia (CAPTCHA); Google Support",
+   "sources": [
+    "https://en.wikipedia.org/wiki/CAPTCHA",
+    "https://support.google.com/a/answer/1217728"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Older reCAPTCHA asked users to read distorted text; in 2014 Google launched 'No CAPTCHA reCAPTCHA' where low-risk users only tick a checkbox",
+   "ref": "Wikipedia (reCAPTCHA); Google Security Blog 2014",
+   "sources": [
+    "https://en.wikipedia.org/wiki/ReCAPTCHA",
+    "https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The checkbox version relies on checks of cookies and canvas rendering / behavioural analysis of the browser; a challenge appears only when it suspects a bot",
+   "ref": "Wikipedia (reCAPTCHA, CAPTCHA); Google Security Blog 2014",
+   "sources": [
+    "https://en.wikipedia.org/wiki/ReCAPTCHA",
+    "https://en.wikipedia.org/wiki/CAPTCHA",
+    "https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Image challenges (crosswalks, street lights) appear when the system is unsure; reCAPTCHA v3 runs in the background without interrupting users",
+   "ref": "Wikipedia (reCAPTCHA); Google Developers",
+   "sources": [
+    "https://en.wikipedia.org/wiki/ReCAPTCHA",
+    "https://developers.google.com/recaptcha/docs/v3"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A 2016 Columbia University study (Sivakorn, Polakis, Keromytis) found mouse movement does not seem to affect reCAPTCHA's risk analysis",
+   "ref": "IEEE EuroS&P 2016 (Sivakorn et al.); Wikipedia (CAPTCHA)",
+   "sources": [
+    "https://www.cs.columbia.edu/~angelos/Papers/2016/recaptcha.pdf",
+    "https://en.wikipedia.org/wiki/CAPTCHA"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The first reCAPTCHA helped digitize scanned books and the New York Times archives",
+   "ref": "Wikipedia (reCAPTCHA); New York Times 2011",
+   "sources": [
+    "https://en.wikipedia.org/wiki/ReCAPTCHA",
+    "https://www.nytimes.com/2011/03/29/science/29recaptcha.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "'आई एम नॉट अ रोबोट' वाला टिक... असल में टेस्ट है ही नहीं! जाँच तो, क्लिक से पहले ही शुरू हो जाती है!",
+   "en": "The 'I'm not a robot' tick... isn't really the test! The checking starts before you even click.",
+   "units": [
+    "[excited] 'आई एम नॉट अ रोबोट' वाला टिक... असल में टेस्ट है ही नहीं!",
+    "[playfully] जाँच तो, क्लिक से पहले ही शुरू हो जाती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "TICK TEST NAHI HAI!",
+     null
+    ],
+    [
+     "JAANCH PEHLE SHURU!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "कैप्चा का फुल फॉर्म है, कंप्यूटर और इंसान को अलग पहचानने वाला, ऑटोमैटिक टेस्ट. ये नाम, दो हज़ार तीन में रखा गया.",
+   "en": "CAPTCHA stands for 'Completely Automated Public Turing test to tell Computers and Humans Apart'. The name was coined in 2003.",
+   "units": [
+    "[curious] कैप्चा का फुल फॉर्म है, कंप्यूटर और इंसान को अलग पहचानने वाला, ऑटोमैटिक टेस्ट.",
+    "[curious] ये नाम, दो हज़ार तीन में रखा गया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (CAPTCHA) · Google Support"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पुराने कैप्चा में, टेढ़े-मेढ़े अक्षर टाइप करने पड़ते थे. फिर दो हज़ार चौदह में, गूगल ने नया तरीका लाया: जो लोग भरोसेमंद लगें, उन्हें बस एक टिक लगाना है!",
+   "en": "Old CAPTCHAs made you type twisted letters. Then in 2014, Google launched a new version: people who look low-risk only tick one box.",
+   "units": [
+    "[curious] पुराने कैप्चा में, टेढ़े-मेढ़े अक्षर टाइप करने पड़ते थे.",
+    "[excited] फिर दो हज़ार चौदह में, गूगल ने नया तरीका लाया: जो लोग भरोसेमंद लगें, उन्हें बस एक टिक लगाना है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (reCAPTCHA) · Google Security Blog (2014)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पीछे से, ये तुम्हारे ब्राउज़र को देखता है: उसकी कुकीज़, और वो पेज कैसे बनाता है. मतलब टिक तो बस बहाना है, असली टेस्ट, तुम्हारा ब्राउज़र दे रहा है! क्या बात है!",
+   "en": "Behind the scenes, it looks at your browser: its cookies and how it draws the page. So the tick is just an excuse, your browser is the one taking the test! Kya baat hai!",
+   "units": [
+    "[curious] पीछे से, ये तुम्हारे ब्राउज़र को देखता है: उसकी कुकीज़, और वो पेज कैसे बनाता है.",
+    "[amazed] मतलब टिक तो बस बहाना है, असली टेस्ट, तुम्हारा ब्राउज़र दे रहा है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (reCAPTCHA) · Google Security Blog (2014)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "अगर उसे शक हो, तो तस्वीरों वाली पहेली देता है: ज़ेब्रा क्रॉसिंग, ट्रैफ़िक लाइट. और सबसे नया वर्ज़न, बिना किसी बॉक्स के, चुपचाप पीछे चलता है!",
+   "en": "If it's not sure, it gives you a picture puzzle: crosswalks, traffic lights. And the newest version runs quietly in the background, with no box at all.",
+   "units": [
+    "[curious] अगर उसे शक हो, तो तस्वीरों वाली पहेली देता है: ज़ेब्रा क्रॉसिंग, ट्रैफ़िक लाइट.",
+    "[excited] और सबसे नया वर्ज़न, बिना किसी बॉक्स के, चुपचाप पीछे चलता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (reCAPTCHA) · Google Developers (reCAPTCHA v3)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "बहुत लोग सोचते हैं, ये माउस की चाल देखता है. पर दो हज़ार सोलह की, कोलंबिया यूनिवर्सिटी की एक स्टडी में, माउस का कोई ख़ास असर नहीं दिखा. और पूरी रेसिपी, गूगल सीक्रेट रखता है!",
+   "en": "Many people think it watches how you move your mouse. But a 2016 Columbia University study found mouse movement didn't seem to matter. Google keeps the full recipe secret.",
+   "units": [
+    "[thoughtfully] बहुत लोग सोचते हैं, ये माउस की चाल देखता है.",
+    "[surprised] पर दो हज़ार सोलह की, कोलंबिया यूनिवर्सिटी की एक स्टडी में, माउस का कोई ख़ास असर नहीं दिखा.",
+    "[whispers] और पूरी रेसिपी, गूगल सीक्रेट रखता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Sivakorn et al., IEEE EuroS&P 2016 · Wikipedia (CAPTCHA)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "बोनस: पुराना टाइपिंग वाला वर्ज़न, स्कैन की हुई किताबें और न्यू यॉर्क टाइम्स के पुराने पन्ने पढ़ने में भी मदद करता था!",
+   "en": "Bonus: the old typing version also helped computers read scanned books and old New York Times pages!",
+   "units": [
+    "[excited] बोनस: पुराना टाइपिंग वाला वर्ज़न, स्कैन की हुई किताबें और न्यू यॉर्क टाइम्स के पुराने पन्ने पढ़ने में भी मदद करता था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (reCAPTCHA) · New York Times (2011)"
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "तो अगली बार टिक लगाओ, तो याद रखना... टेस्ट तो, पहले ही हो चुका था!",
+   "en": "So next time you tick that box, remember: the test was already over!",
+   "units": [
+    "[playfully] तो अगली बार टिक लगाओ, तो याद रखना...",
+    "[excited] टेस्ट तो, पहले ही हो चुका था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 9,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] 'आई एम नॉट अ रोबोट' वाला टिक... असल में टेस्ट है ही नहीं!",
+   "en": "The 'I'm not a robot' tick isn't the test!",
+   "card": [
+    "TICK TEST NAHI HAI!",
+    "JAANCH PEHLE SHURU!"
+   ]
+  },
+  {
+   "hi": "[curious] टिक लगाते ही कंप्यूटर कैसे जान लेता है, कि तुम इंसान हो?",
+   "en": "How does one tick prove you're human?",
+   "card": [
+    "EK TICK SE",
+    "INSAAN KAISE PATA?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "TICK TEST NAHI HAI!",
+  "stamp": "JAANCH PEHLE SHURU!",
+  "line": "How 'I'm not a robot' works",
+  "badge": "TECH KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Playful techno-spy underscore: soft glitchy synth pulses and clicky percussion with a hint of mystery under the setup, a bright digital whoosh and lift at the 'your browser takes the test' reveal around 25 seconds, a sneaky whisper-quiet break for the 'secret recipe' line, then bouncy upbeat electro for the loop ending. No vocals."
+ },
+ "avoid": [
+  "'it tracks your mouse' as fact",
+  "Waymo / self-driving training claim (denied by Google)",
+  "privacy accusations as fact"
+ ],
+ "verify_note": "CAPTCHA full form + 2003, 2014 checkbox for low-risk users, cookies/canvas/behaviour checks, image puzzles when unsure, v3 background, 2016 mouse-movement finding, v1 book digitising (Wikipedia read; Google blog/docs, NYT, Columbia paper by search snippets).",
+ "caption": "'I'm not a robot' wala tick asal mein test hai hi nahi! Jaanch toh click se pehle hi shuru ho jaati hai ☑️\n\nCAPTCHA ka matlab: computer aur insaan ko alag pehchaanne wala automatic test (naam 2003 mein rakha gaya). 2014 mein Google ne naya tareeka laaya: bharosemand lagne waalon ko bas ek tick. Peeche se yeh tumhaare browser ko dekhta hai: cookies aur page kaise banta hai. Shak ho toh tasveeron wali paheli. Log kehte hain yeh mouse ki chaal dekhta hai, par 2016 ki Columbia University study mein mouse ka khaas asar nahi dikha. Poori recipe Google secret rakhta hai!\n\nSources: Wikipedia (CAPTCHA, reCAPTCHA), Google Security Blog (2014), Google Developers, Sivakorn et al. (IEEE EuroS&P 2016), New York Times (2011).\n\nComment karo: tumhe kitni baar traffic light wali paheli mili hai? 👇",
+ "youtube_title": "'I'm Not a Robot' Tick Ka Asli Raaz ☑️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Traffic light wali paheli kitni baar mili? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#TechKaJaadu",
+  "#CAPTCHA",
+  "#Internet",
+  "#Technology",
+  "#HindiFacts"
+ ],
+ "media": []
+}
