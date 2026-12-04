@@ -1,0 +1,243 @@
+{
+ "reel": "R158",
+ "title": "Duniya ke sabse lambe railway platforms mein: Hubballi, 1,507 m",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Hubballi Junction) · Business Today · Wikipedia (Gorakhpur Junction)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Hubballi Junction) · Business Today · Wikipedia (",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Duniya Ke Record",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Shree Siddharoodha Swamiji Hubballi Junction (Karnataka) has a 1,507 m platform, the longest railway platform in the world (as of March 2023)",
+   "ref": "Wikipedia (Hubballi Junction); Business Today",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hubballi_Junction_railway_station",
+    "https://businesstoday.in/visualstories/trending/hubballi-railway-station-in-karnataka-sets-guinness-record-for-worlds-longest-railway-platform-26376-15-03-2023"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Guinness World Records recognised it in March 2023; dedicated to the nation on 12 March 2023",
+   "ref": "Business Today; The Federal",
+   "sources": [
+    "https://businesstoday.in/visualstories/trending/hubballi-railway-station-in-karnataka-sets-guinness-record-for-worlds-longest-railway-platform-26376-15-03-2023",
+    "https://thefederal.com/news/hubballi-in-karnataka-gets-worlds-longest-railway-platform"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Platform no. 1 and no. 8 are two parts of the same long platform; two trains can use it at once",
+   "ref": "Wikipedia (Hubballi Junction); The Federal",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hubballi_Junction_railway_station",
+    "https://thefederal.com/news/hubballi-in-karnataka-gets-worlds-longest-railway-platform"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Gorakhpur Junction's 1,366.33 m platform (remodelled yard opened 6 Oct 2013) is now the world's second longest",
+   "ref": "Wikipedia (Gorakhpur Junction); India.com",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gorakhpur_Junction_railway_station",
+    "https://www.india.com/news/india/sss-hubballi-junction-indian-railways-irctc-world-longest-railway-platform-russia-china-united-station-gorakhpur-junction-uttar-pradesh-karnataka-7863436/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "दुनिया का सबसे लंबा रेलवे प्लेटफ़ॉर्म, भारत में है! पूरा, लगभग डेढ़ किलोमीटर लंबा!",
+   "en": "The world's longest railway platform is in India! It's about one and a half kilometres long!",
+   "units": [
+    "[excited] दुनिया का सबसे लंबा रेलवे प्लेटफ़ॉर्म, भारत में है!",
+    "[amazed] पूरा, लगभग डेढ़ किलोमीटर लंबा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "DUNIYA KA SABSE LAMBA",
+     null
+    ],
+    [
+     "PLATFORM: 1,507 M!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है, कर्नाटक का, श्री सिद्धारूढ़ स्वामीजी हुबली जंक्शन. इसका प्लेटफ़ॉर्म, पूरे एक हज़ार पाँच सौ सात मीटर का है!",
+   "en": "It's at Shree Siddharoodha Swamiji Hubballi Junction in Karnataka. Its platform is 1,507 metres long.",
+   "units": [
+    "[curious] ये है, कर्नाटक का, श्री सिद्धारूढ़ स्वामीजी हुबली जंक्शन.",
+    "[excited] इसका प्लेटफ़ॉर्म, पूरे एक हज़ार पाँच सौ सात मीटर का है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Business Today"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "मार्च दो हज़ार तेईस में, गिनीज़ वर्ल्ड रिकॉर्ड्स ने इसे, दुनिया का सबसे लंबा रेलवे प्लेटफ़ॉर्म माना!",
+   "en": "In March 2023, Guinness World Records recognised it as the world's longest railway platform.",
+   "units": [
+    "[excited] मार्च दो हज़ार तेईस में, गिनीज़ वर्ल्ड रिकॉर्ड्स ने इसे, दुनिया का सबसे लंबा रेलवे प्लेटफ़ॉर्म माना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Business Today · The Federal"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "कितना लंबा? चार सौ मीटर वाले रनिंग ट्रैक के, लगभग चार चक्कर! आराम से चलो, तो एक सिरे से दूसरे तक, करीब अठारह मिनट! क्या बात है!",
+   "en": "How long is that? Nearly four laps of a 400-metre running track! Walking end to end at a normal pace takes about 18 minutes! Kya baat hai!",
+   "units": [
+    "[curious] कितना लंबा? चार सौ मीटर वाले रनिंग ट्रैक के, लगभग चार चक्कर!",
+    "[amazed] आराम से चलो, तो एक सिरे से दूसरे तक, करीब अठारह मिनट!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "1,507 m ÷ 400 m ≈ 3.8 laps · at ~5 km/h",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "मज़ेदार बात: प्लेटफ़ॉर्म नंबर एक, और नंबर आठ, एक ही लंबे प्लेटफ़ॉर्म के, दो हिस्से हैं. यानी एक साथ, दो ट्रेनें खड़ी हो सकती हैं!",
+   "en": "Fun part: platform 1 and platform 8 are on the same long platform, split into two parts. So two trains can stand on it at the same time.",
+   "units": [
+    "[playfully] मज़ेदार बात: प्लेटफ़ॉर्म नंबर एक, और नंबर आठ, एक ही लंबे प्लेटफ़ॉर्म के, दो हिस्से हैं.",
+    "[excited] यानी एक साथ, दो ट्रेनें खड़ी हो सकती हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · The Federal"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "पुराना रिकॉर्ड भी, भारत का ही था: गोरखपुर, लगभग एक हज़ार तीन सौ छियासठ मीटर, दो हज़ार तेरह से. अब वो, नंबर दो पर है!",
+   "en": "The old record holder was also Indian: Gorakhpur, about 1,366 metres, since 2013. Now it's number two!",
+   "units": [
+    "[curious] पुराना रिकॉर्ड भी, भारत का ही था: गोरखपुर, लगभग एक हज़ार तीन सौ छियासठ मीटर, दो हज़ार तेरह से.",
+    "[playfully] अब वो, नंबर दो पर है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Gorakhpur Junction)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार ट्रेन छूटने वाली हो... बस दुआ करो, कि वो हुबली के प्लेटफ़ॉर्म के, आख़िरी सिरे पर न खड़ी हो!",
+   "en": "So next time you're about to miss a train... just hope it's not leaving from the end of Hubballi's platform!",
+   "units": [
+    "[playfully] तो अगली बार ट्रेन छूटने वाली हो...",
+    "[laughs] बस दुआ करो, कि वो हुबली के प्लेटफ़ॉर्म के, आख़िरी सिरे पर न खड़ी हो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] दुनिया का सबसे लंबा रेलवे प्लेटफ़ॉर्म, भारत में है!",
+   "en": "The world's longest platform is in India!",
+   "card": [
+    "DUNIYA KA SABSE LAMBA",
+    "PLATFORM: 1,507 M!"
+   ]
+  },
+  {
+   "hi": "[curious] एक प्लेटफ़ॉर्म, जिसे पैदल पार करने में, अठारह मिनट लगें?",
+   "en": "A platform that takes 18 minutes to walk?",
+   "card": [
+    "18 MINUTE KA",
+    "PLATFORM!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "DUNIYA KA SABSE LAMBA",
+  "stamp": "PLATFORM: 1,507 M!",
+  "line": "Hubballi, Karnataka",
+  "badge": "DUNIYA KE RECORD",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Train-journey underscore: rhythmic chugging percussion and a light tabla groove with a rising tension under the setup, a big brass-and-strings triumphant lift at the 'nearly four laps of a running track' reveal around 22 seconds, then a playful upbeat rail-rhythm groove with a whistle-like synth for the loop. No vocals."
+ },
+ "avoid": [
+  "exact cost",
+  "'6 of top 7 platforms are Indian' (listicles)",
+  "calling it 'platform 8' alone"
+ ],
+ "verify_note": "Hubballi 1,507 m longest (Guinness, March 2023), platforms 1 and 8 one platform, Gorakhpur 1,366 m second (Wikipedia read; Business Today, The Federal, India.com snippets).",
+ "caption": "Duniya ka sabse lamba railway platform Bhaarat mein hai! Poora 1,507 metre, lagbhag dedh kilometre 🚆\n\nShree Siddharoodha Swamiji Hubballi Junction (Karnataka) ko March 2023 mein Guinness World Records ne duniya ka sabse lamba platform maana. 400 m wale track ke lagbhag 4 chakkar! Aaraam se chalo toh ek sire se doosre tak kareeb 18 minute. Platform 1 aur 8 ek hi lambe platform ke do hisse hain. Purana record bhi Bhaarat ka tha: Gorakhpur, lagbhag 1,366 m.\n\nSources: Wikipedia (Hubballi Junction, Gorakhpur Junction), Business Today, The Federal, India.com.\nPhoto credit on screen (Wikimedia Commons).\n\nComment karo: tumne sabse lamba platform kaunsa dekha hai? 👇",
+ "youtube_title": "Duniya Ka Sabse Lamba Platform: Hubballi 1,507 m 🚆 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse lamba platform kaunsa dekha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DuniyaKeRecord",
+  "#Hubballi",
+  "#IndianRailways",
+  "#GuinnessWorldRecords",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_station.jpg",
+   "what": "Main platform of Hubballi (Hubli) railway station seen from the overbridge (older photo, before the 2023 extension) (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=56919256",
+   "license": "CC BY-SA 3.0",
+   "credit": "Deepak Patil / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
+}
