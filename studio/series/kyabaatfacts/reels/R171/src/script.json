@@ -1,0 +1,230 @@
+{
+ "reel": "R171",
+ "title": "Pi kabhi khatam kyun nahi hota?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Pi) · Wikipedia (Chronology of computation of π) · NASA JPL",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Pi) · Wikipedia (Chronology of computation of π) ",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Numbers Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Pi is the ratio of a circle's circumference to its diameter, about 3.14159",
+   "ref": "Wikipedia (Pi)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pi",
+    "https://www.livescience.com/physics-mathematics/mathematics/pi-has-been-calculated-to-trillions-of-digits-is-that-completely-irrational"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Pi is irrational: it cannot be written exactly as a ratio of two integers; 22/7 is only an approximation; its decimal expansion never ends nor settles into a permanently repeating pattern",
+   "ref": "Wikipedia (Pi); Live Science",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pi",
+    "https://www.livescience.com/physics-mathematics/mathematics/pi-has-been-calculated-to-trillions-of-digits-is-that-completely-irrational"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Johann Heinrich Lambert proved pi irrational in 1768",
+   "ref": "Wikipedia (Pi)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pi",
+    "https://en.wikipedia.org/wiki/Proof_that_%CF%80_is_irrational"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Record: 314 trillion digits of pi (StorageReview, announced late 2025)",
+   "ref": "Wikipedia (Chronology of computation of π); StorageReview",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chronology_of_computation_of_%CF%80",
+    "https://www.storagereview.com/review/storagereview-sets-new-pi-record-314-trillion-digits-on-a-dell-poweredge-r7725"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "NASA JPL uses about 15 decimal places of pi (3.141592653589793) for its highest-accuracy interplanetary navigation calculations",
+   "ref": "NASA JPL; Wikipedia (Pi)",
+   "sources": [
+    "https://www.jpl.nasa.gov/edu/news/how-many-decimals-of-pi-do-we-really-need/",
+    "https://en.wikipedia.org/wiki/Pi"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "Pi कभी ख़त्म नहीं होता! तीन point एक चार एक पाँच नौ... और ये चलता ही रहता है! पर क्यों?",
+   "en": "Pi never ends! 3.14159... and it just keeps going! But why?",
+   "units": [
+    "[excited] Pi कभी ख़त्म नहीं होता!",
+    "[excited] तीन point एक चार एक पाँच नौ... और ये चलता ही रहता है! [curious] पर क्यों?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "PI KABHI",
+     null
+    ],
+    [
+     "KHATAM NAHI HOTA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "किसी भी circle का घेरा, उसकी चौड़ाई, यानी diameter से, हमेशा क़रीब तीन point एक चार गुना होता है. यही नंबर है, Pi!",
+   "en": "The distance around any circle is always about 3.14 times its width, its diameter. That number is Pi!",
+   "units": [
+    "[curious] किसी भी circle का घेरा, उसकी चौड़ाई, यानी diameter से, हमेशा क़रीब तीन point एक चार गुना होता है.",
+    "[excited] यही नंबर है, Pi!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Pi)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "स्कूल में हम, बाईस बटा सात लिखते हैं, पर वो सिर्फ़ क़रीब-क़रीब है. Pi को, किसी भी दो पूरे नंबरों के भाग से, बिल्कुल सही नहीं लिखा जा सकता. इसे कहते हैं, irrational number.",
+   "en": "In school we write 22 over 7, but that's only close. Pi can't be written exactly as one whole number divided by another. It's an irrational number.",
+   "units": [
+    "[curious] स्कूल में हम, बाईस बटा सात लिखते हैं, पर वो सिर्फ़ क़रीब-क़रीब है.",
+    "[serious] Pi को, किसी भी दो पूरे नंबरों के भाग से, बिल्कुल सही नहीं लिखा जा सकता. इसे कहते हैं, irrational number."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Pi) · Live Science"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "सत्रह सौ अड़सठ में, Johann Lambert ने, ये साबित कर दिया... इसलिए Pi के digits, कभी ख़त्म नहीं होते, और कभी एक ही pattern में, बार-बार नहीं दोहराते! क्या बात है!",
+   "en": "In 1768, Johann Lambert proved it. That's why Pi's digits never end, and never fall into a pattern that repeats forever! Kya baat hai!",
+   "units": [
+    "[curious] सत्रह सौ अड़सठ में, Johann Lambert ने, ये साबित कर दिया...",
+    "[amazed] इसलिए Pi के digits, कभी ख़त्म नहीं होते, और कभी एक ही pattern में, बार-बार नहीं दोहराते!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Pi)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "दो हज़ार पच्चीस में, कंप्यूटरों ने, Pi के, तीन सौ चौदह trillion digits निकाल दिए! पर NASA, spacecraft का रास्ता तय करने के लिए भी, सिर्फ़ क़रीब पंद्रह decimal digits इस्तेमाल करता है!",
+   "en": "In 2025, computers worked out 314 trillion digits of Pi! But NASA uses only about 15 decimal places, even for navigating spacecraft!",
+   "units": [
+    "[excited] दो हज़ार पच्चीस में, कंप्यूटरों ने, Pi के, तीन सौ चौदह trillion digits निकाल दिए!",
+    "[playfully] पर NASA, spacecraft का रास्ता तय करने के लिए भी, सिर्फ़ क़रीब पंद्रह decimal digits इस्तेमाल करता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Chronology of π) · StorageReview · NASA JPL"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो Pi का आख़िरी digit ढूँढ रहे हो? वो कभी ख़त्म नहीं होगा!",
+   "en": "So looking for the end of Pi? It will never end!",
+   "units": [
+    "[playfully] तो Pi का आख़िरी digit ढूँढ रहे हो?",
+    "[excited] वो कभी ख़त्म नहीं होगा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] Pi कभी ख़त्म नहीं होता!",
+   "en": "Pi never ends!",
+   "card": [
+    "PI KABHI",
+    "KHATAM NAHI HOTA!"
+   ]
+  },
+  {
+   "hi": "[curious] बाईस बटा सात, असली Pi नहीं है!",
+   "en": "22/7 is not really Pi!",
+   "card": [
+    "22/7",
+    "ASLI PI NAHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "PI KABHI",
+  "stamp": "KHATAM NAHI HOTA!",
+  "line": "3.14159265...",
+  "badge": "NUMBERS KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Infinite-numbers underscore: twinkling arpeggiated synths that keep cycling without resolving under the setup, a curious ticking build through the 22/7 and proof section, an expansive cosmic lift at the 'never ends, never repeats' reveal around 28 seconds, then a playful upbeat electronic groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'pi contains every number pattern' (normality unproven)",
+  "Lambert 1761 vs 1768 debate",
+  "transcendence details"
+ ],
+ "verify_note": "Pi = C/d; irrational, 22/7 approximation, digits never end or repeat (Wikipedia Pi, Live Science); Lambert 1768; 314 trillion digits Nov 2025 (Wikipedia chronology, StorageReview); NASA JPL ~15 decimals.",
+ "caption": "Pi kabhi khatam nahi hota! 3.14159... aur yeh chalta hi rehta hai. Par kyun? 🥧\n\nKisi bhi circle ka ghera uske diameter se hamesha lagbhag 3.14 guna hota hai: yahi hai Pi. 22/7 sirf kareeb-kareeb hai. Pi ko do poore numbers ke bhaag se bilkul sahi nahi likh sakte: yeh irrational number hai (Lambert ne 1768 mein saabit kiya). Isliye iske digits na khatam hote, na repeat! 2025 mein computers ne 314 trillion digits nikaale, par NASA ko sirf lagbhag 15 chahiye.\n\nSources: Wikipedia (Pi, Chronology of computation of pi), Live Science, StorageReview, NASA JPL.\n\nComment karo: tumhe Pi ke kitne digits yaad hain? 👇",
+ "youtube_title": "Pi Kabhi Khatam Kyun Nahi Hota? 🥧♾️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhe Pi ke kitne digits yaad hain? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#NumbersKaJaadu",
+  "#Pi",
+  "#Maths",
+  "#PiDay",
+  "#HindiFacts"
+ ],
+ "media": []
+}
