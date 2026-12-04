@@ -140,3 +140,53 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R144 | Chanakya vs Nanda: one insult that changed history | Itihaas Ke Raaz | **prepared** (no photos: no authentic portraits; drawn art) |
 | R145 | Konark mein chumbak tha? | Myth or Fact? | **prepared** (art done) |
 | R146 | Bajirao: the general who, it's said, never lost a battle | Itihaas Ke Raaz | **prepared** (no photos: drawn art) |
+| R147 | Heera aur pencil ka graphite: dono sirf carbon! | Science Wala Sach | to prepare |
+| R148 | ₹10 ke sikke: kai design, sab asli! | Paise Ki Kahani | to prepare |
+| R149 | 'OK' kahan se aaya? | Shabdon Ki Kahani | to prepare |
+| R150 | Seahorse: jahan papa bachche paida karte hain | Samundar Ke Raaz | to prepare |
+| R151 | Googol: 1 ke baad 100 zero - aur Google ka naam | Numbers Ka Jaadu | to prepare |
+| R152 | Scinde Dawk: Asia ka pehla postage stamp (1852) | Bharat Ka Pehla | to prepare |
+| R153 | Iceland mein machhar nahi the... phir 2025 mein mil gaye! | Ajeeb Duniya | to prepare |
+| R154 | Rasgulla kiska? Bengal vs Odisha | Khaane Ka Itihaas | to prepare |
+| R155 | Ek shabd baar-baar bolo, ajeeb lagne lagta hai (semantic satiation) | Dimaag Ka Khel | to prepare |
+| R156 | Agar tum Mars par jao toh tumhara wazan kitna hoga? | Agar Aisa Ho Toh? | to prepare |
+| R157 | 'I'm not a robot' tick se computer kaise pehchanta hai? | Tech Ka Jaadu | to prepare |
+| R158 | Duniya ke sabse lambe railway platforms mein: Hubballi, 1,507 m | Duniya Ke Record | to prepare |
+| R159 | Saturn paani mein tair sakta hai! | Antriksh | to prepare |
+| R160 | Hummingbird ulta bhi ud sakti hai | Jaanwaron Ki Duniya | to prepare |
+| R161 | Lohe ki cheez lakdi se zyada thandi kyun lagti hai? | Aisa Kyun? | to prepare |
+| R162 | Pehli vaccine: Edward Jenner aur gaay ki chechak (1796) | Kisne Banaya? | to prepare |
+| R163 | Chheenk kyun aati hai? | Sharir Ka Sach | to prepare |
+| R164 | Golconda qila: neeche taali bajao, upar sunai de | Desh Ke Ajoobe | to prepare |
+| R165 | Garam paani thande se jaldi jamta hai? (Mpemba) | Myth or Fact? | to prepare |
+| R166 | Razia Sultan: Delhi ki pehli mahila sultan | Itihaas Ke Raaz | to prepare |
+| R167 | Purani khidkiyon ka kaanch neeche mota kyun? Kaanch behta hai? | Science Wala Sach | to prepare |
+| R168 | Notes par ubhre nishaan kyun? Na dekh paane waalon ke liye | Paise Ki Kahani | to prepare |
+| R169 | 'India' aur 'Hindustan': dono naam ek nadi se | Shabdon Ki Kahani | to prepare |
+| R170 | Samundar ke paani mein ghula hai karodon ton sona! | Samundar Ke Raaz | to prepare |
+| R171 | Pi kabhi khatam kyun nahi hota? | Numbers Ka Jaadu | to prepare |
+| R172 | Bharat ka pehla Nobel: Rabindranath Tagore (1913) | Bharat Ka Pehla | to prepare |
+| R173 | Ek shehar jahan 2 mahine suraj nahi ugta (Utqiagvik) | Ajeeb Duniya | to prepare |
+| R174 | Idli: kya ye Indonesia se aayi? | Khaane Ka Itihaas | to prepare |
+| R175 | Sapne zyaadatar bhool kyun jaate hain? | Dimaag Ka Khel | to prepare |
+| R176 | Agar tumhe achanak Everest ki choti par pahuncha diya jaaye toh? | Agar Aisa Ho Toh? | to prepare |
+| R177 | Phone ka 'night mode' andhere mein kaise dekhta hai? | Tech Ka Jaadu | to prepare |
+| R178 | Duniya ka sabse bada cricket stadium: Ahmedabad | Duniya Ke Record | to prepare |
+| R179 | Chand har saal 3.8 cm door ja raha hai | Antriksh | to prepare |
+| R180 | Nilgiri tahr: sirf Western Ghats mein milne waala jaanwar | Jaanwaron Ki Duniya | to prepare |
+| R181 | Bread toast karne par brown kyun hoti hai? | Aisa Kyun? | to prepare |
+| R182 | Radio ki kahani mein J.C. Bose ka hissa | Kisne Banaya? | to prepare |
+| R183 | Plane mein kaan kyun band ho jaate hain? | Sharir Ka Sach | to prepare |
+| R184 | Majuli: duniya ke sabse bade river islands mein se ek | Desh Ke Ajoobe | to prepare |
+| R185 | Gaajar khaane se andhere mein dikhne lagta hai? | Myth or Fact? | to prepare |
+| R186 | Bhikaji Cama: 1907 mein videsh mein lehraya Bharat ka jhanda | Itihaas Ke Raaz | to prepare |
+| R187 | Pahadon par paani 100°C se pehle ubal jaata hai | Science Wala Sach | to prepare |
+| R188 | ₹1 ka note RBI nahi, sarkar chhaapti hai! | Paise Ki Kahani | to prepare |
+| R189 | Bungalow ka matlab: 'Bengal waala ghar' | Shabdon Ki Kahani | to prepare |
+| R190 | Coral: paudha nahi, jaanwar hai! | Samundar Ke Raaz | to prepare |
+| R191 | 29 February har 4 saal mein - par 2100 mein nahi! | Numbers Ka Jaadu | to prepare |
+| R192 | Bharat ka pehla ATM: 1987, Mumbai | Bharat Ka Pehla | to prepare |
+| R193 | Singapore mein chewing gum bechna mana hai | Ajeeb Duniya | to prepare |
+| R194 | Tandoori chicken aur butter chicken: Delhi ke ek dhaabe ki kahani | Khaane Ka Itihaas | to prepare |
+| R195 | Gorilla saamne tha, phir bhi aadhe logon ko nahi dikha! | Dimaag Ka Khel | to prepare |
+| R196 | Agar tum black hole mein gir jao toh? (spaghettification) | Agar Aisa Ho Toh? | to prepare |

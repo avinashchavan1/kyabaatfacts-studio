@@ -4,7 +4,7 @@ Instagram: @kyabaatfacts (registered) · YouTube: @kyabaatfacts (registered) · 
 Hindi/Hinglish narration, English on screen. Reels 60-120 s (9:16). Long videos 10-12 min (16:9).
 
 ## How this plan works
-- **Reels R001-R146:** every title in posting order. Type: R = reveal, M = myth buster (the app's reel kinds). From R015 the order is a **fair rotation**
+- **Reels R001-R196:** every title in posting order. Type: R = reveal, M = myth buster (the app's reel kinds). From R015 the order is a **fair rotation**
   (owner, 27 Nov 2026): each "Turn" (in Notes) gives every one of the 20 categories one reel before any category gets a second, so new categories get the same chance as old ones.
 - **Long videos L01-L10:** one a month. Each gives 4-6 reels cut from it ("derived reels"), which count in the next 400.
 - **Roadmap (the next ~400):** a roadmap of series and counts. Exact titles get written in batches of 50, using what the analytics show works.
@@ -22,7 +22,7 @@ Khaane Ka Itihaas · Paise Ki Kahani · Shabdon Ki Kahani, and from 27 Nov 2026:
 "What if" reels answer only from published science (NASA, physicists, medical sources) and say where the answer comes from; no guesswork.
 When a category runs out of ideas, write 3-5 more for it in the next batch rather than letting it drop out.
 
-## Reels R001-R146
+## Reels R001-R196
 Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwaron Ki Duniya 9, Sharir Ka Sach 9, Antriksh 8, Aisa Kyun? 8, Kisne Banaya? 8, Duniya Ke Record 7, Khaane Ka Itihaas 6, Agar Aisa Ho Toh? 6, Tech Ka Jaadu 6, Ajeeb Duniya 5, Dimaag Ka Khel 5, Science Wala Sach 4, Samundar Ke Raaz 4, Numbers Ka Jaadu 4, Bharat Ka Pehla 4, Paise Ki Kahani 3, Shabdon Ki Kahani 3
 
 | Code | Title (hook) | Type | Category | Art | Notes |
@@ -173,6 +173,56 @@ Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwa
 | R144 | Chanakya vs Nanda: one insult that changed history | R | Itihaas Ke Raaz |  | Turn 13 · legend - say so |
 | R145 | Konark mein chumbak tha? | M | Myth or Fact? |  | Turn 14 · Legend - say what is known |
 | R146 | Bajirao: the general who, it's said, never lost a battle | R | Itihaas Ke Raaz |  | Turn 14 · claim - say so |
+| R147 | Heera aur pencil ka graphite: dono sirf carbon! | R | Science Wala Sach |  | Turn 15 |
+| R148 | ₹10 ke sikke: kai design, sab asli! | M | Paise Ki Kahani |  | Turn 15 · RBI notices |
+| R149 | 'OK' kahan se aaya? | R | Shabdon Ki Kahani |  | Turn 15 · origin theories - say so |
+| R150 | Seahorse: jahan papa bachche paida karte hain | R | Samundar Ke Raaz |  | Turn 15 |
+| R151 | Googol: 1 ke baad 100 zero - aur Google ka naam | R | Numbers Ka Jaadu |  | Turn 15 |
+| R152 | Scinde Dawk: Asia ka pehla postage stamp (1852) | R | Bharat Ka Pehla |  | Turn 15 · 'first in Asia' - verify |
+| R153 | Iceland mein machhar nahi the... phir 2025 mein mil gaye! | R | Ajeeb Duniya |  | Turn 15 · verify 2025 reports |
+| R154 | Rasgulla kiska? Bengal vs Odisha | R | Khaane Ka Itihaas |  | Turn 15 · disputed - say so |
+| R155 | Ek shabd baar-baar bolo, ajeeb lagne lagta hai (semantic satiation) | R | Dimaag Ka Khel |  | Turn 15 |
+| R156 | Agar tum Mars par jao toh tumhara wazan kitna hoga? | R | Agar Aisa Ho Toh? |  | Turn 15 · NASA numbers |
+| R157 | 'I'm not a robot' tick se computer kaise pehchanta hai? | R | Tech Ka Jaadu |  | Turn 15 · how reCAPTCHA works - published only |
+| R158 | Duniya ke sabse lambe railway platforms mein: Hubballi, 1,507 m | R | Duniya Ke Record |  | Turn 15 |
+| R159 | Saturn paani mein tair sakta hai! | R | Antriksh |  | Turn 15 · density - 'in theory' |
+| R160 | Hummingbird ulta bhi ud sakti hai | R | Jaanwaron Ki Duniya |  | Turn 15 |
+| R161 | Lohe ki cheez lakdi se zyada thandi kyun lagti hai? | R | Aisa Kyun? |  | Turn 15 |
+| R162 | Pehli vaccine: Edward Jenner aur gaay ki chechak (1796) | R | Kisne Banaya? |  | Turn 15 |
+| R163 | Chheenk kyun aati hai? | R | Sharir Ka Sach |  | Turn 15 |
+| R164 | Golconda qila: neeche taali bajao, upar sunai de | R | Desh Ke Ajoobe |  | Turn 15 · acoustics claim - verify |
+| R165 | Garam paani thande se jaldi jamta hai? (Mpemba) | M | Myth or Fact? |  | Turn 15 · disputed - say what studies show |
+| R166 | Razia Sultan: Delhi ki pehli mahila sultan | R | Itihaas Ke Raaz |  | Turn 15 |
+| R167 | Purani khidkiyon ka kaanch neeche mota kyun? Kaanch behta hai? | M | Science Wala Sach |  | Turn 16 · Myth |
+| R168 | Notes par ubhre nishaan kyun? Na dekh paane waalon ke liye | R | Paise Ki Kahani |  | Turn 16 |
+| R169 | 'India' aur 'Hindustan': dono naam ek nadi se | R | Shabdon Ki Kahani |  | Turn 16 |
+| R170 | Samundar ke paani mein ghula hai karodon ton sona! | R | Samundar Ke Raaz |  | Turn 16 · estimate - say so |
+| R171 | Pi kabhi khatam kyun nahi hota? | R | Numbers Ka Jaadu |  | Turn 16 |
+| R172 | Bharat ka pehla Nobel: Rabindranath Tagore (1913) | R | Bharat Ka Pehla |  | Turn 16 |
+| R173 | Ek shehar jahan 2 mahine suraj nahi ugta (Utqiagvik) | R | Ajeeb Duniya |  | Turn 16 |
+| R174 | Idli: kya ye Indonesia se aayi? | R | Khaane Ka Itihaas |  | Turn 16 · theory - say so |
+| R175 | Sapne zyaadatar bhool kyun jaate hain? | R | Dimaag Ka Khel |  | Turn 16 |
+| R176 | Agar tumhe achanak Everest ki choti par pahuncha diya jaaye toh? | R | Agar Aisa Ho Toh? |  | Turn 16 · medical sources |
+| R177 | Phone ka 'night mode' andhere mein kaise dekhta hai? | R | Tech Ka Jaadu |  | Turn 16 |
+| R178 | Duniya ka sabse bada cricket stadium: Ahmedabad | R | Duniya Ke Record |  | Turn 16 |
+| R179 | Chand har saal 3.8 cm door ja raha hai | R | Antriksh |  | Turn 16 |
+| R180 | Nilgiri tahr: sirf Western Ghats mein milne waala jaanwar | R | Jaanwaron Ki Duniya |  | Turn 16 |
+| R181 | Bread toast karne par brown kyun hoti hai? | R | Aisa Kyun? |  | Turn 16 |
+| R182 | Radio ki kahani mein J.C. Bose ka hissa | R | Kisne Banaya? |  | Turn 16 · credit debate - say so |
+| R183 | Plane mein kaan kyun band ho jaate hain? | R | Sharir Ka Sach |  | Turn 16 |
+| R184 | Majuli: duniya ke sabse bade river islands mein se ek | R | Desh Ke Ajoobe |  | Turn 16 |
+| R185 | Gaajar khaane se andhere mein dikhne lagta hai? | M | Myth or Fact? |  | Turn 16 · Myth (WWII story) |
+| R186 | Bhikaji Cama: 1907 mein videsh mein lehraya Bharat ka jhanda | R | Itihaas Ke Raaz |  | Turn 16 |
+| R187 | Pahadon par paani 100°C se pehle ubal jaata hai | R | Science Wala Sach |  | Turn 17 |
+| R188 | ₹1 ka note RBI nahi, sarkar chhaapti hai! | R | Paise Ki Kahani |  | Turn 17 |
+| R189 | Bungalow ka matlab: 'Bengal waala ghar' | R | Shabdon Ki Kahani |  | Turn 17 |
+| R190 | Coral: paudha nahi, jaanwar hai! | R | Samundar Ke Raaz |  | Turn 17 |
+| R191 | 29 February har 4 saal mein - par 2100 mein nahi! | R | Numbers Ka Jaadu |  | Turn 17 |
+| R192 | Bharat ka pehla ATM: 1987, Mumbai | R | Bharat Ka Pehla |  | Turn 17 |
+| R193 | Singapore mein chewing gum bechna mana hai | R | Ajeeb Duniya |  | Turn 17 · rule nuance - say so |
+| R194 | Tandoori chicken aur butter chicken: Delhi ke ek dhaabe ki kahani | R | Khaane Ka Itihaas |  | Turn 17 · claim - say so |
+| R195 | Gorilla saamne tha, phir bhi aadhe logon ko nahi dikha! | R | Dimaag Ka Khel |  | Turn 17 |
+| R196 | Agar tum black hole mein gir jao toh? (spaghettification) | R | Agar Aisa Ho Toh? |  | Turn 17 · NASA/physicists |
 
 ## Long videos (two a month; full plan, budget and the L01 pilot in LONGFORM.md)
 Each video goes deeper than the matching reels and gives 4-6 derived reels.
