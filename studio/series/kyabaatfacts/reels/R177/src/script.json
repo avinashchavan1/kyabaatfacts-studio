@@ -1,0 +1,235 @@
+{
+ "reel": "R177",
+ "title": "Phone ka 'night mode' andhere mein kaise dekhta hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Google Research blog (Night Sight, 2018) · Google Research blog (2018) · Apple Support (Use Night mode on your iPhone)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Google Research blog (Night Sight, 2018) · Google Research b",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Tech Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "In low light, phone night modes capture a burst of several frames after the shutter press and merge (align + average) them into one photo; averaging reduces noise",
+   "ref": "Google Research blog (Night Sight, 2018); Wikipedia (Pixel Camera)",
+   "sources": [
+    "https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/",
+    "https://en.wikipedia.org/wiki/Pixel_Camera"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Pixel Night Sight captures up to 15 frames of 1/15 s or 6 frames of 1 s (anything in between), up to about 6 s of total exposure",
+   "ref": "Google Research blog (2018); Wikipedia (Pixel Camera)",
+   "sources": [
+    "https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/",
+    "https://en.wikipedia.org/wiki/Pixel_Camera"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Motion metering: Night Sight measures hand shake and scene motion; steady phone/still scene gets longer exposures, motion gets shorter exposures",
+   "ref": "Google Research blog (2018); Wikipedia (Pixel Camera)",
+   "sources": [
+    "https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/",
+    "https://en.wikipedia.org/wiki/Pixel_Camera"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "iPhone Night mode turns on in low light and a capture may take several seconds depending on how dark it is; hold steady",
+   "ref": "Apple Support (Use Night mode on your iPhone); MacRumors",
+   "sources": [
+    "https://support.apple.com/102519",
+    "https://www.macrumors.com/roundup/night-mode/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "फ़ोन का नाइट मोड, एक फ़ोटो नहीं खींचता! वो चुपके से, कई फ़ोटो खींचकर जोड़ता है!",
+   "en": "Your phone's night mode doesn't take one photo! It secretly takes many photos and joins them.",
+   "units": [
+    "[excited] फ़ोन का नाइट मोड, एक फ़ोटो नहीं खींचता!",
+    "[surprised] वो चुपके से, कई फ़ोटो खींचकर जोड़ता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "NIGHT MODE = EK PHOTO?",
+     null
+    ],
+    [
+     "NAHI, KAI PHOTOS!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "अँधेरे में दिक्कत ये है, कि कैमरा तक रोशनी बहुत कम पहुँचती है. तो फ़ोटो में आ जाते हैं, छोटे-छोटे दाने, जिन्हें नॉइज़ कहते हैं.",
+   "en": "The problem in the dark: very little light reaches the camera. So the photo fills with tiny grains, called noise.",
+   "units": [
+    "[curious] अँधेरे में दिक्कत ये है, कि कैमरा तक रोशनी बहुत कम पहुँचती है.",
+    "[curious] तो फ़ोटो में आ जाते हैं, छोटे-छोटे दाने, जिन्हें नॉइज़ कहते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Google Research blog (2018) · Wikipedia"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "बटन दबाते ही, गूगल पिक्सल का नाइट साइट, पंद्रह तक छोटी फ़ोटो खींच लेता है! या एक-एक सेकंड की छह फ़ोटो, यानी कुल छह सेकंड तक की रोशनी!",
+   "en": "Press the button, and Google Pixel's Night Sight can take up to 15 short photos, or six one-second photos: up to 6 seconds of light in total!",
+   "units": [
+    "[excited] बटन दबाते ही, गूगल पिक्सल का नाइट साइट, पंद्रह तक छोटी फ़ोटो खींच लेता है!",
+    "[curious] या एक-एक सेकंड की छह फ़ोटो, यानी कुल छह सेकंड तक की रोशनी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Google Research blog (2018) · Wikipedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "फिर फ़ोन, इन सब फ़ोटो को, एक के ऊपर एक, ठीक से मिलाता है, और उनका औसत निकालता है. दाने हर फ़ोटो में बदलते रहते हैं, तो वो मिट जाते हैं, और बचती है साफ़, चमकदार फ़ोटो! क्या बात है!",
+   "en": "Then the phone lines up all these photos exactly and averages them. The grains keep changing from photo to photo, so they fade away, leaving a clean, bright picture! Kya baat hai!",
+   "units": [
+    "[curious] फिर फ़ोन, इन सब फ़ोटो को, एक के ऊपर एक, ठीक से मिलाता है, और उनका औसत निकालता है.",
+    "[amazed] दाने हर फ़ोटो में बदलते रहते हैं, तो वो मिट जाते हैं, और बचती है साफ़, चमकदार फ़ोटो!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Google Research blog (2018) · Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इसीलिए फ़ोन कहता है, हिलना मत! फ़ोन आपके हाथ का हिलना नापता है: हाथ स्थिर, तो लंबी फ़ोटो, हाथ हिला, तो छोटी फ़ोटो.",
+   "en": "That's why the phone says 'hold still!' It measures your hand shake: steady hands get longer photos, shaky hands get shorter ones.",
+   "units": [
+    "[playfully] इसीलिए फ़ोन कहता है, हिलना मत!",
+    "[curious] फ़ोन आपके हाथ का हिलना नापता है: हाथ स्थिर, तो लंबी फ़ोटो, हाथ हिला, तो छोटी फ़ोटो."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Google Research blog (2018) · Wikipedia"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "आईफ़ोन का नाइट मोड भी, ऐसे ही काम करता है: बहुत अँधेरे में, एक फ़ोटो में, कुछ सेकंड लग सकते हैं!",
+   "en": "iPhone's Night mode works the same way: in a dark scene, one photo can take a few seconds.",
+   "units": [
+    "[curious] आईफ़ोन का नाइट मोड भी, ऐसे ही काम करता है:",
+    "[excited] बहुत अँधेरे में, एक फ़ोटो में, कुछ सेकंड लग सकते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Apple Support · MacRumors"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो नाइट मोड, अँधेरे में देखता नहीं... वो कई फ़ोटो जोड़कर, रोशनी इकट्ठा करता है!",
+   "en": "So night mode doesn't see in the dark... it collects light by joining many photos!",
+   "units": [
+    "[playfully] तो नाइट मोड, अँधेरे में देखता नहीं...",
+    "[excited] वो कई फ़ोटो जोड़कर, रोशनी इकट्ठा करता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] फ़ोन का नाइट मोड, एक फ़ोटो नहीं खींचता, कई फ़ोटो जोड़ता है!",
+   "en": "Night mode doesn't take one photo!",
+   "card": [
+    "NIGHT MODE = EK PHOTO?",
+    "NAHI, KAI PHOTOS!"
+   ]
+  },
+  {
+   "hi": "[curious] फ़ोन बार-बार कहता है, हिलना मत! पता है क्यों?",
+   "en": "Why does your phone say 'hold still'?",
+   "card": [
+    "PHONE KEHTA HAI",
+    "HILNA MAT! KYUN?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "NIGHT MODE = EK PHOTO?",
+  "stamp": "NAHI, KAI PHOTOS!",
+  "line": "How phones shoot in the dark",
+  "badge": "TECH KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Sleek night-city tech underscore: soft ticking camera-shutter clicks and low synth pads in a dark, curious mood under the setup, a building pulse as the photos stack up, a bright shimmering lift with a sparkle hit at the 'clean bright photo' reveal around 30 seconds, then an upbeat electronic groove for the loop ending. No vocals."
+ },
+ "avoid": [
+  "exact iPhone frame counts",
+  "claiming night mode 'sees' like infrared",
+  "brand comparisons"
+ ],
+ "verify_note": "Burst + align + average to cut noise, Pixel Night Sight 15 x 1/15 s or 6 x 1 s (up to ~6 s), motion metering, iPhone Night mode takes seconds (Google Research blog, Wikipedia Pixel Camera, Apple Support, MacRumors).",
+ "caption": "Phone ka night mode ek photo nahi kheenchta! Woh chupke se kai photos kheench kar jodta hai 📸\n\nAndhere mein camera tak roshni kam pahunchti hai, toh photo mein chhote daane (noise) aate hain. Google Pixel ka Night Sight 15 tak chhoti photos ya 1-1 second ki 6 photos leta hai, kul 6 second tak ki roshni! Phir sabko milaakar ausat nikaalta hai, daane mit jaate hain aur saaf photo bachti hai. Isiliye phone kehta hai: hilna mat! iPhone ka Night mode bhi kuchh second le sakta hai.\n\nSources: Google Research blog (Night Sight, 2018), Wikipedia (Pixel Camera), Apple Support, MacRumors.\n\nComment karo: tumhari sabse achhi night photo kahaan ki hai? 👇",
+ "youtube_title": "Night Mode Andhere Mein Kaise Dekhta Hai? 📸 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sabse achhi night photo kahaan ki hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#TechKaJaadu",
+  "#NightMode",
+  "#PhoneCamera",
+  "#Photography",
+  "#HindiFacts"
+ ],
+ "media": []
+}
