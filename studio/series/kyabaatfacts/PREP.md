@@ -140,7 +140,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R144 | Chanakya vs Nanda: one insult that changed history | Itihaas Ke Raaz | **prepared** (no photos: no authentic portraits; drawn art) |
 | R145 | Konark mein chumbak tha? | Myth or Fact? | **prepared** (art done) |
 | R146 | Bajirao: the general who, it's said, never lost a battle | Itihaas Ke Raaz | **prepared** (no photos: drawn art) |
-| R147 | Heera aur pencil ka graphite: dono sirf carbon! | Science Wala Sach | to prepare |
+| R147 | Heera aur pencil ka graphite: dono sirf carbon! | Science Wala Sach | **prepared** |
 | R148 | ₹10 ke sikke: kai design, sab asli! | Paise Ki Kahani | to prepare |
 | R149 | 'OK' kahan se aaya? | Shabdon Ki Kahani | to prepare |
 | R150 | Seahorse: jahan papa bachche paida karte hain | Samundar Ke Raaz | to prepare |

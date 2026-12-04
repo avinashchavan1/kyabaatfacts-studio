@@ -1,0 +1,261 @@
+{
+ "reel": "R147",
+ "title": "Heera aur pencil ka graphite: dono sirf carbon!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Allotropes of carbon) · GIA · Wikipedia (Pencil)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Allotropes of carbon) · GIA · Wikipedia (Pencil)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Science Wala Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Diamond and graphite are both forms (allotropes) of pure carbon with different atomic arrangements",
+   "ref": "Wikipedia (Allotropes of carbon); Scientific American",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Allotropes_of_carbon",
+    "https://www.scientificamerican.com/article/how-can-graphite-and-diam/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In diamond each carbon atom bonds to four others in a tetrahedral 3D network; diamond is the hardest known natural mineral",
+   "ref": "Wikipedia (Allotropes of carbon); GIA",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Allotropes_of_carbon",
+    "https://www.gia.edu/gems-gemology/winter-2018-how-do-diamonds-form-in-the-deep-earth"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Graphite has carbon atoms in strongly bonded flat sheets with weak bonds between them, so the sheets slide (soft; used in pencils)",
+   "ref": "Wikipedia (Allotropes of carbon); Scientific American",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Allotropes_of_carbon",
+    "https://www.scientificamerican.com/article/how-can-graphite-and-diam/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Most natural diamonds formed at about 150-250 km depth in the mantle under high pressure; graphite is the stable form of carbon at the surface",
+   "ref": "GIA; Wikipedia (Diamond)",
+   "sources": [
+    "https://www.gia.edu/gems-gemology/winter-2018-how-do-diamonds-form-in-the-deep-earth",
+    "https://en.wikipedia.org/wiki/Diamond"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Pencil 'lead' never contained the element lead; most pencil cores are graphite mixed with clay",
+   "ref": "Wikipedia (Pencil); McGill OSS",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pencil",
+    "https://www.mcgill.ca/oss/article/did-you-know/pencils-never-contained-lead"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "हीरा और तुम्हारी पेंसिल का ग्रेफ़ाइट, एक ही चीज़ से बने हैं! सिर्फ़ कार्बन के एटम, और कुछ नहीं!",
+   "en": "A diamond and your pencil's graphite are made of the same thing! Just carbon atoms, nothing else.",
+   "units": [
+    "[excited] हीरा और तुम्हारी पेंसिल का ग्रेफ़ाइट, एक ही चीज़ से बने हैं!",
+    "[amazed] सिर्फ़ कार्बन के एटम, और कुछ नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "HEERA = PENCIL?",
+     null
+    ],
+    [
+     "DONO SIRF CARBON!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "वैज्ञानिक इन्हें, एलोट्रोप कहते हैं. यानी एक ही एलिमेंट, पर एटम अलग तरीक़े से जुड़े हुए.",
+   "en": "Scientists call them allotropes: the same element, with the atoms arranged differently.",
+   "units": [
+    "[curious] वैज्ञानिक इन्हें, एलोट्रोप कहते हैं.",
+    "[curious] यानी एक ही एलिमेंट, पर एटम अलग तरीक़े से जुड़े हुए."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Allotropes of carbon)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "हीरे में, हर कार्बन एटम, चार और एटम को पकड़ता है, एक मज़बूत थ्री-डी जाल में. इसीलिए ये, सबसे सख़्त कुदरती मिनरल है!",
+   "en": "In diamond, every carbon atom grips four others in a strong 3D cage. That's why it's the hardest natural mineral.",
+   "units": [
+    "[excited] हीरे में, हर कार्बन एटम, चार और एटम को पकड़ता है, एक मज़बूत थ्री-डी जाल में.",
+    "[impressed] इसीलिए ये, सबसे सख़्त कुदरती मिनरल है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Allotropes of carbon) · GIA"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और ग्रेफ़ाइट में, एटम चपटी परतों में होते हैं, जो एक-दूसरे पर फिसलती हैं. काग़ज़ पर रगड़ो, तो परतें उतरकर, लाइन बन जाती हैं! क्या बात है!",
+   "en": "In graphite, the atoms sit in flat sheets that slide over each other. Rub it on paper, and the sheets come off as a line! Kya baat hai!",
+   "units": [
+    "[curious] और ग्रेफ़ाइट में, एटम चपटी परतों में होते हैं, जो एक-दूसरे पर फिसलती हैं.",
+    "[amazed] काग़ज़ पर रगड़ो, तो परतें उतरकर, लाइन बन जाती हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Allotropes of carbon) · Scientific American",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "हीरे के लिए, बहुत ज़्यादा दबाव चाहिए: ज़्यादातर हीरे, ज़मीन के अंदर, लगभग डेढ़ सौ से दो सौ किलोमीटर गहराई में बने. ज़मीन के ऊपर, ग्रेफ़ाइट ज़्यादा स्थिर रूप है.",
+   "en": "Diamonds need huge pressure: most formed about 150 to 200 km deep inside the Earth. At the surface, graphite is the more stable form.",
+   "units": [
+    "[serious] हीरे के लिए, बहुत ज़्यादा दबाव चाहिए: ज़्यादातर हीरे, ज़मीन के अंदर, लगभग डेढ़ सौ से दो सौ किलोमीटर गहराई में बने.",
+    "[curious] ज़मीन के ऊपर, ग्रेफ़ाइट ज़्यादा स्थिर रूप है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "GIA · Wikipedia (Diamond)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और बोनस: पेंसिल की लेड में, कभी लेड था ही नहीं! ये ग्रेफ़ाइट और मिट्टी का मिक्स है!",
+   "en": "And bonus: pencil 'lead' never had any lead. It's graphite mixed with clay!",
+   "units": [
+    "[playfully] और बोनस: पेंसिल की लेड में, कभी लेड था ही नहीं!",
+    "[excited] ये ग्रेफ़ाइट और मिट्टी का मिक्स है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Pencil) · McGill OSS"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार जब लिखो... याद रखना, ये भी कार्बन है, बिल्कुल हीरे जैसा!",
+   "en": "So next time you write... remember, it's carbon, just like a diamond!",
+   "units": [
+    "[playfully] तो अगली बार जब लिखो...",
+    "[excited] याद रखना, ये भी कार्बन है, बिल्कुल हीरे जैसा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] हीरा और तुम्हारी पेंसिल का ग्रेफ़ाइट, एक ही चीज़ से बने हैं!",
+   "en": "Diamond and pencil graphite are the same stuff!",
+   "card": [
+    "HEERA = PENCIL?",
+    "DONO SIRF CARBON!"
+   ]
+  },
+  {
+   "hi": "[curious] तुम्हारी पेंसिल, हीरे की रिश्तेदार है!",
+   "en": "Your pencil is a diamond's cousin!",
+   "card": [
+    "TUMHAARI PENCIL",
+    "HEERE KI BEHEN!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "HEERA = PENCIL?",
+  "stamp": "DONO SIRF CARBON!",
+  "line": "Same atoms, different shape",
+  "badge": "SCIENCE WALA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Sparkly science underscore: glassy crystal plucks and soft ticking percussion with a curious tension under the setup, a shimmering bright lift with a pencil-scratch accent at the 'sheets slide off as a line' reveal around 25 seconds, deep bass rumble for the earth-depth line, then a bouncy upbeat groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'pencils contain lead'",
+  "graphite-to-diamond lab conditions (citation needed)",
+  "exact Mohs numbers"
+ ],
+ "verify_note": "Diamond and graphite both pure carbon (allotropes); diamond 4-bond 3D network, hardest natural mineral; graphite sliding sheets; diamonds formed ~150-250 km deep, graphite stable at surface; pencil lead never had lead (Wikipedia, GIA, Scientific American, McGill OSS).",
+ "caption": "Heera aur tumhaari pencil ka graphite, dono ek hi cheez se bane hain: sirf carbon! 💎✏️\n\nFark sirf atoms ke judne ka hai. Heere mein har carbon atom chaar aur atoms ko pakadta hai, ek mazboot 3D jaal mein, isliye yeh sabse sakht kudrati mineral hai. Graphite mein atoms chapti parton mein hote hain jo fisalti hain, isliye kaagaz par line ban jaati hai! Zyaadatar heere zameen ke andar lagbhag 150-200 km gehraai mein bane. Aur pencil ki 'lead' mein kabhi lead tha hi nahi: yeh graphite aur mitti ka mix hai.\n\nSources: Wikipedia (Allotropes of carbon, Diamond, Pencil), GIA, Scientific American, McGill OSS.\nPhotos: Robert M. Lavinsky / Wikimedia Commons (CC BY-SA 3.0).\n\nComment karo: tumhe yeh pata tha? 👇",
+ "youtube_title": "Heera Aur Pencil: Dono Sirf Carbon! 💎✏️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhe yeh pata tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ScienceWalaSach",
+  "#Diamond",
+  "#Graphite",
+  "#Carbon",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_pair.jpg",
+   "what": "Natural diamond crystal next to a piece of graphite",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=10173689",
+   "license": "CC BY-SA 3.0",
+   "credit": "Robert M. Lavinsky / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_graphite.jpg",
+   "what": "Graphite mineral specimen",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=10160362",
+   "license": "CC BY-SA 3.0",
+   "credit": "Robert M. Lavinsky / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
+}
