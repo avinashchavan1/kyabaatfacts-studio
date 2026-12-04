@@ -400,7 +400,23 @@ function kbBg(ctx, t, bg) {
   if (bg === 'sky') return kbNight(ctx, t, '#3A6FB0', '#8FBBE8');
   if (bg === 'sea') return kbNight(ctx, t, '#0B3D6E', '#2E86DE');
   if (bg === 'space') { kbNight(ctx, t, '#05060f', '#141236'); ctx.fillStyle = 'rgba(255,255,255,0.8)'; for (let i = 0; i < 70; i++) { const x = (i * 211) % 1080, y = (i * 389) % 1920, r = 1 + (i % 3); ctx.globalAlpha = 0.4 + 0.6 * Math.abs(Math.sin(t * 1.5 + i)); ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); } ctx.globalAlpha = 1; return; }
+  if (bg === 'ocean') return kbGrad(ctx, t, '#06345A', '#0E7C9E', 'rgba(255,255,255,0.07)', 'bubbles');
+  if (bg === 'sunset') return kbGrad(ctx, t, '#C2185B', '#FF8A3D', 'rgba(255,214,120,0.16)', 'sun');
+  if (bg === 'tech') return kbGrad(ctx, t, '#0B0F2E', '#1B2A6B', 'rgba(110,200,255,0.10)', 'grid');
+  if (bg === 'jungle') return kbGrad(ctx, t, '#0F3D24', '#2E7D32', 'rgba(190,255,160,0.10)', 'leaves');
+  if (bg === 'kitchen') return kbGrad(ctx, t, '#B4532A', '#F08A4B', 'rgba(255,240,220,0.14)', 'dots');
   return kbYellow(ctx, t);
+}
+// gradient backgrounds (ocean / sunset / tech / jungle / kitchen): a two-colour gradient plus a slow-moving brand texture
+function kbGrad(ctx, t, top, bot, ink, kind) {
+  const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, top); g.addColorStop(1, bot); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.save(); ctx.fillStyle = ink; ctx.strokeStyle = ink;
+  if (kind === 'grid') { ctx.lineWidth = 2; const st = 90, off = (t * 12) % st; ctx.beginPath(); for (let x = -st; x < W + st; x += st) { ctx.moveTo(x + off, 0); ctx.lineTo(x + off, H); } for (let y = -st; y < H + st; y += st) { ctx.moveTo(0, y + off); ctx.lineTo(W, y + off); } ctx.stroke(); }
+  else if (kind === 'bubbles') { const r = rng(11); for (let i = 0; i < 40; i++) { const x = r() * W, sp = 30 + r() * 60, y = H - ((r() * H + t * sp) % (H + 80)), rr = 6 + r() * 22; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(x + Math.sin(t + i) * 10, y, rr, 0, Math.PI * 2); ctx.stroke(); } }
+  else if (kind === 'sun') { const cx = W / 2, cy = H * 0.62; for (let i = 0; i < 18; i++) { const a0 = (i / 18) * Math.PI * 2 + t * 0.05; ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, H, a0, a0 + Math.PI / 18); ctx.closePath(); ctx.fill(); } }
+  else if (kind === 'leaves') { const r = rng(5); for (let i = 0; i < 26; i++) { const x = r() * W, y = r() * H, sz = 30 + r() * 50, rot = r() * 6 + Math.sin(t * 0.8 + i) * 0.15; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.beginPath(); ctx.ellipse(0, 0, sz, sz * 0.42, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore(); } }
+  else { const st = 54, off = (t * 8) % st; for (let y = -st; y < H + st; y += st) for (let x = -st; x < W + st; x += st) { ctx.beginPath(); ctx.arc(x + ((Math.round(y / st) % 2) ? st / 2 : 0) + off, y + off, 6, 0, Math.PI * 2); ctx.fill(); } }
+  ctx.restore();
 }
 // an emoji as a sticker: white disc, ink rim, drop shadow; s = scale (0..), rot
 function kbSticker(c, emoji, x, y, R, s = 1, rot = 0, disc = true) {
