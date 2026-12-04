@@ -1,0 +1,258 @@
+{
+ "reel": "R169",
+ "title": "'India' aur 'Hindustan': dono naam ek nadi se",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Names for India) · Wikipedia (Indus River)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Names for India) · Wikipedia (Indus River)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Shabdon Ki Kahani",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "'India' derives (via Greek Indos/India and Latin) from Sanskrit Sindhu, the name of the Indus River and the lower Indus basin",
+   "ref": "Wikipedia (Names for India); Etymonline",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Names_for_India",
+    "https://www.etymonline.com/word/india"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Old Persian equivalent of Sindhu was Hindu/Hindush, attested from the 6th century BCE (Darius I, c. 516 BCE)",
+   "ref": "Wikipedia (Names for India); World History Encyclopedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Names_for_India",
+    "https://www.worldhistory.org/article/203/etymology-of-the-name-india/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "'Hindustan' combines Hindu (Indus) with the Persian suffix -stan (land)",
+   "ref": "Wikipedia (Names for India); World History Encyclopedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Names_for_India",
+    "https://www.worldhistory.org/article/203/etymology-of-the-name-india/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Greek dropped the aspirate h: Indos (Indus River) in Herodotus; English 'India' via Greek and Latin",
+   "ref": "Wikipedia (Names for India); Etymonline",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Names_for_India",
+    "https://www.etymonline.com/word/india"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Indus rises in Tibet, flows through Ladakh and Pakistan and empties into the Arabian Sea",
+   "ref": "Wikipedia (Indus River); World History Encyclopedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indus_River",
+    "https://www.worldhistory.org/article/203/etymology-of-the-name-india/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 1949 the Constituent Assembly adopted 'Bharat' alongside 'India' as official short names, not 'Hindustan'; Hindustan still common in Hindustani",
+   "ref": "Wikipedia (Names for India)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Names_for_India",
+    "https://en.wikipedia.org/wiki/Indus_River"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "India और हिंदुस्तान, दोनों नाम, एक ही नदी से आए हैं! और वो नदी है, सिंधु!",
+   "en": "India and Hindustan: both names come from one river! And that river is the Sindhu!",
+   "units": [
+    "[excited] India और हिंदुस्तान, दोनों नाम, एक ही नदी से आए हैं!",
+    "[amazed] और वो नदी है, सिंधु!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "INDIA + HINDUSTAN",
+     null
+    ],
+    [
+     "EK HI NADI SE!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "संस्कृत में, इस नदी को, और इसके आसपास के इलाक़े को, सिंधु कहा जाता था. आज अंग्रेज़ी में, इसे Indus River कहते हैं! ये Tibet से निकलकर, Ladakh और Pakistan से होती हुई, अरब सागर तक जाती है.",
+   "en": "In Sanskrit, the river and the land around it were called Sindhu. In English today, it's the Indus River! It starts in Tibet and flows through Ladakh and Pakistan to the Arabian Sea.",
+   "units": [
+    "[curious] संस्कृत में, इस नदी को, और इसके आसपास के इलाक़े को, सिंधु कहा जाता था.",
+    "[excited] आज अंग्रेज़ी में, इसे Indus River कहते हैं!",
+    "[curious] ये Tibet से निकलकर, Ladakh और Pakistan से होती हुई, अरब सागर तक जाती है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Names for India · Indus River)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "ढाई हज़ार साल से भी पहले, पुरानी Persian में, सिंधु बन गया, हिंदु! फिर उसमें जुड़ा स्तान, मतलब ज़मीन, और बना, हिंदुस्तान!",
+   "en": "More than 2,500 years ago, in Old Persian, Sindhu became 'Hindu'. Add '-stan', meaning land, and you get Hindustan!",
+   "units": [
+    "[curious] ढाई हज़ार साल से भी पहले, पुरानी Persian में, सिंधु बन गया, हिंदु!",
+    "[playfully] फिर उसमें जुड़ा स्तान, मतलब ज़मीन, और बना, हिंदुस्तान!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Names for India) · Etymonline"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "फिर Greek लोगों ने, ह भी हटा दिया, और नदी बन गई, Indos... Greek इतिहासकार Herodotus की किताब में भी, Indos लिखा मिलता है. और Indos से बना, India! क्या बात है!",
+   "en": "Then the Greeks dropped the 'H' too, and the river became 'Indos'... it's even written in the Greek historian Herodotus's book. And from Indos came India! Kya baat hai!",
+   "units": [
+    "[curious] फिर Greek लोगों ने, ह भी हटा दिया, और नदी बन गई, Indos...",
+    "[curious] Greek इतिहासकार Herodotus की किताब में भी, Indos लिखा मिलता है.",
+    "[amazed] और Indos से बना, India!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Names for India) · Etymonline",
+   "signature_unit": 3,
+   "no_cut": [
+    3
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "वैसे, उन्नीस सौ उनचास में, संविधान सभा ने, India के साथ, भारत को भी, देश का official नाम चुना. हिंदुस्तान official नहीं बना, पर बोलचाल में, आज भी हिट है!",
+   "en": "By the way, in 1949 the Constituent Assembly picked Bharat, alongside India, as the country's official names. Hindustan isn't official, but it's still loved in everyday talk!",
+   "units": [
+    "[curious] वैसे, उन्नीस सौ उनचास में, संविधान सभा ने, India के साथ, भारत को भी, देश का official नाम चुना.",
+    "[playfully] हिंदुस्तान official नहीं बना, पर बोलचाल में, आज भी हिट है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Names for India)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो India बोलो, या हिंदुस्तान... दोनों में, एक ही नदी बहती है!",
+   "en": "So say India or Hindustan... the same river flows through both!",
+   "units": [
+    "[playfully] तो India बोलो, या हिंदुस्तान...",
+    "[excited] दोनों में, एक ही नदी बहती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] India और हिंदुस्तान, दोनों नाम, एक ही नदी से आए हैं!",
+   "en": "India and Hindustan come from one river!",
+   "card": [
+    "INDIA + HINDUSTAN",
+    "EK HI NADI SE!"
+   ]
+  },
+  {
+   "hi": "[curious] India नाम में, एक नदी छुपी है! पता है कौन सी?",
+   "en": "A river is hidden in the name India!",
+   "card": [
+    "INDIA NAAM MEIN",
+    "EK NADI CHHUPI HAI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "INDIA + HINDUSTAN",
+  "stamp": "EK HI NADI SE!",
+  "line": "The Sindhu river",
+  "badge": "SHABDON KI KAHANI",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Flowing river-journey underscore: gentle santoor and flute with soft water textures under the setup, a travelling rhythm with Persian-style daf and then a hint of Greek lyre as the name moves west, a bright proud lift at the 'from Indos came India' reveal around 25 seconds, then an upbeat celebratory groove for the loop. No vocals."
+ },
+ "avoid": [
+  "Dravidian 'Cintu' origin as fact",
+  "religious meaning of 'Hindu'",
+  "saying Hindustan is an official name"
+ ],
+ "verify_note": "India ← Greek Indos ← Old Persian Hindu ← Sanskrit Sindhu; Hindustan = Hindu + -stan; Darius I c. 516 BCE; 1949 Bharat adopted with India (Wikipedia Names for India, Etymonline, World History Encyclopedia).",
+ "caption": "India aur Hindustan, dono naam ek hi nadi se aaye hain: Sindhu! 🌊\n\nSanskrit mein is nadi aur iske ilaake ko Sindhu kehte the. 2500 saal se bhi pehle puraani Persian mein Sindhu bana 'Hindu', aur 'stan' (zameen) judkar bana Hindustan. Phir Greek logon ne 'H' bhi hata diya: Indos, aur Indos se bana India! 1949 mein Samvidhaan Sabha ne India ke saath Bharat ko official naam chuna.\n\nSources: Wikipedia (Names for India, Indus River), Etymonline, World History Encyclopedia.\nPhotos: Bernard Gagnon (CC BY-SA 4.0), Vyacheslav Argenberg (CC BY 4.0), Wikimedia Commons.\n\nComment karo: tum kaunsa naam zyaada bolte ho? 👇",
+ "youtube_title": "India Aur Hindustan: Dono Naam Ek Nadi Se! 🌊 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tum kaunsa naam zyaada bolte ho? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ShabdonKiKahani",
+  "#India",
+  "#Hindustan",
+  "#Etymology",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_indus.jpg",
+   "what": "The Indus (Sindhu) river in Ladakh",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=76480084",
+   "license": "CC BY-SA 4.0",
+   "credit": "Bernard Gagnon / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_indus2.jpg",
+   "what": "The Indus (Sindhu) river, Ladakh",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=129348450",
+   "license": "CC BY 4.0",
+   "credit": "Vyacheslav Argenberg / Wikimedia Commons",
+   "shot": 6
+  }
+ ]
+}
