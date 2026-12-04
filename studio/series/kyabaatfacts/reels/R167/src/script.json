@@ -1,0 +1,239 @@
+{
+ "reel": "R167",
+ "title": "Purani khidkiyon ka kaanch neeche mota kyun? Kaanch behta hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Glass, 'Reputed flow') · Wikipedia (Crown glass) · Corning Museum of Glass · Wikipedia (Glass)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Glass, 'Reputed flow') · Wikipedia (Crown glass) ",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Science Wala Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Old windows are sometimes thicker at the bottom, offered as evidence that glass flows; this is incorrect: once solidified, glass stops flowing, and the unevenness was there from manufacture",
+   "ref": "Wikipedia (Glass, 'Reputed flow'); Scientific American",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glass",
+    "https://www.scientificamerican.com/article/fact-fiction-glass-liquid/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Crown glass was spun into a flat disc; thinnest at the edge, thicker toward the centre (bullseye); panes were cut from the disc",
+   "ref": "Wikipedia (Crown glass)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crown_glass_(window)",
+    "https://www.newportrestoration.org/?p=5783"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Fitters often installed uneven panes with the thicker side down, as it looked more stable",
+   "ref": "Corning Museum of Glass; Newport Restoration",
+   "sources": [
+    "https://oldblog.cmog.org/?p=7689",
+    "https://www.newportrestoration.org/?p=5783"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A 2017 study of Westminster Abbey glass (from 1268) found a maximum flow rate of about 1 nm per billion years",
+   "ref": "Wikipedia (Glass); Penn State News",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glass",
+    "https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Near-perfect float glass became widespread only in the 1960s",
+   "ref": "Wikipedia (Glass)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Glass"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "पुरानी खिड़कियों का काँच, नीचे से मोटा क्यों होता है? लोग कहते हैं, काँच धीरे-धीरे बहता है! लेकिन ये एक myth है!",
+   "en": "Why is old window glass thicker at the bottom? People say glass slowly flows! But that's a myth!",
+   "units": [
+    "[excited] पुरानी खिड़कियों का काँच, नीचे से मोटा क्यों होता है? लोग कहते हैं, काँच धीरे-धीरे बहता है!",
+    "[playfully] लेकिन ये एक myth है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "KAANCH BEHTA HAI?",
+     null
+    ],
+    [
+     "MYTH!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "पुराने ज़माने में, काँच को घुमा-घुमाकर, एक बड़ी गोल थाली जैसा बनाया जाता था, इसे crown glass कहते हैं. किनारे पतले, और बीच का हिस्सा मोटा!",
+   "en": "In the old days, glass was spun round and round into a big flat disc, like a plate, called crown glass. Thin at the edges, thick in the middle!",
+   "units": [
+    "[curious] पुराने ज़माने में, काँच को घुमा-घुमाकर, एक बड़ी गोल थाली जैसा बनाया जाता था, इसे crown glass कहते हैं.",
+    "[excited] किनारे पतले, और बीच का हिस्सा मोटा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Crown glass)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "फिर उस थाली से टुकड़े काटे जाते थे, तो कई टुकड़े एक तरफ़ से मोटे होते थे. और कारीगर अक्सर, मोटी तरफ़ नीचे लगा देते थे, क्योंकि वो देखने में ज़्यादा मज़बूत लगता था!",
+   "en": "Panes were cut from that disc, so many were thicker on one side. And fitters often put the thick side at the bottom, because it looked sturdier!",
+   "units": [
+    "[curious] फिर उस थाली से टुकड़े काटे जाते थे, तो कई टुकड़े एक तरफ़ से मोटे होते थे.",
+    "[playfully] और कारीगर अक्सर, मोटी तरफ़ नीचे लगा देते थे, क्योंकि वो देखने में ज़्यादा मज़बूत लगता था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Corning Museum of Glass"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "दो हज़ार सत्रह की एक स्टडी ने, वेस्टमिंस्टर ऐबी के, बारह सौ अड़सठ वाले काँच का हिसाब लगाया... वो काँच, ज़्यादा से ज़्यादा, एक अरब साल में, सिर्फ़ एक नैनोमीटर बह सकता है! क्या बात है!",
+   "en": "A 2017 study did the maths for Westminster Abbey's glass from the year 1268. At most, it could flow about one nanometre in a billion years! Kya baat hai!",
+   "units": [
+    "[curious] दो हज़ार सत्रह की एक स्टडी ने, वेस्टमिंस्टर ऐबी के, बारह सौ अड़सठ वाले काँच का हिसाब लगाया...",
+    "[amazed] वो काँच, ज़्यादा से ज़्यादा, एक अरब साल में, सिर्फ़ एक नैनोमीटर बह सकता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Glass) · Penn State",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "यानी जमने के बाद, काँच इंसान की ज़िंदगी में, बहता ही नहीं. आज का एकदम बराबर float glass, उन्नीस सौ साठ के दशक में आम हुआ.",
+   "en": "So once glass is solid, it doesn't flow in any human lifetime. Today's perfectly even float glass became common only in the 1960s.",
+   "units": [
+    "[serious] यानी जमने के बाद, काँच इंसान की ज़िंदगी में, बहता ही नहीं.",
+    "[curious] आज का एकदम बराबर float glass, उन्नीस सौ साठ के दशक में आम हुआ."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Glass)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो खिड़की का काँच बहता नहीं... ये तो बनाने वाले का कमाल है!",
+   "en": "So window glass doesn't flow... it's the glassmaker's handiwork!",
+   "units": [
+    "[playfully] तो खिड़की का काँच बहता नहीं...",
+    "[excited] ये तो बनाने वाले का कमाल है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] पुरानी खिड़कियों का काँच, नीचे से मोटा क्यों होता है? लोग कहते हैं, काँच बहता है!",
+   "en": "Old window glass is thicker at the bottom. Does glass flow?",
+   "card": [
+    "KAANCH BEHTA HAI?",
+    "MYTH!"
+   ]
+  },
+  {
+   "hi": "[curious] आठ सौ साल पुराना काँच, एक अरब साल में, सिर्फ़ एक नैनोमीटर बहेगा!",
+   "en": "800-year-old glass: 1 nanometre per billion years!",
+   "card": [
+    "1 ARAB SAAL MEIN",
+    "SIRF 1 NANOMETRE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "KAANCH BEHTA HAI?",
+  "stamp": "MYTH!",
+  "line": "Why old windows are thicker at the bottom",
+  "badge": "SCIENCE WALA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Curious myth-buster underscore: glassy chimes and soft ticking clock under the setup, a playful pizzicato build while the old glass disc is spun and cut, a bright shimmering 'busted!' lift at the 'one nanometre in a billion years' reveal around 30 seconds, then a bouncy upbeat groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'glass is a liquid'",
+  "'some panes are thicker at the top' (single weak source)",
+  "1998 10^32-year figure"
+ ],
+ "verify_note": "Thick-bottom myth debunked (Wikipedia Glass 'Reputed flow'), crown glass disc thin edge/thick centre (Wikipedia Crown glass), fitters often put thick side down (CMOG, Newport Restoration snippets), 2017 Westminster Abbey study 1 nm per billion years (Wikipedia, Penn State), float glass 1960s.",
+ "caption": "Puraani khidkiyon ka kaanch neeche se mota kyun? Log kehte hain kaanch behta hai. Yeh myth hai! 🪟\n\nPuraane zamaane mein kaanch ko ghuma-ghumaakar ek badi gol thaali banaate the: kinaare patle, beech mota. Usse kaate tukde ek taraf mote hote the, aur kaarigar aksar moti taraf neeche lagaate the. 2017 ki ek study ne Westminster Abbey ke 1268 waale kaanch ka hisaab lagaaya: zyaada se zyaada 1 nanometre har 1 arab saal mein!\n\nSources: Wikipedia (Glass, Crown glass), Penn State News, Scientific American, Corning Museum of Glass.\n\nComment karo: tumne yeh myth suna tha? 👇",
+ "youtube_title": "Kaanch Behta Hai? 🪟 Puraani Khidkiyon Ka Sach | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumne yeh myth suna tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ScienceWalaSach",
+  "#Glass",
+  "#MythBusted",
+  "#Science",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_bullseye.jpg",
+   "what": "Crown-glass window panes with thick bullseye centres",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=130912968",
+   "license": "Public domain",
+   "credit": "b3tarev3 / Wikimedia Commons",
+   "shot": 2
+  }
+ ],
+ "kind_hint": "myth_buster"
+}
