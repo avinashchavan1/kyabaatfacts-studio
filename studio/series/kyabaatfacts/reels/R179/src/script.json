@@ -1,0 +1,264 @@
+{
+ "reel": "R179",
+ "title": "Chand har saal 3.8 cm door ja raha hai",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Lunar Laser Ranging) · Wikipedia (Tidal acceleration) · NASA Science",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Lunar Laser Ranging) · Wikipedia (Tidal accelerat",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Antriksh",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Lunar laser ranging shows the Moon is receding from Earth at about 3.8 cm per year (roughly the rate fingernails grow)",
+   "ref": "Wikipedia (Lunar Laser Ranging); NASA JPL; EarthSky",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiment",
+    "https://www.jpl.nasa.gov/news/apollo-11-experiment-continues-to-return-valuable-data/",
+    "https://earthsky.org/tonight/wayward-moon-receding-from-earth/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Retroreflectors were placed by Apollo 11 (21 July 1969), Apollo 14 and 15, and the Soviet Lunokhod 1 and 2",
+   "ref": "Wikipedia (Lunar Laser Ranging); NASA JPL",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiment",
+    "https://www.jpl.nasa.gov/news/the-apollo-experiment-that-keeps-on-giving/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Laser round trip takes about 2.5 seconds; distance measured with millimetre precision",
+   "ref": "Wikipedia (Lunar Laser Ranging); NASA Goddard eclipse site",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiment",
+    "https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Tidal bulge carried ahead by Earth's rotation boosts the Moon to a higher orbit and slows Earth's rotation; the day lengthens by roughly 1.7-2 ms per century",
+   "ref": "Wikipedia (Tidal acceleration); Discover; NBC News; Scientific American",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tidal_acceleration",
+    "https://www.discovermagazine.com/the-moons-gradual-retreat-is-lengthening-earth-days-37502",
+    "https://www.nbcnews.com/mach/science/days-earth-are-getting-longer-don-t-get-too-excited-ncna886476"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Chandrayaan-3's Vikram lander carries NASA's Laser Retroreflector Array; NASA's LRO laser altimeter detected its reflection on 12 Dec 2023",
+   "ref": "NASA Science; ISRO; Wikipedia",
+   "sources": [
+    "https://science.nasa.gov/missions/lro/laser-instrument-on-nasas-lro-successfully-pings-indian-moon-lander/",
+    "https://www.isro.gov.in/Chandrayaan-3_lander_Instrument.html",
+    "https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiment"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "चाँद हर साल, हमसे करीब तीन पॉइंट आठ सेंटीमीटर दूर जा रहा है! यानी लगभग उतना, जितना हमारे नाख़ून बढ़ते हैं!",
+   "en": "The Moon moves about 3.8 cm farther from us every year! That's roughly how fast our fingernails grow.",
+   "units": [
+    "[excited] चाँद हर साल, हमसे करीब तीन पॉइंट आठ सेंटीमीटर दूर जा रहा है!",
+    "[amazed] यानी लगभग उतना, जितना हमारे नाख़ून बढ़ते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "CHAAND HAR SAAL",
+     null
+    ],
+    [
+     "3.8 CM DOOR!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये पता कैसे चला? उन्नीस सौ उनहत्तर में, अपोलो इलेवन के एस्ट्रोनॉट्स, चाँद पर एक ख़ास शीशे जैसा रिफ़्लेक्टर छोड़ आए. बाद में अपोलो चौदह, पंद्रह, और रूस के दो रोवर्स ने भी, ऐसे रिफ़्लेक्टर लगाए.",
+   "en": "How do we know? In 1969, the Apollo 11 astronauts left a special mirror-like reflector on the Moon. Apollo 14, 15 and two Soviet rovers left more.",
+   "units": [
+    "[curious] ये पता कैसे चला? उन्नीस सौ उनहत्तर में, अपोलो इलेवन के एस्ट्रोनॉट्स, चाँद पर एक ख़ास शीशे जैसा रिफ़्लेक्टर छोड़ आए.",
+    "[excited] बाद में अपोलो चौदह, पंद्रह, और रूस के दो रोवर्स ने भी, ऐसे रिफ़्लेक्टर लगाए."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · NASA JPL"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "धरती से वैज्ञानिक, उन पर लेज़र मारते हैं, और रोशनी, करीब ढाई सेकंड में, वापस आ जाती है! इससे दूरी, मिलीमीटर तक नापी जाती है!",
+   "en": "Scientists on Earth fire lasers at them, and the light comes back in about 2.5 seconds! The distance is measured down to millimetres.",
+   "units": [
+    "[excited] धरती से वैज्ञानिक, उन पर लेज़र मारते हैं, और रोशनी, करीब ढाई सेकंड में, वापस आ जाती है!",
+    "[impressed] इससे दूरी, मिलीमीटर तक नापी जाती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · NASA"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "सालों की नाप से, जवाब मिला: चाँद हर साल, करीब तीन पॉइंट आठ सेंटीमीटर, दूर खिसक रहा है! क्या बात है!",
+   "en": "Years of these measurements gave the answer: the Moon is drifting away by about 3.8 cm every year! Kya baat hai!",
+   "units": [
+    "[curious] सालों की नाप से, जवाब मिला:",
+    "[amazed] चाँद हर साल, करीब तीन पॉइंट आठ सेंटीमीटर, दूर खिसक रहा है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · NASA JPL",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "वजह है, ज्वार. धरती पर उठे ज्वार, चाँद को आगे खींचते हैं, और चाँद, धीरे-धीरे ऊँचे रास्ते पर चला जाता है. बदले में, धरती का घूमना धीमा होता है: सौ साल में, दिन करीब दो मिलीसेकंड लंबा!",
+   "en": "The reason: tides. Earth's tidal bulge pulls the Moon forward, pushing it into a higher orbit. In return, Earth spins slower: the day gets about 2 milliseconds longer every 100 years.",
+   "units": [
+    "[curious] वजह है, ज्वार. धरती पर उठे ज्वार, चाँद को आगे खींचते हैं, और चाँद, धीरे-धीरे ऊँचे रास्ते पर चला जाता है.",
+    "[surprised] बदले में, धरती का घूमना धीमा होता है: सौ साल में, दिन करीब दो मिलीसेकंड लंबा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Tidal acceleration) · Discover · NBC News"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और भारत के चंद्रयान-तीन के विक्रम लैंडर पर भी, नासा का एक छोटा रिफ़्लेक्टर है! चाँद के चक्कर लगाते, नासा के एक ऑर्बिटर ने, उसे लेज़र से छू भी लिया!",
+   "en": "And India's Chandrayaan-3 Vikram lander carries a tiny NASA reflector too. A NASA orbiter has already pinged it with a laser!",
+   "units": [
+    "[excited] और भारत के चंद्रयान-तीन के विक्रम लैंडर पर भी, नासा का एक छोटा रिफ़्लेक्टर है!",
+    "[amazed] चाँद के चक्कर लगाते, नासा के एक ऑर्बिटर ने, उसे लेज़र से छू भी लिया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA · ISRO · Wikipedia"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार चाँद देखो, तो याद रखना... वो पिछले साल से, तीन पॉइंट आठ सेंटीमीटर दूर है!",
+   "en": "So next time you look at the Moon, remember... it's 3.8 cm farther away than last year!",
+   "units": [
+    "[playfully] तो अगली बार चाँद देखो, तो याद रखना...",
+    "[excited] वो पिछले साल से, तीन पॉइंट आठ सेंटीमीटर दूर है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] चाँद हर साल, हमसे करीब तीन पॉइंट आठ सेंटीमीटर दूर जा रहा है!",
+   "en": "The Moon drifts 3.8 cm away every year!",
+   "card": [
+    "CHAAND HAR SAAL",
+    "3.8 CM DOOR!"
+   ]
+  },
+  {
+   "hi": "[curious] चाँद पर एक शीशा है, जिस पर धरती से लेज़र मारते हैं, पता है क्यों?",
+   "en": "There's a mirror on the Moon. Why?",
+   "card": [
+    "CHAAND PAR SHEESHA?",
+    "LASER KE LIYE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "CHAAND HAR SAAL",
+  "stamp": "3.8 CM DOOR!",
+  "line": "Measured with lasers",
+  "badge": "ANTRIKSH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Airy space wonder underscore: slow shimmering synth pads and a soft ticking pulse like a laser ping under the setup, rising strings as the lasers bounce back, a warm cinematic wonder swell at the '3.8 cm every year' reveal around 25 seconds, then a light bouncy cosmic groove for the loop ending. No vocals."
+ },
+ "avoid": [
+  "'the Moon will fly away'",
+  "precise current distance",
+  "Vikram reflector pinged from Earth (it was LRO)"
+ ],
+ "verify_note": "3.8 cm/yr recession from lunar laser ranging, Apollo 11/14/15 + Lunokhod reflectors, ~2.5 s round trip, mm precision, tides lengthen the day ~1.7-2 ms/century, Chandrayaan-3 NASA LRA pinged by LRO (Wikipedia, NASA JPL, NASA Science, ISRO, Discover, NBC).",
+ "caption": "Chaand har saal humse kareeb 3.8 cm door ja raha hai! Lagbhag utna, jitna humaare naakhoon badhte hain 🌕\n\n1969 mein Apollo 11 ke astronauts chaand par ek khaas reflector chhod aaye. Dharti se laser maaro, roshni kareeb 2.5 second mein waapas, aur doori millimetre tak naap lo! Wajah hai jwaar: woh chaand ko aage kheenchte hain, aur dharti ka ghoomna dheema hota hai (100 saal mein din kareeb 2 millisecond lamba). Chandrayaan-3 ke Vikram lander par bhi NASA ka chhota reflector hai!\n\nSources: Wikipedia, NASA JPL, NASA Science, ISRO, Discover, NBC News.\nPhotos: NASA (public domain).\n\nComment karo: yeh fact pehle pata tha? 👇",
+ "youtube_title": "Chaand Har Saal 3.8 cm Door Ja Raha Hai! 🌕 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Yeh pehle pata tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#Antriksh",
+  "#Moon",
+  "#Apollo11",
+  "#Chandrayaan3",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_lrrr.jpg",
+   "what": "Apollo 14 laser ranging retroreflector on the Moon",
+   "source": "https://images.nasa.gov/details/as14-67-09386",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_moon.jpg",
+   "what": "Full Moon (NASA LRO imagery)",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000868",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 7
+  }
+ ]
+}
