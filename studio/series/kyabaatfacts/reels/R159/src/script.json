@@ -1,0 +1,241 @@
+{
+ "reel": "R159",
+ "title": "Saturn paani mein tair sakta hai!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Saturn) · IFLScience",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Saturn) · IFLScience",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Antriksh",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Saturn's radius is about 9 times Earth's, its mass about 95 times Earth's, and its volume about 764 Earths",
+   "ref": "Wikipedia (Saturn); NASA Saturn facts",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saturn",
+    "https://science.nasa.gov/saturn/facts/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Saturn is mostly hydrogen and helium; mean density about 0.687 g/cm3 (water 1 g/cm3), about an eighth of Earth's average density",
+   "ref": "Wikipedia (Saturn); NASA Saturn facts",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saturn",
+    "https://science.nasa.gov/saturn/facts/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Saturn is the only planet less dense than water (about 30% less); NASA: it could float in a big enough bathtub",
+   "ref": "Wikipedia (Saturn); NASA Saturn facts; Sky at Night",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Saturn",
+    "https://science.nasa.gov/saturn/facts/",
+    "https://www.skyatnightmagazine.com/space-science/saturn-could-float-on-water"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In reality it is a thought experiment: Saturn has no definite surface; the light gases would spread on top and the denser core would sink",
+   "ref": "IFLScience; Sky at Night; Wikipedia (Saturn)",
+   "sources": [
+    "https://www.iflscience.com/is-nasas-claim-that-saturn-could-float-on-water-really-true-80053",
+    "https://www.skyatnightmagazine.com/space-science/saturn-could-float-on-water",
+    "https://en.wikipedia.org/wiki/Saturn"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "शनि ग्रह, पानी में तैर सकता है! कम से कम, थ्योरी में!",
+   "en": "Saturn could float in water! Well... at least in theory!",
+   "units": [
+    "[excited] शनि ग्रह, पानी में तैर सकता है!",
+    "[playfully] कम से कम, थ्योरी में!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SATURN PAANI MEIN",
+     null
+    ],
+    [
+     "TAIR SAKTA HAI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "और शनि, बहुत बड़ा है! पृथ्वी से लगभग नौ गुना चौड़ा, पचानवे गुना भारी. इसके अंदर, करीब सात सौ चौंसठ पृथ्वियाँ समा जाएँ!",
+   "en": "And Saturn is huge! About 9 times wider than Earth, 95 times heavier, and around 764 Earths could fit inside it.",
+   "units": [
+    "[curious] और शनि, बहुत बड़ा है! पृथ्वी से लगभग नौ गुना चौड़ा, पचानवे गुना भारी.",
+    "[amazed] इसके अंदर, करीब सात सौ चौंसठ पृथ्वियाँ समा जाएँ!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Saturn) · NASA"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पर ये बना है, ज़्यादातर हाइड्रोजन और हीलियम से, सबसे हल्की चीज़ें. इसका औसत घनत्व, लगभग ज़ीरो पॉइंट छह नौ ग्राम, प्रति क्यूबिक सेंटीमीटर. और पानी का? एक! और हमारी पृथ्वी? शनि से, करीब आठ गुना ज़्यादा घनी!",
+   "en": "But it's made mostly of hydrogen and helium, the lightest stuff there is. Its average density is about 0.69 grams per cubic centimetre. Water's is 1. And Earth is about eight times denser than Saturn!",
+   "units": [
+    "[curious] पर ये बना है, ज़्यादातर हाइड्रोजन और हीलियम से, सबसे हल्की चीज़ें.",
+    "[excited] इसका औसत घनत्व, लगभग ज़ीरो पॉइंट छह नौ ग्राम, प्रति क्यूबिक सेंटीमीटर. और पानी का? एक!",
+    "[surprised] और हमारी पृथ्वी? शनि से, करीब आठ गुना ज़्यादा घनी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Saturn) · NASA"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "यानी शनि, पानी से करीब तीस परसेंट हल्का है! सौरमंडल का अकेला ऐसा ग्रह! नासा कहता है, इतना बड़ा बाथटब हो, तो ये तैर जाएगा! क्या बात है!",
+   "en": "So Saturn is about 30 percent less dense than water, the only planet in our solar system like that! NASA says in a big enough bathtub, it would float! Kya baat hai!",
+   "units": [
+    "[excited] यानी शनि, पानी से करीब तीस परसेंट हल्का है! सौरमंडल का अकेला ऐसा ग्रह!",
+    "[amazed] नासा कहता है, इतना बड़ा बाथटब हो, तो ये तैर जाएगा!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Saturn) · NASA Saturn facts",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर ये बस एक सोचने वाला खेल है. इतना बड़ा टब कहीं नहीं, और शनि की कोई ठोस ज़मीन भी नहीं. वैज्ञानिक कहते हैं, इसकी गैस पानी के ऊपर फैल जाएगी, और भारी कोर नीचे डूब जाएगा.",
+   "en": "But it's only a thought experiment. No tub is that big, and Saturn has no solid surface. Scientists say its gas would spread over the water, and its heavy core would sink.",
+   "units": [
+    "[thoughtfully] पर ये बस एक सोचने वाला खेल है. इतना बड़ा टब कहीं नहीं, और शनि की कोई ठोस ज़मीन भी नहीं.",
+    "[serious] वैज्ञानिक कहते हैं, इसकी गैस पानी के ऊपर फैल जाएगी, और भारी कोर नीचे डूब जाएगा."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "IFLScience · BBC Sky at Night Magazine"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो शनि सच में तैरेगा नहीं... पर पानी से हल्का, ज़रूर है!",
+   "en": "So Saturn won't really float... but it really is lighter than water!",
+   "units": [
+    "[playfully] तो शनि सच में तैरेगा नहीं...",
+    "[excited] पर पानी से हल्का, ज़रूर है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] शनि ग्रह, पानी में तैर सकता है!",
+   "en": "Saturn could float in water!",
+   "card": [
+    "SATURN PAANI MEIN",
+    "TAIR SAKTA HAI!"
+   ]
+  },
+  {
+   "hi": "[curious] सात सौ चौंसठ पृथ्वी जितना बड़ा ग्रह, फिर भी पानी से हल्का?",
+   "en": "A giant planet lighter than water?",
+   "card": [
+    "ITNA BADA GRAH",
+    "PAANI SE HALKA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SATURN PAANI MEIN",
+  "stamp": "TAIR SAKTA HAI!",
+  "line": "Lighter than water?",
+  "badge": "ANTRIKSH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Airy cosmic underscore: floating pads, soft twinkling bells and a slow pulsing bass with gentle suspense under the setup, a warm wondrous swell with a playful water-drop synth at the 'it would float in a bathtub' reveal around 25 seconds, a thoughtful dip for the caveat, then bright bouncy space-pop energy for the loop. No vocals."
+ },
+ "avoid": [
+  "'Saturn would really float'",
+  "exact bathtub size",
+  "Saturn torn apart claim"
+ ],
+ "verify_note": "~9x radius, ~95x mass, ~764 Earths volume, density 0.687 g/cm3, only planet less dense than water, NASA bathtub line, thought-experiment caveats (Wikipedia read; NASA, IFLScience, Sky at Night snippets).",
+ "caption": "Shani grah paani mein tair sakta hai! Kam se kam, theory mein 🪐\n\nSaturn Prithvi se lagbhag 9 guna chauda aur 95 guna bhaari hai, andar kareeb 764 Prithviyaan sama jaayein. Par yeh zyaadatar hydrogen aur helium se bana hai: aust ghanatva sirf ~0.69 g/cm³, paani ka 1. Yaani paani se ~30% halka, saurmandal ka akela aisa grah! NASA kehta hai, itna bada bathtub ho toh tair jaayega. Par asal mein iski koi thos zameen nahi: gas upar phail jaayegi aur bhaari core doob jaayega.\n\nSources: Wikipedia (Saturn), NASA Saturn facts, IFLScience, BBC Sky at Night Magazine.\nPhotos: NASA/JPL Cassini (public domain).\n\nComment karo: kaunsa grah tumhara favourite hai? 👇",
+ "youtube_title": "Saturn Paani Mein Tair Sakta Hai?! 🪐 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhara favourite grah kaunsa? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#Antriksh",
+  "#Saturn",
+  "#Space",
+  "#NASA",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_saturn.jpg",
+   "what": "Saturn full-disc portrait by Cassini (2004)",
+   "source": "https://images.nasa.gov/details/PIA06193",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_clouds.jpg",
+   "what": "Saturn's cloud bands seen by Cassini",
+   "source": "https://images.nasa.gov/details/PIA20503",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 3
+  }
+ ]
+}
