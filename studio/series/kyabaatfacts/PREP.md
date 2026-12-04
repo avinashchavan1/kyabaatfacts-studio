@@ -186,7 +186,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R190 | Coral: paudha nahi, jaanwar hai! | Samundar Ke Raaz | to prepare |
 | R191 | 29 February har 4 saal mein - par 2100 mein nahi! | Numbers Ka Jaadu | **prepared** |
 | R192 | Bharat ka pehla ATM: 1987, Mumbai | Bharat Ka Pehla | to prepare |
-| R193 | Singapore mein chewing gum bechna mana hai | Ajeeb Duniya | to prepare |
+| R193 | Singapore mein chewing gum bechna mana hai | Ajeeb Duniya | **prepared** (no photos: drawn art) |
 | R194 | Tandoori chicken aur butter chicken: Delhi ke ek dhaabe ki kahani | Khaane Ka Itihaas | to prepare |
 | R195 | Gorilla saamne tha, phir bhi aadhe logon ko nahi dikha! | Dimaag Ka Khel | to prepare |
 | R196 | Agar tum black hole mein gir jao toh? (spaghettification) | Agar Aisa Ho Toh? | to prepare |

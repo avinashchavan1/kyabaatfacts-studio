@@ -1,0 +1,241 @@
+{
+ "reel": "R193",
+ "title": "Singapore mein chewing gum bechna mana hai",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia: Chewing gum sales ban in Singapore · Wikipedia: Chewing gum sales ban in Singapore (citing Lee Kuan Yew's memoir and The Straits Times) · Wikipedia · Wikipedia (citing BBC)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia: Chewing gum sales ban in Singapore · Wikipedia: C",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Ajeeb Duniya",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Since 3 January 1992 the import and sale of chewing gum have been banned in Singapore",
+   "ref": "Wikipedia: Chewing gum sales ban in Singapore; Singapore Customs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore",
+    "https://www.customs.gov.sg/businesses/national-single-window/tradenet/competent-authorities-requirements/chewing-gum"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Motivations included gum stuck in lift buttons, keyholes and mailboxes, and on MRT door sensors, which disrupted train services",
+   "ref": "Wikipedia: Chewing gum sales ban in Singapore (citing Lee Kuan Yew's memoir and The Straits Times)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Chewing gum itself is not illegal; importing and selling it are prohibited (with exceptions)",
+   "ref": "Wikipedia; Singapore Customs",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore",
+    "https://www.customs.gov.sg/businesses/national-single-window/tradenet/competent-authorities-requirements/chewing-gum"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Since 2004 therapeutic, dental and nicotine gum can be bought from a doctor or registered pharmacist",
+   "ref": "Wikipedia; WTO quantitative restrictions database",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore",
+    "https://qr.wto.org/en/qrs/5829/9297"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Lee Kuan Yew told a BBC reporter: 'If you can't think because you can't chew, try a banana'",
+   "ref": "Wikipedia (citing BBC)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chewing_gum_sales_ban_in_Singapore"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "सिंगापुर में, च्युइंग गम बेचना, क़ानून के ख़िलाफ़ है! पर रुको, असली रूल में, एक ट्विस्ट है!",
+   "en": "In Singapore, selling chewing gum is against the law! But wait, the real rule has a twist.",
+   "units": [
+    "[excited] सिंगापुर में, च्युइंग गम बेचना, क़ानून के ख़िलाफ़ है!",
+    "[curious] पर रुको, असली रूल में, एक ट्विस्ट है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SINGAPORE MEIN",
+     null
+    ],
+    [
+     "CHEWING GUM BECHNA MANA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "तीन जनवरी, उन्नीस सौ बानवे से, सिंगापुर में च्युइंग गम का import, और बिक्री, दोनों बंद हैं.",
+   "en": "Since 3 January 1992, both importing and selling chewing gum have been banned in Singapore.",
+   "units": [
+    "[curious] तीन जनवरी, उन्नीस सौ बानवे से, सिंगापुर में च्युइंग गम का import, और बिक्री, दोनों बंद हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Singapore Customs"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "क्यों? लोग चबाई हुई गम, लिफ़्ट के बटन, चाबी के छेद, और नई मेट्रो ट्रेन के दरवाज़ों के सेंसर पर चिपका देते थे. दरवाज़े ठीक से नहीं चलते, और ट्रेनें लेट हो जातीं!",
+   "en": "Why? People were sticking used gum on lift buttons, in keyholes, and even on the door sensors of the new metro trains. The doors wouldn't work, and trains got delayed!",
+   "units": [
+    "[curious] क्यों? लोग चबाई हुई गम, लिफ़्ट के बटन, चाबी के छेद, और नई मेट्रो ट्रेन के दरवाज़ों के सेंसर पर चिपका देते थे.",
+    "[surprised] दरवाज़े ठीक से नहीं चलते, और ट्रेनें लेट हो जातीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (citing Lee Kuan Yew's memoir, The Straits Times)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पर ट्विस्ट ये है: वहाँ गम चबाना, ख़ुद ग़ैर-क़ानूनी नहीं है! मना है, उसे लाना और बेचना! क्या बात है!",
+   "en": "But here's the twist: chewing gum itself is not illegal there! What's banned is importing and selling it. Kya baat hai!",
+   "units": [
+    "[curious] पर ट्विस्ट ये है:",
+    "[amazed] वहाँ गम चबाना, ख़ुद ग़ैर-क़ानूनी नहीं है! मना है, उसे लाना और बेचना!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Singapore Customs",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और दो हज़ार चार से, एक छूट है: दवाई वाली गम, जैसे दाँतों की, या निकोटीन गम, डॉक्टर या रजिस्टर्ड फ़ार्मासिस्ट से मिल सकती है.",
+   "en": "And since 2004, there's an exception: medical gums, like dental or nicotine gum, can be bought from a doctor or a registered pharmacist.",
+   "units": [
+    "[curious] और दो हज़ार चार से, एक छूट है:",
+    "[excited] दवाई वाली गम, जैसे दाँतों की, या निकोटीन गम, डॉक्टर या रजिस्टर्ड फ़ार्मासिस्ट से मिल सकती है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · WTO / Singapore Customs"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "जब एक रिपोर्टर ने पूछा, कि इससे क्रिएटिविटी रुकेगी... तो ली कुआन यू ने कहा बताते हैं: अगर बिना चबाए सोच नहीं पाते, तो केला खाओ!",
+   "en": "When a reporter asked if this would stop creativity, Singapore's leader Lee Kuan Yew reportedly said: 'If you can't think because you can't chew, try a banana!'",
+   "units": [
+    "[playfully] जब एक रिपोर्टर ने पूछा, कि इससे क्रिएटिविटी रुकेगी...",
+    "[laughs] तो ली कुआन यू ने कहा बताते हैं: अगर बिना चबाए सोच नहीं पाते, तो केला खाओ!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (citing BBC)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो सिंगापुर में, गम चबाना मना नहीं... बेचना मना है!",
+   "en": "So in Singapore, chewing gum isn't banned... selling it is!",
+   "units": [
+    "[playfully] तो सिंगापुर में, गम चबाना मना नहीं...",
+    "[excited] बेचना मना है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] सिंगापुर में, च्युइंग गम बेचना, क़ानून के ख़िलाफ़ है!",
+   "en": "Selling chewing gum is illegal in Singapore!",
+   "card": [
+    "SINGAPORE MEIN",
+    "CHEWING GUM BECHNA MANA!"
+   ]
+  },
+  {
+   "hi": "[curious] एक देश, जहाँ गम चबा सकते हो, पर ख़रीद नहीं सकते!",
+   "en": "A country where you can chew gum but can't buy it!",
+   "card": [
+    "CHABAA SAKTE HO,",
+    "KHAREED NAHI SAKTE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SINGAPORE MEIN",
+  "stamp": "CHEWING GUM BECHNA MANA!",
+  "line": "Chabaana mana nahi!",
+  "badge": "AJEEB DUNIYA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Quirky city-life underscore: bouncy pizzicato, chewing-gum 'pop' sounds and a light metro-train rhythm under the setup, a sticky comic tension for the door-sensor problem, a bright surprised brass lift at the 'chewing itself is not illegal' twist around 25 seconds, a cheeky banana comedy beat, then an upbeat playful groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'chewing gum is illegal in Singapore'",
+  "'you can bring gum in'",
+  "current fine amounts"
+ ],
+ "verify_note": "Import and sale banned from 3 Jan 1992, reasons incl. MRT door sensors, chewing itself not illegal, 2004 therapeutic gum exception, Lee Kuan Yew banana quote (Wikipedia Chewing gum sales ban in Singapore, Singapore Customs, WTO).",
+ "caption": "Singapore mein chewing gum bechna kaanoon ke khilaaf hai! Par asli rule mein ek twist hai 🍬\n\n3 January 1992 se wahaan gum ka import aur bikri dono band hain. Wajah: log chabaai hui gum lift ke button, chaabi ke chhed aur nayi metro train ke darwaazon ke sensor par chipka dete the, darwaaze nahi chalte aur trainein late hoti! Twist: gum chabaana khud gair-kaanooni nahi hai, mana hai use laana aur bechna. 2004 se dawaai waali gum (daanton ki, nicotine) doctor ya registered pharmacist se mil sakti hai.\n\nSources: Wikipedia (Chewing gum sales ban in Singapore), Singapore Customs, WTO.\n\nComment karo: tumhe gum pasand hai ya nahi? 👇",
+ "youtube_title": "Singapore Mein Chewing Gum Bechna Mana! 🍬 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Gum pasand hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AjeebDuniya",
+  "#Singapore",
+  "#ChewingGum",
+  "#WeirdLaws",
+  "#HindiFacts"
+ ],
+ "media": []
+}
