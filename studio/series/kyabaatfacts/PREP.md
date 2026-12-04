@@ -173,7 +173,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R177 | Phone ka 'night mode' andhere mein kaise dekhta hai? | Tech Ka Jaadu | **prepared** (no photos: drawn art) |
 | R178 | Duniya ka sabse bada cricket stadium: Ahmedabad | Duniya Ke Record | **prepared** |
 | R179 | Chand har saal 3.8 cm door ja raha hai | Antriksh | **prepared** |
-| R180 | Nilgiri tahr: sirf Western Ghats mein milne waala jaanwar | Jaanwaron Ki Duniya | to prepare |
+| R180 | Nilgiri tahr: sirf Western Ghats mein milne waala jaanwar | Jaanwaron Ki Duniya | **prepared** |
 | R181 | Bread toast karne par brown kyun hoti hai? | Aisa Kyun? | to prepare |
 | R182 | Radio ki kahani mein J.C. Bose ka hissa | Kisne Banaya? | to prepare |
 | R183 | Plane mein kaan kyun band ho jaate hain? | Sharir Ka Sach | to prepare |
