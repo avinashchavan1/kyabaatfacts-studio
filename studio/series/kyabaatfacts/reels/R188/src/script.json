@@ -1,0 +1,244 @@
+{
+ "reel": "R188",
+ "title": "₹1 ka note RBI nahi, sarkar chhaapti hai!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia: Indian 1-rupee note · RBI press release (Feb 2015)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia: Indian 1-rupee note · RBI press release (Feb 2015",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Paise Ki Kahani",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Other Indian banknotes are issued by the Reserve Bank of India and carry the RBI Governor's signature",
+   "ref": "Wikipedia: Indian 1-rupee note; Wikipedia: Indian rupee",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+    "https://en.wikipedia.org/wiki/Indian_rupee"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The ₹1 note is issued by the Government of India (not RBI) and carries the Finance Secretary's signature",
+   "ref": "Wikipedia: Indian 1-rupee note; RBI press release",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=36599",
+    "https://en.wikipedia.org/wiki/Indian_rupee"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The obverse carries the words 'भारत सरकार' above 'Government of India' with the Finance Secretary's bilingual signature",
+   "ref": "RBI press release (Feb 2015)",
+   "sources": [
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=33248"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The ₹1 note was first introduced on 30 November 1917 during World War I to conserve metal",
+   "ref": "Wikipedia: Indian 1-rupee note; Wikipedia: Indian rupee",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+    "https://en.wikipedia.org/wiki/Indian_rupee"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Printing was halted in 1994 over cost and the note was reintroduced in 2015, after more than 20 years",
+   "ref": "Wikipedia: Indian 1-rupee note; RBI press release (2015)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_1-rupee_note",
+    "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=33248"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एक रुपये का नोट, RBI जारी नहीं करता! ये आता है, सीधे भारत सरकार से!",
+   "en": "The ₹1 note is not issued by RBI! It comes from the Government of India itself.",
+   "units": [
+    "[excited] एक रुपये का नोट, RBI जारी नहीं करता!",
+    "[amazed] ये आता है, सीधे भारत सरकार से!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "₹1 KA NOTE",
+     null
+    ],
+    [
+     "RBI KA NAHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "दस, सौ, पाँच सौ, ये सारे नोट, रिज़र्व बैंक जारी करता है... और इन पर, RBI गवर्नर का साइन होता है.",
+   "en": "₹10, ₹100, ₹500: all these notes are issued by the Reserve Bank of India, and they carry the RBI Governor's signature.",
+   "units": [
+    "[curious] दस, सौ, पाँच सौ, ये सारे नोट, रिज़र्व बैंक जारी करता है...",
+    "[curious] और इन पर, RBI गवर्नर का साइन होता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Indian rupee · RBI"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पर एक रुपये का नोट, भारत सरकार जारी करती है. इसलिए उस पर, RBI गवर्नर नहीं, वित्त सचिव, यानी Finance Secretary का साइन होता है! क्या बात है!",
+   "en": "But the ₹1 note is issued by the Government of India. So it has the signature of the Finance Secretary, not the RBI Governor! Kya baat hai!",
+   "units": [
+    "[curious] पर एक रुपये का नोट, भारत सरकार जारी करती है.",
+    "[amazed] इसलिए उस पर, RBI गवर्नर नहीं, वित्त सचिव, यानी Finance Secretary का साइन होता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Indian 1-rupee note · RBI press release",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और ऊपर लिखा होता है, भारत सरकार, Government of India... जहाँ बाक़ी नोटों पर, रिज़र्व बैंक ऑफ़ इंडिया लिखा होता है.",
+   "en": "And at the top it says 'Government of India', in Hindi and English, where other notes say 'Reserve Bank of India'.",
+   "units": [
+    "[excited] और ऊपर लिखा होता है, भारत सरकार, Government of India...",
+    "[playfully] जहाँ बाक़ी नोटों पर, रिज़र्व बैंक ऑफ़ इंडिया लिखा होता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "RBI press release (2015)"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "एक रुपये का नोट, पहली बार उन्नीस सौ सत्रह में आया... पहले विश्व युद्ध के दौरान, सिक्कों का metal बचाने के लिए.",
+   "en": "The ₹1 note first came in 1917, during World War One, to save metal for coins.",
+   "units": [
+    "[curious] एक रुपये का नोट, पहली बार उन्नीस सौ सत्रह में आया...",
+    "[curious] पहले विश्व युद्ध के दौरान, सिक्कों का metal बचाने के लिए."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Indian 1-rupee note · Indian rupee"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ चौरानवे में, ख़र्चे की वजह से, इसकी छपाई बंद हो गई... और बीस साल से ज़्यादा बाद, दो हज़ार पंद्रह में, ये फिर लौट आया!",
+   "en": "Its printing stopped in 1994 because of the cost, and after more than 20 years, it came back in 2015.",
+   "units": [
+    "[serious] उन्नीस सौ चौरानवे में, ख़र्चे की वजह से, इसकी छपाई बंद हो गई...",
+    "[excited] और बीस साल से ज़्यादा बाद, दो हज़ार पंद्रह में, ये फिर लौट आया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Indian 1-rupee note · RBI press release (2015)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार, एक रुपये का नोट हाथ में आए, तो साइन देखना... RBI नहीं, सरकार!",
+   "en": "So next time you hold a ₹1 note, check the signature: not RBI... the government!",
+   "units": [
+    "[playfully] तो अगली बार, एक रुपये का नोट हाथ में आए, तो साइन देखना...",
+    "[excited] RBI नहीं, सरकार!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक रुपये का नोट, RBI जारी नहीं करता!",
+   "en": "The ₹1 note isn't issued by RBI!",
+   "card": [
+    "₹1 KA NOTE",
+    "RBI KA NAHI!"
+   ]
+  },
+  {
+   "hi": "[curious] एक रुपये के नोट पर, RBI गवर्नर का साइन ही नहीं होता!",
+   "en": "The ₹1 note has no RBI Governor's signature!",
+   "card": [
+    "₹1 KE NOTE PAR",
+    "GOVERNOR KA SIGN NAHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "₹1 KA NOTE",
+  "stamp": "RBI KA NAHI!",
+  "line": "Finance Secretary ka sign",
+  "badge": "PAISE KI KAHANI",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Sneaky detective-style money underscore: plucked pizzicato strings and soft cash-register ticks under the setup, a curious magnifying-glass build, a bright brassy lift at the 'signed by the Finance Secretary, not the RBI Governor' reveal around 20 seconds, a short vintage 1917 gramophone colour for the history, then an upbeat bouncy groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'the government prints it in its own office' (SPMCIL prints it)",
+  "'not legal tender' (it is legal tender)",
+  "showing a real banknote image"
+ ],
+ "verify_note": "₹1 note issued by Government of India, Finance Secretary's signature, 'Government of India' on the obverse, first issued 1917 in WWI, printing stopped 1994, back in 2015 (Wikipedia Indian 1-rupee note / Indian rupee, RBI press releases 2015 and 2016).",
+ "caption": "₹1 ka note RBI jaari nahi karta! Yeh aata hai seedhe Bhaarat Sarkaar se 💵\n\n₹10, ₹100, ₹500 jaise saare note Reserve Bank jaari karta hai aur un par RBI Governor ka sign hota hai. Par ₹1 ka note Government of India jaari karti hai, isliye us par Finance Secretary ka sign hota hai! Upar likha hota hai \"Bhaarat Sarkaar / Government of India\". Yeh note pehli baar 1917 mein aaya (pehla vishv yuddh, metal bachaane ke liye), 1994 mein chhapai band hui, aur 2015 mein waapas aaya.\n\nSources: Wikipedia (Indian 1-rupee note, Indian rupee), RBI press releases (2015, 2016).\n\nComment karo: tumhare paas ₹1 ka note hai? 👇",
+ "youtube_title": "₹1 Ka Note RBI Ka Nahi, Sarkaar Ka Hai! 💵 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhare paas ₹1 ka note hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#PaiseKiKahani",
+  "#Rupee",
+  "#RBI",
+  "#IndianCurrency",
+  "#HindiFacts"
+ ],
+ "media": []
+}
