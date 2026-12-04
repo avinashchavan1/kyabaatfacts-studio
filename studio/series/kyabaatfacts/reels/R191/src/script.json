@@ -1,0 +1,251 @@
+{
+ "reel": "R191",
+ "title": "29 February har 4 saal mein - par 2100 mein nahi!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia: Leap year · Wikipedia: Gregorian calendar",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia: Leap year · Wikipedia: Gregorian calendar",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Numbers Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The astronomical (tropical) year is slightly less than 365.25 days (about 365.2422); the Julian rule adds a leap day every 4 years",
+   "ref": "Wikipedia: Leap year; Wikipedia: Gregorian calendar",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leap_year",
+    "https://en.wikipedia.org/wiki/Gregorian_calendar"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Julian year is almost 11 minutes longer than the tropical year; over four centuries this adds about three extra days",
+   "ref": "Wikipedia: Gregorian calendar; Wikipedia: Leap year",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gregorian_calendar",
+    "https://en.wikipedia.org/wiki/Leap_year"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Gregorian calendar (1582, Pope Gregory XIII): years divisible by 100 are not leap years unless divisible by 400",
+   "ref": "Wikipedia: Gregorian calendar; timeanddate",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gregorian_calendar",
+    "https://www.timeanddate.com/date/leapyear.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "2000 was a leap year; 1900 was not; 2100 will not be",
+   "ref": "Wikipedia: Leap year; timeanddate",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Leap_year",
+    "https://www.timeanddate.com/date/leapyear.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "At the switch, 10 days were deleted: Thursday 4 October 1582 was followed by Friday 15 October 1582",
+   "ref": "Wikipedia: Gregorian calendar",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gregorian_calendar"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "उनतीस फ़रवरी, हर चार साल में आती है... पर दो हज़ार सौ में, आएगी ही नहीं!",
+   "en": "29 February comes every 4 years... but in 2100, it won't come at all!",
+   "units": [
+    "[excited] उनतीस फ़रवरी, हर चार साल में आती है...",
+    "[amazed] पर दो हज़ार सौ में, आएगी ही नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "29 FEBRUARY?",
+     null
+    ],
+    [
+     "2100 MEIN NAHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "धरती को, सूरज का एक चक्कर लगाने में, सवा तीन सौ पैंसठ दिन से, थोड़ा कम लगता है. इसलिए, हर चार साल में, हम एक दिन extra जोड़ते हैं.",
+   "en": "Earth takes a little less than 365 and a quarter days to go around the Sun. So, every 4 years, we add one extra day.",
+   "units": [
+    "[curious] धरती को, सूरज का एक चक्कर लगाने में, सवा तीन सौ पैंसठ दिन से, थोड़ा कम लगता है.",
+    "[curious] इसलिए, हर चार साल में, हम एक दिन extra जोड़ते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Leap year"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पर ये रूल, थोड़ा ज़्यादा जोड़ देता है: हर साल, लगभग ग्यारह मिनट. चार सौ साल में, ये बन जाते हैं, लगभग तीन extra दिन!",
+   "en": "But that rule adds a bit too much: almost 11 minutes every year. Over 400 years, that's about 3 extra days!",
+   "units": [
+    "[curious] पर ये रूल, थोड़ा ज़्यादा जोड़ देता है: हर साल, लगभग ग्यारह मिनट.",
+    "[surprised] चार सौ साल में, ये बन जाते हैं, लगभग तीन extra दिन!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Gregorian calendar · Leap year"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "तो पंद्रह सौ बयासी में, पोप ग्रेगरी तेरहवें के कैलेंडर ने, एक नया रूल जोड़ा: जो साल सौ से कटे, वो लीप ईयर नहीं, जब तक वो चार सौ से भी न कटे!",
+   "en": "So in 1582, Pope Gregory the Thirteenth's calendar added a rule: a year divisible by 100 is NOT a leap year, unless it's also divisible by 400.",
+   "units": [
+    "[curious] तो पंद्रह सौ बयासी में, पोप ग्रेगरी तेरहवें के कैलेंडर ने, एक नया रूल जोड़ा:",
+    "[intense] जो साल सौ से कटे, वो लीप ईयर नहीं, जब तक वो चार सौ से भी न कटे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Gregorian calendar · timeanddate"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इसीलिए, दो हज़ार लीप ईयर था, उन्नीस सौ नहीं था... और दो हज़ार सौ भी, नहीं होगा! क्या बात है!",
+   "en": "That's why 2000 was a leap year, 1900 was not... and 2100 won't be either! Kya baat hai!",
+   "units": [
+    "[excited] इसीलिए, दो हज़ार लीप ईयर था, उन्नीस सौ नहीं था...",
+    "[amazed] और दो हज़ार सौ भी, नहीं होगा!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Leap year · timeanddate",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और पुरानी गड़बड़ ठीक करने के लिए, दस दिन, ग़ायब कर दिए गए: चार अक्टूबर, पंद्रह सौ बयासी के बाद, सीधा, पंद्रह अक्टूबर आया!",
+   "en": "And to fix the old error, 10 days simply vanished: 4 October 1582 was followed straight by 15 October!",
+   "units": [
+    "[curious] और पुरानी गड़बड़ ठीक करने के लिए, दस दिन, ग़ायब कर दिए गए:",
+    "[amazed] चार अक्टूबर, पंद्रह सौ बयासी के बाद, सीधा, पंद्रह अक्टूबर आया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Gregorian calendar"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो दो हज़ार छियानवे के बाद, अगली उनतीस फ़रवरी... आएगी, दो हज़ार एक सौ चार में!",
+   "en": "So after 2096, the next 29 February... comes in 2104!",
+   "units": [
+    "[playfully] तो दो हज़ार छियानवे के बाद, अगली उनतीस फ़रवरी...",
+    "[excited] आएगी, दो हज़ार एक सौ चार में!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] उनतीस फ़रवरी, दो हज़ार सौ में, आएगी ही नहीं!",
+   "en": "In 2100, there will be no 29 February!",
+   "card": [
+    "29 FEBRUARY?",
+    "2100 MEIN NAHI!"
+   ]
+  },
+  {
+   "hi": "[curious] पंद्रह सौ बयासी में, दस दिन, कैलेंडर से ग़ायब हो गए!",
+   "en": "In 1582, ten days vanished from the calendar!",
+   "card": [
+    "1582 MEIN",
+    "10 DIN GAAYAB!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "29 FEBRUARY?",
+  "stamp": "2100 MEIN NAHI!",
+  "line": "The 100 / 400 rule",
+  "badge": "NUMBERS KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Clockwork puzzle underscore: ticking clocks, plucked strings and a light marimba ostinato under the setup, a building tension as the 11-minute error adds up, a bright satisfying 'click' lift with brass at the '2100 won't be a leap year' reveal around 28 seconds, a whoosh for the vanished 10 days, then a bouncy playful groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'a year is exactly 365.25 days'",
+  "'2000 was not a leap year'"
+ ],
+ "verify_note": "Year slightly less than 365.25 days, Julian rule ~11 min/year too long (~3 days per 400 years), 1582 Gregorian /100 /400 rule, 2000 leap / 1900 and 2100 not, 4 Oct → 15 Oct 1582 (Wikipedia Leap year / Gregorian calendar, timeanddate).",
+ "caption": "29 February har 4 saal mein aati hai... par 2100 mein aayegi hi nahi! 📅\n\nDharti ko Sooraj ka ek chakkar lagaane mein sava 365 din se thoda kam lagta hai. Har 4 saal +1 din ka rule thoda zyaada jodta hai: har saal lagbhag 11 minute, yaani 400 saal mein ~3 din! Isliye 1582 mein Pope Gregory XIII ke calendar ne rule joda: jo saal 100 se kate woh leap year nahi, jab tak 400 se bhi na kate. Isliye 2000 leap year tha, 1900 nahi, aur 2100 bhi nahi hoga! (Aur 1582 mein 4 October ke baad seedha 15 October aaya!)\n\nSources: Wikipedia (Leap year, Gregorian calendar), timeanddate.\nPhoto: NASA (public domain).\n\nComment karo: tumhare ghar mein kisi ka birthday 29 Feb ko hai? 👇",
+ "youtube_title": "2100 Mein 29 February Nahi Aayegi! 📅 | Kya Baat Facts #Shorts",
+ "comment_prompt": "29 Feb waala birthday kisi ka? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#NumbersKaJaadu",
+  "#LeapYear",
+  "#Calendar",
+  "#Maths",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_earth.jpg",
+   "what": "Earth seen by the Apollo 17 crew (Blue Marble, 1972)",
+   "source": "https://images.nasa.gov/details/as17-148-22727",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 2
+  }
+ ]
+}
