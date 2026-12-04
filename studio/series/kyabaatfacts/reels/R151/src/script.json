@@ -1,0 +1,254 @@
+{
+ "reel": "R151",
+ "title": "Googol: 1 ke baad 100 zero - aur Google ka naam",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Googol) · Wikipedia (History of Google)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Googol) · Wikipedia (History of Google)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Numbers Ka Jaadu",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "A googol is 10^100, a 1 followed by 100 zeros",
+   "ref": "Wikipedia (Googol); Wolfram MathWorld",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Googol",
+    "https://mathworld.wolfram.com/Googol.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The term was coined by nine-year-old Milton Sirotta, nephew of mathematician Edward Kasner",
+   "ref": "Wikipedia (Googol); Live Science",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Googol",
+    "https://www.livescience.com/31981-googol.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Kasner popularised it in the 1940 book Mathematics and the Imagination",
+   "ref": "Wikipedia (Googol); Live Science",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Googol",
+    "https://www.livescience.com/31981-googol.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The name Google is a misspelling of googol, picked to signify large quantities of information",
+   "ref": "Wikipedia (History of Google); Live Science",
+   "sources": [
+    "https://en.wikipedia.org/wiki/History_of_Google",
+    "https://www.livescience.com/31981-googol.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Kasner used the googol to illustrate the difference between an unimaginably large number and infinity; the googolplex (10^googol) was also named by his nephew",
+   "ref": "Wikipedia (Googol); Wonderopolis",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Googol",
+    "https://wonderopolis.org/wonder/how-many-is-a-googol"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The observable universe holds roughly 10^80 atoms/particles, far fewer than a googol",
+   "ref": "Wikipedia (Googol); Live Science",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Googol",
+    "https://www.livescience.com/31981-googol.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "गूगल का नाम, एक नंबर से आया है! एक के बाद, पूरे सौ ज़ीरो!",
+   "en": "Google's name comes from a number! A 1 followed by one hundred zeros.",
+   "units": [
+    "[excited] गूगल का नाम, एक नंबर से आया है!",
+    "[amazed] एक के बाद, पूरे सौ ज़ीरो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "GOOGLE KA NAAM?",
+     null
+    ],
+    [
+     "EK NUMBER SE!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "इस नंबर का नाम है, गूगॉल. यानी दस की पावर सौ!",
+   "en": "That number is called a googol: 10 to the power 100.",
+   "units": [
+    "[curious] इस नंबर का नाम है, गूगॉल.",
+    "[excited] यानी दस की पावर सौ!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Googol) · Wolfram MathWorld"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और इसका नाम किसने रखा? एक नौ साल के बच्चे ने! मिल्टन सिरोटा, अमेरिकी गणितज्ञ एडवर्ड कैसनर का भतीजा!",
+   "en": "And who named it? A nine-year-old boy, Milton Sirotta, nephew of the American mathematician Edward Kasner!",
+   "units": [
+    "[curious] और इसका नाम किसने रखा?",
+    "[amazed] एक नौ साल के बच्चे ने! मिल्टन सिरोटा, अमेरिकी गणितज्ञ एडवर्ड कैसनर का भतीजा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Googol) · Live Science"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "कैसनर ने, उन्नीस सौ चालीस की अपनी किताब में, ये शब्द मशहूर किया. और कई साल बाद, गूगल बनाने वालों ने, इसी से नाम रखा, बस स्पेलिंग अलग! मतलब, ढेर सारी जानकारी! क्या बात है!",
+   "en": "Kasner made the word famous in his 1940 book. Decades later, Google's founders named their search engine after it, spelt differently, to suggest huge amounts of information! Kya baat hai!",
+   "units": [
+    "[curious] कैसनर ने, उन्नीस सौ चालीस की अपनी किताब में, ये शब्द मशहूर किया.",
+    "[excited] और कई साल बाद, गूगल बनाने वालों ने, इसी से नाम रखा, बस स्पेलिंग अलग! मतलब, ढेर सारी जानकारी!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Googol, History of Google) · Live Science",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "गूगॉल कितना बड़ा है? वैज्ञानिकों के अंदाज़े से, पूरे दिखने वाले ब्रह्मांड में, लगभग दस की पावर अस्सी एटम हैं. गूगॉल, उससे भी कहीं बड़ा है!",
+   "en": "How big is a googol? Scientists estimate the whole observable universe has around 10 to the power 80 atoms. A googol is way bigger!",
+   "units": [
+    "[curious] गूगॉल कितना बड़ा है?",
+    "[amazed] वैज्ञानिकों के अंदाज़े से, पूरे दिखने वाले ब्रह्मांड में, लगभग दस की पावर अस्सी एटम हैं. गूगॉल, उससे भी कहीं बड़ा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Googol) · Live Science"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "पर गूगॉल भी, इन्फ़िनिटी के आसपास भी नहीं है! कैसनर ने इसी से समझाया, कि नंबर कभी ख़त्म नहीं होते. भतीजे ने एक और बड़ा नाम भी दिया: गूगॉलप्लेक्स! एक के बाद, गूगॉल जितने ज़ीरो!",
+   "en": "But even a googol is nowhere near infinity! Kasner used it to show that numbers never end. His nephew even named a bigger one: the googolplex, a 1 followed by a googol zeros!",
+   "units": [
+    "[surprised] पर गूगॉल भी, इन्फ़िनिटी के आसपास भी नहीं है!",
+    "[thoughtfully] कैसनर ने इसी से समझाया, कि नंबर कभी ख़त्म नहीं होते.",
+    "[playfully] भतीजे ने एक और बड़ा नाम भी दिया: गूगॉलप्लेक्स! एक के बाद, गूगॉल जितने ज़ीरो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Googol) · Wonderopolis"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो जब भी तुम कुछ गूगल करते हो... तुम सौ ज़ीरो वाला नंबर बोल रहे हो!",
+   "en": "So every time you 'Google' something... you're saying a number with a hundred zeros!",
+   "units": [
+    "[playfully] तो जब भी तुम कुछ गूगल करते हो...",
+    "[excited] तुम सौ ज़ीरो वाला नंबर बोल रहे हो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] गूगल का नाम, एक नंबर से आया है!",
+   "en": "Google is named after a number!",
+   "card": [
+    "GOOGLE KA NAAM?",
+    "EK NUMBER SE!"
+   ]
+  },
+  {
+   "hi": "[curious] एक नौ साल के बच्चे ने, सबसे मशहूर नंबरों में से एक का नाम रखा!",
+   "en": "A 9-year-old named a famous giant number!",
+   "card": [
+    "9 SAAL KE BACHCHE NE",
+    "NUMBER KA NAAM RAKHA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "GOOGLE KA NAAM?",
+  "stamp": "EK NUMBER SE!",
+  "line": "1 followed by 100 zeros",
+  "badge": "NUMBERS KA JAADU",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Clever digital underscore: ticking clock-like synth arpeggios and soft glitchy percussion with a curious counting tension under the setup, a playful bright lift for the 'nine-year-old named it' surprise, a big shimmering swell at the 'Googol to Google' reveal around 25 seconds, a vast cosmic pad for the universe line, then an upbeat bouncy groove for the loop. No vocals."
+ },
+ "avoid": [
+  "a single coinage year (1920 vs 1938 conflict)",
+  "'Google typo' as certain",
+  "Google logo/brand imagery"
+ ],
+ "verify_note": "Googol = 10^100, named by 9-year-old Milton Sirotta (Kasner's nephew), popularised in 1940 book, Google = misspelling of googol, ~10^80 atoms in observable universe (Wikipedia, MathWorld, Live Science).",
+ "caption": "Google ka naam ek number se aaya hai: 1 ke baad poore 100 zero! 🔍\n\nIs number ka naam hai googol (10^100). Aur yeh naam rakha ek 9 saal ke bachche ne: Milton Sirotta, ganitagya Edward Kasner ka bhatija! Kasner ne 1940 ki apni kitaab mein ise mashhoor kiya. Kai saal baad Google banaane waalon ne isi se naam rakha, bas spelling alag, matlab dher saari jaankaari! Aur poore dikhne waale brahmaand mein lagbhag 10^80 atom hain, googol usse bhi kahin bada hai. Phir bhi googol infinity ke aas-paas bhi nahi!\n\nSources: Wikipedia (Googol, History of Google), Wolfram MathWorld, Live Science.\n\nComment karo: tumhe pata tha Google ek number hai? 👇",
+ "youtube_title": "Google Ka Naam Ek Number Se Aaya! 🔢 Googol | Kya Baat Facts #Shorts",
+ "comment_prompt": "Pata tha Google ek number hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#NumbersKaJaadu",
+  "#Googol",
+  "#Maths",
+  "#Numbers",
+  "#HindiFacts"
+ ],
+ "media": []
+}
