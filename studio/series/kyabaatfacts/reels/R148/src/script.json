@@ -1,0 +1,231 @@
+{
+ "reel": "R148",
+ "title": "₹10 ke sikke: kai design, sab asli!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Indian 10-rupee coin) · RBI press release 17 Jan 2018 · PIB",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Indian 10-rupee coin) · RBI press release 17 Jan ",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Paise Ki Kahani",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The ₹10 coin was introduced in 2005; later designs include the 2008 'lines' design, the 2011 design with the ₹ sign and the 2019 grain-series design",
+   "ref": "Wikipedia (Indian 10-rupee coin); PIB",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_10-rupee_coin",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1567736"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "RBI noted reluctance among traders and the public to accept ₹10 coins due to suspicion about their genuineness",
+   "ref": "RBI press release 17 Jan 2018; Wikipedia",
+   "sources": [
+    "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=42887",
+    "https://en.wikipedia.org/wiki/Indian_10-rupee_coin"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "RBI (Jan 2018): it has issued ₹10 coins in 14 designs and all are legal tender",
+   "ref": "RBI press release 17 Jan 2018; Hindustan Times",
+   "sources": [
+    "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=42887",
+    "https://www.pressreader.com/india/hindustan-times-jalandhar/20180118/282252370941251"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "RBI advised banks to accept ₹10 coins for transactions and exchange at all their branches",
+   "ref": "RBI press release 17 Jan 2018",
+   "sources": [
+    "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=42887",
+    "https://website.rbi.org.in/web/rbi/-/press-releases/rbi-reiterates-legal-tender-status-of-%E2%82%B9-10-coins-of-different-designs-42887"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A new visually-impaired-friendly coin series including ₹10 was released on 7 March 2019",
+   "ref": "PIB; Business Standard",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1567736",
+    "https://www.business-standard.com/article/news-ians/modi-releases-visually-impaired-friendly-coins-119030700537_1.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तुम्हारा दस रुपये का सिक्का, दोस्त के सिक्के से अलग दिखता है? टेंशन मत लो, दोनों असली हैं! ये RBI ख़ुद कहता है!",
+   "en": "Your ₹10 coin looks different from your friend's? Relax, both are real! RBI says so.",
+   "units": [
+    "[excited] तुम्हारा दस रुपये का सिक्का, दोस्त के सिक्के से अलग दिखता है?",
+    "[playfully] टेंशन मत लो, दोनों असली हैं! ये RBI ख़ुद कहता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "₹10 KE ALAG SIKKE?",
+     null
+    ],
+    [
+     "SAB ASLI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "दस रुपये का सिक्का, पहली बार दो हज़ार पाँच में आया. फिर डिज़ाइन बदलते गए: किसी पर लाइनें, और दो हज़ार ग्यारह से, नए रुपये वाले निशान के साथ.",
+   "en": "The ₹10 coin first came in 2005. Later designs changed: some with lines, one with the new ₹ sign from 2011.",
+   "units": [
+    "[curious] दस रुपये का सिक्का, पहली बार दो हज़ार पाँच में आया.",
+    "[curious] फिर डिज़ाइन बदलते गए: किसी पर लाइनें, और दो हज़ार ग्यारह से, नए रुपये वाले निशान के साथ."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Indian 10-rupee coin)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पर अफ़वाह फैल गई, कि कुछ डिज़ाइन नकली हैं. और कई दुकानदार, सिक्के लेने से मना करने लगे.",
+   "en": "But rumours spread that some designs were fake, and many shopkeepers started refusing them.",
+   "units": [
+    "[serious] पर अफ़वाह फैल गई, कि कुछ डिज़ाइन नकली हैं.",
+    "[sadly] और कई दुकानदार, सिक्के लेने से मना करने लगे."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "RBI press release (17 Jan 2018) · Wikipedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "तो दो हज़ार अठारह में, RBI ने साफ़ कहा: उसने दस रुपये के सिक्के, चौदह डिज़ाइन में जारी किए हैं, और सब के सब, लीगल टेंडर हैं! क्या बात है!",
+   "en": "So in 2018, RBI said clearly: it had issued ₹10 coins in 14 designs, and all of them are legal tender! Kya baat hai!",
+   "units": [
+    "[excited] तो दो हज़ार अठारह में, RBI ने साफ़ कहा:",
+    "[amazed] उसने दस रुपये के सिक्के, चौदह डिज़ाइन में जारी किए हैं, और सब के सब, लीगल टेंडर हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "RBI press release (17 Jan 2018) · Hindustan Times",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "RBI ने बैंकों से भी कहा, कि अपनी सारी ब्रांचों में, ये सिक्के लें. और दो हज़ार उन्नीस में, एक और नया डिज़ाइन आया, ऐसी सीरीज़ में, जिसे देख न पाने वाले लोग भी, छूकर पहचान सकें.",
+   "en": "RBI also told banks to accept these coins at all their branches. And in 2019, another new design came, part of a series made easier for visually impaired people to tell apart.",
+   "units": [
+    "[serious] RBI ने बैंकों से भी कहा, कि अपनी सारी ब्रांचों में, ये सिक्के लें.",
+    "[curious] और दो हज़ार उन्नीस में, एक और नया डिज़ाइन आया, ऐसी सीरीज़ में, जिसे देख न पाने वाले लोग भी, छूकर पहचान सकें."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "RBI (2018) · PIB (7 Mar 2019)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगर कोई दुकान बोले, ये दस का सिक्का नकली है... बोलो, RBI कहता है, ये असली है!",
+   "en": "So if a shop says your ₹10 coin is fake... tell them, RBI says it's real!",
+   "units": [
+    "[playfully] तो अगर कोई दुकान बोले, ये दस का सिक्का नकली है...",
+    "[excited] बोलो, RBI कहता है, ये असली है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तुम्हारा दस रुपये का सिक्का, दोस्त के सिक्के से अलग दिखता है? दोनों असली हैं!",
+   "en": "Different ₹10 coins? Both are real!",
+   "card": [
+    "₹10 KE ALAG SIKKE?",
+    "SAB ASLI!"
+   ]
+  },
+  {
+   "hi": "[curious] दस रुपये के सिक्के के, चौदह डिज़ाइन! और सब असली!",
+   "en": "14 designs of the ₹10 coin, all real!",
+   "card": [
+    "₹10 KE 14 DESIGN",
+    "SAB ASLI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "₹10 KE ALAG SIKKE?",
+  "stamp": "SAB ASLI!",
+  "line": "RBI: 14 designs, all legal tender",
+  "badge": "PAISE KI KAHANI",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Playful bazaar underscore: jingling coin percussion and light tabla with a suspicious, sneaky tension during the 'fake coin' rumour, a bright triumphant brass-and-sitar lift at the RBI '14 designs, all legal tender' reveal around 25 seconds, then a bouncy confident groove for the loop. No vocals."
+ },
+ "avoid": [
+  "claiming a fine/jail for refusing coins",
+  "total count including 2019 design",
+  "any design being fake"
+ ],
+ "verify_note": "₹10 coin since 2005, 2011 ₹-sign design, rumours of fakes, RBI Jan 2018: 14 designs all legal tender, banks to accept at all branches, 2019 visually-impaired-friendly series (Wikipedia, RBI, Hindustan Times, PIB, Business Standard).",
+ "caption": "Tumhaara ₹10 ka sikka dost ke sikke se alag dikhta hai? Tension mat lo, dono asli hain! 🪙\n\n₹10 ka sikka pehli baar 2005 mein aaya, phir design badalte gaye (2011 se naye ₹ nishaan ke saath). Afwaah phaili ki kuch design nakli hain aur kai dukaandaar sikke lene se mana karne lage. Toh Jan 2018 mein RBI ne saaf kaha: ₹10 ke sikke 14 design mein jaari hue hain aur sab legal tender hain! Bankon ko bhi har branch mein sikke lene ko kaha. 2019 mein ek aur naya design aaya.\n\nSources: RBI press release (17 Jan 2018), Hindustan Times, Wikipedia, PIB (7 Mar 2019).\n\nComment karo: kisi dukaan ne tumhara ₹10 ka sikka mana kiya hai? 👇",
+ "youtube_title": "₹10 Ke Alag Sikke: Sab Asli! 🪙 RBI Ne Kya Kaha | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kisi ne ₹10 ka sikka mana kiya? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#PaiseKiKahani",
+  "#RBI",
+  "#10RupeeCoin",
+  "#Money",
+  "#HindiFacts"
+ ],
+ "media": [],
+ "kind_hint": "myth_buster"
+}
