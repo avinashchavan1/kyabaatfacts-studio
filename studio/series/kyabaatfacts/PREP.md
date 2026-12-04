@@ -161,7 +161,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R165 | Garam paani thande se jaldi jamta hai? (Mpemba) | Myth or Fact? | to prepare |
 | R166 | Razia Sultan: Delhi ki pehli mahila sultan | Itihaas Ke Raaz | to prepare |
 | R167 | Purani khidkiyon ka kaanch neeche mota kyun? Kaanch behta hai? | Science Wala Sach | **prepared** |
-| R168 | Notes par ubhre nishaan kyun? Na dekh paane waalon ke liye | Paise Ki Kahani | to prepare |
+| R168 | Notes par ubhre nishaan kyun? Na dekh paane waalon ke liye | Paise Ki Kahani | **prepared** (no photos: drawn art) |
 | R169 | 'India' aur 'Hindustan': dono naam ek nadi se | Shabdon Ki Kahani | to prepare |
 | R170 | Samundar ke paani mein ghula hai karodon ton sona! | Samundar Ke Raaz | to prepare |
 | R171 | Pi kabhi khatam kyun nahi hota? | Numbers Ka Jaadu | to prepare |

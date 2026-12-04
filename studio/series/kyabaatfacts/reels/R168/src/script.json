@@ -1,0 +1,222 @@
+{
+ "reel": "R168",
+ "title": "Notes par ubhre nishaan kyun? Na dekh paane waalon ke liye",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Mahatma Gandhi New Series) · RBI",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Mahatma Gandhi New Series) · RBI",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Paise Ki Kahani",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Indian banknotes carry features to help visually impaired people identify them; intaglio printing (portrait, emblem, etc.) is raised and can be felt",
+   "ref": "Wikipedia (Mahatma Gandhi New Series); RBI",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mahatma_Gandhi_New_Series",
+    "https://website.rbi.org.in/web/rbi/-/notifications/banknotes-with-new-numbering-pattern-and-special-features-for-the-visually-impaired-10040"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A raised (intaglio) identification mark with a different shape for each denomination",
+   "ref": "RBI; Vikaspedia",
+   "sources": [
+    "https://website.rbi.org.in/web/rbi/-/notifications/banknotes-with-new-numbering-pattern-and-special-features-for-the-visually-impaired-10040",
+    "https://en.vikaspedia.in/social-welfare/financial-inclusion/know-about-indian-currency/security-features-in-banknotes"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Angular (bleed) lines on the left and right edges help visually impaired people identify notes; the number of lines differs by denomination",
+   "ref": "Wikipedia (Mahatma Gandhi New Series); RBI; Business Standard",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mahatma_Gandhi_New_Series",
+    "https://website.rbi.org.in/web/rbi/-/notifications/banknotes-with-new-numbering-pattern-and-special-features-for-the-visually-impaired-10040",
+    "https://www.business-standard.com/amp/article/pti-stories/special-identification-features-in-notes-for-visually-impaired-115092401330_1.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Notes vary in size and colour; RBI launched the MANI (Mobile Aided Note Identifier) app in January 2020",
+   "ref": "RBI; Business Standard",
+   "sources": [
+    "https://website.rbi.org.in/web/rbi/-/press-releases/launch-of-mobile-aided-note-identifier-mani-by-rbi-49022",
+    "https://business-standard.com/article/finance/rbi-comes-up-with-mobile-app-to-help-visually-impaired-identify-notes-120010200031_1.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "नोट पर उभरे हुए निशान, सजावट नहीं हैं! ये उन लोगों के लिए हैं, जो देख नहीं सकते!",
+   "en": "Those raised marks on our banknotes aren't decoration! They're for people who can't see!",
+   "units": [
+    "[excited] नोट पर उभरे हुए निशान, सजावट नहीं हैं!",
+    "[amazed] ये उन लोगों के लिए हैं, जो देख नहीं सकते!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "NOTE KE UBHRE NISHAAN",
+     null
+    ],
+    [
+     "BLIND LOGON KE LIYE!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "नोट को हल्के से छूकर देखो, गांधी जी की तस्वीर, और कुछ छपाई, थोड़ी उभरी हुई लगती है. इसे intaglio printing कहते हैं, स्याही काग़ज़ से ऊपर उभर आती है!",
+   "en": "Gently touch a note: Gandhi ji's portrait and some printing feel slightly raised. That's intaglio printing, the ink stands up off the paper!",
+   "units": [
+    "[curious] नोट को हल्के से छूकर देखो, गांधी जी की तस्वीर, और कुछ छपाई, थोड़ी उभरी हुई लगती है.",
+    "[excited] इसे intaglio printing कहते हैं, स्याही काग़ज़ से ऊपर उभर आती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (MG New Series) · RBI"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "नोट पर, एक छोटा सा उभरा हुआ पहचान का निशान भी होता है. अलग-अलग नोट के लिए, अलग shape, ताकि छूकर पहचान सको!",
+   "en": "On the note there's also a small raised identification mark, with a different shape for different notes, so you can tell them apart by touch!",
+   "units": [
+    "[curious] नोट पर, एक छोटा सा उभरा हुआ पहचान का निशान भी होता है.",
+    "[excited] अलग-अलग नोट के लिए, अलग shape, ताकि छूकर पहचान सको!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "RBI"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और किनारों पर, ये तिरछी लाइनें देखो... नोट के हिसाब से, लाइनों की गिनती बदलती है, तो बिना देखे पता चल जाता है, नोट कितने का है! क्या बात है!",
+   "en": "And look at these slanted lines on the edges... the number of lines changes with the note, so you can tell its value without seeing it! Kya baat hai!",
+   "units": [
+    "[curious] और किनारों पर, ये तिरछी लाइनें देखो...",
+    "[amazed] नोट के हिसाब से, लाइनों की गिनती बदलती है, तो बिना देखे पता चल जाता है, नोट कितने का है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (MG New Series) · RBI",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "नोटों का साइज़ और रंग भी, अलग-अलग होता है. और दो हज़ार बीस में, RBI ने MANI नाम का एक app लॉन्च किया, जो फ़ोन के कैमरे से नोट पहचानने में मदद करता है!",
+   "en": "Notes also come in different sizes and colours. And in 2020, RBI launched an app called MANI that helps identify a note with the phone camera!",
+   "units": [
+    "[curious] नोटों का साइज़ और रंग भी, अलग-अलग होता है.",
+    "[excited] और दो हज़ार बीस में, RBI ने MANI नाम का एक app लॉन्च किया, जो फ़ोन के कैमरे से नोट पहचानने में मदद करता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "RBI · Business Standard"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो अगली बार, नोट पर उभरे निशान छूकर देखना... किसी के लिए, ये आँखों का काम करते हैं!",
+   "en": "So next time, feel the raised marks on a note... for someone, they do the work of eyes!",
+   "units": [
+    "[warmly] तो अगली बार, नोट पर उभरे निशान छूकर देखना...",
+    "[warmly] किसी के लिए, ये आँखों का काम करते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] नोट पर उभरे हुए निशान, सजावट नहीं हैं!",
+   "en": "The raised marks on notes aren't decoration!",
+   "card": [
+    "NOTE KE UBHRE NISHAAN",
+    "BLIND LOGON KE LIYE!"
+   ]
+  },
+  {
+   "hi": "[curious] बिना देखे, नोट कितने का है, कैसे पता चलता है?",
+   "en": "How do you know a note's value without seeing it?",
+   "card": [
+    "BINA DEKHE",
+    "NOTE PEHCHAANO!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "NOTE KE UBHRE NISHAAN",
+  "stamp": "BLIND LOGON KE LIYE!",
+  "line": "Feel your banknote",
+  "badge": "PAISE KI KAHANI",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Warm, curious underscore: soft plucked strings and gentle tabla ticks with a hint of mystery under the setup, a rising touch-and-discover build as the marks are explained, a warm uplifting lift at the 'tell the value without seeing' reveal around 30 seconds, then a heartfelt, light, hopeful groove for the loop ending. No vocals."
+ },
+ "avoid": [
+  "exact identification-mark shapes and line counts (sources disagree)",
+  "₹2000 note (withdrawn from circulation)",
+  "claims about how MANI speaks"
+ ],
+ "verify_note": "Intaglio raised print, identification mark shapes per denomination, angular lines for the visually impaired (Wikipedia MG New Series; RBI notices), sizes/colours vary, MANI app 2020 (RBI, Business Standard). RBI pages blocked here: snippet only.",
+ "caption": "Note par ubhre nishaan sajaavat nahi hain! Yeh un logon ke liye hain jo dekh nahi sakte 👆\n\nGandhi ji ki tasveer aur kuch chhapaai intaglio printing se ubhri hoti hai. Ek chhota ubhra pehchaan ka nishaan hota hai, har note ka alag shape. Aur kinaaron par tirchhi lines: note ke hisaab se unki ginti badalti hai, toh bina dekhe pata chal jaata hai note kitne ka hai! 2020 mein RBI ne MANI app bhi launch kiya.\n\nSources: RBI, Wikipedia (Mahatma Gandhi New Series), Business Standard.\n\nComment karo: tumhe yeh pata tha? 👇",
+ "youtube_title": "Note Par Ubhre Nishaan Kyun? 👆 Na Dekh Paane Waalon Ke Liye | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhe yeh pata tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#PaiseKiKahani",
+  "#IndianCurrency",
+  "#RBI",
+  "#Accessibility",
+  "#HindiFacts"
+ ],
+ "media": []
+}
