@@ -1,0 +1,239 @@
+{
+ "reel": "R172",
+ "title": "Bharat ka pehla Nobel: Rabindranath Tagore (1913)",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Rabindranath Tagore) · Wikipedia (Rabindranath Tagore",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Rabindranath Tagore) · Wikipedia (Rabindranath Ta",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Bharat Ka Pehla",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "In 1913 Rabindranath Tagore won the Nobel Prize in Literature, the first Indian and first non-European to win a Nobel Prize in any category",
+   "ref": "Wikipedia (Rabindranath Tagore); NobelPrize.org",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+    "https://www.nobelprize.org/prizes/literature/1913/summary/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Tagore was born at Jorasanko (Jorasanko Thakur Bari), Calcutta",
+   "ref": "Wikipedia (Rabindranath Tagore; Jorasanko Thakur Bari)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+    "https://en.wikipedia.org/wiki/Jorasanko_Thakur_Bari"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 1912 Tagore translated his 1910 Gitanjali into English (Song Offerings); in London he shared it with admirers incl. W. B. Yeats and Ezra Pound",
+   "ref": "Wikipedia (Rabindranath Tagore); NobelPrize.org",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+    "https://www.nobelprize.org/prizes/literature/1913/tagore/biographical/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "He wrote and composed the national anthems of India (Jana Gana Mana) and Bangladesh (Amar Shonar Bangla)",
+   "ref": "Wikipedia (Rabindranath Tagore)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+    "https://en.wikipedia.org/wiki/Jana_Gana_Mana"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Knighted in 1915, he renounced the knighthood after the 1919 Jallianwala Bagh massacre",
+   "ref": "Wikipedia (Rabindranath Tagore)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+    "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "भारत का पहला Nobel Prize, एक कवि को मिला था! उन्नीस सौ तेरह में, रवीन्द्रनाथ टैगोर को!",
+   "en": "India's first Nobel Prize went to a poet! In 1913, to Rabindranath Tagore!",
+   "units": [
+    "[excited] भारत का पहला Nobel Prize, एक कवि को मिला था!",
+    "[amazed] उन्नीस सौ तेरह में, रवीन्द्रनाथ टैगोर को!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "BHARAT KA PEHLA NOBEL",
+     null
+    ],
+    [
+     "EK KAVI KO!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "टैगोर का जन्म, कोलकाता के इसी पुश्तैनी घर, जोड़ासाँको में हुआ था. उन्नीस सौ बारह में, उन्होंने अपनी बंगाली किताब गीतांजलि का, अंग्रेज़ी में अनुवाद किया, नाम रखा, Song Offerings.",
+   "en": "Tagore was born in this family home in Kolkata. In 1912, he translated his Bengali book Gitanjali into English, as 'Song Offerings'.",
+   "units": [
+    "[curious] टैगोर का जन्म, कोलकाता के इसी पुश्तैनी घर, जोड़ासाँको में हुआ था.",
+    "[curious] उन्नीस सौ बारह में, उन्होंने अपनी बंगाली किताब गीतांजलि का, अंग्रेज़ी में अनुवाद किया, नाम रखा, Song Offerings."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Rabindranath Tagore)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "London में, बड़े-बड़े कवियों को, ये कविताएँ बहुत पसंद आईं! और अगले ही साल, उन्नीस सौ तेरह में, उन्हें साहित्य का Nobel Prize मिला!",
+   "en": "In London, big poets loved these poems. And the very next year, in 1913, he won the Nobel Prize in Literature!",
+   "units": [
+    "[excited] London में, बड़े-बड़े कवियों को, ये कविताएँ बहुत पसंद आईं!",
+    "[excited] और अगले ही साल, उन्नीस सौ तेरह में, उन्हें साहित्य का Nobel Prize मिला!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NobelPrize.org · Wikipedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और ये, सिर्फ़ भारत का पहला नहीं था... टैगोर, किसी भी category में, Nobel जीतने वाले, पहले non-European थे! क्या बात है!",
+   "en": "And it wasn't just India's first... Tagore was the first non-European ever to win a Nobel Prize, in any category! Kya baat hai!",
+   "units": [
+    "[curious] और ये, सिर्फ़ भारत का पहला नहीं था...",
+    "[amazed] टैगोर, किसी भी category में, Nobel जीतने वाले, पहले non-European थे!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · NobelPrize.org",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "मज़ेदार बात: भारत का राष्ट्रगान, जन गण मन, और बांग्लादेश का, आमार शोनार बांग्ला, दोनों टैगोर के हैं! और उन्नीस सौ उन्नीस में, जलियाँवाला बाग़ के बाद, उन्होंने अंग्रेज़ों की दी हुई, 'Sir' की उपाधि लौटा दी.",
+   "en": "Fun fact: India's anthem 'Jana Gana Mana' and Bangladesh's 'Amar Shonar Bangla' are both his! And after the Jallianwala Bagh massacre in 1919, he gave back his British knighthood.",
+   "units": [
+    "[excited] मज़ेदार बात: भारत का राष्ट्रगान, जन गण मन, और बांग्लादेश का, आमार शोनार बांग्ला, दोनों टैगोर के हैं!",
+    "[serious] और उन्नीस सौ उन्नीस में, जलियाँवाला बाग़ के बाद, उन्होंने अंग्रेज़ों की दी हुई, 'Sir' की उपाधि लौटा दी."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Rabindranath Tagore)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो भारत का पहला Nobel... एक कवि की कविताओं से आया!",
+   "en": "So India's first Nobel... came from a poet's poems!",
+   "units": [
+    "[playfully] तो भारत का पहला Nobel...",
+    "[warmly] एक कवि की कविताओं से आया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] भारत का पहला Nobel Prize, एक कवि को मिला था!",
+   "en": "India's first Nobel went to a poet!",
+   "card": [
+    "BHARAT KA PEHLA NOBEL",
+    "EK KAVI KO!"
+   ]
+  },
+  {
+   "hi": "[curious] दो देशों के राष्ट्रगान, एक ही इंसान ने लिखे!",
+   "en": "One man wrote two countries' anthems!",
+   "card": [
+    "DO DESHON KE ANTHEM",
+    "EK HI KAVI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "BHARAT KA PEHLA NOBEL",
+  "stamp": "EK KAVI KO!",
+  "line": "Rabindranath Tagore, 1913",
+  "badge": "BHARAT KA PEHLA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Poetic, proud underscore: gentle esraj and harmonium with soft Bengali folk feel under the setup, a warm rising string build through the London and Nobel story, a grand golden lift at the 'first non-European Nobel ever' reveal around 28 seconds, then a heartfelt, uplifting, lightly rhythmic groove for the loop. No vocals."
+ },
+ "avoid": [
+  "portrait photos of Tagore",
+  "Sri Lanka anthem authorship",
+  "'first Asian' wording mix-ups"
+ ],
+ "verify_note": "1913 Literature Nobel, first Indian and first non-European laureate; born at Jorasanko; 1912 English Gitanjali; anthems of India and Bangladesh; knighthood renounced 1919 (Wikipedia, NobelPrize.org).",
+ "caption": "Bhaarat ka pehla Nobel Prize ek kavi ko mila tha: 1913 mein Rabindranath Tagore ko! 🏅\n\n1912 mein Tagore ne apni Bangla kitaab Gitanjali ka English anuvaad kiya (Song Offerings). London mein bade kaviyon ko yeh bahut pasand aayi, aur agle hi saal Sahitya ka Nobel mila. Tagore kisi bhi category mein Nobel jeetne waale pehle non-European the! Jana Gana Mana aur Amar Shonar Bangla dono unke hain, aur 1919 mein Jallianwala Bagh ke baad unhone 'Sir' ki upaadhi lauta di.\n\nSources: Wikipedia (Rabindranath Tagore), NobelPrize.org.\nPhoto: Biswarup Ganguly, CC BY 3.0, Wikimedia Commons (Jorasanko Thakur Bari).\n\nComment karo: Tagore ki tumhari favourite rachna kaunsi hai? 👇",
+ "youtube_title": "Bhaarat Ka Pehla Nobel: Rabindranath Tagore 🏅 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tagore ki favourite rachna? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#BharatKaPehla",
+  "#Tagore",
+  "#NobelPrize",
+  "#Gitanjali",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_jorasanko.jpg",
+   "what": "Jorasanko Thakur Bari, Tagore's family home in Kolkata (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=43510171",
+   "license": "CC BY 3.0",
+   "credit": "Biswarup Ganguly / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
+}

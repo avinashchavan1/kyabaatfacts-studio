@@ -165,7 +165,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R169 | 'India' aur 'Hindustan': dono naam ek nadi se | Shabdon Ki Kahani | **prepared** |
 | R170 | Samundar ke paani mein ghula hai karodon ton sona! | Samundar Ke Raaz | **prepared** |
 | R171 | Pi kabhi khatam kyun nahi hota? | Numbers Ka Jaadu | **prepared** (no photos: drawn art) |
-| R172 | Bharat ka pehla Nobel: Rabindranath Tagore (1913) | Bharat Ka Pehla | to prepare |
+| R172 | Bharat ka pehla Nobel: Rabindranath Tagore (1913) | Bharat Ka Pehla | **prepared** |
 | R173 | Ek shehar jahan 2 mahine suraj nahi ugta (Utqiagvik) | Ajeeb Duniya | to prepare |
 | R174 | Idli: kya ye Indonesia se aayi? | Khaane Ka Itihaas | to prepare |
 | R175 | Sapne zyaadatar bhool kyun jaate hain? | Dimaag Ka Khel | to prepare |
