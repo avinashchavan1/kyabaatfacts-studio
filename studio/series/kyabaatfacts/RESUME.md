@@ -29,3 +29,8 @@ Last checkpoint: 2 Dec 2026. Status of every reel is in `PREP.md`; this file say
 - Research (`longform/L01/research/beat*.md`), script (`prep_l01.py` → `src/script.json`, 31 shots, 4 acts, 51 claims, 10 media), wide art (`src/shots.js`; the wide mapping lives in `art/brand.js`: `KB_WIDE`, `KB_WM`, `kbWideUI`) are done; stills checked.
 - Next: record narration (2 takes, ~12k chars) + act scores (`gen_score_acts.py`) once ElevenLabs credits reset (24 Dec) → `make_reel.py pick/audio/render` on `series/kyabaatfacts/longform/L01`.
 - Then derived tall reels from the same VIS: R130 (Mattur), R115 (Loktak), R091 (Lonar), R056 (root bridges), R017 (Chand Baori).
+
+## Batch R147–R196 (turns 15–17, started 4 Dec)
+- Titles in PLAN.md (all 20 categories in fair rotation; notes mark claims to frame honestly). PREP.md rows say "to prepare" until done.
+- Prepared in 5 parallel lanes of 10 (R147–156, 157–166, 167–176, 177–186, 187–196); each reel commits on its own, so any reel still "to prepare" just needs the usual steps (research/RNNN.md → prep_src/rNNN.py → shots.js → photos → check).
+- Voice: ElevenLabs 39,316/40,000 used; resets 24 Dec. Recording order after reset: L01 (≈11.9k chars, 2 takes) then the oldest prepared reels.
