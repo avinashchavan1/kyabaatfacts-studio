@@ -1,0 +1,261 @@
+{
+ "reel": "R187",
+ "title": "Pahadon par paani 100°C se pehle ubal jaata hai",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia: Boiling point · Wikipedia: Boiling point (elevation table) · Wikipedia: High-altitude cooking · Wikipedia: Pressure cooking",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia: Boiling point · Wikipedia: Boiling point (elevati",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Science Wala Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "At sea level water boils at about 100 °C; the boiling point falls with altitude because atmospheric pressure is lower",
+   "ref": "Wikipedia: Boiling point; Wikipedia: High-altitude cooking",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Boiling_point",
+    "https://en.wikipedia.org/wiki/High-altitude_cooking"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "At 3,500 m water boils at about 88 °C; Leh is at about 3,500 m",
+   "ref": "Wikipedia: Boiling point (elevation table); Wikipedia: Leh",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Boiling_point",
+    "https://en.wikipedia.org/wiki/Leh"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "On the summit of Mount Everest water boils at roughly 70 °C (published values about 68-72 °C)",
+   "ref": "Wikipedia: Boiling point; LibreTexts Chemistry",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Boiling_point",
+    "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/13%3A_States_of_Matter/13.09%3A_Boiling"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Food takes longer to cook at altitude; Darwin wrote in The Voyage of the Beagle that potatoes boiled for hours and overnight high in the Andes were still not cooked",
+   "ref": "Wikipedia: High-altitude cooking; Irish Times",
+   "sources": [
+    "https://en.wikipedia.org/wiki/High-altitude_cooking",
+    "https://www.irishtimes.com/news/darwin-s-spuds-wouldn-t-cook-in-the-andes-1.258093"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A pressure cooker raises the internal pressure, giving cooking temperatures up to about 121 °C, and is used at high altitude",
+   "ref": "Wikipedia: Pressure cooking; Wikipedia: High-altitude cooking",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pressure_cooking",
+    "https://en.wikipedia.org/wiki/High-altitude_cooking"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "पहाड़ों पर, पानी सौ डिग्री से पहले ही उबल जाता है! और इससे, पूरी रसोई का खेल बदल जाता है!",
+   "en": "Up in the mountains, water boils before it reaches 100°C! And that changes your whole kitchen.",
+   "units": [
+    "[excited] पहाड़ों पर, पानी सौ डिग्री से पहले ही उबल जाता है!",
+    "[playfully] और इससे, पूरी रसोई का खेल बदल जाता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "PAHAAD PAR PAANI",
+     null
+    ],
+    [
+     "100°C SE PEHLE UBLE!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "समुंदर के लेवल पर, पानी लगभग सौ डिग्री पर उबलता है. पानी तब उबलता है, जब उसकी भाप का ज़ोर, ऊपर की हवा के दबाव जितना हो जाए. और ऊपर जाओ, तो हवा पतली, दबाव कम!",
+   "en": "At sea level, water boils at about 100°C. Water boils when its vapour pushes as hard as the air pressing down on it. Higher up, the air is thinner, so it presses less.",
+   "units": [
+    "[curious] समुंदर के लेवल पर, पानी लगभग सौ डिग्री पर उबलता है.",
+    "[curious] पानी तब उबलता है, जब उसकी भाप का ज़ोर, ऊपर की हवा के दबाव जितना हो जाए.",
+    "[excited] और ऊपर जाओ, तो हवा पतली, दबाव कम!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Boiling point · High-altitude cooking"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "तो लेह जैसे शहर में, जो लगभग साढ़े तीन हज़ार मीटर ऊपर है... पानी सिर्फ़ अठासी डिग्री के आसपास उबल जाता है!",
+   "en": "So in a city like Leh, about 3,500 metres up, water boils at only around 88°C.",
+   "units": [
+    "[curious] तो लेह जैसे शहर में, जो लगभग साढ़े तीन हज़ार मीटर ऊपर है...",
+    "[amazed] पानी सिर्फ़ अठासी डिग्री के आसपास उबल जाता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Boiling point (table) · Leh"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और माउंट एवरेस्ट की चोटी पर? पानी, सिर्फ़ लगभग सत्तर डिग्री पर उबलने लगता है! क्या बात है!",
+   "en": "And on top of Mount Everest? Water boils at only about 70°C! Kya baat hai!",
+   "units": [
+    "[curious] और माउंट एवरेस्ट की चोटी पर?",
+    "[amazed] पानी, सिर्फ़ लगभग सत्तर डिग्री पर उबलने लगता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Boiling point · LibreTexts Chemistry",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "कम गरम उबलता पानी, मतलब खाना धीरे पकता है. चार्ल्स डार्विन ने लिखा, ऊँचे एंडीज़ पहाड़ों पर, उनके आलू रात भर उबले, फिर भी कड़क रहे!",
+   "en": "Cooler boiling water means slower cooking. Charles Darwin wrote that high in the Andes, his potatoes boiled all night and were still hard!",
+   "units": [
+    "[curious] कम गरम उबलता पानी, मतलब खाना धीरे पकता है.",
+    "[laughs] चार्ल्स डार्विन ने लिखा, ऊँचे एंडीज़ पहाड़ों पर, उनके आलू रात भर उबले, फिर भी कड़क रहे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Darwin, Voyage of the Beagle (via Wikipedia) · Irish Times"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "इसीलिए पहाड़ों पर, प्रेशर कुकर हीरो है! वो भाप को अंदर रोकता है, दबाव बढ़ाता है, और पानी, लगभग एक सौ बीस डिग्री तक गरम हो जाता है.",
+   "en": "That's why the pressure cooker is a hero in the hills: it traps steam, raises the pressure, and the water gets hotter, up to around 120°C.",
+   "units": [
+    "[excited] इसीलिए पहाड़ों पर, प्रेशर कुकर हीरो है!",
+    "[curious] वो भाप को अंदर रोकता है, दबाव बढ़ाता है, और पानी, लगभग एक सौ बीस डिग्री तक गरम हो जाता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Pressure cooking"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो पहाड़ों पर, पानी जल्दी उबलता है... पर खाना, देर से पकता है!",
+   "en": "So up in the mountains, water boils sooner... but your food cooks later!",
+   "units": [
+    "[playfully] तो पहाड़ों पर, पानी जल्दी उबलता है...",
+    "[excited] पर खाना, देर से पकता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] पहाड़ों पर, पानी सौ डिग्री से पहले ही उबल जाता है!",
+   "en": "In the mountains, water boils before 100°C!",
+   "card": [
+    "PAHAAD PAR PAANI",
+    "100°C SE PEHLE UBLE!"
+   ]
+  },
+  {
+   "hi": "[curious] एवरेस्ट पर पानी, सिर्फ़ सत्तर डिग्री पर उबलता है!",
+   "en": "On Everest, water boils at just about 70°C!",
+   "card": [
+    "EVEREST PAR PAANI",
+    "SIRF ~70°C!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "PAHAAD PAR PAANI",
+  "stamp": "100°C SE PEHLE UBLE!",
+  "line": "Everest par sirf ~70°C",
+  "badge": "SCIENCE WALA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Mountain-air science underscore: airy flute and soft plucked strings with a gentle bubbling-pot texture under the setup, rising tension as the altitude climbs, a bright soaring lift at the 'only 70 degrees on Everest' reveal around 25 seconds, a playful comic beat for Darwin's hard potatoes, then a bouncy pressure-cooker-whistle groove for the loop. No vocals."
+ },
+ "avoid": [
+  "an exact Everest figure as fixed (it varies 68-72 °C)",
+  "'water boils faster' (it boils at a lower temperature)"
+ ],
+ "verify_note": "100 °C at sea level, lower at altitude from lower air pressure, 3,500 m ~88 °C (Leh ~3,500 m), Everest ~70 °C, Darwin's Andes potatoes, pressure cooker up to ~121 °C (Wikipedia Boiling point / High-altitude cooking / Pressure cooking / Leh, LibreTexts, Irish Times).",
+ "caption": "Pahaadon par paani 100°C se pehle hi ubal jaata hai! ♨️ Aur isse poori rasoi ka khel badal jaata hai.\n\nPaani tab ubalta hai jab uski bhaap ka zor upar ki hawa ke dabaav jitna ho jaaye. Upar hawa patli, dabaav kam. Leh jaise shehar (~3,500 m) mein paani ~88°C par ubal jaata hai, aur Mount Everest ki choti par sirf ~70°C par! Isliye khaana dheere pakta hai: Charles Darwin ne likha ki Andes mein unke aaloo raat bhar uble, phir bhi kadak rahe. Pressure cooker dabaav badha ke paani ko ~120°C tak garam karta hai.\n\nSources: Wikipedia (Boiling point, High-altitude cooking, Pressure cooking), LibreTexts Chemistry, Irish Times.\nPhotos: Wikimedia Commons (credits on screen).\n\nComment karo: tum kabhi pahaadon par khaana banaaye ho? 👇",
+ "youtube_title": "Pahaad Par Paani 100°C Se Pehle Ubalta Hai! ♨️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Pahaad par khaana banaaya hai kabhi? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ScienceWalaSach",
+  "#Science",
+  "#Everest",
+  "#PressureCooker",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_boil.jpg",
+   "what": "Water boiling in a pot",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=69290",
+   "license": "CC BY-SA 3.0",
+   "credit": "Markus Schweiss / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_everest.jpg",
+   "what": "Mount Everest north face",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=3494027",
+   "license": "CC BY-SA 3.0",
+   "credit": "Carsten.nebel / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
+}
