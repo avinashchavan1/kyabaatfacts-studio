@@ -2,7 +2,7 @@
 const P_ = (typeof SERIES !== 'undefined' && SERIES.palette) || {}; const C_GOLD = P_.gold || '#f6c244', C_IVORY = P_.ivory || '#fbf3df', C_RED = P_.red || '#c81e1e', C_INK = P_.ink || '#07061a';
 function text(ctx, str, x, y, o = {}) {
   const { size = 60, font = 'Cinzel', weight = 800, color = C_IVORY, align = 'center', ls = 0, alpha = 1, stroke = 0, strokeCol = C_INK, shadow = 18, italic = false } = o;
-  ctx.save(); ctx.globalAlpha = alpha; ctx.font = `${italic ? 'italic ' : ''}${weight} ${size}px ${font}`; ctx.textAlign = align; ctx.textBaseline = 'alphabetic'; ctx.letterSpacing = ls + 'px'; ctx.lineJoin = 'round';
+  ctx.save(); ctx.globalAlpha = alpha * (typeof UI_ALPHA === 'number' ? UI_ALPHA : 1); ctx.font = `${italic ? 'italic ' : ''}${weight} ${size}px ${font}`; ctx.textAlign = align; ctx.textBaseline = 'alphabetic'; ctx.letterSpacing = ls + 'px'; ctx.lineJoin = 'round';
   if (shadow) { ctx.shadowColor = 'rgba(3,3,14,0.85)'; ctx.shadowBlur = shadow; ctx.shadowOffsetY = 3; }
   if (stroke) { ctx.strokeStyle = strokeCol; ctx.lineWidth = stroke; ctx.strokeText(str, x, y); }
   ctx.fillStyle = color; ctx.fillText(str, x, y); ctx.restore();
@@ -37,6 +37,7 @@ function layoutSub(ctx, en) {
 function subtitle(ctx, sh, u) {
   if (!sh.en) return;
   const lead = sh.vStart - sh.start, t0 = lead - 0.12, t1 = lead + sh.speech + 0.3; if (u < t0 || u > t1) return;
+  if (typeof TL !== 'undefined' && TL.short && FW <= FH) return chunkSub(ctx, sh, u, lead, t0, t1);   // SHORT40: 2-4 words at a time
   const groups = layoutSub(ctx, sh.en), words = sh.en.split(' ');
   const wts = words.map(w => w.replace(/[^\w]/g, '').length + 1.5 + (/[,.:!?]/.test(w) ? 2.2 : 0)), tot = wts.reduce((a, b) => a + b, 0);
   const f = clamp((u - lead) / sh.speech, 0, 0.9999) * tot; let acc = 0, cur = 0; for (let i = 0; i < words.length; i++) { if (f >= acc) cur = i; acc += wts[i]; }
@@ -53,6 +54,18 @@ function subtitle(ctx, sh, u) {
       x += widths[k] + sp; wi++;
     });
   });
+  ctx.restore();
+}
+// SHORT40 captions (owner, Dec 3 2026): one big line of 2-4 words that follows the voice, the spoken word in gold
+function chunkSub(ctx, sh, u, lead, t0, t1) {
+  const words = sh.en.split(' '), wts = words.map(w => w.replace(/[^\w]/g, '').length + 1.5 + (/[,.:!?]/.test(w) ? 2.2 : 0)), tot = wts.reduce((a, b) => a + b, 0);
+  const f = clamp((u - lead) / sh.speech, 0, 0.9999) * tot; let acc = 0, cur = 0; for (let i = 0; i < words.length; i++) { if (f >= acc) cur = i; acc += wts[i]; }
+  const chunks = []; let c0 = 0; for (let i = 0; i < words.length; i++) { const n = i - c0 + 1; if (n >= 4 || (n >= 2 && /[,.:!?]$/.test(words[i])) || i === words.length - 1) { chunks.push([c0, i]); c0 = i + 1; } }
+  const [a0, a1] = chunks.find(([a, b]) => cur >= a && cur <= b) || chunks[0], ln = words.slice(a0, a1 + 1), a = Math.min(map(u, t0, t0 + 0.1), 1 - map(u, t1 - 0.1, t1));
+  ctx.save(); let size = 76; ctx.textBaseline = 'alphabetic'; ctx.lineJoin = 'round'; ctx.globalAlpha = a;
+  for (; size > 44; size -= 2) { ctx.font = `900 ${size}px Montserrat`; if (ctx.measureText(ln.join(' ')).width <= 960) break; }
+  const sp = ctx.measureText(' ').width, widths = ln.map(w => ctx.measureText(w).width), full = widths.reduce((x, y) => x + y, 0) + sp * (ln.length - 1); let x = FW / 2 - full / 2; const y = SUBY(1);
+  ln.forEach((w, k) => { const on = a0 + k === cur && u >= lead; ctx.textAlign = 'left'; ctx.shadowColor = 'rgba(3,3,14,0.9)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 4; ctx.strokeStyle = C_INK; ctx.lineWidth = 14; ctx.strokeText(w, x, y); ctx.shadowColor = 'transparent'; ctx.fillStyle = on ? C_GOLD : C_IVORY; ctx.fillText(w, x, y); x += widths[k] + sp; });
   ctx.restore();
 }
 // sentence start times (relative to shot start), found from the pauses in the voice envelope

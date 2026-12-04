@@ -1,12 +1,12 @@
 import { useQueryClient } from "@tanstack/react-query";
-import { ArrowRight, RefreshCw } from "lucide-react";
+import { RefreshCw } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { Button, Card, Empty, ErrorNote, SectionTitle, Spinner, StageBadge, fmtDate } from "../components/ui";
+import { Button, Card, Empty, ErrorNote, SectionTitle, Spinner, fmtDate } from "../components/ui";
 import { Target } from "../components/Target";
+import AnalyticsHub from "../components/AnalyticsHub";
 import { studio, useActivity, useChannels, useConnections, usePublications, useReels, useSeries } from "../lib/api";
 import type { Publication, Reel } from "../lib/types";
-import { STAGES, type Stage } from "../lib/types";
 import { CHANNEL } from "../lib/channel";
 
 export default function Dashboard() {
@@ -18,28 +18,23 @@ export default function Dashboard() {
   if (reels.isLoading) return <Spinner label="Loading the studio…" />;
   if (reels.error) return <ErrorNote error={reels.error} />;
   const all = reels.data ?? [];
-  const count = (s: Stage) => all.filter((r) => r.stage === s).length;
-  const made = all.filter((r) => !["idea", "researching", "scripted", "voiced"].includes(r.stage));
-  const needsReview = all.filter((r) => r.stage === "review" && !r.reviewed);
-  const toPost = all.filter((r) => ["review", "approved"].includes(r.stage) && r.reviewed);
-  const inProd = all.filter((r) => ["researching", "scripted", "voiced", "rendered"].includes(r.stage));
-  const posted = (p: string) => (pubs.data ?? []).filter((x) => x.platform === p && x.state === "posted").length;
-  const nextUp = all.filter((r) => r.stage === "idea").slice(0, 5);
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-8">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="min-w-0">
           <div className="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold-deep sm:text-xs sm:tracking-[0.25em] dark:text-gold">{CHANNEL.series.name} · {CHANNEL.series.book}, {CHANNEL.series.edition}</div>
-          <h1 className="mt-1 font-display text-3xl font-extrabold tracking-wide sm:text-4xl">Today in the studio</h1>
+          <h1 className="mt-1 font-display text-3xl font-extrabold tracking-wide sm:text-4xl">Analytics</h1>
         </div>
         <div className="flex min-w-0 flex-wrap gap-2 font-mono text-xs text-ink-soft dark:text-parchment/60">
           {(ch.data ?? []).map((c) => <a key={c.platform} href={c.url ?? "#"} target="_blank" rel="noreferrer" className="rounded-full border border-parchment-deep px-3 py-1 hover:border-gold dark:border-night-700">{c.platform} {c.handle}</a>)}
         </div>
       </div>
 
+      <AnalyticsHub reels={all} pubs={pubs.data ?? []} />
       <Results reels={all} pubs={pubs.data ?? []} />
       <SlokaTest reels={all} pubs={pubs.data ?? []} />
+      <SlokaTest reels={all} pubs={pubs.data ?? []} exKey="short40" title="SHORT40 test: ≤ 40 s vs full length" fmtLabel={(f) => (f === "short40" ? "≤ 40 s short" : "Full length (60–120 s)")} marks={[5, 15]} />
 
       {conn.data && (conn.data.providers.instagram?.connected || conn.data.providers.youtube?.connected) && (
         <div className="grid gap-2 sm:grid-cols-2">
@@ -47,42 +42,8 @@ export default function Dashboard() {
           <Target platform="youtube" providers={conn.data.providers} className="border border-parchment-deep dark:border-night-700" />
         </div>
       )}
-      <div className="grid grid-cols-2 gap-3 md:grid-cols-5">
-        {[["Reels made", made.length], ["In production", inProd.length], ["Waiting for your check", needsReview.length], ["On Instagram", posted("instagram")], ["On YouTube", posted("youtube")]].map(([l, v]) => (
-          <Card key={l as string} className="!p-4"><div className="tabular text-3xl font-bold">{v}</div><div className="mt-1 text-xs font-semibold uppercase tracking-wider text-ink-soft dark:text-parchment/60">{l}</div></Card>
-        ))}
-      </div>
-
-      <div className="grid gap-6 lg:grid-cols-2">
-        <Card>
-          <SectionTitle>Needs you</SectionTitle>
-          {needsReview.length + toPost.length === 0 ? <Empty>Nothing waiting. New reels land here when they're rendered.</Empty> : (
-            <ul className="grid gap-2">
-              {needsReview.map((r) => <Row key={r.id} code={r.code} title={r.title} note="Check the citations, then approve" stage={r.stage} />)}
-              {toPost.map((r) => <Row key={r.id} code={r.code} title={r.title} note="Reviewed · ready to post" stage={r.stage} />)}
-            </ul>
-          )}
-        </Card>
-        <Card>
-          <SectionTitle right={<Link to="/plan" className="text-sm font-semibold text-gold-deep hover:underline dark:text-gold">Full plan →</Link>}>Coming up next</SectionTitle>
-          <ul className="grid gap-2">{inProd.map((r) => <Row key={r.id} code={r.code} title={r.title} note={r.source_ref ?? ""} stage={r.stage} />)}{nextUp.map((r) => <Row key={r.id} code={r.code} title={r.title} note={r.source_ref ?? ""} stage={r.stage} />)}</ul>
-        </Card>
-      </div>
-
+      <details className="group rounded-2xl bg-white/[.02] ring-1 ring-white/5"><summary className="cursor-pointer list-none p-4 text-sm font-bold uppercase tracking-[0.16em] text-parchment/70">Recent activity</summary><div className="px-4 pb-4">
       <Card>
-        <SectionTitle>Pipeline</SectionTitle>
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-8">
-          {STAGES.map((s) => (
-            <Link key={s.key} to={`/reels?stage=${s.key}`} className="rounded-xl border border-parchment-deep p-3 hover:border-gold dark:border-night-700">
-              <div className="tabular text-2xl font-bold">{count(s.key)}</div>
-              <div className="text-xs font-semibold uppercase tracking-wider text-ink-soft dark:text-parchment/60">{s.label}</div>
-            </Link>
-          ))}
-        </div>
-      </Card>
-
-      <Card>
-        <SectionTitle>Recent activity</SectionTitle>
         {act.isLoading ? <Spinner size="sm" /> : (act.data ?? []).length === 0 ? <Empty>No activity yet.</Empty> : (
           <ul className="divide-y divide-parchment-deep text-sm dark:divide-night-700">
             {(act.data ?? []).map((a) => (
@@ -94,21 +55,11 @@ export default function Dashboard() {
           </ul>
         )}
       </Card>
+      </div></details>
     </div>
   );
 }
 
-const Row = ({ code, title, note, stage }: { code: string; title: string; note: string; stage: Stage }) => (
-  <li>
-    <Link to={`/reels/${code}`} className="flex items-center justify-between gap-3 rounded-xl border border-parchment-deep p-3 hover:border-gold dark:border-night-700">
-      <div className="min-w-0">
-        <div className="flex items-center gap-2"><span className="font-mono text-xs text-gold-deep dark:text-gold">{code}</span><span className="truncate font-semibold">{title}</span></div>
-        <div className="truncate text-xs text-ink-soft dark:text-parchment/60">{note}</div>
-      </div>
-      <div className="flex shrink-0 items-center gap-2"><StageBadge stage={stage} /><ArrowRight size={16} className="text-ink-soft" /></div>
-    </Link>
-  </li>
-);
 
 // How each posted reel is doing, per platform. A04–A06 are the trial: short cut (~55 s), question title,
 // question caption + auto first comment. Compare them with A01–A03 (full length).
@@ -162,9 +113,10 @@ function Results({ reels, pubs }: { reels: Reel[]; pubs: Publication[] }) {
 
 // Owner's A/B test (series.json → experiments.sloka_position): opening śloka (shot 2) vs a half-verse "proof" over the story after the first reveal.
 // Retention comes from YouTube Analytics (Refresh stats; needs "Reconnect YouTube" once for the analytics permission).
-function SlokaTest({ reels, pubs }: { reels: Reel[]; pubs: Publication[] }) {
+function SlokaTest({ reels, pubs, exKey = "sloka_position", title = "Śloka format test", fmtLabel = (f: string) => (f === "proof" ? "Half-verse after the reveal" : "Opening śloka"), marks = [5, 20] }: { reels: Reel[]; pubs: Publication[]; exKey?: string; title?: string; fmtLabel?: (f: string) => string; marks?: number[] }) {
   const series = useSeries();
-  const ex = ((series.data?.[0]?.config as Record<string, unknown> | undefined)?.experiments as Record<string, { test_reels?: Record<string, string>; question?: string }> | undefined)?.sloka_position;
+  const cfg = (series.data ?? []).map((x) => (x.config as Record<string, unknown> | undefined)?.experiments as Record<string, { test_reels?: Record<string, string>; question?: string }> | undefined).find((e) => e?.[exKey]);
+  const ex = cfg?.[exKey];
   if (!ex?.test_reels) return null;
   type St = { views?: number; avg_view_pct?: number; avg_view_s?: number; retention?: [number, number, number][]; analytics_error?: string };
   const at = (r: Reel, st: St | undefined, sec: number) => { const L = r.length_s ?? 0; if (!st?.retention?.length || !L) return null; const row = st.retention.find((x) => x[0] >= sec / L) ?? st.retention[st.retention.length - 1]; return Math.round(row[1] * 100); };
@@ -172,19 +124,18 @@ function SlokaTest({ reels, pubs }: { reels: Reel[]; pubs: Publication[] }) {
   const err = rows.find((x) => x.st?.analytics_error)?.st?.analytics_error;
   return (
     <Card>
-      <SectionTitle>Śloka format test</SectionTitle>
+      <SectionTitle>{title}</SectionTitle>
       <p className="-mt-2 mb-3 text-sm text-ink-soft dark:text-parchment/60">{ex.question} Post them alternating, then compare at 48 h.</p>
       {err && <p className="mb-3 rounded-xl bg-amber-100 p-2 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-300">Retention needs one more YouTube permission: Settings → Connections → Reconnect YouTube. ({err})</p>}
       <div className="overflow-x-auto"><table className="w-full min-w-[520px] text-sm">
-        <thead className="text-left text-xs uppercase tracking-wider text-ink-soft dark:text-parchment/60"><tr><th className="p-2">Reel</th><th className="p-2">Format</th><th className="p-2 text-right">YT views</th><th className="p-2 text-right">Avg % viewed</th><th className="p-2 text-right">Watching at 0:05</th><th className="p-2 text-right">at 0:20</th></tr></thead>
+        <thead className="text-left text-xs uppercase tracking-wider text-ink-soft dark:text-parchment/60"><tr><th className="p-2">Reel</th><th className="p-2">Format</th><th className="p-2 text-right">YT views</th><th className="p-2 text-right">Avg % viewed</th>{marks.map((m, k) => <th key={m} className="p-2 text-right">{k ? "at" : "Watching at"} 0:{String(m).padStart(2, "0")}</th>)}</tr></thead>
         <tbody className="tabular">{rows.map(({ code, fmt, r, st, posted }) => (
           <tr key={code} className="border-t border-parchment-deep dark:border-night-700">
             <td className="p-2">{r ? <Link to={`/reels/${code}`} className="font-semibold hover:underline"><span className="mr-1.5 font-mono text-xs">{code}</span>{r.title}</Link> : code}</td>
-            <td className="p-2">{fmt === "proof" ? "Half-verse after the reveal" : "Opening śloka"}</td>
+            <td className="p-2">{fmtLabel(fmt)}</td>
             <td className="p-2 text-right">{posted ? (st?.views ?? "–") : "not posted"}</td>
             <td className="p-2 text-right">{st?.avg_view_pct != null ? `${Math.round(st.avg_view_pct)}%` : "–"}</td>
-            <td className="p-2 text-right">{r && at(r, st, 5) != null ? `${at(r, st, 5)}%` : "–"}</td>
-            <td className="p-2 text-right">{r && at(r, st, 20) != null ? `${at(r, st, 20)}%` : "–"}</td>
+            {marks.map((m) => <td key={m} className="p-2 text-right">{r && at(r, st, m) != null ? `${at(r, st, m)}%` : "–"}</td>)}
           </tr>))}</tbody>
       </table></div>
     </Card>

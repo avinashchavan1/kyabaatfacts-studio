@@ -83,9 +83,7 @@ function endCard(ctx, u, p, sh, t, post) {
     const w = 300 * ease(u, 0.5, 1.0); c.fillStyle = rgba(C_IVORY, 0.85); c.fillRect(540 - w, 528, w * 2, 3);
     if (SERIES.series_name) { const q = ease(u, 0.3, 0.8); text(c, SERIES.series_name + ' SERIES', 540, 210, { size: 34, font: 'Montserrat', weight: 800, color: C_IVORY, ls: 8, alpha: q, stroke: 6 }); c.fillStyle = rgba(C_GOLD, 0.8 * q); c.fillRect(380, 232, 320, 3); }
     text(c, SERIES.tagline, 540, 598, { size: 39, font: 'Montserrat', weight: 600, italic: true, color: C_IVORY, alpha: ease(u, 0.6, 1.1), stroke: 6 });
-    const b = backOut(map(u, 0.9, 1.35)); if (b > 0) { const pu = 1 + Math.sin(u * 5) * 0.025; c.save(); c.translate(540, 1560); c.scale(b * pu, b * pu); c.shadowColor = 'rgba(0,0,0,0.6)'; c.shadowBlur = 26; c.shadowOffsetY = 8; const label = CTA.button, fsz = label.length > 7 ? 50 : 56; c.font = `800 ${fsz}px Montserrat`; c.letterSpacing = '7px'; const tw = c.measureText(label).width, bw = Math.max(460, tw + 200), x0 = -bw / 2;
-      c.fillStyle = C_RED; c.beginPath(); c.roundRect(x0, -62, bw, 124, 62); c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = C_GOLD; c.lineWidth = 5; c.stroke();
-      c.fillStyle = C_IVORY; c.fillRect(x0 + 40, -5, 44, 10); c.fillRect(x0 + 57, -22, 10, 44); text(c, label, x0 + 104 + tw / 2, fsz * 0.36, { size: fsz, font: 'Montserrat', weight: 800, color: C_IVORY, ls: 7, shadow: 0 }); c.restore(); }
+    ctaButton(c, u, 0.9);
     const handles = CTA.handles_line || SERIES.handles_line;
     if (handles) [].concat(handles).forEach((l, i) => text(c, l, 540, 1680 + i * 44, { size: 30, font: 'Montserrat', weight: 700, color: C_IVORY, ls: 2, alpha: ease(u, 1.1, 1.6), stroke: 5 }));
   };
@@ -152,6 +150,7 @@ function slokaSource(ctx, u, p, sh, t, post, S) {
 // Quote card for a later source's exact words (Ramcharitmanas, Chalisa...). u = seconds since the quote started.
 // Q = { source: 'LATER RETELLING', ref: 'CHAPTER 101.3', lines: [2 Devanagari lines], translit, en, enAt (s, when the translation appears) }
 function quoteCard(ctx, u, sh, t, post, Q) {
+  if (typeof TL !== 'undefined' && TL.short) return quoteBand(ctx, u, sh, t, post, Q);   // SHORT40: characters stay on screen, the verse is a slim band
   const bg = ensureScene('ms', buildManuscript), cam = { z: lerp(1.03, 1.1, Math.min(1, u / 8)), y: 10 };
   drawLayer(ctx, cam, bg.bg); withCam(ctx, cam, 0.8, c => { glow(c, 540, 700, 560, '#ffd890', 0.12); flame(c, bg.lamp[0], bg.lamp[1], 26, t, 3); });
   ctx.fillStyle = rgba('#05061a', 0.45); ctx.fillRect(0, 0, W, H);
@@ -162,5 +161,47 @@ function quoteCard(ctx, u, sh, t, post, Q) {
       tl.forEach((l, i) => textFit(c, l + (i < tl.length - 1 ? ',' : ''), 540, 790 + i * 44 - (tl.length - 1) * 10, { size: 33, font: 'Montserrat', weight: 600, color: C_IVORY, alpha: 0.85 * q1, stroke: 5 }, 960)); }
     const at = Q.enAt || 3.5, q2 = ease(u, at, at + 0.45); if (q2 > 0) { const w = Q.en.split(' '), h = Math.ceil(w.length / 2);
       [w.slice(0, h).join(' '), w.slice(h).join(' ')].forEach((l, i) => textFit(c, l, 540, 905 + i * 60, { size: 44, font: 'Montserrat', weight: 800, color: C_IVORY, alpha: q2, stroke: 6, shadow: 20 }, 960)); }
+  };
+}
+
+// the FOLLOW / SUBSCRIBE button (CTA.button follows the platform), popping in at `at` seconds into the shot, centred at y
+function ctaButton(c, u, at = 0.9, y = 1560) {
+  const b = backOut(map(u, at, at + 0.45)); if (b > 0) { const pu = 1 + Math.sin(u * 5) * 0.025; c.save(); c.translate(540, y); c.scale(b * pu, b * pu); c.shadowColor = 'rgba(0,0,0,0.6)'; c.shadowBlur = 26; c.shadowOffsetY = 8; const label = CTA.button, fsz = label.length > 7 ? 50 : 56; c.font = `800 ${fsz}px Montserrat`; c.letterSpacing = '7px'; const tw = c.measureText(label).width, bw = Math.max(460, tw + 200), x0 = -bw / 2;
+      c.fillStyle = C_RED; c.beginPath(); c.roundRect(x0, -62, bw, 124, 62); c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = C_GOLD; c.lineWidth = 5; c.stroke();
+      c.fillStyle = C_IVORY; c.fillRect(x0 + 40, -5, 44, 10); c.fillRect(x0 + 57, -22, 10, 44); text(c, label, x0 + 104 + tw / 2, fsz * 0.36, { size: fsz, font: 'Montserrat', weight: 800, color: C_IVORY, ls: 7, shadow: 0 }); c.restore(); }
+}
+// SHORT40 ending (owner, Dec 3 2026): no end card; the last story shot keeps playing (frozen at its end) under the FOLLOW / SUBSCRIBE button
+function ctaOverArt(ctx, u, p, sh, t, post, prev) {
+  if (prev && SHOTS[prev.id]) { SHOTS[prev.id](ctx, prev.dur - 0.05, 0.999, prev, t, post); }
+  ctx.fillStyle = rgba('#05061a', 0.25 * ease(u, 0, 0.4)); ctx.fillRect(0, 0, W, H);
+  const lp = ease(u, sh.dur - 1.05, sh.dur - 0.05);   // loop: a full second of dissolve into the opening frame   // loop: the last half-second dissolves into the hook's opening art, so a replay is seamless
+  let hookUi = null;
+  if (lp > 0 && TL.shots[0] && SHOTS[TL.shots[0].id]) { if (!ctaOverArt.buf) ctaOverArt.buf = mk(W, H); const b = ctaOverArt.buf.getContext('2d'); b.setTransform(1, 0, 0, 1, 0, 0); b.globalAlpha = 1; b.fillStyle = '#05060f'; b.fillRect(0, 0, W, H);
+    const fp = {}; SHOTS[TL.shots[0].id](b, 0.0, 0, TL.shots[0], t, fp); hookUi = fp.ui; ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = lp; ctx.drawImage(ctaOverArt.buf, 0, 0); ctx.restore(); }
+  const prevUi = post.ui; post.ui = c => { if (prevUi && u < 0.3) prevUi(c); if (hookUi && lp > 0) { window.UI_ALPHA = lp; try { hookUi(c); } finally { window.UI_ALPHA = 1; } } // owner, Dec 4 2026: the button shows ~1 s only, ending as the narrator says FOLLOW / SUBSCRIBE
+    const said = (sh.vStart - sh.start) + (sh.speech || 0), on0 = Math.max(0.05, said - 1.0), on1 = said + 0.1;
+    const a = (1 - ease(u, on1 - 0.15, on1)) * (1 - ease(lp, 0.75, 1));   // gone before the loop's last frame (= the hook's first frame)
+    if (u >= on0 && u <= on1 && a > 0) { c.save(); c.globalAlpha *= a; ctaButton(c, u, on0, 1180); const handles = CTA.handles_line || SERIES.handles_line; if (handles) [].concat(handles).forEach((l, i) => text(c, l, 540, 1300 + i * 44, { size: 30, font: 'Montserrat', weight: 700, color: C_IVORY, ls: 2, alpha: ease(u, on0 + 0.1, on0 + 0.35) * a, stroke: 5 })); c.restore(); } };
+}
+
+// SHORT40 verse band (owner, Dec 3 2026: "too many verses on screen ... video full of characters"): the previous story shot keeps
+// playing behind, and for ~4 s a slim band near the bottom carries ONE Devanagari line + the reference. Full verse: description + pinned comment.
+function quoteBand(ctx, u, sh, t, post, Q) {
+  const i = TL.shots.findIndex(x => x.id === sh.id); let prev = null;
+  for (let k = i - 1; k >= 0; k--) { if (!TL.shots[k].quote && SHOTS[TL.shots[k].id]) { prev = TL.shots[k]; break; } }
+  const bd = (TL.backdrop || {})[String(sh.id)]; if (bd && SHOTS[bd]) prev = { id: bd, dur: 0.05, start: 0, vStart: 0, speech: 0, env: [], sent: [0], en: '' };
+  if (prev && !quoteBand.busy) { quoteBand.busy = true; try { SHOTS[prev.id](ctx, bd ? 1.5 + u : Math.max(0, prev.dur - 0.05) + u * 0.25, bd ? 0.5 : 0.999, prev, t, {}); } finally { quoteBand.busy = false; } } else { ctx.fillStyle = '#0a0814'; ctx.fillRect(0, 0, W, H); }
+  post.isBand = true; post.ui = bandUI(u, sh, Q);
+}
+
+
+// the SHORT40 verse band itself (one Devanagari line + the reference, ~4 s near the bottom); used by quoteBand and, in a short,
+// by main.js for any shot whose script carries a "quote" but draws its own scene
+function bandUI(u, sh, Q) { return c => {
+    const a = Math.min(ease(u, 0.15, 0.45), 1 - ease(u, Math.min(sh.dur - 0.3, 4.4), Math.min(sh.dur, 4.8))); if (a <= 0) return;
+    const y0 = 1560, h = 150; c.save(); c.globalAlpha = a; const g = c.createLinearGradient(0, y0, 0, y0 + h); g.addColorStop(0, 'rgba(5,6,22,0.0)'); g.addColorStop(0.18, 'rgba(5,6,22,0.78)'); g.addColorStop(1, 'rgba(5,6,22,0.86)');
+    c.fillStyle = g; c.fillRect(0, y0, W, h); c.fillStyle = rgba(C_GOLD, 0.8); c.fillRect(140, y0 + 26, W - 280, 2); c.restore();
+    textFit(c, (Q.band || Q.lines[0] || '').replace(/\s*[।॥|]+\s*$/, ''), 540, y0 + 84, { size: 50, font: 'Mukta', weight: 700, color: C_GOLD, alpha: a, stroke: 6, shadow: 16 }, 960);
+    text(c, (Q.source + ' · ' + Q.ref.split(' · ')[0]).toUpperCase(), 540, y0 + 128, { size: 26, font: 'Montserrat', weight: 800, color: C_IVORY, ls: 4, alpha: a, stroke: 4, shadow: 10 });
   };
 }
