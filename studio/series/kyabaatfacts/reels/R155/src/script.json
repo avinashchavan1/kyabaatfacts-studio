@@ -1,0 +1,233 @@
+{
+ "reel": "R155",
+ "title": "Ek shabd baar-baar bolo, ajeeb lagne lagta hai (semantic satiation)",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Semantic satiation) · Discover",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Semantic satiation) · Discover",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Dimaag Ka Khel",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Semantic satiation: repetition causes a word or phrase to temporarily lose meaning so it is perceived as meaningless sounds; long staring at a word does the same",
+   "ref": "Wikipedia (Semantic satiation); Discover",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Semantic_satiation",
+    "https://www.discovermagazine.com/words-seem-to-lose-their-meaning-when-we-repeat-them-over-and-over-why-42889"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Leon Jakobovits James coined the term in his 1962 doctoral dissertation at McGill University",
+   "ref": "Wikipedia (Semantic satiation); The Scientist",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Semantic_satiation",
+    "https://www.the-scientist.com/why-does-repeating-a-word-make-it-lose-its-meaning-74116"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "One explanation: neurons linking a word's sound to its meaning fatigue with repeated firing (reactive inhibition)",
+   "ref": "Discover; The Scientist",
+   "sources": [
+    "https://www.discovermagazine.com/words-seem-to-lose-their-meaning-when-we-repeat-them-over-and-over-why-42889",
+    "https://www.the-scientist.com/why-does-repeating-a-word-make-it-lose-its-meaning-74116"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The effect is temporary",
+   "ref": "Wikipedia (Semantic satiation); Discover",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Semantic_satiation",
+    "https://www.discovermagazine.com/words-seem-to-lose-their-meaning-when-we-repeat-them-over-and-over-why-42889"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एक शब्द बार-बार बोलो, और वो अजीब लगने लगता है! उसका मतलब, जैसे ग़ायब हो जाता है!",
+   "en": "Say one word again and again, and it starts to sound weird! Its meaning seems to vanish.",
+   "units": [
+    "[excited] एक शब्द बार-बार बोलो, और वो अजीब लगने लगता है!",
+    "[amazed] उसका मतलब, जैसे ग़ायब हो जाता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "EK SHABD BAAR-BAAR BOLO",
+     null
+    ],
+    [
+     "MATLAB GAAYAB!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ट्राई करो: चम्मच, चम्मच, चम्मच, चम्मच, चम्मच, चम्मच... अजीब लगा ना?",
+   "en": "Try it: spoon, spoon, spoon, spoon, spoon, spoon... Feels strange, right?",
+   "units": [
+    "[playfully] ट्राई करो: चम्मच, चम्मच, चम्मच, चम्मच, चम्मच, चम्मच...",
+    "[laughs] अजीब लगा ना?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "इसका एक नाम है: सिमैंटिक सेटिएशन. ये नाम, साइकोलॉजिस्ट लियोन जैकोबोविट्स जेम्स ने, उन्नीस सौ बासठ में दिया, कनाडा की मैकगिल यूनिवर्सिटी में.",
+   "en": "This has a name: semantic satiation. Psychologist Leon Jakobovits James coined the term in 1962, at McGill University in Canada.",
+   "units": [
+    "[curious] इसका एक नाम है: सिमैंटिक सेटिएशन.",
+    "[curious] ये नाम, साइकोलॉजिस्ट लियोन जैकोबोविट्स जेम्स ने, उन्नीस सौ बासठ में दिया, कनाडा की मैकगिल यूनिवर्सिटी में."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Semantic satiation) · The Scientist"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "शब्द दोहराने से, वो थोड़ी देर के लिए, अपना मतलब खो देता है, और बस आवाज़ें सुनाई देती हैं. किसी लिखे शब्द को, देर तक घूरने से भी, यही होता है! क्या बात है!",
+   "en": "Repeating a word makes it temporarily lose its meaning, and you hear just sounds. Even staring at a written word for long can do it! Kya baat hai!",
+   "units": [
+    "[curious] शब्द दोहराने से, वो थोड़ी देर के लिए, अपना मतलब खो देता है, और बस आवाज़ें सुनाई देती हैं.",
+    "[amazed] किसी लिखे शब्द को, देर तक घूरने से भी, यही होता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Semantic satiation) · Discover",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "क्यों होता है? एक एक्सप्लेनेशन ये है: दिमाग़ के जो सेल्स, शब्द की आवाज़ को उसके मतलब से जोड़ते हैं, बार-बार फ़ायर होकर, थक जाते हैं.",
+   "en": "Why? One explanation: the brain cells linking the word's sound to its meaning get tired from firing again and again.",
+   "units": [
+    "[curious] क्यों होता है? एक एक्सप्लेनेशन ये है:",
+    "[thoughtfully] दिमाग़ के जो सेल्स, शब्द की आवाज़ को उसके मतलब से जोड़ते हैं, बार-बार फ़ायर होकर, थक जाते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Discover · The Scientist"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "घबराओ मत, ये कुछ देर का है. थोड़ा रुको, और मतलब वापस आ जाता है.",
+   "en": "Don't worry, it's temporary. Rest for a bit, and the meaning comes right back.",
+   "units": [
+    "[warmly] घबराओ मत, ये कुछ देर का है.",
+    "[gently] थोड़ा रुको, और मतलब वापस आ जाता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Semantic satiation) · Discover"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई शब्द अजीब लगे... देखना, कहीं तुमने उसे बार-बार तो नहीं बोला!",
+   "en": "So next time a word sounds weird... check if you said it again and again!",
+   "units": [
+    "[playfully] तो अगली बार कोई शब्द अजीब लगे...",
+    "[excited] देखना, कहीं तुमने उसे बार-बार तो नहीं बोला!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक शब्द बार-बार बोलो, और वो अजीब लगने लगता है!",
+   "en": "Repeat a word and it sounds weird!",
+   "card": [
+    "EK SHABD BAAR-BAAR BOLO",
+    "MATLAB GAAYAB!"
+   ]
+  },
+  {
+   "hi": "[playfully] चम्मच, चम्मच, चम्मच... अजीब लगा? इसका एक नाम है!",
+   "en": "Spoon, spoon, spoon... weird? It has a name!",
+   "card": [
+    "CHAMMACH x30",
+    "AJEEB LAGA?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "EK SHABD BAAR-BAAR BOLO",
+  "stamp": "MATLAB GAAYAB!",
+  "line": "Semantic satiation",
+  "badge": "DIMAAG KA KHEL",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Quirky brain-game underscore: a looping, slightly hypnotic plucked motif that repeats and subtly detunes to feel strange under the setup, a bright 'aha' chime-and-synth lift at the 'it loses its meaning' reveal around 25 seconds, a soft sleepy dip for the tired brain cells, then a bouncy playful groove for the loop. No vocals."
+ },
+ "avoid": [
+  "presenting one mechanism as proven",
+  "medical/therapy claims"
+ ],
+ "verify_note": "Semantic satiation = temporary loss of meaning from repetition or staring; term coined by Leon Jakobovits James, 1962, McGill; neural-fatigue explanation framed as one explanation; temporary (Wikipedia, Discover, The Scientist).",
+ "caption": "Ek shabd baar-baar bolo, aur woh ajeeb lagne lagta hai! Uska matlab jaise gaayab ho jaata hai 🧠\n\nTry karo: chammach, chammach, chammach... Ajeeb laga na? Iska naam hai semantic satiation. Yeh naam psychologist Leon Jakobovits James ne 1962 mein McGill University mein diya. Shabd dohraane se woh thodi der ke liye apna matlab kho deta hai aur bas aawaazein sunaai deti hain. Likhe shabd ko der tak ghoorne se bhi! Ek explanation: dimaag ke jo cells aawaaz ko matlab se jodte hain, woh thak jaate hain. Ghabraao mat, yeh kuch der ka hai.\n\nSources: Wikipedia, Discover, The Scientist.\n\nComment karo: tumne kaunsa shabd try kiya? 👇",
+ "youtube_title": "Ek Shabd Baar-Baar Bolo... Matlab Gaayab! 🧠 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kaunsa shabd try kiya? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DimaagKaKhel",
+  "#SemanticSatiation",
+  "#Brain",
+  "#Psychology",
+  "#HindiFacts"
+ ],
+ "media": []
+}

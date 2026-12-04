@@ -148,7 +148,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R152 | Scinde Dawk: Asia ka pehla postage stamp (1852) | Bharat Ka Pehla | to prepare |
 | R153 | Iceland mein machhar nahi the... phir 2025 mein mil gaye! | Ajeeb Duniya | to prepare |
 | R154 | Rasgulla kiska? Bengal vs Odisha | Khaane Ka Itihaas | to prepare |
-| R155 | Ek shabd baar-baar bolo, ajeeb lagne lagta hai (semantic satiation) | Dimaag Ka Khel | to prepare |
+| R155 | Ek shabd baar-baar bolo, ajeeb lagne lagta hai (semantic satiation) | Dimaag Ka Khel | **prepared** (no photos: drawn art) |
 | R156 | Agar tum Mars par jao toh tumhara wazan kitna hoga? | Agar Aisa Ho Toh? | to prepare |
 | R157 | 'I'm not a robot' tick se computer kaise pehchanta hai? | Tech Ka Jaadu | to prepare |
 | R158 | Duniya ke sabse lambe railway platforms mein: Hubballi, 1,507 m | Duniya Ke Record | to prepare |
