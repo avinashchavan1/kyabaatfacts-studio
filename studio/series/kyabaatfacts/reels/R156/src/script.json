@@ -1,0 +1,260 @@
+{
+ "reel": "R156",
+ "title": "Agar tum Mars par jao toh tumhara wazan kitna hoga?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Mars) · NASA JPL · Wikipedia (Mass versus weight) · Wikipedia (Moon)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Mars) · NASA JPL · Wikipedia (Mass versus weight)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Agar Aisa Ho Toh?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Mars has about half Earth's diameter and about 11% of Earth's mass",
+   "ref": "Wikipedia (Mars); NASA Mars Fact Sheet",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mars",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Mars surface gravity is about 38% of Earth's (3.72 m/s^2)",
+   "ref": "NASA JPL; Wikipedia (Gravity of Mars)",
+   "sources": [
+    "https://www.jpl.nasa.gov/news/press_kits/insight/launch/facts/mars-at-a-glance",
+    "https://en.wikipedia.org/wiki/Gravity_of_Mars"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A person weighing 100 on Earth would weigh about 38 on Mars (so 60 kg-weight reads about 23)",
+   "ref": "NASA JPL; Caltech IPAC Cool Cosmos",
+   "sources": [
+    "https://www.jpl.nasa.gov/news/press_kits/insight/launch/facts/mars-at-a-glance",
+    "https://coolcosmos.ipac.caltech.edu/ask/73-how-strong-is-the-gravity-on-mars"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Weight is less on Mars but mass stays the same",
+   "ref": "Wikipedia (Mass versus weight); NASA Glenn",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mass_versus_weight",
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/mars"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The Moon's surface gravity is about one-sixth of Earth's and about half that of Mars",
+   "ref": "Wikipedia (Moon); NASA",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moon",
+    "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "अगर तुम मंगल ग्रह पर जाओ, तो वज़न की मशीन... तुम्हारा सिर्फ़ अड़तीस परसेंट वज़न दिखाएगी!",
+   "en": "If you went to Mars, the scale would show only about 38 percent of your weight!",
+   "units": [
+    "[excited] अगर तुम मंगल ग्रह पर जाओ, तो वज़न की मशीन...",
+    "[amazed] तुम्हारा सिर्फ़ अड़तीस परसेंट वज़न दिखाएगी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "MARS PAR WAZAN?",
+     null
+    ],
+    [
+     "SIRF 38%!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "मंगल, धरती से काफ़ी छोटा है: चौड़ाई में लगभग आधा, और भार में, धरती का सिर्फ़ ग्यारह परसेंट. इसलिए उसका खिंचाव, कमज़ोर है.",
+   "en": "Mars is much smaller than Earth: about half as wide, with only about 11 percent of Earth's mass. So its pull is weaker.",
+   "units": [
+    "[curious] मंगल, धरती से काफ़ी छोटा है: चौड़ाई में लगभग आधा, और भार में, धरती का सिर्फ़ ग्यारह परसेंट.",
+    "[curious] इसलिए उसका खिंचाव, कमज़ोर है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Mars) · NASA"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "असल में वज़न, ये है कि ग्रह तुम्हें कितनी ज़ोर से नीचे खींचता है. और मंगल पर गुरुत्वाकर्षण, धरती का लगभग अड़तीस परसेंट है!",
+   "en": "Your weight is really how hard a planet pulls you down. On Mars, gravity is about 38 percent of Earth's.",
+   "units": [
+    "[curious] असल में वज़न, ये है कि ग्रह तुम्हें कितनी ज़ोर से नीचे खींचता है.",
+    "[excited] और मंगल पर गुरुत्वाकर्षण, धरती का लगभग अड़तीस परसेंट है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "NASA JPL · Wikipedia (Gravity of Mars)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "तो अगर धरती पर, मशीन साठ किलो दिखाती है... तो मंगल पर, सिर्फ़ लगभग तेईस किलो दिखाएगी! क्या बात है!",
+   "en": "So if your Earth scale says 60 kilos, a scale on Mars would show only about 23! Kya baat hai!",
+   "units": [
+    "[curious] तो अगर धरती पर, मशीन साठ किलो दिखाती है...",
+    "[amazed] तो मंगल पर, सिर्फ़ लगभग तेईस किलो दिखाएगी!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "NASA JPL · Caltech IPAC Cool Cosmos",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर तुम्हारा शरीर, ज़रा भी नहीं बदला! तुम्हारा मास, बिल्कुल वही रहता है. बस खिंचाव कम है.",
+   "en": "But your body hasn't changed! Your mass stays exactly the same. Only the pull is weaker.",
+   "units": [
+    "[laughs] पर तुम्हारा शरीर, ज़रा भी नहीं बदला!",
+    "[serious] तुम्हारा मास, बिल्कुल वही रहता है. बस खिंचाव कम है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Mass versus weight) · NASA Glenn"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और चाँद पर? वहाँ गुरुत्वाकर्षण, धरती का लगभग छठा हिस्सा है, यानी मंगल का भी लगभग आधा!",
+   "en": "And the Moon? Its gravity is about one-sixth of Earth's, roughly half of Mars. So Mars is the middle ground!",
+   "units": [
+    "[curious] और चाँद पर?",
+    "[excited] वहाँ गुरुत्वाकर्षण, धरती का लगभग छठा हिस्सा है, यानी मंगल का भी लगभग आधा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Moon) · NASA"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो वज़न जल्दी कम करना है? मंगल चले जाओ... पर पेट, साथ ही जाएगा!",
+   "en": "So want to lose weight fast? Go to Mars... but your belly comes along too!",
+   "units": [
+    "[playfully] तो वज़न जल्दी कम करना है? मंगल चले जाओ...",
+    "[laughs] पर पेट, साथ ही जाएगा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] अगर तुम मंगल ग्रह पर जाओ, तो मशीन, तुम्हारा सिर्फ़ अड़तीस परसेंट वज़न दिखाएगी!",
+   "en": "On Mars the scale shows just 38%!",
+   "card": [
+    "MARS PAR WAZAN?",
+    "SIRF 38%!"
+   ]
+  },
+  {
+   "hi": "[curious] साठ किलो का इंसान, मंगल पर, सिर्फ़ तेईस किलो!",
+   "en": "60 kg on Earth, about 23 on Mars!",
+   "card": [
+    "60 KG",
+    "MARS PAR ~23!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "MARS PAR WAZAN?",
+  "stamp": "SIRF 38%!",
+  "line": "60 kg becomes ~23",
+  "badge": "AGAR AISA HO TOH?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Airy space underscore: floaty synth pads, soft pulsing arpeggios and light weightless chimes with a curious tension under the setup, a bright cosmic swell with a comic 'boing' accent at the '60 kilos becomes 23' reveal around 25 seconds, a gentle wonder moment for the Moon comparison, then a bouncy upbeat groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'you lose weight' as body change (mass is the same)",
+  "jump-height numbers"
+ ],
+ "verify_note": "Mars ~half Earth's width, ~11% mass; gravity ~38% (3.72 m/s^2); 60 kg-weight reads ~23 on Mars; mass unchanged; Moon ~1/6 of Earth, ~half of Mars (Wikipedia, NASA JPL, NSSDC, Cool Cosmos, NASA Glenn).",
+ "caption": "Agar tum Mangal grah par jao, toh wazan ki machine tumhaara sirf 38% wazan dikhaayegi! 🔴\n\nMangal dharti se kaafi chhota hai: chaudaai mein lagbhag aadha aur bhaar mein sirf 11%. Isliye uska khinchaav kamzor hai, gravity dharti ka lagbhag 38%. Toh dharti par machine 60 kilo dikhaati hai, toh Mangal par sirf lagbhag 23! Par shareer zara bhi nahi badla: mass wahi rehta hai, bas khinchaav kam hai. Aur chaand par gravity dharti ka lagbhag chhatha hissa hai.\n\nSources: NASA JPL, NASA Mars Fact Sheet, Caltech IPAC Cool Cosmos, Wikipedia (Mars, Gravity of Mars, Moon, Mass versus weight).\nPhotos: NASA (public domain).\n\nComment karo: tumhaara Mangal waala wazan kitna hoga? 👇",
+ "youtube_title": "Mars Par Tumhaara Wazan Kitna Hoga? 🔴 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhaara Mars waala wazan kitna? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AgarAisaHoToh",
+  "#Mars",
+  "#Space",
+  "#Gravity",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_globe.jpg",
+   "what": "Valles Marineris hemisphere of Mars (Viking Orbiter mosaic)",
+   "source": "https://images.nasa.gov/details/PIA00003",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_surface.jpg",
+   "what": "Rocky ground and mesas on lower Mount Sharp, Mars (Curiosity rover) (cropped)",
+   "source": "https://images.nasa.gov/details/PIA20842",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 6
+  }
+ ]
+}
