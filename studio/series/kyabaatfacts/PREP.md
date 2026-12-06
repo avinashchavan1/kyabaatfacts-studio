@@ -143,7 +143,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R147 | Heera aur pencil ka graphite: dono sirf carbon! | Science Wala Sach | **prepared** |
 | R148 | ₹10 ke sikke: kai design, sab asli! | Paise Ki Kahani | **prepared** (no photos: drawn art) |
 | R149 | 'OK' kahan se aaya? | Shabdon Ki Kahani | **prepared** (no photos: drawn art) |
-| R150 | Seahorse: jahan papa bachche paida karte hain | Samundar Ke Raaz | to prepare |
+| R150 | Seahorse: jahan papa bachche paida karte hain | Samundar Ke Raaz | **prepared** |
 | R151 | Googol: 1 ke baad 100 zero - aur Google ka naam | Numbers Ka Jaadu | **prepared** (no photos: drawn art) |
 | R152 | Scinde Dawk: Asia ka pehla postage stamp (1852) | Bharat Ka Pehla | to prepare |
 | R153 | Iceland mein machhar nahi the... phir 2025 mein mil gaye! | Ajeeb Duniya | to prepare |

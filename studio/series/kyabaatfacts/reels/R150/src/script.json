@@ -1,0 +1,269 @@
+{
+ "reel": "R150",
+ "title": "Seahorse: jahan papa bachche paida karte hain",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Seahorse) · Wikipedia (Syngnathidae)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Seahorse) · Wikipedia (Syngnathidae)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Samundar Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Male seahorses have a brood pouch on the front (ventral) side of the tail",
+   "ref": "Wikipedia (Seahorse); NOAA",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seahorse",
+    "https://oceanservice.noaa.gov/facts/seahorse.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "After courtship, the female deposits eggs into the male's pouch, where they are fertilised",
+   "ref": "Wikipedia (Seahorse); Britannica",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seahorse",
+    "https://www.britannica.com/story/do-male-seahorses-give-birth"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The male carries the young for about 9-45 days depending on species (NOAA: usually 2-4 weeks), supplying oxygen and nutrients",
+   "ref": "Wikipedia (Seahorse); NOAA",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seahorse",
+    "https://oceanservice.noaa.gov/facts/seahorse.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The male expels the young with muscular contractions; usually 100-1,000 young (as few as 5, up to 2,500)",
+   "ref": "Wikipedia (Seahorse); NOAA",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seahorse",
+    "https://oceanservice.noaa.gov/facts/seahorse.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In the seahorse family (Syngnathidae), males carry the eggs: seadragons on the tail, pipefish in a pouch or on the body",
+   "ref": "Wikipedia (Syngnathidae); Britannica",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Syngnathidae",
+    "https://www.britannica.com/story/do-male-seahorses-give-birth"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Fewer than 0.5% of newborn seahorses survive to adulthood",
+   "ref": "Wikipedia (Seahorse); NOAA",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Seahorse",
+    "https://oceanservice.noaa.gov/facts/seahorse.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "सीहॉर्स की दुनिया में, प्रेग्नेंट होते हैं पापा! और बच्चों को जन्म भी, पापा ही देते हैं!",
+   "en": "In the seahorse world, it's the dad who gets pregnant! And he gives birth too.",
+   "units": [
+    "[excited] सीहॉर्स की दुनिया में, प्रेग्नेंट होते हैं पापा!",
+    "[amazed] और बच्चों को जन्म भी, पापा ही देते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "SEAHORSE MEIN",
+     null
+    ],
+    [
+     "PAPA PREGNANT!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "नर सीहॉर्स की पूँछ के आगे, एक ख़ास थैली होती है. इसे कहते हैं, ब्रूड पाउच.",
+   "en": "The male seahorse has a special pouch on the front of his tail, called a brood pouch.",
+   "units": [
+    "[curious] नर सीहॉर्स की पूँछ के आगे, एक ख़ास थैली होती है.",
+    "[curious] इसे कहते हैं, ब्रूड पाउच."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Seahorse) · NOAA"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "एक प्यारे से डांस के बाद, मादा अपने अंडे, नर की थैली में डाल देती है. और अंडे, उसी थैली के अंदर फ़र्टिलाइज़ होते हैं.",
+   "en": "After a courtship dance, the female puts her eggs into the male's pouch, and they are fertilised inside it.",
+   "units": [
+    "[warmly] एक प्यारे से डांस के बाद, मादा अपने अंडे, नर की थैली में डाल देती है.",
+    "[curious] और अंडे, उसी थैली के अंदर फ़र्टिलाइज़ होते हैं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Seahorse) · Britannica"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "पापा इन्हें कुछ हफ़्ते, अपने अंदर रखते हैं, ऑक्सीजन और खाना देते हैं. फिर मसल्स दबाकर, सैकड़ों छोटे-छोटे बच्चे बाहर छोड़ते हैं, कभी-कभी लगभग एक हज़ार! क्या बात है!",
+   "en": "Dad carries them for a few weeks, giving them oxygen and food. Then, with muscle contractions, he releases hundreds of tiny babies, sometimes about a thousand! Kya baat hai!",
+   "units": [
+    "[curious] पापा इन्हें कुछ हफ़्ते, अपने अंदर रखते हैं, ऑक्सीजन और खाना देते हैं.",
+    "[amazed] फिर मसल्स दबाकर, सैकड़ों छोटे-छोटे बच्चे बाहर छोड़ते हैं, कभी-कभी लगभग एक हज़ार!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Seahorse) · NOAA",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर समुंदर मुश्किल है: दो सौ में से, एक बच्चा भी, बड़ा नहीं हो पाता. इसीलिए पापा, इतने सारे बच्चे पैदा करते हैं!",
+   "en": "But the ocean is tough: fewer than 1 in 200 babies grow up. That's why dad has so many!",
+   "units": [
+    "[sadly] पर समुंदर मुश्किल है: दो सौ में से, एक बच्चा भी, बड़ा नहीं हो पाता.",
+    "[serious] इसीलिए पापा, इतने सारे बच्चे पैदा करते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Seahorse) · NOAA"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और सीहॉर्स अकेले नहीं हैं! इनके रिश्तेदार, पाइपफ़िश और सी ड्रैगन में भी, अंडे पापा ही संभालते हैं!",
+   "en": "And seahorses aren't alone! In their cousins, the pipefish and sea dragons, it's also the dad who carries the eggs.",
+   "units": [
+    "[excited] और सीहॉर्स अकेले नहीं हैं!",
+    "[amazed] इनके रिश्तेदार, पाइपफ़िश और सी ड्रैगन में भी, अंडे पापा ही संभालते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Syngnathidae) · Britannica"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो फ़ादर्स डे पर... सबसे बड़ा कार्ड, सीहॉर्स वाले पापा को मिलना चाहिए!",
+   "en": "So on Father's Day... the seahorse dad really deserves the biggest card!",
+   "units": [
+    "[playfully] तो फ़ादर्स डे पर...",
+    "[excited] सबसे बड़ा कार्ड, सीहॉर्स वाले पापा को मिलना चाहिए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] सीहॉर्स की दुनिया में, प्रेग्नेंट होते हैं पापा!",
+   "en": "Seahorse dads get pregnant!",
+   "card": [
+    "SEAHORSE MEIN",
+    "PAPA PREGNANT!"
+   ]
+  },
+  {
+   "hi": "[curious] एक पापा, जो एक बार में, सैकड़ों बच्चों को जन्म देता है!",
+   "en": "A dad who gives birth to hundreds!",
+   "card": [
+    "EK PAPA",
+    "SAIKDON BACHCHE!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "SEAHORSE MEIN",
+  "stamp": "PAPA PREGNANT!",
+  "line": "Dad carries the babies",
+  "badge": "SAMUNDAR KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Gentle underwater underscore: bubbly marimba, soft harp and warm pads with a curious, floating tension under the setup, a sweet sparkling swell at the 'hundreds of babies' reveal around 25 seconds, a brief tender minor moment for the survival line, then a happy bouncy groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'only animal with male pregnancy' (pipefish, sea dragons too)",
+  "exact maximum brood size"
+ ],
+ "verify_note": "Male brood pouch, female deposits eggs, fertilised in pouch, weeks of pregnancy with oxygen/nutrients, birth by contractions, 100-1000 young, <0.5% survive (Wikipedia, NOAA, Britannica).",
+ "caption": "Seahorse ki duniya mein pregnant hote hain papa! Aur bachchon ko janm bhi papa hi dete hain 🐴\n\nNar seahorse ki poonchh ke aage ek khaas thaili hoti hai: brood pouch. Ek pyaare dance ke baad maada apne ande nar ki thaili mein daal deti hai aur wahi fertilise hote hain. Papa kuch hafte unhe andar rakhte hain, oxygen aur khaana dete hain, phir saikdon chhote bachche bahar chhodte hain, kabhi lagbhag 1000! Par 200 mein se ek bhi bachcha bada nahi ho paata. Aur pipefish, sea dragon mein bhi ande papa hi sambhaalte hain!\n\nSources: Wikipedia, NOAA, Britannica.\nPhotos: Hans Hillewaert (CC BY-SA 4.0), Sylke Rohrlach (CC BY-SA 2.0) / Wikimedia Commons.\n\nComment karo: Father's Day ka card kise doge? 👇",
+ "youtube_title": "Seahorse Mein Papa Pregnant Hote Hain! 🐴 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Father's Day card kise doge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SamundarKeRaaz",
+  "#Seahorse",
+  "#Ocean",
+  "#Animals",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_seahorse.jpg",
+   "what": "Short-snouted seahorse on seaweed",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=22106851",
+   "license": "CC BY-SA 4.0",
+   "credit": "Hans Hillewaert / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_pregnant.jpg",
+   "what": "Pregnant male White's seahorse with swollen brood pouch",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=46827771",
+   "license": "CC BY-SA 2.0",
+   "credit": "Sylke Rohrlach / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
+}
