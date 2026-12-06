@@ -1,0 +1,253 @@
+{
+ "reel": "R183",
+ "title": "Plane mein kaan kyun band ho jaate hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Eustachian tube) · Wikipedia (Cabin pressurization · Mayo Clinic · Mayo Clinic (prevention)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Eustachian tube) · Wikipedia (Cabin pressurizatio",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Sharir Ka Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The middle ear is an air space connected to the nasopharynx by the Eustachian tube (about 35 mm long in adults); it normally stays collapsed and opens with swallowing to equalise pressure",
+   "ref": "Wikipedia (Eustachian tube); Mayo Clinic (Airplane ear)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Eustachian_tube",
+    "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Commercial aircraft cabins are pressurised to a cabin altitude of 8,000 ft or less; middle-ear air expands on climb and shrinks on descent",
+   "ref": "Wikipedia (Cabin pressurization; Eustachian tube)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cabin_pressurization",
+    "https://en.wikipedia.org/wiki/Eustachian_tube"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Airplane ear happens when middle-ear and cabin pressure don't match, most likely during climb and descent; swallowing or yawning opens the tube and equalises pressure",
+   "ref": "Mayo Clinic; Wikipedia (Eustachian tube)",
+   "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+    "https://en.wikipedia.org/wiki/Eustachian_tube"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Chewing gum, sucking sweets help swallowing; give babies a bottle or pacifier during takeoff and landing",
+   "ref": "Mayo Clinic (prevention); Cleveland Clinic",
+   "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+    "https://health.clevelandclinic.org/how-to-pop-your-ears/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Colds/congestion raise the risk; severe or lasting pain needs medical care",
+   "ref": "Mayo Clinic; MedlinePlus",
+   "sources": [
+    "https://www.mayoclinic.org/diseases-conditions/airplane-ear/diagnosis-treatment/drc-20351706",
+    "https://medlineplus.gov/ency/article/002077.htm"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "प्लेन में कान बंद होना, असल में, हवा के दबाव का खेल है! और इसका इलाज, बस एक घूँट, या एक उबासी है!",
+   "en": "Blocked ears on a plane are a game of air pressure! And the fix can be as simple as one swallow or a yawn.",
+   "units": [
+    "[excited] प्लेन में कान बंद होना, असल में, हवा के दबाव का खेल है!",
+    "[curious] और इसका इलाज, बस एक घूँट, या एक उबासी है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "PLANE MEIN KAAN BAND?",
+     null
+    ],
+    [
+     "HAWA KA DABAAV!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "हमारे कान के पर्दे के पीछे, हवा भरा एक छोटा कमरा है, जिसे मिडिल ईयर कहते हैं. ये कमरा, एक पतली नली से, नाक के पीछे जुड़ा है: यूस्टेशियन ट्यूब, बड़ों में, बस करीब साढ़े तीन सेंटीमीटर लंबी!",
+   "en": "Behind your eardrum is a small air-filled room called the middle ear. It's joined to the back of your nose by a thin tube, the Eustachian tube, only about 3.5 cm long in adults!",
+   "units": [
+    "[curious] हमारे कान के पर्दे के पीछे, हवा भरा एक छोटा कमरा है, जिसे मिडिल ईयर कहते हैं.",
+    "[curious] ये कमरा, एक पतली नली से, नाक के पीछे जुड़ा है: यूस्टेशियन ट्यूब, बड़ों में, बस करीब साढ़े तीन सेंटीमीटर लंबी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Eustachian tube) · Mayo Clinic"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "प्लेन ऊपर जाता है, तो केबिन में हवा का दबाव कम होता है: केबिन को, करीब आठ हज़ार फ़ुट की ऊँचाई तक के दबाव पर रखा जाता है. तो कान के अंदर की हवा फैलती है, और नीचे आते समय, सिकुड़ती है!",
+   "en": "As the plane climbs, cabin air pressure drops: airliner cabins are kept at the pressure of up to about 8,000 feet. So the air inside your ear expands, and on the way down it shrinks!",
+   "units": [
+    "[curious] प्लेन ऊपर जाता है, तो केबिन में हवा का दबाव कम होता है: केबिन को, करीब आठ हज़ार फ़ुट की ऊँचाई तक के दबाव पर रखा जाता है.",
+    "[surprised] तो कान के अंदर की हवा फैलती है, और नीचे आते समय, सिकुड़ती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Cabin pressurization · Eustachian tube)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "जब अंदर और बाहर का दबाव, बराबर नहीं होता, तो पर्दा खिंचता है, और कान बंद लगते हैं. पर निगलने या उबासी लेने से, ये नली खुलती है, दबाव बराबर होता है, और कान, पॉप करके खुल जाते हैं! क्या बात है!",
+   "en": "When the pressure inside and outside don't match, the eardrum gets stretched and your ears feel blocked. But swallowing or yawning opens that tube, the pressure evens out, and your ears pop open! Kya baat hai!",
+   "units": [
+    "[curious] जब अंदर और बाहर का दबाव, बराबर नहीं होता, तो पर्दा खिंचता है, और कान बंद लगते हैं.",
+    "[amazed] पर निगलने या उबासी लेने से, ये नली खुलती है, दबाव बराबर होता है, और कान, पॉप करके खुल जाते हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Mayo Clinic · Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ये सबसे ज़्यादा होता है, उड़ान के बाद ऊपर जाते समय, और उतरते समय. इसलिए च्युइंग गम चबाओ, टॉफ़ी चूसो, या पानी पियो. छोटे बच्चों को, बोतल या चुसनी दो!",
+   "en": "It's most likely during the climb after takeoff and the descent for landing. So chew gum, suck a sweet or sip water. For babies, a bottle or pacifier helps!",
+   "units": [
+    "[curious] ये सबसे ज़्यादा होता है, उड़ान के बाद ऊपर जाते समय, और उतरते समय.",
+    "[playfully] इसलिए च्युइंग गम चबाओ, टॉफ़ी चूसो, या पानी पियो. छोटे बच्चों को, बोतल या चुसनी दो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Mayo Clinic"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "सर्दी-ज़ुकाम में, ये नली आसानी से नहीं खुलती, तो दर्द ज़्यादा हो सकता है. दर्द ज़्यादा हो, या ठीक न हो, तो डॉक्टर को ज़रूर दिखाओ.",
+   "en": "With a cold or blocked nose, the tube may not open easily, so it can hurt more. If the pain is bad or doesn't go away, see a doctor.",
+   "units": [
+    "[serious] सर्दी-ज़ुकाम में, ये नली आसानी से नहीं खुलती, तो दर्द ज़्यादा हो सकता है.",
+    "[gently] दर्द ज़्यादा हो, या ठीक न हो, तो डॉक्टर को ज़रूर दिखाओ."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Mayo Clinic · MedlinePlus"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार, प्लेन में कान बंद हों... याद रखना, ये हवा का दबाव है: एक घूँट लो, और पॉप!",
+   "en": "So next time your ears block on a plane... remember, it's air pressure. Take a sip, and pop!",
+   "units": [
+    "[playfully] तो अगली बार, प्लेन में कान बंद हों...",
+    "[excited] याद रखना, ये हवा का दबाव है: एक घूँट लो, और पॉप!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] प्लेन में कान बंद होना, असल में, हवा के दबाव का खेल है!",
+   "en": "Blocked ears on a plane = air pressure!",
+   "card": [
+    "PLANE MEIN KAAN BAND?",
+    "HAWA KA DABAAV!"
+   ]
+  },
+  {
+   "hi": "[curious] बस एक घूँट, और प्लेन में बंद कान, पॉप करके खुल जाते हैं! क्यों?",
+   "en": "One sip and your ears pop. Why?",
+   "card": [
+    "EK GHOONT...",
+    "AUR KAAN POP!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "PLANE MEIN KAAN BAND?",
+  "stamp": "HAWA KA DABAAV!",
+  "line": "Why your ears pop",
+  "badge": "SHARIR KA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Light airy travel underscore: soft jet-hum pad, gentle plucked guitar and a muffled 'underwater' filter feel under the setup as the ears block, then the filter opens with a bright 'pop' and a cheerful lift at the 'ears pop open' reveal around 30 seconds, then a breezy upbeat groove for the loop ending. No vocals."
+ },
+ "avoid": [
+  "medicine/decongestant advice",
+  "airline names or logos",
+  "'ears can burst' scare claims"
+ ],
+ "verify_note": "Middle ear + Eustachian tube (~35 mm), cabin altitude ≤8,000 ft, pressure mismatch on climb/descent, swallowing/yawning equalises, gum/sweets/bottle tips, colds raise risk (Wikipedia, Mayo Clinic, Cleveland Clinic, MedlinePlus).",
+ "caption": "Plane mein kaan band hona asal mein hawa ke dabaav ka khel hai! Ilaaj: bas ek ghoont ya ek ubaasi ✈️\n\nKaan ke parde ke peechhe hawa bhara ek chhota kamra hai (middle ear), jo kareeb 3.5 cm ki nali (Eustachian tube) se naak ke peechhe juda hai. Plane oopar jaata hai toh cabin ka dabaav kam hota hai (kareeb 8,000 feet jitna), kaan ki hawa phailti hai, aur utarte samay sikudti hai. Nigalne ya ubaasi lene se nali khulti hai aur kaan pop! Tips: chewing gum, toffee, paani; bachchon ko bottle ya chusni. Dard zyaada ho toh doctor ko dikhao.\n\nSources: Wikipedia, Mayo Clinic, Cleveland Clinic, MedlinePlus.\nPhoto: Wikimedia Commons (credit on screen).\n\nComment karo: tumhare kaan plane mein band hote hain? 👇",
+ "youtube_title": "Plane Mein Kaan Band Kyun Hote Hain? ✈️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhare kaan band hote hain? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SharirKaSach",
+  "#AirplaneEar",
+  "#Travel",
+  "#HealthFacts",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_clouds.jpg",
+   "what": "View from a plane above scattered clouds (cropped: no wing markings)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=61916059",
+   "license": "CC0",
+   "credit": "Harry Knight harryknight / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
+}
