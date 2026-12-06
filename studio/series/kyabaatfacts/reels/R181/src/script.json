@@ -1,0 +1,261 @@
+{
+ "reel": "R181",
+ "title": "Bread toast karne par brown kyun hoti hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Maillard reaction · Wikipedia (Maillard reaction) · Wikipedia (Toast)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Maillard reaction · Wikipedia (Maillard reaction)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Aisa Kyun?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Toast browns because of the Maillard reaction between amino acids and reducing sugars, forming melanoidins and hundreds of flavour compounds",
+   "ref": "Wikipedia (Maillard reaction; Toast); Chemistry World",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maillard_reaction",
+    "https://en.wikipedia.org/wiki/Toast_(food)",
+    "https://www.chemistryworld.com/features/the-marvellous-maillard-reaction/3009723.article"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Named after French chemist Louis Camille Maillard, who described it in 1912; it also browns bread crusts, biscuits and roasted peanuts",
+   "ref": "Wikipedia (Maillard reaction); Science Focus",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maillard_reaction",
+    "https://www.sciencefocus.com/science/what-is-the-maillard-reaction"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The reaction proceeds rapidly from about 140 to 165 C; boiled/steamed food does not brown because water stays near 100 C",
+   "ref": "Wikipedia (Maillard reaction); Science Focus",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maillard_reaction",
+    "https://www.sciencefocus.com/science/what-is-the-maillard-reaction"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Darker toast has more acrylamide; the UK Food Standards Agency advises aiming for a golden yellow colour or lighter (human cancer risk not proven)",
+   "ref": "Wikipedia (Toast); UK Food Standards Agency",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Toast_(food)",
+    "https://www.food.gov.uk/safety-hygiene/acrylamide"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "टोस्ट का भूरा होना, सिर्फ़ जलना नहीं, एक केमिकल रिएक्शन है! और यही रिएक्शन, उसे इतना टेस्टी बनाता है!",
+   "en": "Toast turning brown isn't just burning, it's a chemical reaction! And that same reaction makes it so tasty.",
+   "units": [
+    "[excited] टोस्ट का भूरा होना, सिर्फ़ जलना नहीं, एक केमिकल रिएक्शन है!",
+    "[amazed] और यही रिएक्शन, उसे इतना टेस्टी बनाता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "TOAST BROWN KYUN?",
+     null
+    ],
+    [
+     "EK CHEMICAL REACTION!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ब्रेड में होते हैं, प्रोटीन के छोटे टुकड़े, यानी अमीनो एसिड, और शक्कर. जब टोस्टर की गर्मी से, ब्रेड की सतह सूखकर, बहुत गर्म हो जाती है...",
+   "en": "Bread has tiny protein building blocks, called amino acids, and sugars. When the toaster's heat dries the surface and makes it very hot...",
+   "units": [
+    "[curious] ब्रेड में होते हैं, प्रोटीन के छोटे टुकड़े, यानी अमीनो एसिड, और शक्कर.",
+    "[curious] जब टोस्टर की गर्मी से, ब्रेड की सतह सूखकर, बहुत गर्म हो जाती है..."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Maillard reaction · Toast)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "तो ये दोनों मिलकर, नए भूरे कंपाउंड बनाते हैं! इसे कहते हैं, मायार्ड रिएक्शन, और इससे सैकड़ों नए स्वाद और ख़ुशबू बनती हैं! क्या बात है!",
+   "en": "...the two join up and make new brown compounds! It's called the Maillard reaction, and it creates hundreds of new flavours and smells! Kya baat hai!",
+   "units": [
+    "[excited] तो ये दोनों मिलकर, नए भूरे कंपाउंड बनाते हैं!",
+    "[amazed] इसे कहते हैं, मायार्ड रिएक्शन, और इससे सैकड़ों नए स्वाद और ख़ुशबू बनती हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Chemistry World",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "ये नाम है, फ़्रांस के केमिस्ट, लुई कैमिल मायार्ड पर, जिन्होंने इसे उन्नीस सौ बारह में बताया. यही रिएक्शन, ब्रेड की पपड़ी, बिस्किट, और भुनी मूंगफली को भी, भूरा और टेस्टी बनाता है!",
+   "en": "It's named after French chemist Louis Camille Maillard, who described it in 1912. The same reaction browns bread crusts, biscuits and roasted peanuts!",
+   "units": [
+    "[curious] ये नाम है, फ़्रांस के केमिस्ट, लुई कैमिल मायार्ड पर, जिन्होंने इसे उन्नीस सौ बारह में बताया.",
+    "[impressed] यही रिएक्शन, ब्रेड की पपड़ी, बिस्किट, और भुनी मूंगफली को भी, भूरा और टेस्टी बनाता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Science Focus"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ये तेज़ी से होता है, करीब एक सौ चालीस से एक सौ पैंसठ डिग्री पर. इसलिए उबली हुई चीज़ें, भूरी नहीं होतीं: उबलता पानी, सौ डिग्री से ज़्यादा गर्म होता ही नहीं!",
+   "en": "It runs fast at about 140 to 165 degrees Celsius. That's why boiled bread never turns brown: boiling water can't get much hotter than 100 degrees!",
+   "units": [
+    "[curious] ये तेज़ी से होता है, करीब एक सौ चालीस से एक सौ पैंसठ डिग्री पर.",
+    "[surprised] इसलिए उबली हुई चीज़ें, भूरी नहीं होतीं: उबलता पानी, सौ डिग्री से ज़्यादा गर्म होता ही नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Science Focus"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "पर टोस्ट को ज़्यादा काला मत करना: जितना गहरा, उतना ज़्यादा एक्रिलामाइड नाम का केमिकल. ब्रिटेन की फ़ूड स्टैंडर्ड्स एजेंसी कहती है: सुनहरा रंग, काफ़ी है!",
+   "en": "But don't make it too dark: darker toast has more of a chemical called acrylamide. The UK's Food Standards Agency says: aim for golden!",
+   "units": [
+    "[serious] पर टोस्ट को ज़्यादा काला मत करना: जितना गहरा, उतना ज़्यादा एक्रिलामाइड नाम का केमिकल.",
+    "[gently] ब्रिटेन की फ़ूड स्टैंडर्ड्स एजेंसी कहती है: सुनहरा रंग, काफ़ी है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Toast) · UK Food Standards Agency"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार टोस्ट भूरा हो... समझ जाना, ये जलना नहीं, मायार्ड रिएक्शन है!",
+   "en": "So next time your toast turns brown... remember, it's not burning, it's the Maillard reaction!",
+   "units": [
+    "[playfully] तो अगली बार टोस्ट भूरा हो...",
+    "[excited] समझ जाना, ये जलना नहीं, मायार्ड रिएक्शन है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] टोस्ट का भूरा होना, सिर्फ़ जलना नहीं, एक केमिकल रिएक्शन है!",
+   "en": "Brown toast is a chemical reaction!",
+   "card": [
+    "TOAST BROWN KYUN?",
+    "EK CHEMICAL REACTION!"
+   ]
+  },
+  {
+   "hi": "[curious] उबली हुई ब्रेड, कभी भूरी क्यों नहीं होती?",
+   "en": "Why doesn't boiled bread ever turn brown?",
+   "card": [
+    "UBLI BREAD",
+    "BHOORI KYUN NAHI?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "TOAST BROWN KYUN?",
+  "stamp": "EK CHEMICAL REACTION!",
+  "line": "The Maillard reaction",
+  "badge": "AISA KYUN?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Warm breakfast-kitchen underscore: playful pizzicato strings, a ticking toaster-timer rhythm and soft marimba in a curious mood under the setup, a bright 'pop!' and a sparkling brass lift at the 'Maillard reaction' reveal around 20 seconds, then a cosy bouncy groove for the loop ending. No vocals."
+ },
+ "avoid": [
+  "'toast causes cancer'",
+  "naming brands of bread or toasters",
+  "caramelisation = Maillard (they're different)"
+ ],
+ "verify_note": "Maillard reaction (amino acids + sugars → brown melanoidins, hundreds of flavours), Maillard 1912, fast at ~140-165 C so boiled food doesn't brown, darker toast = more acrylamide and FSA advises golden (Wikipedia, Chemistry World, Science Focus, UK FSA).",
+ "caption": "Toast ka bhoora hona sirf jalna nahi, ek chemical reaction hai! Aur yahi use itna tasty banaata hai 🍞\n\nBread mein amino acids aur shakkar hote hain. Toaster ki garmi se satah sookh kar bahut garam hoti hai, toh dono milkar naye bhoore compounds banaate hain: Maillard reaction! Isse saikdon naye swaad aur khushboo bante hain. Naam French chemist Louis Camille Maillard par hai (1912). Yeh kareeb 140-165°C par tez hota hai, isliye ubli cheezein bhoori nahi hotin. Tip: zyaada kaala mat karo, UK Food Standards Agency kehti hai sunehra kaafi hai.\n\nSources: Wikipedia, Chemistry World, Science Focus, UK Food Standards Agency.\nPhotos: Wikimedia Commons (credits on screen).\n\nComment karo: tumhe halka toast pasand hai ya kadak? 👇",
+ "youtube_title": "Toast Brown Kyun Hota Hai? 🍞 Maillard Reaction | Kya Baat Facts #Shorts",
+ "comment_prompt": "Halka toast ya kadak? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AisaKyun",
+  "#Toast",
+  "#FoodScience",
+  "#Chemistry",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_toast.jpg",
+   "what": "Slices of toast",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=463494",
+   "license": "CC BY-SA 3.0",
+   "credit": "Rainer Z ... / Wikimedia Commons",
+   "shot": 3
+  },
+  {
+   "file": "src/proof_indian.jpg",
+   "what": "Toasted bread in West Bengal, India",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=121134293",
+   "license": "CC BY-SA 4.0",
+   "credit": "Billjones94 / Wikimedia Commons",
+   "shot": 7
+  },
+  {
+   "file": "src/proof_crust.jpg",
+   "what": "Loaf of bread with a brown crust",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=92636750",
+   "license": "CC BY-SA 4.0",
+   "credit": "FranHogan / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
+}
