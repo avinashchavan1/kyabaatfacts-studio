@@ -43,7 +43,7 @@ Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwa
 | R014 | Akbar padh-likh nahi sakte the, phir bhi itna bada empire kaise chalaya? | R | Itihaas Ke Raaz |  | Week 3 · Tue |
 | R015 | Agar dharti ghoomna band kar de toh? | R | Agar Aisa Ho Toh? |  | Turn 1 · what if - answer only from published science (NASA, physicists) |
 | R016 | Kauwe tumhara chehra yaad rakhte hain | R | Jaanwaron Ki Duniya |  | Turn 1 |
-| R017 | Chand Baori: 13 manzil neeche, 3,500 seedhiyan | R | Desh Ke Ajoobe |  | Turn 1 · derived from L01 (cut from the long video, not made separately) |
+| R017 | Chand Baori: 13 manzil neeche, 3,500 seedhiyan | R | Desh Ke Ajoobe |  | Turn 1 · derived from L01 (cut from the long video, not made separately) · derived from L01: posts after L01 is recorded (R022 takes its slot) |
 | R018 | Bijli ek jagah do baar nahi girti? | M | Myth or Fact? |  | Turn 1 · Myth |
 | R019 | UPI payment 2 second mein kaise pahunch jaata hai? | R | Tech Ka Jaadu |  | Turn 1 |
 | R020 | Hichki kyun aati hai? | R | Sharir Ka Sach |  | Turn 1 |

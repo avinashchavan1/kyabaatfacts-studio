@@ -176,7 +176,7 @@
    "hi": "अच्छी ख़बर? धरती रुकने वाली नहीं. हर सौ साल में दिन बस दो मिलीसेकंड से भी कम लंबा होता है. तो अगली बार कोई बोले, काश दुनिया रुक जाए... बोलना: रुकी, तो हवा उड़ा ले जाएगी!",
    "en": "Good news? Earth isn't stopping. Every 100 years the day grows by less than 2 milliseconds. So next time someone says 'I wish the world would stop'... say: if it did, the wind would blow us away!",
    "units": [
-    "[relieved] अच्छी ख़बर? धरती रुकने वाली नहीं. हर सौ साल में दिन बस दो मिलीसेकंड से भी कम लंबा होता है.",
+    "[warmly] अच्छी ख़बर? धरती रुकने वाली नहीं. हर सौ साल में दिन बस दो मिलीसेकंड से भी कम लंबा होता है.",
     "[playfully] तो अगली बार कोई बोले, काश दुनिया रुक जाए... बोलना: रुकी, तो हवा उड़ा ले जाएगी!"
    ],
    "lead": 0.15,
