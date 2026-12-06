@@ -1,0 +1,221 @@
+{
+ "reel": "R175",
+ "title": "Sapne zyaadatar bhool kyun jaate hain?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Rapid eye movement sleep · Wikipedia (Dream) · Wikipedia (Rapid eye movement sleep)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Rapid eye movement sleep · Wikipedia (Dream) · Wi",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Dimaag Ka Khel",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Sleep cycles (REM and non-REM) last about 90 minutes in adults; dreams are linked to REM sleep",
+   "ref": "Wikipedia (Rapid eye movement sleep; Dream)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep",
+    "https://en.wikipedia.org/wiki/Dream"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Adults report remembering around two dreams per week on average",
+   "ref": "Wikipedia (Dream); Journal of Sleep Research (2015)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dream",
+    "https://doi.org/10.1111/jsr.12323"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "REM sleep has a nearly complete absence of norepinephrine (noradrenaline); experiences of REM sleep are not transferred to permanent memory due to this absence (a leading explanation, not the whole story)",
+   "ref": "Wikipedia (Rapid eye movement sleep); Live Science",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep",
+    "https://www.livescience.com/62703-why-we-forget-dreams-quickly.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Dreams are usually recalled only if one wakes during or right after them; vivid, intense or unusual dreams and dream journals improve recall",
+   "ref": "Wikipedia (Dream)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dream",
+    "https://www.livescience.com/62703-why-we-forget-dreams-quickly.html"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "हम रात में, कई बार सपने देखते हैं! पर ज़्यादातर भूल जाते हैं! आख़िर क्यों?",
+   "en": "We dream several times every night, but forget most of it! Why?",
+   "units": [
+    "[excited] हम रात में, कई बार सपने देखते हैं!",
+    "[curious] पर ज़्यादातर भूल जाते हैं! आख़िर क्यों?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "ROZ RAAT SAPNE",
+     null
+    ],
+    [
+     "PAR BHOOL KYUN?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "नींद, क़रीब नब्बे मिनट के चक्करों में चलती है, और हर चक्कर में, REM नींद आती है, जब सबसे ज़्यादा सपने आते हैं. फिर भी, बड़े लोग, हफ़्ते में औसतन, सिर्फ़ दो सपने याद रख पाते हैं!",
+   "en": "Sleep runs in cycles of about 90 minutes, and each cycle has REM sleep, when vivid dreams happen. Yet adults remember only about two dreams a week!",
+   "units": [
+    "[curious] नींद, क़रीब नब्बे मिनट के चक्करों में चलती है, और हर चक्कर में, REM नींद आती है, जब सबसे ज़्यादा सपने आते हैं.",
+    "[playfully] फिर भी, बड़े लोग, हफ़्ते में औसतन, सिर्फ़ दो सपने याद रख पाते हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (REM sleep · Dream)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "इसकी एक वजह है, दिमाग़ का एक केमिकल, norepinephrine, जिसे noradrenaline भी कहते हैं. REM नींद में, ये लगभग पूरी तरह, ग़ायब हो जाता है.",
+   "en": "Part of the reason is a brain chemical, norepinephrine, also called noradrenaline. During REM sleep, it almost completely disappears.",
+   "units": [
+    "[curious] इसकी एक वजह है, दिमाग़ का एक केमिकल, norepinephrine, जिसे noradrenaline भी कहते हैं.",
+    "[serious] REM नींद में, ये लगभग पूरी तरह, ग़ायब हो जाता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (REM sleep) · Live Science"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "scientists मानते हैं, इसके बिना, सपने, पक्की memory में, save ही नहीं होते... यानी दिमाग़ सपना दिखाता है, पर record का button, दबाता ही नहीं! क्या बात है!",
+   "en": "Scientists think that without it, dreams don't get saved into long-term memory. Your brain plays the dream, but doesn't hit record! Kya baat hai!",
+   "units": [
+    "[curious] scientists मानते हैं, इसके बिना, सपने, पक्की memory में, save ही नहीं होते...",
+    "[amazed] यानी दिमाग़ सपना दिखाता है, पर record का button, दबाता ही नहीं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (REM sleep) · Live Science",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इसलिए सपना, अक्सर तभी याद रहता है, जब तुम उसके बीच में, या ठीक बाद जाग जाओ. और जो सपना अजीब हो, बहुत तेज़ हो, या जिसे तुम लिख लो, वो ज़्यादा याद रहता है!",
+   "en": "That's why you usually remember a dream only if you wake up during it or right after. And strange, intense dreams, or ones you write down, stick better!",
+   "units": [
+    "[curious] इसलिए सपना, अक्सर तभी याद रहता है, जब तुम उसके बीच में, या ठीक बाद जाग जाओ.",
+    "[excited] और जो सपना अजीब हो, बहुत तेज़ हो, या जिसे तुम लिख लो, वो ज़्यादा याद रहता है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Dream)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो कल का सपना याद रखना है? जागते ही लिख डालो, वरना भूल जाओगे!",
+   "en": "So want to remember tomorrow's dream? Write it down the moment you wake up, or you'll forget it!",
+   "units": [
+    "[playfully] तो कल का सपना याद रखना है?",
+    "[excited] जागते ही लिख डालो, वरना भूल जाओगे!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] हम रात में, कई बार सपने देखते हैं, पर ज़्यादातर भूल जाते हैं!",
+   "en": "We dream many times a night but forget most!",
+   "card": [
+    "ROZ RAAT SAPNE",
+    "PAR BHOOL KYUN?"
+   ]
+  },
+  {
+   "hi": "[curious] तुम्हारा दिमाग़, सपना दिखाता है, पर record नहीं करता!",
+   "en": "Your brain plays dreams but doesn't record them!",
+   "card": [
+    "DIMAAG SAPNA DIKHAATA HAI",
+    "RECORD NAHI KARTA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "ROZ RAAT SAPNE",
+  "stamp": "PAR BHOOL KYUN?",
+  "line": "What your brain does at night",
+  "badge": "DIMAAG KA KHEL",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Dreamy brain underscore: hazy reversed piano and soft lullaby chimes under the setup, a floaty curious pulse through the sleep-cycle and brain-chemical part, a shimmering 'hit record' lift at the 'brain plays the dream but doesn't record' reveal around 28 seconds, then a bright wake-up-alarm-flavoured playful groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'we forget 95% of dreams' (unsourced)",
+  "mouse study results stated as human fact",
+  "dream interpretation"
+ ],
+ "verify_note": "~90-min cycles, REM dreams; ~2 dreams recalled per week; norepinephrine absent in REM so REM experiences not stored (Wikipedia REM sleep, Live Science); recall if woken during/after, vivid dreams and journals help (Wikipedia Dream).",
+ "caption": "Hum raat mein kai baar sapne dekhte hain, par zyaadatar bhool jaate hain! Kyun? 💭\n\nNeend lagbhag 90 minute ke chakkaron mein chalti hai, aur har chakkar mein REM neend aati hai jab sabse zyaada sapne aate hain. Phir bhi bade log hafte mein ausatan sirf 2 sapne yaad rakhte hain! Ek vajah: REM neend mein dimaag ka chemical norepinephrine lagbhag gaayab ho jaata hai, aur scientists maante hain iske bina sapne pakki memory mein save nahi hote. Dimaag sapna dikhaata hai, par record nahi karta!\n\nSources: Wikipedia (Dream, REM sleep), Live Science, Journal of Sleep Research.\n\nComment karo: tumhe aakhri sapna kaunsa yaad hai? 👇",
+ "youtube_title": "Sapne Bhool Kyun Jaate Hain? 💭🧠 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Aakhri sapna kaunsa yaad hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DimaagKaKhel",
+  "#Dreams",
+  "#Sleep",
+  "#Brain",
+  "#HindiFacts"
+ ],
+ "media": []
+}
