@@ -1,5 +1,5 @@
 import sys; import os; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../../scripts")); from prep_reel import reel
-reel(code="R170", title="Samundar ke paani mein ghula hai karodon ton sona!", category="Samundar Ke Raaz",
+reel(code="R170", title="Samundar ke paani mein bhi sona ghula hai!", category="Samundar Ke Raaz",
  shots=[
   {"en": "There's gold dissolved in seawater! But how much? The answer will surprise you!",
    "units": ["[excited] समुंदर के पानी में, सोना घुला हुआ है!", "[curious] पर कितना? जवाब, सबको चौंका देगा!"],
@@ -24,7 +24,7 @@ reel(code="R170", title="Samundar ke paani mein ghula hai karodon ton sona!", ca
   {"claim": "Measured gold in seawater is 10-30 parts per quadrillion, three orders of magnitude below pre-1988 literature values, which suffered from contamination", "ref": "Wikipedia (Gold, 'Seawater'); Falkner & Edmond 1990", "sources": ["https://en.wikipedia.org/wiki/Gold", "https://doi.org/10.1016/0012-821X(90)90060-B"]},
   {"claim": "At 10 parts per quadrillion the oceans would hold about 15,000 tonnes of gold; NOAA: about one gram per 100 million metric tons of water (Atlantic and north Pacific), no cost-effective extraction", "ref": "Wikipedia (Gold); NOAA Ocean Service", "sources": ["https://en.wikipedia.org/wiki/Gold", "https://oceanservice.noaa.gov/facts/gold.html"]},
   {"claim": "In the 1920s Fritz Haber tried to extract gold from seawater and concluded it was uneconomic (concentration much lower than reported)", "ref": "Wikipedia (Fritz Haber; Gold)", "sources": ["https://en.wikipedia.org/wiki/Fritz_Haber", "https://en.wikipedia.org/wiki/Gold"]}],
- research="""# R170 · Samundar ke paani mein ghula hai karodon ton sona! (Samundar Ke Raaz · estimate)
+ research="""# R170 · Samundar ke paani mein bhi sona ghula hai! (Samundar Ke Raaz · estimate)
 
 Researched 4 Dec 2026. Wikipedia fetched with curl (page read); NOAA, Atlas Obscura and Geology In are blocked by this session's
 network, so they are "snippet only".

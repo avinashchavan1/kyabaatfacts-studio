@@ -196,7 +196,7 @@ Category totals: Itihaas Ke Raaz 17, Myth or Fact? 16, Desh Ke Ajoobe 14, Jaanwa
 | R167 | Purani khidkiyon ka kaanch neeche mota kyun? Kaanch behta hai? | M | Science Wala Sach |  | Turn 16 · Myth |
 | R168 | Notes par ubhre nishaan kyun? Na dekh paane waalon ke liye | R | Paise Ki Kahani |  | Turn 16 |
 | R169 | 'India' aur 'Hindustan': dono naam ek nadi se | R | Shabdon Ki Kahani |  | Turn 16 |
-| R170 | Samundar ke paani mein ghula hai karodon ton sona! | R | Samundar Ke Raaz |  | Turn 16 · estimate - say so |
+| R170 | Samundar ke paani mein bhi sona ghula hai! | R | Samundar Ke Raaz |  | Turn 16 · ~15,000 t (modern estimate), not 'karodon ton' |
 | R171 | Pi kabhi khatam kyun nahi hota? | R | Numbers Ka Jaadu |  | Turn 16 |
 | R172 | Bharat ka pehla Nobel: Rabindranath Tagore (1913) | R | Bharat Ka Pehla |  | Turn 16 |
 | R173 | Ek shehar jahan 2 mahine suraj nahi ugta (Utqiagvik) | R | Ajeeb Duniya |  | Turn 16 |

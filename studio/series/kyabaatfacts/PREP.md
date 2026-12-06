@@ -163,7 +163,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R167 | Purani khidkiyon ka kaanch neeche mota kyun? Kaanch behta hai? | Science Wala Sach | **prepared** |
 | R168 | Notes par ubhre nishaan kyun? Na dekh paane waalon ke liye | Paise Ki Kahani | **prepared** (no photos: drawn art) |
 | R169 | 'India' aur 'Hindustan': dono naam ek nadi se | Shabdon Ki Kahani | **prepared** |
-| R170 | Samundar ke paani mein ghula hai karodon ton sona! | Samundar Ke Raaz | **prepared** |
+| R170 | Samundar ke paani mein bhi sona ghula hai! | Samundar Ke Raaz | **prepared** |
 | R171 | Pi kabhi khatam kyun nahi hota? | Numbers Ka Jaadu | **prepared** (no photos: drawn art) |
 | R172 | Bharat ka pehla Nobel: Rabindranath Tagore (1913) | Bharat Ka Pehla | **prepared** |
 | R173 | Ek shehar jahan 2 mahine suraj nahi ugta (Utqiagvik) | Ajeeb Duniya | **prepared** |
