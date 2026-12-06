@@ -1,0 +1,245 @@
+{
+ "reel": "R195",
+ "title": "Gorilla saamne tha, phir bhi aadhe logon ko nahi dikha!",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia: Inattentional blindness · Psychological Science (2013) via PMC",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia: Inattentional blindness · Psychological Science (",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Dimaag Ka Khel",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "In 1999 Daniel Simons and Christopher Chabris published 'Gorillas in Our Midst' (Perception): viewers counted basketball passes by one team",
+   "ref": "Wikipedia: Inattentional blindness; Perception (1999)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inattentional_blindness",
+    "https://journals.sagepub.com/doi/10.1068/p281059"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A person in a full gorilla suit walked through the scene",
+   "ref": "Wikipedia: Inattentional blindness; Wikipedia: The Invisible Gorilla",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inattentional_blindness",
+    "https://en.wikipedia.org/wiki/The_Invisible_Gorilla"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In most groups about 50% of subjects did not report seeing the gorilla",
+   "ref": "Wikipedia: Inattentional blindness; Perception (1999)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inattentional_blindness",
+    "https://journals.sagepub.com/doi/10.1068/p281059"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Inattentional blindness: failing to perceive an unexpected object in plain sight while attention is engaged elsewhere",
+   "ref": "Wikipedia: Inattentional blindness",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Inattentional_blindness",
+    "https://www.npr.org/sections/health-shots/2013/02/11/171409656/why-even-radiologists-can-miss-a-gorilla-hiding-in-plain-sight"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Drew, Vo & Wolfe (2013): a gorilla 48 times the size of an average nodule was inserted in lung CT scans; 83% of 24 radiologists did not see it",
+   "ref": "Psychological Science (2013) via PMC; NPR",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3964612",
+    "https://www.npr.org/sections/health-shots/2013/02/11/171409656/why-even-radiologists-can-miss-a-gorilla-hiding-in-plain-sight"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एक गोरिल्ला, स्क्रीन के बीच से निकल गया, और आधे लोगों को दिखा ही नहीं! ये एक असली एक्सपेरिमेंट है!",
+   "en": "A gorilla walked right across the screen, and half the people didn't see it! This is a real experiment.",
+   "units": [
+    "[excited] एक गोरिल्ला, स्क्रीन के बीच से निकल गया, और आधे लोगों को दिखा ही नहीं!",
+    "[curious] ये एक असली एक्सपेरिमेंट है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "GORILLA SAAMNE THA...",
+     null
+    ],
+    [
+     "AADHON KO DIKHA NAHI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ निन्यानवे में, वैज्ञानिक डैनियल साइमन्स और क्रिस्टोफ़र शैब्रिस ने, लोगों को एक छोटा वीडियो दिखाया... दो टीमें बास्केटबॉल पास कर रही थीं, और कहा, एक टीम के पास गिनो.",
+   "en": "In 1999, scientists Daniel Simons and Christopher Chabris showed people a short video of two teams passing basketballs, and asked them to count the passes of one team.",
+   "units": [
+    "[curious] उन्नीस सौ निन्यानवे में, वैज्ञानिक डैनियल साइमन्स और क्रिस्टोफ़र शैब्रिस ने, लोगों को एक छोटा वीडियो दिखाया...",
+    "[curious] दो टीमें बास्केटबॉल पास कर रही थीं, और कहा, एक टीम के पास गिनो."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Inattentional blindness · Perception (1999)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "वीडियो के बीच में, एक इंसान, पूरा गोरिल्ला सूट पहनकर... सीधा खेल के बीच से, निकल गया!",
+   "en": "In the middle of the video, a person in a full gorilla suit walked right through the game.",
+   "units": [
+    "[playfully] वीडियो के बीच में, एक इंसान, पूरा गोरिल्ला सूट पहनकर...",
+    "[excited] सीधा खेल के बीच से, निकल गया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Inattentional blindness"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और ज़्यादातर ग्रुप्स में... लगभग आधे लोगों ने, गोरिल्ला को देखा ही नहीं! क्या बात है!",
+   "en": "And in most groups, about half the people did not notice the gorilla at all! Kya baat hai!",
+   "units": [
+    "[curious] और ज़्यादातर ग्रुप्स में...",
+    "[amazed] लगभग आधे लोगों ने, गोरिल्ला को देखा ही नहीं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Inattentional blindness · Perception (1999)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "इसे कहते हैं, inattentional blindness: जब ध्यान एक काम में लगा हो, तो दिमाग़, आँखों के सामने की चीज़ भी, मिस कर सकता है.",
+   "en": "This is called inattentional blindness: when your attention is busy with one task, your brain can miss something right in front of your eyes.",
+   "units": [
+    "[thoughtfully] इसे कहते हैं, inattentional blindness:",
+    "[curious] जब ध्यान एक काम में लगा हो, तो दिमाग़, आँखों के सामने की चीज़ भी, मिस कर सकता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Inattentional blindness"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "एक्सपर्ट्स भी फँस जाते हैं! दो हज़ार तेरह की एक स्टडी में, फेफड़ों के स्कैन में, एक गोरिल्ला छिपाया गया, आम गाँठ से अड़तालीस गुना बड़ा... और तिरासी प्रतिशत रेडियोलॉजिस्ट्स ने, उसे मिस कर दिया!",
+   "en": "Even experts fall for it! In a 2013 study, a gorilla 48 times bigger than a typical lung nodule was hidden in lung scans, and 83% of radiologists missed it!",
+   "units": [
+    "[surprised] एक्सपर्ट्स भी फँस जाते हैं!",
+    "[amazed] दो हज़ार तेरह की एक स्टडी में, फेफड़ों के स्कैन में, एक गोरिल्ला छिपाया गया, आम गाँठ से अड़तालीस गुना बड़ा...",
+    "[excited] और तिरासी प्रतिशत रेडियोलॉजिस्ट्स ने, उसे मिस कर दिया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Psychological Science (2013) via PMC · NPR"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार कोई कहे, अरे, सामने ही तो था... याद रखना, गोरिल्ला भी, सामने ही था!",
+   "en": "So next time someone says 'but it was right in front of you!'... remember, so was the gorilla!",
+   "units": [
+    "[playfully] तो अगली बार कोई कहे, अरे, सामने ही तो था...",
+    "[laughs] याद रखना, गोरिल्ला भी, सामने ही था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक गोरिल्ला, स्क्रीन के बीच से निकल गया, और आधे लोगों को दिखा ही नहीं!",
+   "en": "Half the people didn't see the gorilla!",
+   "card": [
+    "GORILLA SAAMNE THA...",
+    "AADHON KO DIKHA NAHI!"
+   ]
+  },
+  {
+   "hi": "[curious] तिरासी प्रतिशत डॉक्टर्स, स्कैन में छिपा गोरिल्ला, नहीं देख पाए!",
+   "en": "83% of radiologists missed a gorilla in a scan!",
+   "card": [
+    "SCAN MEIN GORILLA",
+    "83% NE MISS KIYA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "GORILLA SAAMNE THA...",
+  "stamp": "AADHON KO DIKHA NAHI!",
+  "line": "The invisible gorilla test",
+  "badge": "DIMAAG KA KHEL",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Playful brain-teaser underscore: bouncing basketball rhythm, sneaky tiptoe pizzicato and a curious ticking counter under the setup, a comic jungle-drum hint as the gorilla walks through, a bright 'gotcha' brass lift at the 'half didn't see it' reveal around 25 seconds, a tense hospital-scan pulse for the radiologist twist, then a bouncy cheeky groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'50% of everyone' (it was about half in most groups)",
+  "chest-thumping / 9-second details",
+  "showing the original video"
+ ],
+ "verify_note": "1999 Simons & Chabris gorilla study (Perception), about half missed the gorilla in most groups, inattentional blindness, 2013 radiologist study 83% missed a 48x gorilla (Wikipedia Inattentional blindness, PMC/Psychological Science, NPR).",
+ "caption": "Ek gorilla screen ke beech se nikal gaya, aur aadhe logon ko dikha hi nahi! 🦍 Yeh ek asli experiment hai.\n\n1999 mein vaigyanik Daniel Simons aur Christopher Chabris ne logon ko basketball video dikhaaya aur ek team ke passes ginne ko kaha. Beech mein ek insaan poora gorilla suit pehen ke nikal gaya, aur zyaadatar groups mein lagbhag aadhe logon ne use dekha hi nahi! Ise kehte hain inattentional blindness. Experts bhi phans jaate hain: 2013 ki ek study mein lung scan mein 48 guna bada gorilla chhipaaya gaya, aur 83% radiologists ne miss kar diya!\n\nSources: Wikipedia (Inattentional blindness), Perception (1999), Psychological Science (2013) via PMC, NPR.\n\nComment karo: tumhe gorilla dikhta? 👇",
+ "youtube_title": "Gorilla Saamne Tha, Phir Bhi Nahi Dikha! 🦍 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhe dikhta? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DimaagKaKhel",
+  "#InvisibleGorilla",
+  "#Psychology",
+  "#Brain",
+  "#HindiFacts"
+ ],
+ "media": []
+}

@@ -188,5 +188,5 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R192 | Bharat ka pehla ATM: 1987, Mumbai | Bharat Ka Pehla | to prepare |
 | R193 | Singapore mein chewing gum bechna mana hai | Ajeeb Duniya | **prepared** (no photos: drawn art) |
 | R194 | Tandoori chicken aur butter chicken: Delhi ke ek dhaabe ki kahani | Khaane Ka Itihaas | to prepare |
-| R195 | Gorilla saamne tha, phir bhi aadhe logon ko nahi dikha! | Dimaag Ka Khel | to prepare |
+| R195 | Gorilla saamne tha, phir bhi aadhe logon ko nahi dikha! | Dimaag Ka Khel | **prepared** (no photos: drawn art) |
 | R196 | Agar tum black hole mein gir jao toh? (spaghettification) | Agar Aisa Ho Toh? | to prepare |
