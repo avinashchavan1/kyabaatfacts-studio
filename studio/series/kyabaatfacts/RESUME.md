@@ -34,3 +34,4 @@ Last checkpoint: 2 Dec 2026. Status of every reel is in `PREP.md`; this file say
 - Titles in PLAN.md (all 20 categories in fair rotation; notes mark claims to frame honestly). PREP.md rows say "to prepare" until done.
 - Prepared in 5 parallel lanes of 10 (R147–156, 157–166, 167–176, 177–186, 187–196); each reel commits on its own, so any reel still "to prepare" just needs the usual steps (research/RNNN.md → prep_src/rNNN.py → shots.js → photos → check).
 - Voice: ElevenLabs 39,316/40,000 used; resets 24 Dec. Recording order after reset: L01 (≈11.9k chars, 2 takes) then the oldest prepared reels.
+- Before recording: re-read the RBI pages for R168 (RBI site blocked here; claims rest on Wikipedia). Optional 2nd photos when Commons allows: R167, R172, R173.
