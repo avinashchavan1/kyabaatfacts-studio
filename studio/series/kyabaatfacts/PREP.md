@@ -169,7 +169,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R173 | Ek shehar jahan 2 mahine suraj nahi ugta (Utqiagvik) | Ajeeb Duniya | **prepared** |
 | R174 | Idli: kya ye Indonesia se aayi? | Khaane Ka Itihaas | **prepared** |
 | R175 | Sapne zyaadatar bhool kyun jaate hain? | Dimaag Ka Khel | **prepared** (no photos: drawn art) |
-| R176 | Agar tumhe achanak Everest ki choti par pahuncha diya jaaye toh? | Agar Aisa Ho Toh? | to prepare |
+| R176 | Agar tumhe achanak Everest ki choti par pahuncha diya jaaye toh? | Agar Aisa Ho Toh? | **prepared** |
 | R177 | Phone ka 'night mode' andhere mein kaise dekhta hai? | Tech Ka Jaadu | **prepared** (no photos: drawn art) |
 | R178 | Duniya ka sabse bada cricket stadium: Ahmedabad | Duniya Ke Record | **prepared** |
 | R179 | Chand har saal 3.8 cm door ja raha hai | Antriksh | **prepared** |

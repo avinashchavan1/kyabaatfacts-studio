@@ -1,0 +1,239 @@
+{
+ "reel": "R176",
+ "title": "Agar tumhe achanak Everest ki choti par pahuncha diya jaaye toh?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Mount Everest) · Wikipedia (Death zone) · Wikipedia (Time of useful consciousness)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Mount Everest) · Wikipedia (Death zone) · Wikiped",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Agar Aisa Ho Toh?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Mount Everest's height is 8,848.86 m (2020 Nepal-China survey)",
+   "ref": "Wikipedia (Mount Everest)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Everest",
+    "https://en.wikipedia.org/wiki/Death_zone"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The partial pressure of oxygen at Everest's summit (8,849 m) is less than a third of its sea-level value",
+   "ref": "Wikipedia (Death zone)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_zone",
+    "https://en.wikipedia.org/wiki/Mount_Everest"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Time of useful consciousness at 28,000 ft (8,550 m), normal ascent: 2.5 to 3 minutes (aviation physiology table)",
+   "ref": "Wikipedia (Time of useful consciousness)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Time_of_useful_consciousness",
+    "https://en.wikipedia.org/wiki/Death_zone"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Acclimatization (more red blood cells, faster heartbeat, deeper breathing) takes days or even weeks",
+   "ref": "Wikipedia (Death zone)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_zone",
+    "https://en.wikipedia.org/wiki/Altitude_sickness"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The death zone starts around 8,000 m; an extended stay there without bottled oxygen leads to deterioration of bodily functions and death",
+   "ref": "Wikipedia (Death zone)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Death_zone",
+    "https://en.wikipedia.org/wiki/Mount_Everest"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "अगर तुम्हें अचानक, Everest की चोटी पर पहुँचा दिया जाए... तो तुम्हारे दिमाग़ के पास, साफ़ सोचने के लिए, बस दो-तीन मिनट होंगे! जानो क्यों!",
+   "en": "If you were suddenly dropped on top of Everest, your brain would have only about 2 to 3 minutes of clear thinking! Here's why!",
+   "units": [
+    "[excited] अगर तुम्हें अचानक, Everest की चोटी पर पहुँचा दिया जाए...",
+    "[intense] तो तुम्हारे दिमाग़ के पास, साफ़ सोचने के लिए, बस दो-तीन मिनट होंगे! जानो क्यों!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "ACHANAK EVEREST PAR?",
+     null
+    ],
+    [
+     "SIRF 2-3 MINUTE KA HOSH!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "Everest की ऊँचाई है, क़रीब आठ हज़ार आठ सौ उनचास मीटर. वहाँ हवा इतनी पतली है, कि oxygen का दबाव, समुंदर किनारे के, एक तिहाई से भी कम है!",
+   "en": "Everest is 8,849 metres high. Up there the air is so thin that the oxygen pressure is less than a third of what it is at sea level!",
+   "units": [
+    "[curious] Everest की ऊँचाई है, क़रीब आठ हज़ार आठ सौ उनचास मीटर.",
+    "[serious] वहाँ हवा इतनी पतली है, कि oxygen का दबाव, समुंदर किनारे के, एक तिहाई से भी कम है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Mount Everest · Death zone)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "Aviation medicine की tables के मुताबिक़, क़रीब इतनी ऊँचाई पर, बिना आदत के पहुँचे इंसान के पास... होश में, सही फ़ैसले लेने के लिए, सिर्फ़ क़रीब ढाई से तीन मिनट होते हैं! क्या बात है!",
+   "en": "Aviation medicine tables say that at about this height, a person who arrives without getting used to it has only about two and a half to three minutes of useful consciousness! Kya baat hai!",
+   "units": [
+    "[curious] Aviation medicine की tables के मुताबिक़, क़रीब इतनी ऊँचाई पर, बिना आदत के पहुँचे इंसान के पास...",
+    "[amazed] होश में, सही फ़ैसले लेने के लिए, सिर्फ़ क़रीब ढाई से तीन मिनट होते हैं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Time of useful consciousness)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "उसके बाद, उलझन, और फिर बेहोशी. तो climbers कैसे पहुँचते हैं? हफ़्तों में, धीरे-धीरे! शरीर, ज़्यादा red blood cells बनाता है, और दिल तेज़ धड़कता है. इसे कहते हैं, acclimatization.",
+   "en": "After that comes confusion, and then you can pass out. So how do climbers make it? Slowly, over weeks! The body makes more red blood cells and the heart beats faster. That's acclimatization.",
+   "units": [
+    "[serious] उसके बाद, उलझन, और फिर बेहोशी. [curious] तो climbers कैसे पहुँचते हैं? हफ़्तों में, धीरे-धीरे!",
+    "[excited] शरीर, ज़्यादा red blood cells बनाता है, और दिल तेज़ धड़कता है. इसे कहते हैं, acclimatization."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Death zone · Time of useful consciousness)"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "फिर भी, आठ हज़ार मीटर के ऊपर, Death Zone है. वहाँ बिना oxygen cylinder के, ज़्यादा देर रुको, तो शरीर, धीरे-धीरे जवाब देने लगता है.",
+   "en": "Even then, above 8,000 metres is the Death Zone: stay too long without bottled oxygen and the body starts shutting down.",
+   "units": [
+    "[serious] फिर भी, आठ हज़ार मीटर के ऊपर, Death Zone है.",
+    "[serious] वहाँ बिना oxygen cylinder के, ज़्यादा देर रुको, तो शरीर, धीरे-धीरे जवाब देने लगता है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Death zone)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो Everest की चोटी पर, अचानक नहीं... हफ़्तों में, धीरे-धीरे पहुँचो!",
+   "en": "So don't reach Everest's top suddenly... climb it slowly, over weeks!",
+   "units": [
+    "[playfully] तो Everest की चोटी पर, अचानक नहीं...",
+    "[excited] हफ़्तों में, धीरे-धीरे पहुँचो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] अगर तुम्हें अचानक, Everest की चोटी पर पहुँचा दिया जाए, तो बस दो-तीन मिनट का होश!",
+   "en": "Dropped on Everest? 2-3 minutes of clear thinking!",
+   "card": [
+    "ACHANAK EVEREST PAR?",
+    "SIRF 2-3 MINUTE KA HOSH!"
+   ]
+  },
+  {
+   "hi": "[curious] Everest की चोटी पर, oxygen, एक तिहाई से भी कम!",
+   "en": "Less than a third of the oxygen on Everest!",
+   "card": [
+    "EVEREST PAR OXYGEN",
+    "1/3 SE BHI KAM!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "ACHANAK EVEREST PAR?",
+  "stamp": "SIRF 2-3 MINUTE KA HOSH!",
+  "line": "What science says",
+  "badge": "AGAR AISA HO TOH?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "High-altitude thriller underscore: howling wind, thin icy pads and a ticking clock under the setup, tense breathless pulses as the oxygen drops, a dramatic stark hit at the 'only two and a half to three minutes' reveal around 25 seconds, a determined climbing rhythm for the acclimatization part, then an adventurous uplifting groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'you'd die instantly'",
+  "exact seconds as if precise for everyone",
+  "advice to climb without oxygen"
+ ],
+ "verify_note": "Everest 8,848.86 m; summit oxygen pressure < 1/3 of sea level; TUC 2.5-3 min at 28,000 ft; acclimatization takes days-weeks; death zone above 8,000 m (Wikipedia: Mount Everest, Death zone, Time of useful consciousness).",
+ "caption": "Agar tumhe achanak Everest ki choti par pahuncha diya jaaye, toh saaf sochne ke liye bas 2-3 minute! 🏔️\n\nEverest kareeb 8,849 metre ooncha hai, aur wahaan oxygen ka dabaav samundar kinaare ke ek tihaai se bhi kam hai. Aviation medicine ki tables ke mutaabik itni oonchaai par bina aadat ke pahunche insaan ke paas sirf kareeb 2.5 se 3 minute ka 'useful consciousness' hota hai, phir uljhan aur behoshi. Climbers hafton mein dheere-dheere acclimatize hote hain, aur 8,000 m ke upar Death Zone hai.\n\nSources: Wikipedia (Mount Everest, Death zone, Time of useful consciousness).\nPhoto: Fabien1309, public domain, Wikimedia Commons.\n\nComment karo: tum Everest chadhna chahoge? 👇",
+ "youtube_title": "Achanak Everest Ki Choti Par Pahunch Gaye Toh? 🏔️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tum Everest chadhna chahoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AgarAisaHoToh",
+  "#Everest",
+  "#Science",
+  "#WhatIf",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_everest.jpg",
+   "what": "Mount Everest's summit pyramid with Nuptse, from the Khumbu side (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=432756",
+   "license": "Public domain",
+   "credit": "Fabien1309 / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
+}
