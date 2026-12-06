@@ -1,0 +1,251 @@
+{
+ "reel": "R161",
+ "title": "Lohe ki cheez lakdi se zyada thandi kyun lagti hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Univ. of Illinois Physics (Ask the Van) · Wikipedia (Thermal effusivity) · HyperPhysics",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Univ. of Illinois Physics (Ask the Van) · Wikipedia (Thermal",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Aisa Kyun?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Objects in the same room are at the same temperature; the hand is warmer, so heat flows from the hand into the object",
+   "ref": "Univ. of Illinois Physics (Ask the Van); HyperPhysics",
+   "sources": [
+    "https://van.physics.illinois.edu/ask/listing/1829",
+    "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Skin thermoreceptors respond to the flow of heat rather than temperature, so a high-effusivity metal at room temperature feels cool",
+   "ref": "Wikipedia (Thermal effusivity); Univ. of Illinois Physics",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thermal_effusivity",
+    "https://van.physics.illinois.edu/ask/listing/1829"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Metal conducts heat away from the finger quickly; wood conducts poorly so its surface warms to near skin temperature",
+   "ref": "HyperPhysics; Univ. of Illinois Physics",
+   "sources": [
+    "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html",
+    "https://van.physics.illinois.edu/ask/listing/1829"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Thermal effusivity: iron 15.9 vs pine wood 0.36-0.66 (same units), i.e. roughly 25-40 times",
+   "ref": "Wikipedia (Thermal effusivity)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Thermal_effusivity"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "At 100 degrees C (above body temperature) steel feels hotter than wood",
+   "ref": "HyperPhysics",
+   "sources": [
+    "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html",
+    "https://van.physics.illinois.edu/ask/listing/1829"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "लोहे की चीज़, असल में लकड़ी से ठंडी नहीं होती! बस, ठंडी लगती है!",
+   "en": "Metal isn't actually colder than wood! It just feels colder!",
+   "units": [
+    "[excited] लोहे की चीज़, असल में लकड़ी से ठंडी नहीं होती!",
+    "[playfully] बस, ठंडी लगती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "LOHA THANDA NAHI,",
+     null
+    ],
+    [
+     "BAS THANDA LAGTA HAI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "एक ही कमरे में, लोहे की रॉड और लकड़ी का तख़्ता, एक ही तापमान पर होते हैं. पर तुम्हारा हाथ, कमरे से ज़्यादा गरम है. तो जो भी छुओ, हाथ की गर्मी उसमें जाने लगती है.",
+   "en": "In the same room, an iron rod and a wooden plank are at the same temperature. But your hand is warmer than the room, so heat flows from your hand into whatever you touch.",
+   "units": [
+    "[curious] एक ही कमरे में, लोहे की रॉड और लकड़ी का तख़्ता, एक ही तापमान पर होते हैं.",
+    "[curious] पर तुम्हारा हाथ, कमरे से ज़्यादा गरम है. तो जो भी छुओ, हाथ की गर्मी उसमें जाने लगती है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Univ. of Illinois Physics (Ask the Van) · HyperPhysics"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "और यहीं है खेल: तुम्हारी त्वचा, तापमान नहीं नापती. वो महसूस करती है, कि गर्मी कितनी तेज़ी से बाहर जा रही है!",
+   "en": "And here's the trick: your skin doesn't measure temperature. It feels how fast heat is leaving it.",
+   "units": [
+    "[serious] और यहीं है खेल: तुम्हारी त्वचा, तापमान नहीं नापती.",
+    "[excited] वो महसूस करती है, कि गर्मी कितनी तेज़ी से बाहर जा रही है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Thermal effusivity) · Univ. of Illinois Physics"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "लोहा, हाथ की गर्मी को, तेज़ी से खींचकर अंदर फैला देता है. लकड़ी ऐसा मुश्किल से करती है, तो उसकी सतह, जल्दी हाथ जितनी गरम हो जाती है. इसीलिए लोहा, ठंडा लगता है! क्या बात है!",
+   "en": "Metal pulls heat out of your hand fast and spreads it inside. Wood barely does, so its surface quickly warms up to your hand. That's why metal feels cold! Kya baat hai!",
+   "units": [
+    "[curious] लोहा, हाथ की गर्मी को, तेज़ी से खींचकर अंदर फैला देता है. लकड़ी ऐसा मुश्किल से करती है, तो उसकी सतह, जल्दी हाथ जितनी गरम हो जाती है.",
+    "[amazed] इसीलिए लोहा, ठंडा लगता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "HyperPhysics · Univ. of Illinois Physics",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "वैज्ञानिक इस, गर्मी खींचने की ताक़त को, थर्मल इफ्यूसिविटी कहते हैं. लोहे की, पाइन लकड़ी से, लगभग पच्चीस से चालीस गुना!",
+   "en": "Scientists measure this 'heat-pulling power' as thermal effusivity. For iron, it's roughly 25 to 40 times that of pine wood!",
+   "units": [
+    "[curious] वैज्ञानिक इस, गर्मी खींचने की ताक़त को, थर्मल इफ्यूसिविटी कहते हैं.",
+    "[amazed] लोहे की, पाइन लकड़ी से, लगभग पच्चीस से चालीस गुना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Thermal effusivity)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और गरम चीज़ों में, उल्टा हो जाता है: दोनों सौ डिग्री पर हों, तो लोहा, लकड़ी से ज़्यादा गरम लगेगा!",
+   "en": "And it flips for hot things: if both are at 100 degrees, the metal feels hotter than the wood!",
+   "units": [
+    "[surprised] और गरम चीज़ों में, उल्टा हो जाता है: दोनों सौ डिग्री पर हों, तो लोहा, लकड़ी से ज़्यादा गरम लगेगा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "HyperPhysics"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार लोहा ठंडा लगे... याद रखना, वो ठंडा नहीं, बस तुम्हारी गर्मी चुरा रहा है!",
+   "en": "So next time metal feels cold... remember, it's not cold. It's just stealing your warmth!",
+   "units": [
+    "[playfully] तो अगली बार लोहा ठंडा लगे...",
+    "[excited] याद रखना, वो ठंडा नहीं, बस तुम्हारी गर्मी चुरा रहा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] लोहे की चीज़, असल में लकड़ी से ठंडी नहीं होती!",
+   "en": "Metal isn't colder than wood!",
+   "card": [
+    "LOHA THANDA NAHI,",
+    "BAS THANDA LAGTA HAI!"
+   ]
+  },
+  {
+   "hi": "[curious] एक ही कमरे में, लोहा ठंडा और लकड़ी गरम क्यों लगती है?",
+   "en": "Same room, why does metal feel colder?",
+   "card": [
+    "EK HI KAMRA,",
+    "LOHA THANDA KYUN?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "LOHA THANDA NAHI,",
+  "stamp": "BAS THANDA LAGTA HAI!",
+  "line": "Metal vs wood: why?",
+  "badge": "AISA KYUN?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Curious science underscore: plucked strings and soft marimba with a light ticking pulse and a slightly mysterious feel under the setup, a bright 'aha' lift with shimmering bells at the 'that's why metal feels cold' reveal around 28 seconds, a quick warm-to-hot rising swell for the 100-degree twist, then a cheeky upbeat groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'metal is colder'",
+  "'heat flows N times faster' as a simple ratio",
+  "exact skin temperature"
+ ],
+ "verify_note": "Same temperature, hand warmer, skin senses heat flow, metal conducts away vs wood surface warms, effusivity iron 15.9 vs pine 0.36-0.66, reverses at 100 C (Wikipedia read; Illinois Physics, HyperPhysics snippets).",
+ "caption": "Lohe ki cheez asal mein lakdi se thandi nahi hoti! Bas thandi lagti hai 🔩🪵\n\nEk hi kamre mein loha aur lakdi ek hi taapmaan par hote hain. Par haath zyaada garam hai, toh haath ki garmi usmein jaati hai. Twacha taapmaan nahi naapti, woh mehsoos karti hai ki garmi kitni tezi se ja rahi hai. Loha garmi tezi se kheench kar andar phaila deta hai, lakdi ki satah jaldi haath jitni garam ho jaati hai. Is 'garmi kheenchne ki taaqat' (thermal effusivity) mein loha pine lakdi se lagbhag 25-40 guna! Aur 100°C par ulta: loha zyaada garam lagega.\n\nSources: Wikipedia (Thermal effusivity), University of Illinois Physics (Ask the Van), HyperPhysics.\nPhoto credit on screen (Wikimedia Commons).\n\nComment karo: sardi mein kaunsi cheez sabse thandi lagti hai? 👇",
+ "youtube_title": "Loha Lakdi Se Thanda Kyun Lagta Hai? 🔩 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Sardi mein sabse thandi kya lagti hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AisaKyun",
+  "#Physics",
+  "#Science",
+  "#Heat",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_bench.jpg",
+   "what": "A bench with a cast-iron frame and wooden slats",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=81754924",
+   "license": "CC BY-SA 4.0",
+   "credit": "Acabashi / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
+}

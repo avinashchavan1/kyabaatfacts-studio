@@ -154,7 +154,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R158 | Duniya ke sabse lambe railway platforms mein: Hubballi, 1,507 m | Duniya Ke Record | **prepared** |
 | R159 | Saturn paani mein tair sakta hai! | Antriksh | **prepared** |
 | R160 | Hummingbird ulta bhi ud sakti hai | Jaanwaron Ki Duniya | **prepared** |
-| R161 | Lohe ki cheez lakdi se zyada thandi kyun lagti hai? | Aisa Kyun? | to prepare |
+| R161 | Lohe ki cheez lakdi se zyada thandi kyun lagti hai? | Aisa Kyun? | **prepared** |
 | R162 | Pehli vaccine: Edward Jenner aur gaay ki chechak (1796) | Kisne Banaya? | to prepare |
 | R163 | Chheenk kyun aati hai? | Sharir Ka Sach | to prepare |
 | R164 | Golconda qila: neeche taali bajao, upar sunai de | Desh Ke Ajoobe | to prepare |
