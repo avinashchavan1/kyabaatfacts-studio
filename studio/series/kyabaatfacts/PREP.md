@@ -167,7 +167,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R171 | Pi kabhi khatam kyun nahi hota? | Numbers Ka Jaadu | **prepared** (no photos: drawn art) |
 | R172 | Bharat ka pehla Nobel: Rabindranath Tagore (1913) | Bharat Ka Pehla | **prepared** |
 | R173 | Ek shehar jahan 2 mahine suraj nahi ugta (Utqiagvik) | Ajeeb Duniya | **prepared** |
-| R174 | Idli: kya ye Indonesia se aayi? | Khaane Ka Itihaas | to prepare |
+| R174 | Idli: kya ye Indonesia se aayi? | Khaane Ka Itihaas | **prepared** |
 | R175 | Sapne zyaadatar bhool kyun jaate hain? | Dimaag Ka Khel | to prepare |
 | R176 | Agar tumhe achanak Everest ki choti par pahuncha diya jaaye toh? | Agar Aisa Ho Toh? | to prepare |
 | R177 | Phone ka 'night mode' andhere mein kaise dekhta hai? | Tech Ka Jaadu | **prepared** (no photos: drawn art) |
