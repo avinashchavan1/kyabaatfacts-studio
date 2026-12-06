@@ -1,0 +1,244 @@
+{
+ "reel": "R173",
+ "title": "Ek shehar jahan 2 mahine suraj nahi ugta (Utqiagvik)",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Utqiagvik, Alaska)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Utqiagvik, Alaska)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Ajeeb Duniya",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Utqiagvik, Alaska is the northernmost city in the United States; it was renamed from Barrow in 2016 (effective 1 Dec 2016)",
+   "ref": "Wikipedia (Utqiagvik, Alaska); Anchorage Daily News",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Utqia%C4%A1vik,_Alaska",
+    "https://www.adn.com/alaska-news/rural-alaska/2016/10/29/barrows-new-name-is-its-old-one-utqiagvik-local-inupiaq-leaders-hope-its-use-heals-as-it-teaches/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The sun sets around 18 November and stays below the horizon until around 23 January: a polar night of about 66 days",
+   "ref": "Wikipedia (Utqiagvik, Alaska); The Washington Post",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Utqia%C4%A1vik,_Alaska",
+    "https://www.washingtonpost.com/weather/2020/11/18/polar-night-utqiagvik-darkness/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "At the start of the polar night there are about 6 hours of civil twilight, about 3 hours at the winter solstice",
+   "ref": "Wikipedia (Utqiagvik, Alaska)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Utqia%C4%A1vik,_Alaska",
+    "https://www.washingtonpost.com/weather/2020/11/18/polar-night-utqiagvik-darkness/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Midnight sun from around 10-11 May to 1-2 August: the sun does not set for about 83 days",
+   "ref": "Wikipedia (Utqiagvik, Alaska)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Utqia%C4%A1vik,_Alaska",
+    "https://en.wikipedia.org/wiki/Midnight_sun"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एक शहर है, जहाँ क़रीब दो महीने, सूरज उगता ही नहीं! नाम है, उत्कियाग्विक!",
+   "en": "There's a town where the sun doesn't rise for about two months! It's called Utqiagvik!",
+   "units": [
+    "[excited] एक शहर है, जहाँ क़रीब दो महीने, सूरज उगता ही नहीं!",
+    "[amazed] नाम है, उत्कियाग्विक!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "2 MAHINE TAK",
+     null
+    ],
+    [
+     "SURAJ NAHI UGTA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है उत्कियाग्विक, Alaska में, America का सबसे उत्तर वाला शहर. दो हज़ार सोलह तक, इसका नाम Barrow था.",
+   "en": "This is Utqiagvik in Alaska, the northernmost city in the United States. Until 2016, it was called Barrow.",
+   "units": [
+    "[curious] ये है उत्कियाग्विक, Alaska में, America का सबसे उत्तर वाला शहर.",
+    "[curious] दो हज़ार सोलह तक, इसका नाम Barrow था."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Utqiagvik, Alaska)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "हर साल, क़रीब अठारह नवंबर को, यहाँ सूरज डूबता है... और फिर, क़रीब तेईस जनवरी तक, ऊपर ही नहीं आता!",
+   "en": "Every year, the sun sets here around November 18... and doesn't come back up until around January 23!",
+   "units": [
+    "[curious] हर साल, क़रीब अठारह नवंबर को, यहाँ सूरज डूबता है...",
+    "[amazed] और फिर, क़रीब तेईस जनवरी तक, ऊपर ही नहीं आता!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · The Washington Post"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "यानी, क़रीब छियासठ दिन, एक भी sunrise नहीं! इसे कहते हैं, polar night! क्या बात है!",
+   "en": "That's about 66 days without a single sunrise! It's called the polar night. Kya baat hai!",
+   "units": [
+    "[curious] यानी, क़रीब छियासठ दिन, एक भी sunrise नहीं!",
+    "[amazed] इसे कहते हैं, polar night!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · The Washington Post",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर पूरे दिन घुप अंधेरा नहीं होता: सूरज horizon के ठीक नीचे रहता है. तो शुरू में, रोज़ क़रीब छह घंटे हल्की रोशनी रहती है, और दिसंबर के आख़िर में, क़रीब तीन घंटे.",
+   "en": "But it isn't pitch dark all day: the sun stays just below the horizon, so at first there are about 6 hours of twilight a day, and around 3 hours in late December.",
+   "units": [
+    "[serious] पर पूरे दिन घुप अंधेरा नहीं होता: सूरज horizon के ठीक नीचे रहता है.",
+    "[curious] तो शुरू में, रोज़ क़रीब छह घंटे हल्की रोशनी रहती है, और दिसंबर के आख़िर में, क़रीब तीन घंटे."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Utqiagvik, Alaska)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और गर्मियों में, सब उल्टा! मई से अगस्त की शुरुआत तक, क़रीब तिरासी दिन, सूरज डूबता ही नहीं!",
+   "en": "And in summer it flips! From around May 10 to early August, for about 83 days, the sun doesn't set at all!",
+   "units": [
+    "[excited] और गर्मियों में, सब उल्टा!",
+    "[amazed] मई से अगस्त की शुरुआत तक, क़रीब तिरासी दिन, सूरज डूबता ही नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Utqiagvik, Alaska)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो सर्दियों में वहाँ, good morning बोलो... पर सूरज, दो महीने बाद उगेगा!",
+   "en": "So say good morning there in winter... but the sun will rise two months later!",
+   "units": [
+    "[playfully] तो सर्दियों में वहाँ, good morning बोलो...",
+    "[laughs] पर सूरज, दो महीने बाद उगेगा!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एक शहर है, जहाँ क़रीब दो महीने, सूरज उगता ही नहीं!",
+   "en": "A town where the sun doesn't rise for 2 months!",
+   "card": [
+    "2 MAHINE TAK",
+    "SURAJ NAHI UGTA!"
+   ]
+  },
+  {
+   "hi": "[curious] छियासठ दिन, एक भी sunrise नहीं! ऐसा शहर सच में है!",
+   "en": "66 days, not one sunrise!",
+   "card": [
+    "66 DIN",
+    "EK BHI SUNRISE NAHI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "2 MAHINE TAK",
+  "stamp": "SURAJ NAHI UGTA!",
+  "line": "Utqiagvik, Alaska",
+  "badge": "AJEEB DUNIYA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Arctic night underscore: cold airy pads, soft wind and a slow music-box motif under the setup, a deepening, icy tension as the sun sets for good, a shimmering aurora-like lift at the '66 days without sunrise' reveal around 25 seconds, a warm sunny flip for the midnight-sun part, then a cosy playful groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'pitch dark for 2 months' (there is twilight)",
+  "exact dates without 'around'",
+  "population figures"
+ ],
+ "verify_note": "Northernmost US city, renamed from Barrow 2016; sun sets ~18 Nov, returns ~23 Jan, ~66-day polar night; ~6 h twilight at start, ~3 h at solstice; 83-day midnight sun (Wikipedia Utqiagvik, Washington Post).",
+ "caption": "Ek shehar hai jahan kareeb 2 mahine suraj ugta hi nahi: Utqiagvik, Alaska! 🌑\n\nYeh America ka sabse uttar waala shehar hai (2016 tak naam Barrow tha). Har saal kareeb 18 November ko suraj doobta hai aur kareeb 23 January tak upar nahi aata: lagbhag 66 din ki polar night! Par ghup andhera nahi: suraj horizon ke theek neeche rehta hai, toh roz kuch ghante halki roshni rehti hai. Aur garmiyon mein ulta: kareeb 83 din suraj doobta hi nahi!\n\nSources: Wikipedia (Utqiagvik, Alaska), The Washington Post.\nPhoto: Andrei from New York City/Juneau, CC BY 2.0, Wikimedia Commons.\n\nComment karo: tum 66 din bina sunrise reh paoge? 👇",
+ "youtube_title": "Yahan 2 Mahine Suraj Nahi Ugta! 🌑 Utqiagvik, Alaska | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tum 66 din bina sunrise reh paoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#AjeebDuniya",
+  "#Utqiagvik",
+  "#Alaska",
+  "#PolarNight",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_utq.jpg",
+   "what": "A street in Utqiagvik (Barrow), Alaska",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=4338654",
+   "license": "CC BY 2.0",
+   "credit": "Andrei from New York City/Juneau, U.S.A. / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
+}
