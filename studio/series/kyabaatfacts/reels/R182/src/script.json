@@ -1,0 +1,261 @@
+{
+ "reel": "R182",
+ "title": "Radio ki kahani mein J.C. Bose ka hissa",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Jagadish Chandra Bose) · Wikipedia · IEEE Milestone (ETHW)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Jagadish Chandra Bose) · Wikipedia · IEEE Milesto",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Kisne Banaya?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "In November 1895 at Kolkata Town Hall, Bose sent millimetre-range microwaves about 23 m through two walls to ring a bell and ignite gunpowder",
+   "ref": "Wikipedia (Jagadish Chandra Bose); IEEE ETHW",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+    "https://ethw.org/Jagadish_Chandra_Bose"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Bose worked at wavelengths down to about 5 mm and built horn antennas, waveguides and galena crystal detectors",
+   "ref": "Wikipedia; IEEE Milestone (ETHW)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+    "https://ethw.org/Milestones:First_Millimeter-wave_Communication_Experiments_by_J.C._Bose,_1894-96"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "IEEE Milestone 'First Millimeter-wave Communication Experiments by J.C. Bose, 1894-96', dedicated in Kolkata on 15 Sep 2012",
+   "ref": "IEEE Milestone (ETHW); Wikipedia",
+   "sources": [
+    "https://ethw.org/Milestones:First_Millimeter-wave_Communication_Experiments_by_J.C._Bose,_1894-96",
+    "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Marconi's 12 Dec 1901 transatlantic reception used a mercury coherer that some historians (Bondyopadhyay, Proc. IEEE 1998) trace to Bose's 1899 design; attribution is disputed (Italian Navy Coherer controversy)",
+   "ref": "Wikipedia; Proceedings of the IEEE (1998) via NRAO/IITM copies",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+    "https://www.cse.iitm.ac.in/~murthy/sirjcbose.pdf"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Bose was not interested in patenting, openly revealed how his detector worked; his radio work aimed at studying the phenomenon, not commercial telegraphy",
+   "ref": "Wikipedia; IEEE ETHW",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jagadish_Chandra_Bose",
+    "https://ethw.org/Jagadish_Chandra_Bose"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "रेडियो की कहानी में, एक भारतीय वैज्ञानिक का भी, बड़ा हिस्सा है! नाम है, जगदीश चंद्र बोस!",
+   "en": "An Indian scientist has a big part in the story of radio! His name: Jagadish Chandra Bose.",
+   "units": [
+    "[excited] रेडियो की कहानी में, एक भारतीय वैज्ञानिक का भी, बड़ा हिस्सा है!",
+    "[curious] नाम है, जगदीश चंद्र बोस!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "RADIO KI KAHAANI MEIN",
+     null
+    ],
+    [
+     "EK BHAARATIYA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "अठारह सौ पचानवे में, कोलकाता के टाउन हॉल में, बोस ने एक कमाल का डेमो दिया. दिखाई न देने वाली तरंगें, दो दीवारों के पार, करीब तेईस मीटर गईं, और दूसरे कमरे में घंटी बजाई, और बारूद जला दिया!",
+   "en": "In 1895, at Kolkata's Town Hall, Bose gave an amazing demo. Invisible waves travelled about 23 metres through two walls, rang a bell in another room and lit gunpowder!",
+   "units": [
+    "[curious] अठारह सौ पचानवे में, कोलकाता के टाउन हॉल में, बोस ने एक कमाल का डेमो दिया.",
+    "[amazed] दिखाई न देने वाली तरंगें, दो दीवारों के पार, करीब तेईस मीटर गईं, और दूसरे कमरे में घंटी बजाई, और बारूद जला दिया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · IEEE (ETHW)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "उनकी तरंगें, बहुत छोटी थीं, करीब पाँच मिलीमीटर तक, यानी आज की माइक्रोवेव जैसी! इनके लिए बोस ने, हॉर्न एंटीना, और क्रिस्टल डिटेक्टर जैसी चीज़ें बनाईं.",
+   "en": "His waves were tiny, down to about 5 millimetres, like today's microwaves. For them he built horn antennas and crystal detectors.",
+   "units": [
+    "[excited] उनकी तरंगें, बहुत छोटी थीं, करीब पाँच मिलीमीटर तक, यानी आज की माइक्रोवेव जैसी!",
+    "[impressed] इनके लिए बोस ने, हॉर्न एंटीना, और क्रिस्टल डिटेक्टर जैसी चीज़ें बनाईं."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · IEEE Milestone"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "और दो हज़ार बारह में, इंजीनियरों की बड़ी संस्था, आई-ट्रिपल-ई ने... इन्हें, मिलीमीटर-वेव कम्युनिकेशन के, पहले प्रयोग का सम्मान दिया! क्या बात है!",
+   "en": "In 2012, the engineering body IEEE honoured this as the first millimetre-wave communication experiments! Kya baat hai!",
+   "units": [
+    "[curious] और दो हज़ार बारह में, इंजीनियरों की बड़ी संस्था, आई-ट्रिपल-ई ने...",
+    "[amazed] इन्हें, मिलीमीटर-वेव कम्युनिकेशन के, पहले प्रयोग का सम्मान दिया!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "IEEE Milestone (ETHW) · Wikipedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "अब बहस वाली बात: उन्नीस सौ एक में, मार्कोनी ने, अटलांटिक के पार, पहला रेडियो सिग्नल पकड़ा. कुछ इतिहासकार कहते हैं, उसका डिटेक्टर, बोस के डिज़ाइन से आया था, पर इस क्रेडिट पर, आज भी बहस है.",
+   "en": "Now the debate: in 1901, Marconi received the first radio signal across the Atlantic. Some historians say its detector came from Bose's design, but that credit is still debated.",
+   "units": [
+    "[serious] अब बहस वाली बात: उन्नीस सौ एक में, मार्कोनी ने, अटलांटिक के पार, पहला रेडियो सिग्नल पकड़ा.",
+    "[thoughtfully] कुछ इतिहासकार कहते हैं, उसका डिटेक्टर, बोस के डिज़ाइन से आया था, पर इस क्रेडिट पर, आज भी बहस है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Proceedings of the IEEE (1998)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और बोस को, पेटेंट में ज़्यादा दिलचस्पी नहीं थी. उनका मक़सद था, तरंगों को समझना, और उन्होंने अपने डिटेक्टर का राज़, खुलकर सबको बताया.",
+   "en": "And Bose wasn't keen on patents. His aim was to understand the waves, and he openly shared how his detector worked.",
+   "units": [
+    "[warmly] और बोस को, पेटेंट में ज़्यादा दिलचस्पी नहीं थी.",
+    "[warmly] उनका मक़सद था, तरंगों को समझना, और उन्होंने अपने डिटेक्टर का राज़, खुलकर सबको बताया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · IEEE (ETHW)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो रेडियो की कहानी में, मार्कोनी के साथ... जगदीश चंद्र बोस का नाम भी, याद रखना!",
+   "en": "So in the story of radio, along with Marconi... remember Jagadish Chandra Bose too!",
+   "units": [
+    "[playfully] तो रेडियो की कहानी में, मार्कोनी के साथ...",
+    "[excited] जगदीश चंद्र बोस का नाम भी, याद रखना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] रेडियो की कहानी में, एक भारतीय वैज्ञानिक का भी, बड़ा हिस्सा है!",
+   "en": "An Indian scientist in the story of radio!",
+   "card": [
+    "RADIO KI KAHAANI MEIN",
+    "EK BHAARATIYA!"
+   ]
+  },
+  {
+   "hi": "[curious] अठारह सौ पचानवे में, कोलकाता में, बिना तार के घंटी बजी!",
+   "en": "1895, Kolkata: a bell rang with no wires!",
+   "card": [
+    "1895, KOLKATA",
+    "BINA TAAR GHANTI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "RADIO KI KAHAANI MEIN",
+  "stamp": "EK BHAARATIYA!",
+  "line": "Jagadish Chandra Bose",
+  "badge": "KISNE BANAYA?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Vintage science-discovery underscore: crackling old-radio static textures, a ticking telegraph rhythm and sitar-tinged strings over warm pads, curious tension under the setup, a proud bright orchestral lift at the 'IEEE honour' reveal around 30 seconds, a thoughtful hush for the debate, then an uplifting energetic groove for the loop ending. No vocals."
+ },
+ "avoid": [
+  "'Bose invented radio'",
+  "'Marconi stole it'",
+  "portraits of Bose or Marconi"
+ ],
+ "verify_note": "1895 Town Hall demo (23 m, two walls, bell, gunpowder), ~5 mm waves, horn antenna/crystal detector, IEEE Milestone 2012, 1901 detector credit debated, not keen on patents (Wikipedia, IEEE ETHW, Proc. IEEE 1998).",
+ "caption": "Radio ki kahaani mein ek Bhaarateeya vaigyaanik ka bhi bada hissa hai: Jagadish Chandra Bose! 📻\n\n1895 mein Kolkata Town Hall mein Bose ki tarangein do deewaaron ke paar kareeb 23 metre gayin, doosre kamre mein ghanti bajaayi aur baarood jalaaya! Unki tarangein kareeb 5 mm tak chhoti thin, aaj ki microwave jaisi. 2012 mein IEEE ne inhe millimetre-wave communication ke pehle prayog ka samman diya. Bahas: 1901 mein Marconi ke Atlantic paar signal ka detector kuchh itihaaskaar Bose ke design se jodte hain, par yeh credit aaj bhi vivaad mein hai. Bose ko patent mein zyaada dilchaspi nahi thi.\n\nSources: Wikipedia, IEEE (ETHW), Proceedings of the IEEE (1998).\nPhotos: Wikimedia Commons (credits on screen).\n\nComment karo: J.C. Bose ke baare mein yeh pata tha? 👇",
+ "youtube_title": "Radio Ki Kahaani Mein J.C. Bose Ka Hissa! 📻 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Yeh pata tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KisneBanaya",
+  "#JCBose",
+  "#Radio",
+  "#IndianScientist",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_house.jpg",
+   "what": "Acharya Bhavan, Bose's house (now museum), Kolkata (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=15450344",
+   "license": "CC BY 3.0",
+   "credit": "Biswarup Ganguly / Wikimedia Commons",
+   "shot": 6
+  },
+  {
+   "file": "src/proof_apparatus.jpg",
+   "what": "Bose's microwave apparatus, Bose Institute museum, Kolkata (cropped; battery label softened) (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=18636614",
+   "license": "CC BY-SA 3.0",
+   "credit": "Biswarup Ganguly / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
+}

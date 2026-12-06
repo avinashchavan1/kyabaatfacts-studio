@@ -175,7 +175,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R179 | Chand har saal 3.8 cm door ja raha hai | Antriksh | **prepared** |
 | R180 | Nilgiri tahr: sirf Western Ghats mein milne waala jaanwar | Jaanwaron Ki Duniya | **prepared** |
 | R181 | Bread toast karne par brown kyun hoti hai? | Aisa Kyun? | **prepared** |
-| R182 | Radio ki kahani mein J.C. Bose ka hissa | Kisne Banaya? | to prepare |
+| R182 | Radio ki kahani mein J.C. Bose ka hissa | Kisne Banaya? | **prepared** |
 | R183 | Plane mein kaan kyun band ho jaate hain? | Sharir Ka Sach | to prepare |
 | R184 | Majuli: duniya ke sabse bade river islands mein se ek | Desh Ke Ajoobe | to prepare |
 | R185 | Gaajar khaane se andhere mein dikhne lagta hai? | Myth or Fact? | to prepare |
