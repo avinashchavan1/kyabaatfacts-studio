@@ -187,7 +187,7 @@ function st5(c, T, B) {   // "So next time you type your 4-digit PIN... say a bi
   const pr = print(c, 'keypad', px, py, 620, T, B.st[5], { rot: -0.03, style: 'torn', focus: [fx, fy], push: 0.08, s: pop(T, B.st[5] + 0.05, 0.4), cap: KEYCAP });
   // 4 key presses hop across the photo's keys (dots only, never a real PIN)
   const kp = B.four6, seq = [1, 9, 6, 0], kk = Math.floor((stp(T) - kp) / 0.3);
-  if (pr && T > kp && kk < 4) { const [kx, ky] = onPrint(pr, px, py, fx, fy, ...KEY_UV[seq[kk]]); ring(c, kx, ky, 78, 60, inn(T, kp + kk * 0.3, 0.15), VC.TERRA, 9); }
+  if (pr && T > kp && kk >= 0 && kk < 4) { const [kx, ky] = onPrint(pr, px, py, fx, fy, ...KEY_UV[seq[kk]]); ring(c, kx, ky, 78, 60, inn(T, kp + kk * 0.3, 0.15), VC.TERRA, 9); }
   const cOut = inn(T, B.caro6 - 0.1, 0.3);
   c.save(); c.globalAlpha *= 1 - cOut; pinRow(c, 540, y + 990, 4, T, { at: kp - 0.15, fill: T < kp ? 0 : Math.min(4, 1 + Math.floor((stp(T) - kp) / 0.3)) });
   if (T > B.dalo) strip(c, 'NEXT TIME YOU TYPE IT...', 540, y + 1110, { s: pop(T, B.dalo), col: VC.CREAM, font: '800 36px Montserrat', ls: '3px', rot: -0.02 }); c.restore();
