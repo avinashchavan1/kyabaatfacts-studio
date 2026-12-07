@@ -259,6 +259,30 @@
    "license": "CC BY 2.0",
    "credit": "Rajesh Dutta / Wikimedia Commons",
    "shot": 3
+  },
+  {
+   "file": "src/proof_mawsyn.jpg",
+   "what": "Storm clouds over Mawsynram, Meghalaya",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=186499184",
+   "license": "CC BY-SA 4.0",
+   "credit": "Donvikro / Wikimedia Commons",
+   "shot": 1
+  },
+  {
+   "file": "src/proof_space.jpg",
+   "what": "Mawsynram village cluster seen by NASA's Terra satellite (ASTER)",
+   "source": "https://images.nasa.gov/details/PIA20437",
+   "license": "public domain",
+   "credit": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_falls.jpg",
+   "what": "Waterfall off the cliffs of the Khasi Hills, Meghalaya",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=49516130",
+   "license": "CC BY-SA 4.0",
+   "credit": "Vikas Talwar / Wikimedia Commons",
+   "shot": 4
   }
  ]
 }
