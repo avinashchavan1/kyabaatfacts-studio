@@ -1,0 +1,254 @@
+{
+ "reel": "R185",
+ "title": "Gaajar khaane se andhere mein dikhne lagta hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Carrot, citing NIH ODS) · Wikipedia (Carrot) · Wikipedia (John Cunningham · Smithsonian",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Carrot, citing NIH ODS) · Wikipedia (Carrot) · Wi",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Myth or Fact?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Carrots are rich in beta-carotene, converted to vitamin A; vitamin A deficiency can cause night blindness",
+   "ref": "Wikipedia (Carrot, citing NIH ODS); Smithsonian",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrot",
+    "https://www.smithsonianmag.com/arts-culture/a-wwii-propaganda-campaign-popularized-the-myth-that-carrots-help-you-see-in-the-dark-28812484/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Beta-carotene from carrots does not help people see in the dark unless they are vitamin A deficient",
+   "ref": "Wikipedia (Carrot); Smithsonian; Live Science",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Carrot",
+    "https://www.smithsonianmag.com/arts-culture/a-wwii-propaganda-campaign-popularized-the-myth-that-carrots-help-you-see-in-the-dark-28812484/",
+    "https://www.livescience.com/38861-carrots-eyesight-myth-origins.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "RAF night fighters' success came from airborne interception radar; the press nicknamed John Cunningham 'Cat's Eyes', avoiding mention of radar",
+   "ref": "Wikipedia (John Cunningham; Carrot); Smithsonian",
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_Cunningham_(RAF_officer)",
+    "https://en.wikipedia.org/wiki/Carrot",
+    "https://www.smithsonianmag.com/arts-culture/a-wwii-propaganda-campaign-popularized-the-myth-that-carrots-help-you-see-in-the-dark-28812484/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "UK wartime posters said carrots help you see in the blackout; the idea that it was a deliberate cover for radar is popular but not firmly proven",
+   "ref": "Smithsonian; Today I Found Out",
+   "sources": [
+    "https://www.smithsonianmag.com/arts-culture/a-wwii-propaganda-campaign-popularized-the-myth-that-carrots-help-you-see-in-the-dark-28812484/",
+    "https://www.todayifoundout.com/index.php/2021/06/how-wwii-made-everybody-think-carrots-were-good-for-eyes-and-why-it-didnt-really-have-to-do-with-tricking-the-germans/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "गाजर खाने से, अँधेरे में दिखने लगता है? ये एक मिथ है! और इसकी कहानी, दूसरे विश्व युद्ध से जुड़ी है!",
+   "en": "Eating carrots lets you see in the dark? That's a myth! And its story goes back to World War Two.",
+   "units": [
+    "[excited] गाजर खाने से, अँधेरे में दिखने लगता है? ये एक मिथ है!",
+    "[playfully] और इसकी कहानी, दूसरे विश्व युद्ध से जुड़ी है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "GAAJAR = NIGHT VISION?",
+     null
+    ],
+    [
+     "MYTH!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "गाजर में होता है बीटा-कैरोटीन, जिसे हमारा शरीर, विटामिन ए में बदलता है. और विटामिन ए, आँखों के लिए ज़रूरी है: इसकी कमी से, रतौंधी हो सकती है, यानी कम रोशनी में, ठीक से न दिखना.",
+   "en": "Carrots have beta-carotene, which the body turns into vitamin A. Vitamin A matters for the eyes: too little of it can cause night blindness.",
+   "units": [
+    "[curious] गाजर में होता है बीटा-कैरोटीन, जिसे हमारा शरीर, विटामिन ए में बदलता है.",
+    "[curious] और विटामिन ए, आँखों के लिए ज़रूरी है: इसकी कमी से, रतौंधी हो सकती है, यानी कम रोशनी में, ठीक से न दिखना."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Carrot) · Smithsonian"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पर अगर आपके शरीर में, विटामिन ए पहले से पूरा है... तो ढेर सारी गाजर खाकर भी, अँधेरे में देखने की, कोई सुपर-पावर नहीं मिलती! क्या बात है!",
+   "en": "But if your body already has enough vitamin A... piles of carrots won't give you any night-vision superpower! Kya baat hai!",
+   "units": [
+    "[serious] पर अगर आपके शरीर में, विटामिन ए पहले से पूरा है...",
+    "[amazed] तो ढेर सारी गाजर खाकर भी, अँधेरे में देखने की, कोई सुपर-पावर नहीं मिलती!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Smithsonian · Live Science",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "तो ये मिथ फैला कैसे? दूसरे विश्व युद्ध में, ब्रिटेन के रात वाले फ़ाइटर पायलट, अँधेरे में, दुश्मन के प्लेन गिरा रहे थे. असली राज़ था, प्लेन में लगा नया रडार! और अख़बारों ने, पायलट जॉन कनिंघम को नाम दिया, कैट्स आइज़, यानी बिल्ली जैसी आँखें!",
+   "en": "So how did the myth spread? In World War Two, British night-fighter pilots were shooting down enemy planes in the dark. The real secret was new radar in their planes, and the press nicknamed ace pilot John Cunningham 'Cat's Eyes'!",
+   "units": [
+    "[curious] तो ये मिथ फैला कैसे? दूसरे विश्व युद्ध में, ब्रिटेन के रात वाले फ़ाइटर पायलट, अँधेरे में, दुश्मन के प्लेन गिरा रहे थे.",
+    "[excited] असली राज़ था, प्लेन में लगा नया रडार! और अख़बारों ने, पायलट जॉन कनिंघम को नाम दिया, कैट्स आइज़, यानी बिल्ली जैसी आँखें!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (John Cunningham · Carrot) · Smithsonian"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "ब्रिटेन के पोस्टर तक कहते थे: गाजर, ब्लैकआउट में देखने में मदद करती है! कहा जाता है, ये कहानी रडार को छुपाने के लिए फैलाई गई, पर इस प्लान का, पक्का सबूत नहीं मिलता.",
+   "en": "British posters even said carrots help you see in the blackout. It's often said the story was spread to hide radar, but historians say there's no solid proof of that plan.",
+   "units": [
+    "[curious] ब्रिटेन के पोस्टर तक कहते थे: गाजर, ब्लैकआउट में देखने में मदद करती है!",
+    "[thoughtfully] कहा जाता है, ये कहानी रडार को छुपाने के लिए फैलाई गई, पर इस प्लान का, पक्का सबूत नहीं मिलता."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Smithsonian · Today I Found Out"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "हाँ, गाजर फिर भी, सेहत के लिए बढ़िया है!",
+   "en": "Carrots are still great for your health though!",
+   "units": [
+    "[warmly] हाँ, गाजर फिर भी, सेहत के लिए बढ़िया है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Carrot)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो गाजर खाओ... पर अँधेरे में देखने के लिए, टॉर्च साथ रखो!",
+   "en": "So eat your carrots... but to see in the dark, keep a torch handy!",
+   "units": [
+    "[playfully] तो गाजर खाओ...",
+    "[excited] पर अँधेरे में देखने के लिए, टॉर्च साथ रखो!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] गाजर खाने से, अँधेरे में दिखने लगता है? ये एक मिथ है!",
+   "en": "Carrots give night vision? Myth!",
+   "card": [
+    "GAAJAR = NIGHT VISION?",
+    "MYTH!"
+   ]
+  },
+  {
+   "hi": "[curious] एक युद्ध की वजह से, पूरी दुनिया गाजर के बारे में, ग़लत मानने लगी!",
+   "en": "A war made the world believe a carrot myth!",
+   "card": [
+    "EK YUDDH NE",
+    "GAAJAR KA MYTH PHAILAAYA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "GAAJAR = NIGHT VISION?",
+  "stamp": "MYTH!",
+  "line": "The WWII radar story",
+  "badge": "MYTH OR FACT?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Playful myth-buster underscore with a 1940s twist: bouncy pizzicato and a sly clarinet under the setup, a comic 'busted!' brass hit at the 'no superpower' reveal around 20 seconds, then a swinging big-band wartime-radio groove with radar-ping blips for the WWII story, ending in a cheeky upbeat swing for the loop. No vocals."
+ },
+ "avoid": [
+  "'carrots are useless for eyes'",
+  "stating the radar cover-up as proven",
+  "portrait of John Cunningham"
+ ],
+ "verify_note": "Beta-carotene→vitamin A, deficiency→night blindness, no boost if not deficient, radar + 'Cat's Eyes' nickname, posters, cover-up theory unproven (Wikipedia, Smithsonian, Live Science, Today I Found Out).",
+ "caption": "Gaajar khaane se andhere mein dikhne lagta hai? Yeh ek myth hai! Aur iski kahaani WWII se judi hai 🥕\n\nGaajar ka beta-carotene shareer mein vitamin A banta hai, aur vitamin A ki kami se rataundhi ho sakti hai. Par agar vitamin A pehle se poora hai, toh dher saari gaajar se bhi night-vision super-power nahi milti! WWII mein British raat ke fighter pilots ka asli raaz naya radar tha, aur akhbaaron ne pilot John Cunningham ko 'Cat's Eyes' naam diya. Kaha jaata hai yeh kahaani radar chhupaane ke liye phailaayi gayi, par iska pakka saboot nahi milta. Haan, gaajar sehat ke liye phir bhi badhiya hai!\n\nSources: Wikipedia, Smithsonian, Live Science, Today I Found Out.\nPhotos: Wikimedia Commons (credits on screen).\n\nComment karo: tumhe bhi yeh bataaya gaya tha? 👇",
+ "youtube_title": "Gaajar Se Andhere Mein Dikhta Hai? 🥕 Myth Busted | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhe bhi yeh bataaya gaya tha? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#MythOrFact",
+  "#Carrots",
+  "#WW2",
+  "#Radar",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_carrots.jpg",
+   "what": "A bundle of carrots with stalks",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=80678492",
+   "license": "Public domain",
+   "credit": "Evan-Amos / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_field.jpg",
+   "what": "Carrots at a market",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=46011213",
+   "license": "CC BY 4.0",
+   "credit": "domdomegg / Wikimedia Commons",
+   "shot": 6
+  }
+ ],
+ "kind_hint": "myth_buster"
+}
