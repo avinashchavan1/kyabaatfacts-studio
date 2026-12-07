@@ -3,7 +3,7 @@ Owner's answers: mascot = living googly eyes (show once in R024, then lock); Vox
 real-photo/clip style for nature, animals, space, places; paper sounds: real recordings if reachable, else synth; quality first, then speed (~20–25 min/render).
 Each step is committed on its own. To resume: find the first unchecked box, read its notes, carry on. R024 voice/score are never re-recorded.
 
-- [ ] 1. Kit: R024 compositor → shared `studio/engine/art/vox.js` (everything under `VOX.*`, palette overridable); R024 shots.js = config + stations only; stills match.
+- [x] 1. Kit: R024 compositor → shared `studio/engine/art/vox.js` (everything under `VOX.*`, palette overridable); R024 shots.js = config + stations only; stills match.
 - [ ] 2. Speed: cached paper sprites + baked shadows, pre-blurred far/near layers; target ≤ 25 min render.
 - [ ] 3. Word-exact timing: narration API with timestamps → per-take alignment → timeline `words`; kit `VOX.word(id, text)`; captions use it (new recordings only).
 - [ ] 4. Hook in motion (₹ tears out of paper on frame 1) + seamless loop (last frame = first frame).

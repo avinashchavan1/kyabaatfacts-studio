@@ -445,7 +445,7 @@ function kbHero(ctx, h, u, t, sh, from = 0.05) {
 function kbAuto(VIS) {
   kbVoxInit();
   if (KB_VOX()) {   // colours written into VIS before the skin switched on: map the brand colours onto the paper palette
-    const MAP = { '#FFC83D': VOX.SKY, '#ffc83d': VOX.SKY, '#FF4B3E': VOX.TERRA, '#ff4b3e': VOX.TERRA, '#FFFFFF': VOX.PAPER, '#ffffff': VOX.PAPER, '#14123A': VOX.NAVY2, '#14123a': VOX.NAVY2 };
+    const MAP = { '#FFC83D': KBV.SKY, '#ffc83d': KBV.SKY, '#FF4B3E': KBV.TERRA, '#ff4b3e': KBV.TERRA, '#FFFFFF': KBV.PAPER, '#ffffff': KBV.PAPER, '#14123A': KBV.NAVY2, '#14123a': KBV.NAVY2 };
     const walk = (o) => { if (!o || typeof o !== 'object') return; for (const k of Object.keys(o)) { const v = o[k]; if (typeof v === 'string' && MAP[v]) o[k] = MAP[v]; else if (typeof v === 'object') walk(v); } };
     walk(VIS);
   }
@@ -517,12 +517,12 @@ function voxStrip(c, str, x, y, q, i, col) {
   c.save(); c.font = '900 78px Montserrat'; c.letterSpacing = '1px'; let s = 78; while (s > 40 && c.measureText(str).width + 90 > 900) { s -= 3; c.font = `900 ${s}px Montserrat`; }
   const w = c.measureText(str).width + 80, h = s * 1.45, rot = (i % 2 ? 1 : -1) * 0.035;
   c.globalAlpha = q; c.translate(x, y - s * 0.35); c.rotate(rot); voxShadow(c, 24, 12, 0.5);
-  c.fillStyle = i ? VOX.TERRA : VOX.CREAM; c.fillRect(-w / 2, -h / 2, w, h); c.shadowColor = 'transparent';
-  c.fillStyle = i ? VOX.PAPER : VOX.NAVY2; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(str, 0, 3); c.restore();
+  c.fillStyle = i ? KBV.TERRA : KBV.CREAM; c.fillRect(-w / 2, -h / 2, w, h); c.shadowColor = 'transparent';
+  c.fillStyle = i ? KBV.PAPER : KBV.NAVY2; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(str, 0, 3); c.restore();
 }
-const VOX = { NAVY: '#202531', NAVY2: '#14171F', CREAM: '#F0E9DC', PAPER: '#F3EFE7', TERRA: '#D97557', SKY: '#8FC4E8' };
+const KBV = { NAVY: '#202531', NAVY2: '#14171F', CREAM: '#F0E9DC', PAPER: '#F3EFE7', TERRA: '#D97557', SKY: '#8FC4E8' };
 let _kbVoxOn = false;
-function kbVoxInit() { if (_kbVoxOn || !KB_VOX()) return; _kbVoxOn = true; Object.assign(KB, { Y: VOX.SKY, DOT: VOX.NAVY, INK: VOX.NAVY2, INK2: VOX.NAVY, RED: VOX.TERRA, W: VOX.PAPER }); }
+function kbVoxInit() { if (_kbVoxOn || !KB_VOX()) return; _kbVoxOn = true; Object.assign(KB, { Y: KBV.SKY, DOT: KBV.NAVY, INK: KBV.NAVY2, INK2: KBV.NAVY, RED: KBV.TERRA, W: KBV.PAPER }); }
 function voxShadow(c, blur = 26, dy = 12, a = 0.5) { c.shadowColor = `rgba(6,14,28,${a})`; c.shadowBlur = blur; c.shadowOffsetY = dy; c.shadowOffsetX = 0; }
 // a torn-edged paper rectangle (deterministic jag from seed)
 function voxTorn(c, x, y, w, h, col, seed = 1, jag = 14) {
@@ -538,7 +538,7 @@ let _voxGrain = null;
 function voxPaper(ctx) {
   if (!_voxGrain) {
     _voxGrain = document.createElement('canvas'); _voxGrain.width = W; _voxGrain.height = H; const g = _voxGrain.getContext('2d');
-    const gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, VOX.NAVY); gr.addColorStop(1, VOX.NAVY2); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+    const gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, KBV.NAVY); gr.addColorStop(1, KBV.NAVY2); g.fillStyle = gr; g.fillRect(0, 0, W, H);
     const r = rng(42);
     for (let i = 0; i < 9000; i++) { g.fillStyle = r() < 0.5 ? 'rgba(255,255,255,0.035)' : 'rgba(0,0,0,0.08)'; g.fillRect(r() * W, r() * H, 1 + r() * 2, 1 + r() * 2); }
     g.strokeStyle = 'rgba(240,233,220,0.035)'; g.lineWidth = 1.2;
@@ -547,15 +547,15 @@ function voxPaper(ctx) {
   }
   ctx.drawImage(_voxGrain, 0, 0);
 }
-const VOX_BLOCK = { yellow: VOX.TERRA, sunset: VOX.TERRA, kitchen: VOX.TERRA, sky: VOX.SKY, sea: VOX.SKY, ocean: VOX.SKY, jungle: '#7FA88B', tech: VOX.SKY, night: null, space: null };
+const VOX_BLOCK = { yellow: KBV.TERRA, sunset: KBV.TERRA, kitchen: KBV.TERRA, sky: KBV.SKY, sea: KBV.SKY, ocean: KBV.SKY, jungle: '#7FA88B', tech: KBV.SKY, night: null, space: null };
 function voxBg(ctx, t, bg, seed = 1) {
   voxPaper(ctx);
-  const col = bg in VOX_BLOCK ? VOX_BLOCK[bg] : VOX.TERRA; if (!col) return;
+  const col = bg in VOX_BLOCK ? VOX_BLOCK[bg] : KBV.TERRA; if (!col) return;
   const r = rng(seed * 97 + 5), side = r() < 0.5 ? -1 : 1, drift = Math.sin(t * 0.35 + seed) * 18;
   ctx.save(); ctx.translate(540 + side * 330 + drift, 980 + (r() - 0.5) * 300); ctx.rotate(side * (0.08 + r() * 0.06));
   voxShadow(ctx, 30, 14, 0.45); voxTorn(ctx, -330, -520, 660, 1040, col, seed + 3, 18); ctx.restore();
   ctx.save(); ctx.globalAlpha = 0.9; ctx.translate(540 - side * 360 - drift * 0.6, 520 + (r() - 0.5) * 200); ctx.rotate(-side * 0.12);
-  voxShadow(ctx, 18, 8, 0.35); voxTorn(ctx, -150, -60, 300, 120, VOX.CREAM, seed + 7, 10); ctx.restore();
+  voxShadow(ctx, 18, 8, 0.35); voxTorn(ctx, -150, -60, 300, 120, KBV.CREAM, seed + 7, 10); ctx.restore();
 }
 // skins over the shared helpers (only when the reel opts in)
 {
@@ -569,7 +569,7 @@ function voxBg(ctx, t, bg, seed = 1) {
   kbSticker = function (c, emoji, x, y, R, s = 1, rot = 0, disc = true) {
     if (!KB_VOX() || !disc) return _sticker(c, emoji, x, y, R, s, rot, disc);
     if (s <= 0) return; c.save(); c.translate(x, y); c.rotate(rot - 0.04); c.scale(s, s);
-    c.save(); voxShadow(c, 28, 14, 0.5); c.fillStyle = VOX.CREAM; c.beginPath();
+    c.save(); voxShadow(c, 28, 14, 0.5); c.fillStyle = KBV.CREAM; c.beginPath();
     for (let a = 0; a <= Math.PI * 2 + 0.01; a += 0.12) { const rr = R * (1 + 0.025 * Math.sin(a * 7 + x)); c.lineTo(Math.cos(a) * rr, Math.sin(a) * rr); } c.fill(); c.restore();
     c.font = `${Math.round(R * 1.2)}px "Noto Color Emoji"`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(emoji, 0, R * 0.06);
     c.restore();
