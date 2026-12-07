@@ -223,20 +223,19 @@ const VOX = (() => {
     // body: a soft mustard paper pill the eyes sit on
     paper(c, 0, 60, 230, 120, C.MUSTARD, { seed: 501, lift: 1.2 });
     // arms (paper strips) + mitten hands
-    const arm = (side, ang, len = 110) => { c.save(); c.translate(side * 100, 60); c.rotate(ang); c.fillStyle = C.TERRA; shadowCtx(c, 0.8); c.fillRect(-9, -len, 18, len); c.beginPath(); c.arc(0, -len, 20, 0, 6.283); c.fill(); noShadow(c); c.restore(); };
+    const arm = (side, ang, len = 110) => { c.save(); c.translate(side * 122, 60); c.rotate(ang); c.fillStyle = C.TERRA; shadowCtx(c, 0.8); c.fillRect(-9, -len, 18, len); c.beginPath(); c.arc(0, -len, 20, 0, 6.283); c.fill(); noShadow(c); c.restore(); };
     let aL = -2.4, aR = 2.4;
-    if (pose === 'point' && target) { const ang = Math.atan2(target[1] - (y + 60), target[0] - (x + 100)) + Math.PI / 2; aR = ang + Math.sin(t * 6) * 0.05; }
+    if (pose === 'point' && target) { const ang = Math.atan2(target[1] - (y + 60 * sc), target[0] - (x + 122 * sc)) + Math.PI / 2; aR = ang + Math.sin(t * 6) * 0.05; }
     if (pose === 'hold') { aL = -0.25; aR = 0.25; }
     if (pose === 'cheer') { aL = -0.5 + Math.sin(t * 9) * 0.25; aR = 0.5 - Math.sin(t * 9) * 0.25; }
     if (pose === 'shock') { aL = -0.9; aR = 0.9; }
     if (pose === 'wave') { aR = 0.4 + Math.sin(t * 8) * 0.4; }
-    arm(-1, aL); arm(1, aR);
     // eyes: paper discs, navy rims, pupils that look at `look` (world coords) or wander
     const eye = (ex) => { c.save(); c.translate(ex, -10); shadowCtx(c, 1); c.fillStyle = C.PAPER; c.beginPath(); c.arc(0, 0, 64, 0, 6.283); c.fill(); noShadow(c); c.strokeStyle = C.NAVY2; c.lineWidth = 9; c.stroke();
       if (blink) { c.strokeStyle = C.NAVY2; c.lineWidth = 10; c.beginPath(); c.moveTo(-44, 4); c.quadraticCurveTo(0, 22, 44, 4); c.stroke(); c.restore(); return; }
       let lx = Math.sin(t * 0.9 + seed) * 0.6, ly = 0.25; if (look) { const dx = look[0] - (x + ex * sc), dy = look[1] - (y - 10 * sc), d = Math.hypot(dx, dy) || 1; lx = dx / d; ly = dy / d; }
       const pr = pose === 'shock' ? 18 : 28; c.fillStyle = C.NAVY2; c.beginPath(); c.arc(lx * 26, ly * 26, pr, 0, 6.283); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(lx * 26 - 8, ly * 26 - 10, 7, 0, 6.283); c.fill(); c.restore(); };
-    eye(-62); eye(62);
+    eye(-62); eye(62); arm(-1, aL); arm(1, aR);   // arms in front of the body, so a point or a wave reads
     // brows: paper strips that carry the mood
     const brow = (ex, ang, dy) => { c.save(); c.translate(ex, -92 + dy); c.rotate(ang); c.fillStyle = C.NAVY2; c.fillRect(-34, -7, 68, 14); c.restore(); };
     const B_ = { idle: [0.08, 0], peek: [0.05, 0], point: [0.1, -4], hold: [0.12, -6], cheer: [0.22, -14], shock: [0.32, -24], wave: [0.12, -4] }[pose] || [0.08, 0];
@@ -287,7 +286,7 @@ const VOX = (() => {
     [-1, 1].forEach(sign => { const off = (1 - k) * H * 0.62 * sign, rot = (1 - k) * 0.12 * sign; c.save(); c.translate(W / 2, H / 2 + off); c.rotate(rot); c.translate(-W / 2, -H / 2);
       shadowCtx(c, 2); c.fillStyle = C.CREAM; c.fill(half(sign)); noShadow(c); c.save(); c.clip(half(sign)); c.globalAlpha = 0.5; c.globalCompositeOperation = 'multiply'; const G = texture(); for (let gx = 0; gx < W; gx += G.width) for (let gy = 0; gy < H; gy += G.height) c.drawImage(G, gx, gy); c.restore();
       c.strokeStyle = C.FIBRE; c.lineWidth = 6; c.beginPath(); pts.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.stroke();
-      if (CFG.hook.print) CFG.hook.print(c, sign, k); c.restore(); });
+      if (CFG.hook.print) { c.save(); c.clip(half(sign)); CFG.hook.print(c, sign, k); c.restore(); } c.restore(); });
   }
   function world(c, T) {
     const B = beats(), cam = camera(T), prev = camera(T - 1 / FPS), v = Math.hypot(cam.fx - prev.fx, cam.fy - prev.fy) + Math.abs(cam.z - prev.z) * 900;

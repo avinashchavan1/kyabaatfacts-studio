@@ -24,6 +24,7 @@ function st0(c, T, B) {   // "This rupee sign... didn't even exist before 2010! 
     marker(c, 330, y + 625, 480, 30, VC.TERRA, inn(T, tq + 0.35, 0.45), 4);
     doodle(c, [[850, y + 400], [895, y + 370], [920, y + 410], [895, y + 460], [870, y + 490], [870, y + 530]], inn(T, tq + 0.5, 0.6), VC.SKY, 12);
     if (T > tq + 1.1) { c.save(); c.fillStyle = VC.SKY; c.beginPath(); c.arc(870, y + 570, 9, 0, Math.PI * 2); c.fill(); c.restore(); }
+    VOX.buddy(c, 900, y + 1020, 0.95, T, { pose: T < tq + 1.4 ? 'peek' : 'shock', at: tq + 0.2, out: B.st[1] - 0.4, look: [470, y + 520], seed: 1 });
     strip(c, 'WHO DESIGNED IT?', 540, y + 1150, { s: pop(T, tq + 0.6), col: VC.MUSTARD, font: '800 38px Montserrat', ls: '4px', rot: -0.02 }); }
 }
 function st1(c, T, B) {   // "In 2009 the government held a contest: design a sign for the rupee! Over 3,000 designs came in!"
@@ -32,7 +33,7 @@ function st1(c, T, B) {   // "In 2009 the government held a contest: design a si
   ['2', '0', '0', '9'].forEach((d, i) => glyph(c, d, 300 + i * 160, y + 470, 230, i % 2 ? VC.SKY : VC.CREAM, { font: 'Playfair', weight: 800, s: pop(T, t0 + 0.15 + i * 0.12), rot: (i % 2 ? 0.05 : -0.04) }));
   // the government's notice
   const tn = t0 + 1.1, sN = pop(T, tn, 0.4);
-  if (sN > 0) { c.save(); paper(c, 540, y + 900, 760, 600, VC.PAPER, { rot: -0.025, seed: 21, s: sN, lift: 1.3 });
+  if (sN > 0) { c.save(); paper(c, 540, y + 900, 760, 600, VC.PAPER, { rot: -0.025, seed: 21, s: sN, lift: 1.3, crease: true });
     c.translate(540, y + 900); c.rotate(-0.025); c.scale(sN, sN);
     c.fillStyle = VC.TERRA2; c.fillRect(-380, -300, 760, 86); c.font = '800 40px Montserrat'; c.letterSpacing = '6px'; c.fillStyle = VC.PAPER; c.textAlign = 'center'; c.fillText('OPEN CONTEST · 2009', 0, -244);
     c.letterSpacing = '0px'; c.font = '700 38px Playfair'; c.fillStyle = VC.INK; c.fillText('Design a symbol for the', 0, -150); c.fillText('Indian Rupee', 0, -100);
@@ -66,7 +67,8 @@ function st2(c, T, B) {   // "And the winner... an IIT Bombay student, D. Udaya 
     strip(c, 'THE WINNER', 300, y + 420, { s: pop(T, t0 + 0.5), col: VC.MUSTARD, font: '800 38px Montserrat', ls: '5px', rot: 0.04 }); }
   // IIT Bombay (real photo) + the name
   const tp = t0 + 1.7;
-  const pr = print(c, 'iitb', 650, y + 820, 450, T, tp, { rot: 0.035, focus: [0.48, 0.55], push: 0.14, s: pop(T, tp, 0.4), cap: 'IIT Bombay · Shishirdasika · Wikimedia · CC BY-SA 4.0' });
+  const pr = print(c, 'iitb', 650, y + 820, 450, T, tp, { rot: 0.035, focus: [0.48, 0.55], push: 0.14, s: pop(T, tp, 0.4), cap: 'IIT Bombay · Shishirdasika · Wikimedia · CC BY-SA 4.0',
+    lift: { poly: [[0.17, 0.465], [0.61, 0.455], [0.61, 0.74], [0.17, 0.745]], at: 0.6, dy: -16 } });   // the main building lifts off its own photo
   if (pr) ring(c, 630, y + 828, 135, 56, inn(T, tp + 0.8, 0.6), VC.TERRA, 8);
   const tw = B.winner2, nOut = 1 - inn(T, tw - 0.1, 0.3);
   strip(c, 'IIT BOMBAY STUDENT', 520, y + 1090, { s: pop(T, tp + 0.5), col: VC.SKY, font: '800 40px Montserrat', ls: '4px', rot: -0.03, alpha: nOut });
@@ -126,6 +128,7 @@ function st3(c, T, B) {   // "Now look closely... it has the Hindi 'र' and the
     strip(c, 'Kya baat hai!', 540, y + 900, { font: 'italic 800 110px PlayfairI, Playfair', col: VC.PAPER, ink: VC.INK, s: pop(T, tk + 0.05, 0.3), rot: -0.04, padX: 50, padY: 30, ls: '0px' });
     const r = rng(9); for (let i = 0; i < 40; i++) { const x = r() * W, sp = 300 + r() * 500, yy = y + 200 + ((stp(T) - tk) * sp + r() * 600) % 1500, col = [VC.PAPER, VC.SKY, VC.TERRA2, VC.CREAM][i % 4];
       if (T > tk) paper(c, x, yy, 26 + r() * 20, 14 + r() * 10, col, { rot: r() * 6 + stp(T) * (r() - 0.5) * 4, seed: 100 + i, lift: 0.4 }); } }
+  VOX.buddy(c, 235, y + 1110, 0.8, T, { pose: T < tk ? 'point' : 'cheer', at: tr + 0.5, out: B.st[4] - 0.3, target: [175, y + 700], look: T < tR ? [175, y + 700] : [905, y + 700], seed: 2 });
 }
 function st4(c, T, B) {   // "And the two lines on top? According to the government, they recall the tricolour... and are also an 'equals' sign."
   const y = SY(4), t0 = B.st[4], t2 = B.lines2, te = t2 + 2.6;
@@ -142,7 +145,7 @@ function st5(c, T, B) {   // "So next time you write the rupee sign... remember,
   const y = SY(5), t0 = B.st[5], t2 = B.next2;
   // a notebook page; the sign gets written on it (reveal + pen)
   const sn = pop(T, t0 + 0.05, 0.4);
-  if (sn > 0) { paper(c, 540, y + 820, 780, 900, VC.PAPER, { rot: 0.02, seed: 91, s: sn, lift: 1.3 });
+  if (sn > 0) { paper(c, 540, y + 820, 780, 900, VC.PAPER, { rot: 0.02, seed: 91, s: sn, lift: 1.3, crease: true });
     c.save(); c.translate(540, y + 820); c.rotate(0.02); c.scale(sn, sn); c.strokeStyle = 'rgba(94,156,200,0.45)'; c.lineWidth = 3; for (let i = -6; i <= 8; i++) { c.beginPath(); c.moveTo(-390, i * 56); c.lineTo(390, i * 56); c.stroke(); }
     c.strokeStyle = 'rgba(217,113,79,0.6)'; c.beginPath(); c.moveTo(-300, -450); c.lineTo(-300, 450); c.stroke();
     const p = inn(T, t0 + 0.7, 1.6); c.save(); c.beginPath(); c.rect(-390, -450, 780 * p, 900); c.clip(); c.font = '900 520px Montserrat'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = '#23407A'; c.fillText('₹', 30, 20); c.restore();
@@ -158,10 +161,11 @@ function st5(c, T, B) {   // "So next time you write the rupee sign... remember,
 }
 function st6(c, T, B) {   // end card (CTA)
   const y = SY(6), t0 = B.st[6], s = pop(T, t0 + 0.05, 0.45);
-  paper(c, 540, y + 780, 820, 700, VC.PAPER, { rot: -0.02, seed: 111, s, lift: 1.4 });
+  paper(c, 540, y + 780, 820, 700, VC.PAPER, { rot: -0.02, seed: 111, s, lift: 1.4, crease: true });
   if (s > 0) { c.save(); c.translate(540, y + 780); c.rotate(-0.02); c.scale(s, s); kbEyes(c, 0, -170, 70, T, 'kya', 3);
     c.font = '900 110px Playfair'; c.textAlign = 'center'; c.fillStyle = VC.INK; c.fillText('Kya Baat', 0, 40); c.font = '800 44px Montserrat'; c.letterSpacing = '12px'; c.fillStyle = VC.TERRA2; c.fillText('FACTS', 0, 120);
     c.letterSpacing = '0px'; c.font = 'italic 600 40px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.fillText('Aise aur facts ke liye', 0, 230); c.restore(); }
+  VOX.buddy(c, 880, y + 440, 0.8, T, { pose: 'wave', at: t0 + 0.4, look: [540, y + 1220], seed: 3 });
   const b = pop(T, t0 + 0.7, 0.4), pulse = 1 + Math.sin(T * 5) * 0.03;
   strip(c, CTA.button, 540, y + 1220, { s: b * pulse, col: VC.TERRA, ink: VC.PAPER, font: '900 64px Montserrat', ls: '6px', rot: -0.03, padX: 60, padY: 28 });
   const hl = CTA.handles_line || SERIES.handles_line; if (hl) [].concat(hl).forEach((l, i) => credit(c, l, 540, y + 1320 + i * 40, inn(T, t0 + 1.1)));
@@ -181,8 +185,12 @@ const SHOTS = VOX.reel({
     add(s[4], 540, 4, 960, 1.03); add(B.lines2, 590, 4, 960, 1.06); add(B.lines2 + 2.6, 540, 4, 960, 1.02);
     add(s[5], 540, 5, 960, 1.0); add(s[5] + 0.7, 540, 5, 940, 1.06); add(B.next2, 540, 5, 960, 0.99);
     add(s[6], 540, 6, 960, 1.0); },
+  // frame 1 is a cream sheet with the old way of writing it ("Rs."); it tears open onto the ₹ (before → after), and closes again on the last frame (loop)
+  hook: { tear: true, print: (c, sign, k) => { c.save(); c.font = 'italic 800 300px PlayfairI, Playfair'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = VC.INK; c.fillText('Rs.', 540, 900);
+    c.font = '800 40px Montserrat'; c.letterSpacing = '8px'; c.fillStyle = VC.TERRA2; c.fillText('BEFORE 2010', 540, 640); c.restore(); } },
+  loop: true,
   punches: B => [[B.winner2 + 2.2, 0.05], [B.kya, 0.06], [B.contest2, 0.025]],
-  sounds: B => [[B.contest2, 'riffle'], [B.winner2 + 2.2, 'stamp'], [B.kya, 'kyaburst'], [B.st[1] + 2.6, 'scribble'], [B.st[5] + 0.7, 'scribble', { d: 1.6 }]],
+  sounds: B => [[B.contest2, 'riffle'], [B.winner2 + 2.2, 'stamp'], [B.winner2 + 2.2, 'hit', { g: 0.8 }], [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.st[6], 'sting', { g: 0.6 }], [B.kya, 'kyaburst'], [B.st[1] + 2.6, 'scribble'], [B.st[5] + 0.7, 'scribble', { d: 1.6 }]],
   // collage blocks on the desk (far, soft focus) and out-of-focus scraps passing the lens (near)
   blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [180, 1500, 460, 700, 'CREAM', -0.08], [140, 2700, 520, 1200, 'SKY', -0.1], [900, 3500, 420, 600, 'MUSTARD', 0.09],
     [860, 4600, 560, 1000, 'TERRA', 0.07], [160, 6300, 500, 1300, 'SKY', -0.06], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09]],
