@@ -129,7 +129,7 @@ function st2(c, T, B) {   // "It was made by John Shepherd-Barron... and he want
   if (T > B.wanted) strip(c, 'HIS PLAN:', 700, y + 790, { s: pop(T, B.wanted), col: VC.CREAM, font: '800 40px Montserrat', ls: '4px', rot: 0.04 });
   pinRow(c, 540, y + 1060, 6, T, { at: B.six - 0.1, fill: 6, size: 92, gap: 18 });
   if (T > B.digit3) strip(c, '6-DIGIT PIN', 720, y + 935, { s: pop(T, B.digit3), col: VC.TERRA, ink: VC.PAPER, font: '900 46px Montserrat', ls: '4px', rot: -0.04 });
-  credit(c, 'Wikipedia (BBC 2007) · Barclays', 540, y + 1220, inn(T, B.st[2] + 0.8));
+  credit(c, 'Wikipedia (BBC 2007)', 540, y + 1220, inn(T, B.st[2] + 0.8));
 }
 function st3(c, T, B) {   // "But his wife Caroline said: six numbers? I can only remember four! And just like that, the PIN became 4 digits. John told this story himself. Kya baat hai!"
   const y = SY(3), tp = B.pin4, out = 1 - inn(T, tp - 0.1, 0.35), tk = B.kya;
