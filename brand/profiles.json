@@ -57,6 +57,108 @@
    "Customization → Layout: add a 'Shorts' section to the channel home page",
    "Settings → Channel → Advanced: audience 'No, not made for kids'",
    "Add links: Instagram https://www.instagram.com/kyabaatfacts/ and the Facebook Page"
+  ],
+  "category_playlists": [
+   {
+    "category": "Science Wala Sach",
+    "title": "Science Wala Sach · Kya Baat Facts",
+    "description": "Everyday science that sounds unbelievable but is true. Hindi/Hinglish fact shorts, every fact sourced. #ScienceWalaSach"
+   },
+   {
+    "category": "Itihaas Ke Raaz",
+    "title": "Itihaas Ke Raaz · Kya Baat Facts",
+    "description": "Stories from Indian and world history, told from the sources. Hindi/Hinglish fact shorts, every fact sourced. #ItihaasKeRaaz"
+   },
+   {
+    "category": "Jaanwaron Ki Duniya",
+    "title": "Jaanwaron Ki Duniya · Kya Baat Facts",
+    "description": "Amazing animals and what makes them special. Hindi/Hinglish fact shorts, every fact sourced. #JaanwaronKiDuniya"
+   },
+   {
+    "category": "Antriksh",
+    "title": "Antriksh · Kya Baat Facts",
+    "description": "Space, planets and India's space story. Hindi/Hinglish fact shorts, every fact sourced. #Antriksh"
+   },
+   {
+    "category": "Desh Ke Ajoobe",
+    "title": "Desh Ke Ajoobe · Kya Baat Facts",
+    "description": "Wonders of India most people have never heard of. Hindi/Hinglish fact shorts, every fact sourced. #DeshKeAjoobe"
+   },
+   {
+    "category": "Myth or Fact?",
+    "title": "Myth or Fact? · Kya Baat Facts",
+    "description": "Popular beliefs put to the test, with the evidence. Hindi/Hinglish fact shorts, every fact sourced. #MythOrFact"
+   },
+   {
+    "category": "Khaane Ka Itihaas",
+    "title": "Khaane Ka Itihaas · Kya Baat Facts",
+    "description": "Where the food we love really comes from. Hindi/Hinglish fact shorts, every fact sourced. #KhaaneKaItihaas"
+   },
+   {
+    "category": "Paise Ki Kahani",
+    "title": "Paise Ki Kahani · Kya Baat Facts",
+    "description": "The surprising story of money, coins and notes. Hindi/Hinglish fact shorts, every fact sourced. #PaiseKiKahani"
+   },
+   {
+    "category": "Shabdon Ki Kahani",
+    "title": "Shabdon Ki Kahani · Kya Baat Facts",
+    "description": "Where everyday words come from. Hindi/Hinglish fact shorts, every fact sourced. #ShabdonKiKahani"
+   },
+   {
+    "category": "Agar Aisa Ho Toh?",
+    "title": "Agar Aisa Ho Toh? · Kya Baat Facts",
+    "description": "What-if questions answered with real science. Hindi/Hinglish fact shorts, every fact sourced. #AgarAisaHoToh"
+   },
+   {
+    "category": "Aisa Kyun?",
+    "title": "Aisa Kyun? · Kya Baat Facts",
+    "description": "The why behind everyday things. Hindi/Hinglish fact shorts, every fact sourced. #AisaKyun"
+   },
+   {
+    "category": "Sharir Ka Sach",
+    "title": "Sharir Ka Sach · Kya Baat Facts",
+    "description": "How your body really works. Hindi/Hinglish fact shorts, every fact sourced. #SharirKaSach"
+   },
+   {
+    "category": "Tech Ka Jaadu",
+    "title": "Tech Ka Jaadu · Kya Baat Facts",
+    "description": "How the tech you use every day actually works. Hindi/Hinglish fact shorts, every fact sourced. #TechKaJaadu"
+   },
+   {
+    "category": "Duniya Ke Record",
+    "title": "Duniya Ke Record · Kya Baat Facts",
+    "description": "The world's biggest, deepest, hottest and wettest. Hindi/Hinglish fact shorts, every fact sourced. #DuniyaKeRecord"
+   },
+   {
+    "category": "Kisne Banaya?",
+    "title": "Kisne Banaya? · Kya Baat Facts",
+    "description": "Who invented it, and the story behind it. Hindi/Hinglish fact shorts, every fact sourced. #KisneBanaya"
+   },
+   {
+    "category": "Ajeeb Duniya",
+    "title": "Ajeeb Duniya · Kya Baat Facts",
+    "description": "The strangest facts about countries around the world. Hindi/Hinglish fact shorts, every fact sourced. #AjeebDuniya"
+   },
+   {
+    "category": "Dimaag Ka Khel",
+    "title": "Dimaag Ka Khel · Kya Baat Facts",
+    "description": "How your brain thinks, forgets and gets fooled. Hindi/Hinglish fact shorts, every fact sourced. #DimaagKaKhel"
+   },
+   {
+    "category": "Samundar Ke Raaz",
+    "title": "Samundar Ke Raaz · Kya Baat Facts",
+    "description": "Secrets of the ocean. Hindi/Hinglish fact shorts, every fact sourced. #SamundarKeRaaz"
+   },
+   {
+    "category": "Numbers Ka Jaadu",
+    "title": "Numbers Ka Jaadu · Kya Baat Facts",
+    "description": "Maths that feels like magic. Hindi/Hinglish fact shorts, every fact sourced. #NumbersKaJaadu"
+   },
+   {
+    "category": "Bharat Ka Pehla",
+    "title": "Bharat Ka Pehla · Kya Baat Facts",
+    "description": "India's firsts and the people behind them. Hindi/Hinglish fact shorts, every fact sourced. #BharatKaPehla"
+   }
   ]
  },
  "facebook": {
