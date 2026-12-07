@@ -177,8 +177,8 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R181 | Bread toast karne par brown kyun hoti hai? | Aisa Kyun? | **prepared** |
 | R182 | Radio ki kahani mein J.C. Bose ka hissa | Kisne Banaya? | **prepared** |
 | R183 | Plane mein kaan kyun band ho jaate hain? | Sharir Ka Sach | **prepared** |
-| R184 | Majuli: duniya ke sabse bade river islands mein se ek | Desh Ke Ajoobe | to prepare |
-| R185 | Gaajar khaane se andhere mein dikhne lagta hai? | Myth or Fact? | to prepare |
+| R184 | Majuli: duniya ke sabse bade river islands mein se ek | Desh Ke Ajoobe | **prepared** |
+| R185 | Gaajar khaane se andhere mein dikhne lagta hai? | Myth or Fact? | **prepared** |
 | R186 | Bhikaji Cama: 1907 mein videsh mein lehraya Bharat ka jhanda | Itihaas Ke Raaz | to prepare |
 | R187 | Pahadon par paani 100°C se pehle ubal jaata hai | Science Wala Sach | **prepared** |
 | R188 | ₹1 ka note RBI nahi, sarkar chhaapti hai! | Paise Ki Kahani | **prepared** (no photos: drawn art) |

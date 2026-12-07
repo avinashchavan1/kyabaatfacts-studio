@@ -1,0 +1,239 @@
+{
+ "reel": "R184",
+ "title": "Majuli: duniya ke sabse bade river islands mein se ek",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Majuli) · Wikipedia · Guinness World Records",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Majuli) · Wikipedia · Guinness World Records",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Majuli is a river island in the Brahmaputra in Assam, bordered by the Brahmaputra and the Subansiri; in 2016 it became India's first island district",
+   "ref": "Wikipedia (Majuli); Down To Earth",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Majuli",
+    "https://www.downtoearth.org.in/news/environment/disappearing-majuli-india-s-first-river-island-district-54610"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Majuli became a neo-Vaishnavite centre after Srimanta Sankardev's visit in the 16th century, with satras known for dance and music; on UNESCO's Tentative List since 2 March 2004",
+   "ref": "Wikipedia; UNESCO Tentative List",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Majuli",
+    "https://whc.unesco.org/en/tentativelists/1870"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Guinness World Records lists Majuli as the world's largest (inland) river island, but Encyclopaedia Britannica names Bananal Island (Brazil) as the largest river island",
+   "ref": "Guinness World Records; Wikipedia (citing Britannica)",
+   "sources": [
+    "https://www.guinnessworldrecords.com/world-records/largest-river-island-/",
+    "https://en.wikipedia.org/wiki/Majuli"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Majuli covered about 1,300 km2 in the 1790s and has lost much of its area to floods and erosion (current figures vary by source)",
+   "ref": "Wikipedia; Down To Earth; Al Jazeera",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Majuli",
+    "https://www.downtoearth.org.in/news/environment/disappearing-majuli-india-s-first-river-island-district-54610",
+    "https://www.aljazeera.com/amp/features/2013/8/19/the-slow-death-of-indias-majuli-island"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "भारत में, एक नदी के बीच, इतना बड़ा द्वीप है, कि उस पर पूरा एक ज़िला बसा है! नाम है, असम का माजुली!",
+   "en": "In India, there's an island in the middle of a river so big that a whole district lives on it! It's Majuli in Assam.",
+   "units": [
+    "[excited] भारत में, एक नदी के बीच, इतना बड़ा द्वीप है, कि उस पर पूरा एक ज़िला बसा है!",
+    "[amazed] नाम है, असम का माजुली!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "NADI KE BEECH",
+     null
+    ],
+    [
+     "POORA EK ZILA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "माजुली, ब्रह्मपुत्र नदी में है: एक तरफ़ ब्रह्मपुत्र, दूसरी तरफ़ सुबनसिरी नदी. दो हज़ार सोलह में, ये भारत का पहला द्वीप बना, जिसे ज़िला बनाया गया!",
+   "en": "Majuli sits in the Brahmaputra: the Brahmaputra on one side, the Subansiri river on the other. In 2016, it became India's first island to be made a district!",
+   "units": [
+    "[curious] माजुली, ब्रह्मपुत्र नदी में है: एक तरफ़ ब्रह्मपुत्र, दूसरी तरफ़ सुबनसिरी नदी.",
+    "[excited] दो हज़ार सोलह में, ये भारत का पहला द्वीप बना, जिसे ज़िला बनाया गया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Down To Earth"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पंद्रह सौ के दशक में, संत श्रीमंत शंकरदेव यहाँ आए, और यहाँ सत्र नाम के मठ बने. ये सत्र, नाच और संगीत के लिए मशहूर हैं, और माजुली, दो हज़ार चार से, यूनेस्को की टेंटेटिव लिस्ट में है!",
+   "en": "In the 1500s, the saint Srimanta Sankardev came here, and monasteries called satras grew on the island. They're famous for dance and music, and Majuli has been on UNESCO's tentative list since 2004.",
+   "units": [
+    "[curious] पंद्रह सौ के दशक में, संत श्रीमंत शंकरदेव यहाँ आए, और यहाँ सत्र नाम के मठ बने.",
+    "[impressed] ये सत्र, नाच और संगीत के लिए मशहूर हैं, और माजुली, दो हज़ार चार से, यूनेस्को की टेंटेटिव लिस्ट में है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · UNESCO"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "गिनीज़ वर्ल्ड रिकॉर्ड्स इसे, दुनिया का सबसे बड़ा नदी द्वीप मानता है... पर ब्रिटैनिका, ये ख़िताब, ब्राज़ील के बनानाल द्वीप को देता है! तो सही कहें तो, ये दुनिया के सबसे बड़े नदी द्वीपों में से एक है! क्या बात है!",
+   "en": "Guinness World Records calls it the world's largest river island... but Britannica gives that title to Bananal Island in Brazil! So, fairly said: it's one of the world's biggest river islands! Kya baat hai!",
+   "units": [
+    "[curious] गिनीज़ वर्ल्ड रिकॉर्ड्स इसे, दुनिया का सबसे बड़ा नदी द्वीप मानता है...",
+    "[thoughtfully] पर ब्रिटैनिका, ये ख़िताब, ब्राज़ील के बनानाल द्वीप को देता है! तो सही कहें तो, ये दुनिया के सबसे बड़े नदी द्वीपों में से एक है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Guinness World Records · Britannica (via Wikipedia)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "पर ये द्वीप, सिकुड़ रहा है. सत्रह सौ नब्बे के दशक में, ये करीब तेरह सौ वर्ग किलोमीटर था; बाढ़ और कटाव ने, इसका बड़ा हिस्सा खा लिया है.",
+   "en": "But the island is shrinking. In the 1790s it was about 1,300 square km; floods and erosion have eaten away a big part of it.",
+   "units": [
+    "[sadly] पर ये द्वीप, सिकुड़ रहा है.",
+    "[serious] सत्रह सौ नब्बे के दशक में, ये करीब तेरह सौ वर्ग किलोमीटर था; बाढ़ और कटाव ने, इसका बड़ा हिस्सा खा लिया है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · Down To Earth · Al Jazeera"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "तो द्वीप सुनो, तो सिर्फ़ समुंदर मत सोचो... नदी के बीच वाला माजुली भी, याद रखना!",
+   "en": "So when you hear 'island', don't just think of the sea... think of Majuli, in the middle of a river!",
+   "units": [
+    "[playfully] तो द्वीप सुनो, तो सिर्फ़ समुंदर मत सोचो...",
+    "[excited] नदी के बीच वाला माजुली भी, याद रखना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] भारत में, एक नदी के बीच, इतना बड़ा द्वीप है, कि उस पर पूरा एक ज़िला बसा है!",
+   "en": "A river island so big it's a whole district!",
+   "card": [
+    "NADI KE BEECH",
+    "POORA EK ZILA!"
+   ]
+  },
+  {
+   "hi": "[curious] दुनिया का सबसे बड़ा नदी द्वीप, भारत में? गिनीज़ कहता है हाँ!",
+   "en": "World's biggest river island in India?",
+   "card": [
+    "SABSE BADA NADI DWEEP?",
+    "ASSAM MEIN!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "NADI KE BEECH",
+  "stamp": "POORA EK ZILA!",
+  "line": "Majuli, Assam",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Flowing river-island underscore: soft Assamese-flavoured flute and khol-style hand drums over gentle water textures, curious calm under the setup, a warm proud swell at the 'one of the world's biggest river islands' reveal around 30 seconds, a brief tender minor turn for the erosion line, then a bright lilting groove for the loop ending. No vocals."
+ },
+ "avoid": [
+  "stating one current area figure",
+  "'world's largest' without the Bananal caveat",
+  "close-ups of people"
+ ],
+ "verify_note": "River island in the Brahmaputra (Subansiri other side), first island district 2016, Sankardev's satras, UNESCO tentative 2004, Guinness vs Britannica (Bananal) on 'largest', ~1,300 km2 in 1790s and shrinking (Wikipedia, Down To Earth, UNESCO, Guinness, Al Jazeera).",
+ "caption": "Bhaarat mein ek nadi ke beech itna bada dweep hai ki us par poora ek zila basa hai: Assam ka Majuli! 🏝️\n\nMajuli Brahmaputra mein hai, doosri taraf Subansiri nadi. 2016 mein yeh Bhaarat ka pehla dweep bana jise zila banaaya gaya. 1500s mein Srimanta Sankardev yahaan aaye aur satra (math) bane, jo naach aur sangeet ke liye mashhoor hain; 2004 se UNESCO ki tentative list mein. Guinness ise duniya ka sabse bada river island maanta hai, par Britannica Brazil ke Bananal ko; toh sahi kahein toh yeh duniya ke sabse bade nadi dweepon mein se ek hai! Afsos, baadh aur kataav se yeh sikud raha hai.\n\nSources: Wikipedia, Down To Earth, UNESCO, Guinness World Records, Al Jazeera.\nPhotos: Wikimedia Commons (credits on screen).\n\nComment karo: Majuli jaana chahoge? 👇",
+ "youtube_title": "Nadi Ke Beech Poora Zila! Majuli, Assam 🏝️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Majuli jaana chahoge? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#Majuli",
+  "#Assam",
+  "#Brahmaputra",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_river.jpg",
+   "what": "Fishing nets in the Khekutia river (Brahmaputra anabranch), Majuli",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=59791278",
+   "license": "CC BY-SA 4.0",
+   "credit": "Udit Kapoor / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_wet.jpg",
+   "what": "Wetlands near the Doriya river, Majuli (aerial; people tiny, not identifiable)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=49289670",
+   "license": "CC BY-SA 4.0",
+   "credit": "Dhrubazaan Photography / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
+}
