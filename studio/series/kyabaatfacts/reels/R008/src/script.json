@@ -225,6 +225,30 @@
    "license": "CC BY 2.0",
    "credit": "Emmanuel Dyan / Flickr",
    "shot": 2
+  },
+  {
+   "file": "src/proof_street.jpg",
+   "what": "Excavated brick street at Mohenjo-daro, Sindh, Pakistan",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=31519714",
+   "license": "CC BY-SA 3.0",
+   "credit": "Saqib Qayyum / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_bath.jpg",
+   "what": "The Great Bath, Mohenjo-daro",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=35739522",
+   "license": "CC BY-SA 3.0",
+   "credit": "Soban / Wikimedia Commons",
+   "shot": 6
+  },
+  {
+   "file": "src/proof_canal.jpg",
+   "what": "Brick water channel of the Great Bath, Mohenjo-daro (labelled as a channel at the Great Bath, not claimed to be the exact walk-in drain) (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=35770965",
+   "license": "CC BY-SA 3.0",
+   "credit": "Quratulain / Wikimedia Commons",
+   "shot": 6
   }
  ],
  "layout": "safe_v2"
