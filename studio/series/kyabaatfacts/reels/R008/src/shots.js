@@ -132,23 +132,39 @@ function st3(c, T, B) {   // "Water from the houses' bathing floors went straigh
   if (T > B.paani && T < B.st[4]) { for (let i = 0; i < 4; i++) { const k = ((stp(T) - B.paani) * 1.4 + i / 4) % 1; c.save(); c.fillStyle = VC.SKY2; c.globalAlpha *= 0.9; c.beginPath(); c.arc(330, y + 790 + k * 120, 9, 0, 6.283); c.fill(); c.restore(); } }
   const pipe = [[330, y + 780], [330, y + 880], [420, y + 935], [420, y + 990]];
   doodle(c, pipe, inn(T, B.seedha, 0.7), VC.SKY2, 20);
-  drain(c, 560, y + 1060, 900, T, { s: pop(T, B.seedha - 0.2, 0.4), flow: 1, seed: 3, pit: { x: 790, p: inn(T, B.gaddhe, 0.5), sludge: clamp((stp(T) - B.kachra4) / 1.6) } });
+  drain(c, 560, y + 1060, 900, T, { s: pop(T, B.seedha - 0.2, 0.4), flow: 1 + inn(T, B.naali4, 0.4), seed: 3, pit: { x: 790, p: inn(T, B.bane, 0.6), sludge: clamp((stp(T) - B.kachra4) / 1.6) } });
   strip(c, 'STREET DRAIN', 720, y + 830, { s: pop(T, B.sadak), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: 0.03 });
+  // नाली: the house water lands in the channel (ring + splash), the flow speeds up
+  ring(c, 560, y + 1080, 340, 50, inn(T, B.naali4, 0.5), VC.MUSTARD, 8);
+  if (T > B.naali4 && T < B.naali4 + 0.6) { const k = (stp(T) - B.naali4) / 0.6; c.save(); c.globalAlpha *= 1 - k; c.fillStyle = VC.PAPER;
+    for (let i = 0; i < 5; i++) { const a = -2.6 + i * 0.35; c.beginPath(); c.arc(420 + Math.cos(a) * 70 * k, y + 1070 + Math.sin(a) * 60 * k, 7, 0, 6.283); c.fill(); } c.restore(); }
+  // बीच: a dashed outline marks the spot under the channel, then the pit is built (बने) and labelled (गड्ढे)
+  if (T > B.beech) { const p = inn(T, B.beech, 0.4) * (1 - inn(T, B.gaddhe, 0.3)), yt = y + 1114, yb = y + 1250;
+    c.save(); c.setLineDash([14, 12]); doodle(c, [[715, yt], [715, yb], [865, yb], [865, yt]], p, VC.MUSTARD, 7); c.restore(); }
+  VOX.buddy(c, 175, y + 895, 0.45, T, { pose: 'point', at: B.aur4, out: B.baith - 0.2, target: [790, y + 1180], look: [790, y + 1150], seed: 8 });
   if (T > B.gaddhe) { strip(c, 'SETTLING PIT', 780, y + 700, { s: pop(T, B.gaddhe), col: VC.TERRA, ink: VC.PAPER, font: '800 38px Montserrat', ls: '4px', rot: -0.04 });
     vxArrow(c, 880, y + 730, 870, y + 1120, inn(T, B.gaddhe + 0.25, 0.5), VC.TERRA, 7); }
   strip(c, 'SLUDGE SINKS', 560, y + 1240, { s: pop(T, B.baith), col: VC.CREAM, font: '800 36px Montserrat', ls: '4px', rot: 0.02 });
 }
 function st4(c, T, B) {   // "So 4,500 years ago... a full smart-city plan! Kya baat hai!"
   const y = SY(4), t0 = B.st[4], tk = B.kya;
-  head(c, '4,500 years ago', 540, y + 430, { size: 84, s: pop(T, B.chaar5, 0.35), rot: -0.02 });
+  // '4,500 years ago' set word by word as it is said (चार · साल · पहले)
+  { c.save(); c.font = '800 84px Playfair'; const parts = [['4,500 ', B.chaar5], ['years ', B.saal5], ['ago', B.pehle5]], ws = parts.map(([t]) => c.measureText(t).width); c.restore();
+    let x0 = 540 - ws.reduce((a, b) => a + b, 0) / 2; parts.forEach(([t, tt], i) => { head(c, t.trim(), x0, y + 430, { size: 84, s: pop(T, tt, 0.35), rot: -0.02, align: 'left' }); x0 += ws[i]; }); }
   // a city plan on blue paper: blocks, streets, and the drain network drawn along every street
   const sP = pop(T, B.st[4] + 0.5, 0.4), px = 540, py = y + 860, pw = 760, ph = 560;
   if (sP > 0) { paper(c, px, py, pw, ph, VC.SKY, { rot: 0.02, seed: 91, s: sP, lift: 1.3, crease: true });
     c.save(); c.translate(px, py); c.rotate(0.02); c.scale(sP, sP);
-    const cols = [-300, -120, 60, 240], rows = [-200, -40, 120];
-    rows.forEach((ry, j) => cols.forEach((cx, i) => { const s = pop(T, B.poora + (i + j * 4) * 0.05, 0.3); if (s <= 0) return; c.save(); c.translate(cx + 60, ry + 50); c.scale(s, s); c.fillStyle = (i + j) % 3 ? VC.CREAM : '#E2B98F'; shadow(c, 0.5); c.fillRect(-60, -50, 130, 110); noShadow(c); c.restore(); }));
+    // the street grid draws in the moment the sheet lands
+    const gl = 'rgba(246,241,230,0.6)', g0 = B.st[4] + 0.6;
+    [[[-370, -85], [370, -85]], [[-370, 75], [370, 75]]].forEach((pts, k) => doodle(c, pts, inn(T, g0 + k * 0.12, 0.4), gl, 22));
+    [-155, 25, 205].forEach((gx, k) => doodle(c, [[gx, -270], [gx, 270]], inn(T, g0 + 0.25 + k * 0.1, 0.35), gl, 22));
+    const cols = [-300, -120, 60, 240], rows = [-200, -40, 120], rowAt = [B.hazar5, B.paanch5, B.sau5];   // one row of houses per number word
+    rows.forEach((ry, j) => cols.forEach((cx, i) => { const s = pop(T, rowAt[j] + i * 0.06, 0.3); if (s <= 0) return; c.save(); c.translate(cx + 60, ry + 50); c.scale(s, s); c.fillStyle = (i + j) % 3 ? VC.CREAM : '#E2B98F'; shadow(c, 0.5); c.fillRect(-60, -50, 130, 110); noShadow(c); c.restore(); }));
     c.restore();
     const L = (pts, t, d) => doodle(c, pts.map(([u, v]) => [px + u, py + v]), inn(T, t, d), VC.TERRA, 9);
+    // पूरा: a mustard frame runs round the whole plan
+    doodle(c, [[px - 375, py - 275], [px + 375, py - 265], [px + 370, py + 285], [px - 380, py + 275], [px - 375, py - 275]], inn(T, B.poora, 0.5), VC.MUSTARD, 10);
     L([[-340, -85], [340, -85]], B.smart, 0.5); L([[-340, 75], [340, 75]], B.smart + 0.25, 0.5); L([[-155, -250], [-155, 250]], B.city5, 0.4); L([[25, -250], [25, 250]], B.city5 + 0.2, 0.4); L([[205, -250], [205, 250]], B.city5 + 0.4, 0.4); }
   strip(c, 'COVERED DRAINS', 330, y + 1120, { s: pop(T, B.smart + 0.4), col: VC.TERRA, ink: VC.PAPER, font: '800 32px Montserrat', ls: '3px', rot: -0.04 });
   strip(c, 'SMART CITY PLAN!', 540, y + 620 - 40, { s: pop(T, B.plan) * (T < tk ? 1 : 0), col: VC.MUSTARD, font: '900 54px Montserrat', ls: '3px', rot: -0.03 });
@@ -196,7 +212,8 @@ const SHOTS = VOX.reel({
     naam: w(2, 'नाम'), mohen: w(2, 'मोहनजोदड़ो'), pakki: w(2, 'पक्की'), eent: w(2, 'ईंटों'), upar: w(2, 'ऊपर'), dhaki2: w(2, 'ढकी'),
     safai: w(3, 'सफ़ाई'), dhakkan: w(3, 'ढक्कन'), uthao: w(3, 'उठाओ'), kachra: w(3, 'कचरा'), wapas: w(3, 'वापस'), rakho: w(3, 'रखो'),
     ghar: w(4, 'घरों'), nahane: w(4, 'नहाने'), paani: w(4, 'पानी'), seedha: w(4, 'सीधा'), sadak: w(4, 'सड़क'), gaddhe: w(4, 'गड्ढे'), kachra4: w(4, 'कचरा'), baith: w(4, 'बैठ'),
-    chaar5: w(5, 'चार'), poora: w(5, 'पूरा'), smart: w(5, 'smart'), city5: w(5, 'city'), plan: w(5, 'plan'), kya: w(5, 'क्या'),
+    naali4: w(4, 'नाली'), aur4: w(4, 'और'), beech: w(4, 'बीच'), bane: w(4, 'बने'),
+    chaar5: w(5, 'चार'), hazar5: w(5, 'हज़ार'), paanch5: w(5, 'पाँच'), sau5: w(5, 'सौ'), saal5: w(5, 'साल'), pehle5: w(5, 'पहले'), poora: w(5, 'पूरा'), smart: w(5, 'smart'), city5: w(5, 'city'), plan: w(5, 'plan'), kya: w(5, 'क्या'),
     naali6: w(6, 'नाली'), badi: w(6, 'बड़ी'), aadmi: w(6, 'आदमी'), chal: w(6, 'चल'), by: w(6, 'वैसे'), mohen6: w(6, 'मोहनजोदड़ो'), aaj: w(6, 'आज'), pak: w(6, 'पाकिस्तान'), sindh: w(6, 'सिंध') }; },
   stations: STATIONS,
   // camera push-ins: [time, x, station, y at frame centre (station-relative), zoom]; zooms grow from just above the captions
@@ -223,7 +240,7 @@ const SHOTS = VOX.reel({
   },
   punches: B => [[B.dhaki + 0.3, 0.04], [B.rakho, 0.05], [B.kya, 0.06], [B.chal, 0.03]],
   sounds: B => [[B.dhaki, 'stamp', { g: 0.6 }], [B.uthao - 0.1, 'paper'], [B.rakho, 'stamp'], [B.rakho, 'hit', { g: 0.7 }], [B.seedha, 'scribble', { d: 0.7 }],
-    [B.smart, 'scribble', { d: 1.4 }], [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.kya, 'kyaburst'], [B.badi, 'riffle'], [B.st[6], 'sting', { g: 0.6 }]],
+    [B.naali4, 'paper', { g: 0.5 }], [B.bane, 'paper', { g: 0.5 }], [B.st[4] + 0.6, 'scribble', { d: 0.6, g: 0.5 }], [B.hazar5, 'paper', { g: 0.5 }], [B.poora, 'marker', { g: 0.5 }], [B.smart, 'scribble', { d: 1.4 }], [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.kya, 'kyaburst'], [B.badi, 'riffle'], [B.st[6], 'sting', { g: 0.6 }]],
   // collage blocks on the desk (far, soft focus) and out-of-focus scraps passing the lens (near; no SKY)
   blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [180, 1500, 460, 700, 'CREAM', -0.08], [40, 2700, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09],
     [860, 4600, 560, 1000, 'TERRA', 0.07], [50, 6300, 320, 1200, 'SKY', -0.05], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09]],
