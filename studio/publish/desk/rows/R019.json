@@ -1,0 +1,71 @@
+{
+ "title": "UPI payment 2 second mein kaise pahunch jaata hai?",
+ "series": "Kya Baat Facts",
+ "source": "Razorpay · M2P Fintech · NPCI data via StartupTalky · NPCI data via Inc42 · Outlook Business",
+ "length": "1:01",
+ "captions": {
+  "instagram": "UPI payment kuch hi second mein kaise pahunch jaata hai? 📱⚡\n\n🔀 PIN daalte hi tumhara app NPCI ke 'switch' ko message bhejta hai. Switch dhoondhta hai saamne wale ka bank, tumhare bank se paise katwata hai aur unke bank mein judwata hai. Aur ye ek din mein 80 crore se zyada baar hota hai!\n\nSources: NPCI data, Razorpay, Stripe, Inc42.\nPhoto: PiDatacenters (CC BY-SA 4.0), Wikimedia Commons.\n\nComment karo: tumhara sabse chhota UPI payment kitne ka tha? 👇\n\n📜 Source: Razorpay · M2P Fintech · NPCI data via StartupTalky · NPCI data via Inc42 · Outlook Business\n🎧 Hindi narration · English subtitles\n\nFollow @kyabaatfacts for a new 'kya baat!' fact every day.\n\n#KyaBaatFacts #TechKaJaadu #UPI #Technology #India #HindiFacts",
+  "facebook": "UPI payment kuch hi second mein kaise pahunch jaata hai? 📱⚡\n\n🔀 PIN daalte hi tumhara app NPCI ke 'switch' ko message bhejta hai. Switch dhoondhta hai saamne wale ka bank, tumhare bank se paise katwata hai aur unke bank mein judwata hai. Aur ye ek din mein 80 crore se zyada baar hota hai!\n\nSources: NPCI data, Razorpay, Stripe, Inc42.\nPhoto: PiDatacenters (CC BY-SA 4.0), Wikimedia Commons.\n\nComment karo: tumhara sabse chhota UPI payment kitne ka tha? 👇\n\n📜 Source: Razorpay · M2P Fintech · NPCI data via StartupTalky · NPCI data via Inc42 · Outlook Business\n🎧 Hindi narration · English subtitles\n\nFollow Kya Baat Facts for a new 'kya baat!' fact every day.\n\n#KyaBaatFacts #TechKaJaadu #UPI #Technology #India #HindiFacts",
+  "youtube_title": "UPI Payment Kuch Second Mein Kaise? 📱⚡ | Kya Baat Facts #Shorts",
+  "youtube_description": "UPI payment kuch hi second mein kaise pahunch jaata hai? 📱⚡\n\n🔀 PIN daalte hi tumhara app NPCI ke 'switch' ko message bhejta hai. Switch dhoondhta hai saamne wale ka bank, tumhare bank se paise katwata hai aur unke bank mein judwata hai. Aur ye ek din mein 80 crore se zyada baar hota hai!\n\nSources: NPCI data, Razorpay, Stripe, Inc42.\nPhoto: PiDatacenters (CC BY-SA 4.0), Wikimedia Commons.\n\nComment karo: tumhara sabse chhota UPI payment kitne ka tha? 👇\n\nSource: Razorpay · M2P Fintech · NPCI data via StartupTalky · NPCI data via Inc42 · Outlook Business\nFacts checked:\n• In a UPI payment the payer's app sends the request to NPCI's central switch, which routes it between the payer's bank and the payee's bank (four-party model with NPCI in the middle) — Razorpay; Stripe; M2P Fintech\n• The switch resolves the payee's UPI ID (VPA) to their account/bank, asks the payer's bank to debit and the payee's bank to credit, then confirms back — M2P Fintech; Razorpay\n• In September 2026 average daily UPI transactions crossed 800 million for the first time — NPCI data via StartupTalky\n• August 2026: record 24.51 billion UPI transactions in one month (₹29.82 lakh crore) — NPCI data via Inc42; Free Press Journal\n• UPI completed 10 years in 2026 (launched 2016) — Outlook Business\n\nHindi narration · English subtitles.\nSubscribe to Kya Baat Facts for a new 'kya baat!' fact every day.\n\n#KyaBaatFacts #TechKaJaadu #UPI #Technology #India #HindiFacts #Shorts",
+  "first_comment": "Sabse chhota UPI payment kitne ka tha? 👇\n\n📜 Verses: Razorpay, Stripe, M2P Fintech, NPCI data via StartupTalky, NPCI data via Inc42, Free Press Journal, Outlook Business\nFull story with every verse: see the description."
+ },
+ "claims": [
+  {
+   "claim": "In a UPI payment the payer's app sends the request to NPCI's central switch, which routes it between the payer's bank and the payee's bank (four-party model with NPCI in the middle)",
+   "ref": "Razorpay; Stripe; M2P Fintech"
+  },
+  {
+   "claim": "The switch resolves the payee's UPI ID (VPA) to their account/bank, asks the payer's bank to debit and the payee's bank to credit, then confirms back",
+   "ref": "M2P Fintech; Razorpay"
+  },
+  {
+   "claim": "In September 2026 average daily UPI transactions crossed 800 million for the first time",
+   "ref": "NPCI data via StartupTalky"
+  },
+  {
+   "claim": "August 2026: record 24.51 billion UPI transactions in one month (₹29.82 lakh crore)",
+   "ref": "NPCI data via Inc42; Free Press Journal"
+  },
+  {
+   "claim": "UPI completed 10 years in 2026 (launched 2016)",
+   "ref": "Outlook Business"
+  }
+ ],
+ "verify_note": "UPI: app → NPCI switch → payer bank debit + payee bank credit → confirmation. Sept 2026 > 80 crore/day; Aug 2026 record 2,451 crore in a month; launched 2016. Re-check the latest NPCI month before recording.",
+ "masters": {
+  "instagram": {
+   "file": "R019_INSTAGRAM_MASTER.mp4",
+   "spec": "1080×1920 · H.264 CRF 12 · AAC 320k"
+  },
+  "facebook": {
+   "file": "R019_INSTAGRAM_MASTER.mp4",
+   "spec": "1080×1920 · H.264 CRF 12 · AAC 320k"
+  },
+  "youtube": {
+   "file": "R019_YOUTUBE_MASTER.mp4",
+   "spec": "2160×3840 (4K) · H.264 CRF 14 · AAC 384k"
+  }
+ },
+ "platforms": {
+  "instagram": {
+   "state": "todo",
+   "url": "",
+   "at": ""
+  },
+  "youtube": {
+   "state": "todo",
+   "url": "",
+   "at": ""
+  },
+  "facebook": {
+   "state": "todo",
+   "url": "",
+   "at": ""
+  }
+ },
+ "review": {
+  "done": false,
+  "at": ""
+ }
+}
