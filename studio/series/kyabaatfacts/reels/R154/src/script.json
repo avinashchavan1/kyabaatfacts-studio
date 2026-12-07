@@ -1,0 +1,245 @@
+{
+ "reel": "R154",
+ "title": "Rasgulla kiska? Bengal vs Odisha",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Rasgulla)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Rasgulla)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Khaane Ka Itihaas",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The dessert originated in eastern India, but the exact place of origin is disputed between West Bengal and Odisha",
+   "ref": "Wikipedia (Rasgulla); BBC",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rasgulla",
+    "https://www.bbc.com/news/world-asia-41993262"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The spongy white rosogolla is believed to have been introduced in Kolkata in 1868 by confectioner Nobin Chandra Das (other Bengal claimants exist)",
+   "ref": "Wikipedia (Rasgulla); The Print",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rasgulla",
+    "https://theprint.in/report/why-bengal-is-celebrating-a-gi-tag-and-what-it-means/16430"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In Odisha it is offered at the Puri Jagannath Temple (Niladri Bije); temple scholars say the tradition is centuries old",
+   "ref": "Wikipedia (Rasgulla); Business Standard",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rasgulla",
+    "https://www.business-standard.com/article/current-affairs/odisha-wants-gi-tag-for-its-own-brand-of-rasagola-117111501411_1.html"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "West Bengal got GI status for Banglar Rosogolla in 2017; Odisha got GI status for Odisha Rasagola in 2019",
+   "ref": "Wikipedia (Rasgulla); Business Standard; Scroll",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rasgulla",
+    "https://www.business-standard.com/article/pti-stories/odisha-rasagola-bags-much-awaited-gi-tag-119072900974_1.html",
+    "https://scroll.in/latest/932160/scroll_in"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "The GI registry clarified that the 2017 tag covered the Bengal variant, not the sweet's origin",
+   "ref": "Wikipedia (Rasgulla); The Print",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rasgulla",
+    "https://theprint.in/report/why-bengal-is-celebrating-a-gi-tag-and-what-it-means/16430"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "रसगुल्ला किसका है? इस पर, दो राज्य सालों तक लड़े... और दोनों जीत गए!",
+   "en": "Whose rasgulla is it? Two Indian states fought over it for years, and both won!",
+   "units": [
+    "[excited] रसगुल्ला किसका है? इस पर, दो राज्य सालों तक लड़े...",
+    "[amazed] और दोनों जीत गए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "RASGULLA KISKA?",
+     null
+    ],
+    [
+     "BENGAL vs ODISHA!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये तो सब मानते हैं, कि रसगुल्ला, पूर्वी भारत से आया. पर ठीक कहाँ से? यहीं झगड़ा है!",
+   "en": "Everyone agrees it comes from eastern India. But exactly where? That's disputed.",
+   "units": [
+    "[curious] ये तो सब मानते हैं, कि रसगुल्ला, पूर्वी भारत से आया.",
+    "[playfully] पर ठीक कहाँ से? यहीं झगड़ा है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Rasgulla) · BBC"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "बंगाल कहता है: नरम, स्पंजी, सफ़ेद रोशोगोल्ला... माना जाता है, अठारह सौ अड़सठ में, कोलकाता के हलवाई, नोबिन चंद्र दास ने शुरू किया.",
+   "en": "Bengal's side: the soft, spongy white rosogolla is believed to have been introduced in Kolkata in 1868 by sweet maker Nobin Chandra Das.",
+   "units": [
+    "[excited] बंगाल कहता है: नरम, स्पंजी, सफ़ेद रोशोगोल्ला...",
+    "[curious] माना जाता है, अठारह सौ अड़सठ में, कोलकाता के हलवाई, नोबिन चंद्र दास ने शुरू किया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Rasgulla) · The Print"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "ओडिशा कहता है: पुरी के जगन्नाथ मंदिर में, रसगुल्ला चढ़ाया जाता है. और मंदिर के विद्वान कहते हैं, ये परंपरा सदियों पुरानी है.",
+   "en": "Odisha's side: rasgulla is offered at the Jagannath Temple in Puri, in a ritual that temple scholars say is centuries old.",
+   "units": [
+    "[excited] ओडिशा कहता है: पुरी के जगन्नाथ मंदिर में, रसगुल्ला चढ़ाया जाता है.",
+    "[curious] और मंदिर के विद्वान कहते हैं, ये परंपरा सदियों पुरानी है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Rasgulla) · Business Standard"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "दो हज़ार सत्रह में, बंगाल को मिला, 'बांग्लार रोशोगोल्ला' का जी-आई टैग. फिर दो हज़ार उन्नीस में, ओडिशा को भी मिला, 'ओडिशा रसगोला' का अपना जी-आई टैग! क्या बात है!",
+   "en": "In 2017, West Bengal got a GI tag for 'Banglar Rasogolla'. Then in 2019, Odisha got its own GI tag for 'Odisha Rasagola'! Kya baat hai!",
+   "units": [
+    "[curious] दो हज़ार सत्रह में, बंगाल को मिला, 'बांग्लार रोशोगोल्ला' का जी-आई टैग.",
+    "[amazed] फिर दो हज़ार उन्नीस में, ओडिशा को भी मिला, 'ओडिशा रसगोला' का अपना जी-आई टैग!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Rasgulla) · Business Standard · Scroll",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "पर जी-आई टैग, हर राज्य के अपने स्टाइल को बचाता है. ये तय नहीं करता, कि रसगुल्ला किसने बनाया. तो असली जन्मस्थान, आज भी बहस में है.",
+   "en": "But a GI tag protects each state's own style. It doesn't decide who invented it. So the real origin is still debated.",
+   "units": [
+    "[serious] पर जी-आई टैग, हर राज्य के अपने स्टाइल को बचाता है.",
+    "[thoughtfully] ये तय नहीं करता, कि रसगुल्ला किसने बनाया. तो असली जन्मस्थान, आज भी बहस में है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Rasgulla) · The Print"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो रसगुल्ला किसका है? दोनों का... और हर खाने वाले का!",
+   "en": "So whose rasgulla is it? Both of theirs... and everyone who eats it!",
+   "units": [
+    "[playfully] तो रसगुल्ला किसका है?",
+    "[excited] दोनों का... और हर खाने वाले का!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] रसगुल्ला किसका है? इस पर, दो राज्य सालों तक लड़े, और दोनों जीत गए!",
+   "en": "Two states fought over rasgulla, and both won!",
+   "card": [
+    "RASGULLA KISKA?",
+    "BENGAL vs ODISHA!"
+   ]
+  },
+  {
+   "hi": "[curious] एक मिठाई, जिसके दो जी-आई टैग हैं!",
+   "en": "One sweet, two GI tags!",
+   "card": [
+    "EK MITHAAI",
+    "DO GI TAG!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "RASGULLA KISKA?",
+  "stamp": "BENGAL vs ODISHA!",
+  "line": "Both got a GI tag",
+  "badge": "KHAANE KA ITIHAAS",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Sweet-shop rivalry underscore: playful Bengali-folk style dotara and flute against Odia-style mardala percussion trading phrases, light comic tension under the setup, a joyful festive lift with bells at the 'both states got a GI tag' reveal around 30 seconds, a thoughtful pause, then a warm bouncy groove for the loop. No vocals."
+ },
+ "avoid": [
+  "declaring a winner on origin",
+  "exact century for the Puri tradition",
+  "mocking either state"
+ ],
+ "verify_note": "Origin disputed (eastern India agreed); Bengal: Nobin Chandra Das 1868 (believed); Odisha: Puri Jagannath offering (claimed centuries old); GI 2017 Banglar Rosogolla, 2019 Odisha Rasagola; GI covers variants, not origin (Wikipedia, BBC, Business Standard, Scroll, The Print).",
+ "caption": "Rasgulla kiska hai? Is par do raajya saalon tak lade... aur dono jeet gaye! 🥣\n\nYeh sab maante hain ki rasgulla purvi Bhaarat se aaya, par theek kahaan se, yahi jhagda hai. Bengal: naram, spongy roshogolla maana jaata hai 1868 mein Kolkata ke Nobin Chandra Das ne shuru kiya. Odisha: Puri ke Jagannath Mandir mein rasgulla chadhaaya jaata hai, aur vidvaan kehte hain yeh parampara sadiyon puraani hai. 2017 mein Bengal ko 'Banglar Rosogolla' ka GI tag mila, 2019 mein Odisha ko 'Odisha Rasagola' ka! Par GI tag style bachaata hai, janm-sthaan tay nahi karta.\n\nSources: Wikipedia, BBC, Business Standard, Scroll, The Print.\nPhotos: Wikimedia Commons (credits on screen).\n\nComment karo: tum kis team mein ho? 👇",
+ "youtube_title": "Rasgulla Kiska? Bengal vs Odisha 🥣 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tum kis team mein ho? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KhaaneKaItihaas",
+  "#Rasgulla",
+  "#Bengal",
+  "#Odisha",
+  "#HindiFacts"
+ ],
+ "media": []
+}
