@@ -1,0 +1,245 @@
+{
+ "reel": "R194",
+ "title": "Tandoori chicken aur butter chicken: Delhi ke ek dhaabe ki kahaani",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia: Moti Mahal (restaurant) · Wikipedia: Kundan Lal Gujral · Wikipedia: Butter chicken · Al Jazeera",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia: Moti Mahal (restaurant) · Wikipedia: Kundan Lal G",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Khaane Ka Itihaas",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Before 1947, Kundan Lal Gujral (with Kundan Lal Jaggi and Thakur Das Magu) worked at a small eatery called Moti Mahal in Peshawar, owned by Mokha Singh Lamba",
+   "ref": "Wikipedia: Moti Mahal (restaurant); Wikipedia: Kundan Lal Gujral",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moti_Mahal_(restaurant)",
+    "https://en.wikipedia.org/wiki/Kundan_Lal_Gujral"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Gujral is credited (a claim) with putting yogurt-marinated chicken in the tandoor, previously used mainly for bread, creating tandoori chicken",
+   "ref": "Wikipedia: Kundan Lal Gujral; Wikipedia: Moti Mahal (restaurant)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kundan_Lal_Gujral",
+    "https://en.wikipedia.org/wiki/Moti_Mahal_(restaurant)"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "After Partition in 1947 the partners came to Delhi and opened Moti Mahal in Daryaganj",
+   "ref": "Wikipedia: Moti Mahal (restaurant); Wikipedia: Butter chicken",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moti_Mahal_(restaurant)",
+    "https://en.wikipedia.org/wiki/Butter_chicken"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Butter chicken is said to have been made by putting leftover tandoori chicken in a tomato-butter gravy (to keep it from drying out)",
+   "ref": "Wikipedia: Butter chicken; NBC News",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Butter_chicken",
+    "https://www.nbcnews.com/news/asian-america/invented-butter-chicken-indian-judge-rule-dispute-dish-rcna135502"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 2024 Moti Mahal sued the Daryaganj restaurant chain (Jaggi family) in the Delhi High Court over the claim of inventing butter chicken and dal makhani",
+   "ref": "Al Jazeera; NBC News; The Print",
+   "sources": [
+    "https://www.aljazeera.com/features/2024/2/17/butter-chicken-battle-how-the-dish-brought-two-indian-restaurants-to-court",
+    "https://www.nbcnews.com/news/asian-america/invented-butter-chicken-indian-judge-rule-dispute-dish-rcna135502",
+    "https://theprint.in/india/delhi-hc-to-decide-who-invented-butter-chicken-dal-makhani-moti-mahal-or-daryaganj/1932435"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "तंदूरी चिकन, और बटर चिकन, दोनों की कहानी, दिल्ली के एक छोटे ढाबे से जुड़ी है! कम से कम, मशहूर दावा तो यही है!",
+   "en": "Tandoori chicken and butter chicken: the story of both leads to one small Delhi eatery! At least, that's the famous claim.",
+   "units": [
+    "[excited] तंदूरी चिकन, और बटर चिकन, दोनों की कहानी, दिल्ली के एक छोटे ढाबे से जुड़ी है!",
+    "[playfully] कम से कम, मशहूर दावा तो यही है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "TANDOORI + BUTTER CHICKEN:",
+     null
+    ],
+    [
+     "EK HI DHAABA?",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "कहानी शुरू होती है पेशावर में, उन्नीस सौ सैंतालीस से पहले... मोती महल नाम के एक छोटे ढाबे में, जहाँ कुंदन लाल गुजराल काम करते थे.",
+   "en": "The story begins in Peshawar, before 1947, at a small eatery called Moti Mahal, where a cook named Kundan Lal Gujral worked.",
+   "units": [
+    "[curious] कहानी शुरू होती है पेशावर में, उन्नीस सौ सैंतालीस से पहले...",
+    "[curious] मोती महल नाम के एक छोटे ढाबे में, जहाँ कुंदन लाल गुजराल काम करते थे."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Moti Mahal · Kundan Lal Gujral"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "कहते हैं, उन्होंने दही में लिपटा चिकन, तंदूर में डाल दिया, जो तब ज़्यादातर रोटी के लिए था. और बन गया, तंदूरी चिकन!",
+   "en": "It's said he put yogurt-marinated chicken into the tandoor, which until then was mostly used for bread. And tandoori chicken was born!",
+   "units": [
+    "[curious] कहते हैं, उन्होंने दही में लिपटा चिकन, तंदूर में डाल दिया, जो तब ज़्यादातर रोटी के लिए था.",
+    "[excited] और बन गया, तंदूरी चिकन!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Kundan Lal Gujral · Moti Mahal"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "उन्नीस सौ सैंतालीस के बँटवारे के बाद, गुजराल और उनके साथी, कुंदन लाल जग्गी समेत, दिल्ली आए... और दरियागंज में, मोती महल खोला.",
+   "en": "After Partition in 1947, Gujral and his partners, including Kundan Lal Jaggi, came to Delhi and opened Moti Mahal in Daryaganj.",
+   "units": [
+    "[serious] उन्नीस सौ सैंतालीस के बँटवारे के बाद, गुजराल और उनके साथी, कुंदन लाल जग्गी समेत, दिल्ली आए...",
+    "[curious] और दरियागंज में, मोती महल खोला."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Moti Mahal · Butter chicken"
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "कहानी ये है: बचा हुआ तंदूरी चिकन, सूखे नहीं, इसलिए उसे टमाटर और मक्खन की गाढ़ी ग्रेवी में डाला... और बन गया, बटर चिकन! क्या बात है!",
+   "en": "The story goes: leftover tandoori chicken was dropped into a rich tomato and butter gravy, so it wouldn't dry out... and butter chicken was born! Kya baat hai!",
+   "units": [
+    "[curious] कहानी ये है: बचा हुआ तंदूरी चिकन, सूखे नहीं, इसलिए उसे टमाटर और मक्खन की गाढ़ी ग्रेवी में डाला...",
+    "[amazed] और बन गया, बटर चिकन!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia: Butter chicken · NBC News",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "पर ईमानदारी वाली बात: दो हज़ार चौबीस में, गुजराल और जग्गी परिवारों के रेस्टोरेंट, ये सवाल, कि बटर चिकन किसने बनाया, दिल्ली हाई कोर्ट तक ले गए!",
+   "en": "But here's the honest part: in 2024, the Gujral and Jaggi families' restaurants took the question 'who invented butter chicken?' to the Delhi High Court!",
+   "units": [
+    "[serious] पर ईमानदारी वाली बात:",
+    "[surprised] दो हज़ार चौबीस में, गुजराल और जग्गी परिवारों के रेस्टोरेंट, ये सवाल, कि बटर चिकन किसने बनाया, दिल्ली हाई कोर्ट तक ले गए!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Al Jazeera · NBC News · The Print"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार बटर चिकन खाओ, तो याद रखना: दिल्ली के एक ढाबे की कहानी... और एक सवाल, जो कोर्ट तक पहुँच गया!",
+   "en": "So next time you eat butter chicken, remember: one Delhi eatery's story... and a question that even reached court!",
+   "units": [
+    "[playfully] तो अगली बार बटर चिकन खाओ, तो याद रखना:",
+    "[excited] दिल्ली के एक ढाबे की कहानी... और एक सवाल, जो कोर्ट तक पहुँच गया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] तंदूरी चिकन, और बटर चिकन, दोनों की कहानी, दिल्ली के एक ढाबे से जुड़ी है!",
+   "en": "Tandoori and butter chicken: one Delhi eatery's story!",
+   "card": [
+    "TANDOORI + BUTTER CHICKEN:",
+    "EK HI DHAABA?"
+   ]
+  },
+  {
+   "hi": "[curious] बटर चिकन किसने बनाया? ये सवाल, कोर्ट तक पहुँच गया!",
+   "en": "Who invented butter chicken? Even a court was asked!",
+   "card": [
+    "BUTTER CHICKEN KISNE BANAAYA?",
+    "COURT TAK PAHUNCHA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "TANDOORI + BUTTER CHICKEN:",
+  "stamp": "EK HI DHAABA?",
+  "line": "Daryaganj, Delhi",
+  "badge": "KHAANE KA ITIHAAS",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Old Delhi food-street underscore: dhol-light percussion, harmonium and sizzling tandoor textures under the setup, a nostalgic sarangi colour for Peshawar and 1947, a rich joyful lift with brass and tabla at the 'butter chicken was born' reveal around 30 seconds, a playful courtroom-gavel sting for the legal twist, then an energetic Punjabi-flavoured groove for the loop. No vocals."
+ },
+ "avoid": [
+  "stating who really invented butter chicken",
+  "stating a court verdict",
+  "Nehru anecdotes"
+ ],
+ "verify_note": "Peshawar Moti Mahal and Gujral (claims for tandoori chicken), 1947 move to Daryaganj, leftover-chicken butter chicken story, 2024 Delhi High Court dispute between Moti Mahal and Daryaganj (Wikipedia Moti Mahal / Kundan Lal Gujral / Butter chicken, NBC News, Al Jazeera, The Print).",
+ "caption": "Tandoori chicken aur butter chicken, dono ki kahaani Delhi ke ek chhote dhaabe se judi hai! Kam se kam mashhoor daava toh yahi hai 🍗\n\nKahaani Peshawar ke Moti Mahal se shuru hoti hai, jahaan Kundan Lal Gujral kaam karte the. Kehte hain unhone dahi mein lipta chicken tandoor mein daala (jo tab zyaadatar roti ke liye tha). 1947 ke bantwaare ke baad Gujral aur saathi (Kundan Lal Jaggi samet) Daryaganj, Delhi aaye. Kahaani yeh hai ki bacha hua tandoori chicken tamatar-makhan ki gravy mein daala gaya, aur ban gaya butter chicken! Par 2024 mein \"butter chicken kisne banaaya\" ka sawaal Delhi High Court tak pahunch gaya.\n\nSources: Wikipedia (Moti Mahal, Kundan Lal Gujral, Butter chicken), NBC News, Al Jazeera, The Print.\n\nComment karo: tandoori ya butter chicken, tumhara favourite? 👇",
+ "youtube_title": "Butter Chicken Ki Kahaani: Ek Dhaaba, Ek Court Case! 🍗 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tandoori ya butter chicken? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KhaaneKaItihaas",
+  "#ButterChicken",
+  "#TandooriChicken",
+  "#Delhi",
+  "#HindiFacts"
+ ],
+ "media": []
+}
