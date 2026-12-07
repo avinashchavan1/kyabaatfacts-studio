@@ -35,11 +35,11 @@ function gem(c, x, y, r, T, { s = 1, rot = 0, glint = true } = {}) {
   c.restore();
 }
 // a round rubber stamp (lands big, settles)
-function stampMark(c, x, y, T, t, text, sub = '', rot = -0.2, col = VC.TERRA2, k = 1) {
+function stampMark(c, x, y, T, t, text, sub = '', rot = -0.2, col = VC.TERRA2, k = 1, fs = 32) {
   if (T < t) return; const sa = (T < t + 0.17 ? 1.5 : 1) * k;
   c.save(); c.translate(x, y); c.rotate(rot); c.scale(sa, sa); c.globalAlpha = 0.92; c.strokeStyle = col; c.lineWidth = 10; c.beginPath(); c.arc(0, 0, 130, 0, Math.PI * 2); c.stroke();
-  c.lineWidth = 3; c.beginPath(); c.arc(0, 0, 108, 0, Math.PI * 2); c.stroke(); c.font = '900 32px Montserrat'; c.letterSpacing = '1px'; c.fillStyle = col; c.textAlign = 'center'; c.textBaseline = 'middle';
-  c.fillText(text, 0, sub ? -10 : 0); if (sub) { c.font = '800 22px Montserrat'; c.fillText(sub, 0, 32); } c.restore();
+  c.lineWidth = 3; c.beginPath(); c.arc(0, 0, 108, 0, Math.PI * 2); c.stroke(); c.font = `900 ${fs}px Montserrat`; c.letterSpacing = '1px'; c.fillStyle = col; c.textAlign = 'center'; c.textBaseline = 'middle';
+  c.fillText(text, 0, sub ? -10 * fs / 32 : 0); if (sub) { c.font = `800 ${Math.round(22 * fs / 32)}px Montserrat`; c.fillText(sub, 0, 32 * fs / 32 + 4 * (fs - 32) / 32); } c.restore();
 }
 // a cut-paper crown
 function crown(c, x, y, w, s) {
@@ -117,6 +117,10 @@ function st2(c, T, B) {   // "In 1739, the Persian ruler Nadir Shah looted Delhi
       shape(c, [[-420, 0], [-220, -230], [-60, -60], [0, -300], [190, -110], [260, -180], [420, 0]], VC.GREY, 1.2);
       shape(c, [[-110, -170], [0, -300], [80, -205], [30, -190], [-20, -220], [-60, -170]], VC.PAPER, 0.6); c.restore(); }
     gem(c, 540, y + 790 - inn(T, B.roshni, 0.5) * 20, lerp(80, 110, inn(T, B.dekhte, 0.4)), T, { s: pop(T, tk + 0.25, 0.4) }); }
+  // pacing: "on seeing it, he cried..." (still the legend, framed by LEGEND SAYS)
+  if (T > B.dekhte && T < B.kohnoor + 0.1) strip(c, 'ON SEEING IT,', 360, y + 478, { s: pop(T, B.dekhte, 0.3), col: VC.SKY, font: '800 40px Montserrat', ls: '3px', rot: -0.04, alpha: 1 - inn(T, B.kohnoor - 0.12, 0.2) });
+  if (T > B.kaha && T < B.kohnoor + 0.1) strip(c, 'HE CRIED:', 760, y + 478, { s: pop(T, B.kaha, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '800 40px Montserrat', ls: '3px', rot: 0.04, alpha: 1 - inn(T, B.kohnoor - 0.12, 0.2) });
+  if (T > B.usne - 0.05) VOX.buddy(c, 850, y + 1060, 0.55, T, { pose: 'shock', at: B.usne, out: B.roshni - 0.15, look: [540, y + 790], seed: 11 });
   if (T > B.kohnoor) { head(c, '“Koh-i-Noor!”', 540, y + 585, { size: 120, italic: true, s: pop(T, B.kohnoor, 0.35), rot: -0.03 });
     marker(c, 250, y + 610, 580, 22, VC.TERRA, inn(T, B.kohnoor + 0.35, 0.45), 13); }
   if (T > B.roshni + 0.3) strip(c, '= MOUNTAIN OF LIGHT', 540, y + 1215, { s: pop(T, B.roshni + 0.3), col: VC.CREAM, font: '800 44px Montserrat', ls: '4px', rot: -0.02 });
@@ -135,6 +139,12 @@ function st3(c, T, B) {   // "Then it went to the Afghan rulers... and in 1813 i
   node(2, B.y1813, VC.MUSTARD); card(2, B.y1813, '1813 · LAHORE', 'Maharaja Ranjit Singh', '#9A6A1C', 33);
   if (T > B.lahore) strip(c, 'LAHORE', 860, N[2] - 92, { s: pop(T, B.lahore), col: VC.MUSTARD, font: '800 30px Montserrat', ls: '4px', rot: 0.05 });
   if (T > B.maharaja) ring(c, 590, N[2] + 30, 320, 40, inn(T, B.maharaja, 0.6), VC.TERRA, 7);
+  // pacing: who the Afghan ruler was (claims: Ahmad Shah Durrani, 1751), then Ranjit Singh takes it (1813, Lahore)
+  if (T > B.shasak && T < B.y1813) strip(c, 'FIRST: AHMAD SHAH DURRANI', 600, N[1] + 112, { s: pop(T, B.shasak, 0.3), col: VC.SKY, font: '800 34px Montserrat', ls: '3px', rot: 0.02, alpha: 1 - inn(T, B.y1813 - 0.3, 0.25) });
+  stampMark(c, 850, N[1] - 30, T, B.gaya4, '1751', '', 0.18, VC.SKY2, 0.7, 62);
+  if (T > B.ranjit) crown(c, 300, N[2] - 108, 110, pop(T, B.ranjit, 0.35));
+  stampMark(c, 870, N[2] + 125, T, B.singh, '1813', 'LAHORE', -0.16, VC.TERRA2, 0.7, 52);
+  if (T > B.maharaja - 0.05) VOX.buddy(c, 680, N[3] + 40, 0.55, T, { pose: 'point', at: B.maharaja, target: [590, N[2]], look: [590, N[2]], seed: 13 });
   node(3, B.aaya, VC.GREY); if (T > B.aaya) strip(c, 'NEXT OWNER?', 470, N[3], { s: pop(T, B.aaya), col: VC.CREAM, font: '800 36px Montserrat', ls: '4px', rot: -0.03 });
   // the gem rides down the timeline to the current owner
   const k = T < B.afghan ? 0 : T < B.y1813 ? smo(T, B.afghan, 0.6) : 1 + smo(T, B.y1813, 0.6), gy = k < 1 ? lerp(N[0], N[1], k) : lerp(N[1], N[2], k - 1);
@@ -208,8 +218,8 @@ const SHOTS = VOX.reel({
   beats: () => { const w = VOX.word; return {
     famous: w(1, 'मशहूर'), koh: w(1, 'कोहिनूर...'), london: w(1, 'लंदन'), par: w(1, 'पर'), india: w(1, 'भारत'), how: w(1, 'कैसे?'),
     where: w(2, 'कहाँ'), pakka: w(2, 'पक्का'), nahi: w(2, 'नहीं'), maana: w(2, 'माना'), golc: w(2, 'गोलकुंडा'), mines: w(2, 'खदानों'), telangana: w(2, 'तेलंगाना'),
-    y1739: w(3, 'सत्रह'), iran: w(3, 'ईरान'), nadir: w(3, 'नादिर'), delhi: w(3, 'दिल्ली'), loot: w(3, 'लूट'), le: w(3, 'ले'), kahte: w(3, 'कहते'), dekhte: w(3, 'देखते'), kohnoor: w(3, 'कोह-ए-नूर!'), roshni: w(3, 'रोशनी'),
-    afghan: w(4, 'अफ़ग़ान'), y1813: w(4, 'अठारह'), lahore: w(4, 'लाहौर'), maharaja: w(4, 'महाराजा'), aaya: w(4, 'आया.'),
+    y1739: w(3, 'सत्रह'), iran: w(3, 'ईरान'), nadir: w(3, 'नादिर'), delhi: w(3, 'दिल्ली'), loot: w(3, 'लूट'), le: w(3, 'ले'), kahte: w(3, 'कहते'), dekhte: w(3, 'देखते'), usne: w(3, 'उसने'), kaha: w(3, 'कहा,'), kohnoor: w(3, 'कोह-ए-नूर!'), roshni: w(3, 'रोशनी'),
+    afghan: w(4, 'अफ़ग़ान'), shasak: w(4, 'शासकों'), gaya4: w(4, 'गया...'), ranjit: w(4, 'रणजीत'), singh: w(4, 'सिंह'), y1813: w(4, 'अठारह'), lahore: w(4, 'लाहौर'), maharaja: w(4, 'महाराजा'), aaya: w(4, 'आया.'),
     y1849: w(5, 'अठारह'), punjab: w(5, 'पंजाब'), sandhi: w(5, 'संधि'), koh5: w(5, 'कोहिनूर'), england: w(5, 'इंग्लैंड'), rani: w(5, 'रानी'), saunpa: w(5, 'सौंपा'),
     phir: w(5, 'फिर'), dobara: w(5, 'दोबारा'), katwaya: w(5, 'कटवाया'), lagbhag: w(5, 'लगभग'), aadha: w(5, 'आधा'), kya: w(5, 'क्या'),
     aaj6: w(6, 'आज'), shahi: w(6, 'शाही'), taj: w(6, 'ताज'), london6: w(6, 'लंदन'), tower: w(6, 'टावर'), bharat: w(6, 'भारत'), kai: w(6, 'कई'), hamara: w(6, 'हमारा') }; },
@@ -238,7 +248,7 @@ const SHOTS = VOX.reel({
     6: [['Today', 'आज'], ['British', 'ब्रिटेन'], ['Crown', 'शाही'], ['Jewels', 'गहनों'], ['Tower', 'टावर'], ['and', 'और'], ['countries,', 'देश'], ['say:', 'कहते'], ["it's", 'ये'], ['ours!', 'हमारा']],
   },
   punches: B => [[B.loot, 0.04], [B.saunpa, 0.05], [B.aadha, 0.04], [B.kya, 0.06]],
-  sounds: B => [[B.loot, 'stamp'], [B.loot, 'hit', { g: 0.7 }], [B.nahi, 'stamp', { g: 0.7 }], [B.saunpa, 'stamp'], [B.koh5, 'scribble', { d: 1.6 }], [B.aadha, 'hit', { g: 0.8 }],
+  sounds: B => [[B.loot, 'stamp'], [B.loot, 'hit', { g: 0.7 }], [B.nahi, 'stamp', { g: 0.7 }], [B.saunpa, 'stamp'], [B.gaya4, 'stamp', { g: 0.5 }], [B.singh, 'stamp', { g: 0.6 }], [B.koh5, 'scribble', { d: 1.6 }], [B.aadha, 'hit', { g: 0.8 }],
     [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.kya, 'kyaburst'], [B.roshni, 'sting', { g: 0.5 }], [B.st[6], 'sting', { g: 0.6 }]],
   // collage blocks on the desk (far, soft focus) and out-of-focus scraps passing the lens (near)
   blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [180, 1500, 460, 700, 'CREAM', -0.08], [40, 2700, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09],
