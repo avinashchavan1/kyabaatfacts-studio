@@ -213,11 +213,18 @@
  },
  "score": {
   "engine": "elevenlabs music_v1",
-  "file": "audio/score.mp3",
+  "file": "score.mp3",
   "duration_s": 70,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Stormy, punchy myth-buster underscore: low rumbling synth bass and distant thunder-like toms under the hook, a playful 'busted!' brass hit at the word 'wrong' around 4 seconds, electric pulsing arpeggios building through the Empire State and towers section, a big crackling bright swell at the 'struck again at the same launch pad' reveal around 30 seconds, then a cheeky bouncy groove for the ending. No vocals."
+  "prompt": "Stormy, punchy myth-buster underscore: low rumbling synth bass and distant thunder-like toms under the hook, a playful 'busted!' brass hit at the word 'wrong' around 4 seconds, electric pulsing arpeggios building through the Empire State and towers section, a big crackling bright swell at the 'struck again at the same launch pad' reveal around 30 seconds, then a cheeky bouncy groove for the ending. No vocals.",
+  "take": "take2.mp3",
+  "pick": {
+   "lift": 1.46,
+   "tail": 1.52,
+   "dur_s": 69.8,
+   "reveal_s": 36.1
+  }
  },
  "avoid": [
   "an exact strike count beyond 'about 23'",

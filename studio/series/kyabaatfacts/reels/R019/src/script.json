@@ -211,11 +211,18 @@
  },
  "score": {
   "engine": "elevenlabs music_v1",
-  "file": "audio/score.mp3",
+  "file": "score.mp3",
   "duration_s": 70,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Sleek, fast techy underscore for a 'how UPI works' explainer: crisp electronic clicks and a light four-on-the-floor pulse, data-blip arpeggios as the message travels through the switch around 10-25 seconds, a bright rising synth swell at the '800 million times a day' reveal around 30 seconds, then a cheerful, bouncy Indian-tinged groove (light tabla and synth) for the chai ending. No vocals."
+  "prompt": "Sleek, fast techy underscore for a 'how UPI works' explainer: crisp electronic clicks and a light four-on-the-floor pulse, data-blip arpeggios as the message travels through the switch around 10-25 seconds, a bright rising synth swell at the '800 million times a day' reveal around 30 seconds, then a cheerful, bouncy Indian-tinged groove (light tabla and synth) for the chai ending. No vocals.",
+  "take": "take1.mp3",
+  "pick": {
+   "lift": 1.18,
+   "tail": 0.67,
+   "dur_s": 70.0,
+   "reveal_s": 33.8
+  }
  },
  "avoid": [
   "an exact '2 seconds' in narration",

@@ -209,11 +209,18 @@
  },
  "score": {
   "engine": "elevenlabs music_v1",
-  "file": "audio/score.mp3",
+  "file": "score.mp3",
   "duration_s": 70,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Mischievous, slightly spooky-fun underscore for an animal-intelligence short about crows remembering faces: plucky pizzicato strings, woodblock ticks and soft crow-like woodwind flutters, a sneaky detective feel under the experiment, rising tension when the crows attack the mask around 15 seconds, a bright magical swell at the 'seven years later, even crows not yet born' reveal around 30 seconds, then a playful bouncy groove for the ending. No vocals."
+  "prompt": "Mischievous, slightly spooky-fun underscore for an animal-intelligence short about crows remembering faces: plucky pizzicato strings, woodblock ticks and soft crow-like woodwind flutters, a sneaky detective feel under the experiment, rising tension when the crows attack the mask around 15 seconds, a bright magical swell at the 'seven years later, even crows not yet born' reveal around 30 seconds, then a playful bouncy groove for the ending. No vocals.",
+  "take": "take2.mp3",
+  "pick": {
+   "lift": 0.89,
+   "tail": 0.71,
+   "dur_s": 70.0,
+   "reveal_s": 38.4
+  }
  },
  "avoid": [
   "naming the politician mask",
