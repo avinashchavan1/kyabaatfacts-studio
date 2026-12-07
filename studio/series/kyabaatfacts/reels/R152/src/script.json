@@ -1,0 +1,247 @@
+{
+ "reel": "R152",
+ "title": "Scinde Dawk: Asia ka pehla postage stamp (1852)",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Penny Black) · Wikipedia (Scinde Dawk) · Wikipedia (Postage stamps and postal history of India)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Penny Black) · Wikipedia (Scinde Dawk) · Wikipedi",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Bharat Ka Pehla",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "The Penny Black (UK, 1840) was the world's first adhesive postage stamp",
+   "ref": "Wikipedia (Penny Black); Wikipedia (Scinde Dawk)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Penny_Black",
+    "https://en.wikipedia.org/wiki/Scinde_Dawk"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Bartle Frere, Chief Commissioner of Sindh from 1850, replaced runners with horses and camels (1851) and introduced a cheap uniform rate independent of distance",
+   "ref": "Wikipedia (Scinde Dawk); Wikipedia (Postage stamps and postal history of India)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scinde_Dawk",
+    "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_India"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Scinde Dawk stamps, first issued 1 July 1852, were the first adhesive postage stamps in Asia",
+   "ref": "Wikipedia (Scinde Dawk); India Post; Barcelona Gabinet Postal",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scinde_Dawk",
+    "https://Indiapost.gov.in/Documents/PostalHistory/FIRST_POSTAGE_STAMP_1852.pdf",
+    "https://ajuntament.barcelona.cat/gabinetpostal/the-scinde-dawk-el-primer-segell-asiatic/?lang=en"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Value half anna; first embossed on red sealing wax wafers which cracked, then white paper, then blue embossing",
+   "ref": "Wikipedia (Scinde Dawk); Wikipedia (Postage stamps and postal history of India)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Scinde_Dawk",
+    "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_India"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Used until 1854; scarce today; Sindh is now in Pakistan",
+   "ref": "Wikipedia (Postage stamps and postal history of India); Dawn",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Postage_stamps_and_postal_history_of_India",
+    "https://www.dawn.com/news/1672156"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "एशिया का पहला पोस्टेज स्टैम्प, ब्रिटिश इंडिया से आया, अठारह सौ बावन में! और वो बना था, लाल मोम से!",
+   "en": "Asia's first postage stamp came from British India, in 1852! And it was made of red wax.",
+   "units": [
+    "[excited] एशिया का पहला पोस्टेज स्टैम्प, ब्रिटिश इंडिया से आया, अठारह सौ बावन में!",
+    "[amazed] और वो बना था, लाल मोम से!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "ASIA KA PEHLA STAMP",
+     null
+    ],
+    [
+     "1852 · SINDH!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "दुनिया का पहला स्टैम्प, ब्रिटेन का पेनी ब्लैक, अठारह सौ चालीस में आया. और सिर्फ़ बारह साल बाद, ये आइडिया सिंध पहुँच गया.",
+   "en": "The world's first stamp, Britain's Penny Black, came in 1840. Just twelve years later, the idea reached Sindh.",
+   "units": [
+    "[curious] दुनिया का पहला स्टैम्प, ब्रिटेन का पेनी ब्लैक, अठारह सौ चालीस में आया.",
+    "[excited] और सिर्फ़ बारह साल बाद, ये आइडिया सिंध पहुँच गया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Penny Black, Scinde Dawk)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "सिंध को, ईस्ट इंडिया कंपनी के सर बार्टल फ़्रियर चला रहे थे. उन्होंने डाक ले जाने वाले धावकों की जगह, घोड़े और ऊँट लगाए, और दूरी कुछ भी हो, एक सस्ता रेट!",
+   "en": "Sir Bartle Frere ran Sindh for the East India Company. He swapped mail runners for horses and camels, and set one cheap rate, no matter the distance.",
+   "units": [
+    "[curious] सिंध को, ईस्ट इंडिया कंपनी के सर बार्टल फ़्रियर चला रहे थे.",
+    "[excited] उन्होंने डाक ले जाने वाले धावकों की जगह, घोड़े और ऊँट लगाए, और दूरी कुछ भी हो, एक सस्ता रेट!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Scinde Dawk, Postal history of India)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "फिर एक जुलाई, अठारह सौ बावन को, शुरू हुए, 'सिंध डाक' स्टैम्प... पूरे एशिया के, पहले चिपकने वाले पोस्टेज स्टैम्प! क्या बात है!",
+   "en": "Then on 1 July 1852, the 'Scinde Dawk' stamps began: the first adhesive postage stamps in all of Asia! Kya baat hai!",
+   "units": [
+    "[curious] फिर एक जुलाई, अठारह सौ बावन को, शुरू हुए, 'सिंध डाक' स्टैम्प...",
+    "[amazed] पूरे एशिया के, पहले चिपकने वाले पोस्टेज स्टैम्प!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia · India Post · Barcelona Postal Cabinet",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "हर स्टैम्प की क़ीमत, आधा आना. पहले वाले, लाल सीलिंग मोम पर दबाकर बनते थे, पर मोम टूट जाता था! तो बाद में, सफ़ेद काग़ज़ पर, और फिर नीले रंग में छपे.",
+   "en": "Each was worth half an anna. The first ones were pressed into red sealing wax, but the wax cracked, so later ones were embossed on white paper, then in blue.",
+   "units": [
+    "[curious] हर स्टैम्प की क़ीमत, आधा आना.",
+    "[playfully] पहले वाले, लाल सीलिंग मोम पर दबाकर बनते थे, पर मोम टूट जाता था!",
+    "[curious] तो बाद में, सफ़ेद काग़ज़ पर, और फिर नीले रंग में छपे."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Scinde Dawk)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "ये सिर्फ़, अठारह सौ चौवन तक चले. आज ये, स्टैम्प जमा करने वालों के लिए, बहुत रेयर ख़ज़ाना हैं. और सिंध, आज पाकिस्तान में है.",
+   "en": "They were used only until 1854. Today they're rare treasures for stamp collectors. And Sindh is now in Pakistan.",
+   "units": [
+    "[serious] ये सिर्फ़, अठारह सौ चौवन तक चले.",
+    "[impressed] आज ये, स्टैम्प जमा करने वालों के लिए, बहुत रेयर ख़ज़ाना हैं.",
+    "[gently] और सिंध, आज पाकिस्तान में है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Postal history of India) · Dawn"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो एशिया का सबसे पहला स्टैम्प... लाल मोम का, एक छोटा सा टुकड़ा था!",
+   "en": "So Asia's very first stamp... was a little piece of red wax!",
+   "units": [
+    "[playfully] तो एशिया का सबसे पहला स्टैम्प...",
+    "[excited] लाल मोम का, एक छोटा सा टुकड़ा था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] एशिया का पहला पोस्टेज स्टैम्प, अठारह सौ बावन में, ब्रिटिश इंडिया के सिंध से आया!",
+   "en": "Asia's first stamp: Sindh, 1852!",
+   "card": [
+    "ASIA KA PEHLA STAMP",
+    "1852 · SINDH!"
+   ]
+  },
+  {
+   "hi": "[curious] एशिया का पहला स्टैम्प, काग़ज़ का नहीं, लाल मोम का था!",
+   "en": "Asia's first stamp was made of red wax!",
+   "card": [
+    "PEHLA STAMP",
+    "LAAL MOM KA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "ASIA KA PEHLA STAMP",
+  "stamp": "1852 · SINDH!",
+  "line": "Made of red wax",
+  "badge": "BHARAT KA PEHLA",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Victorian-era postal underscore: plucked strings, a trotting horse-and-camel rhythm with soft tabla and harmonium, curious tension under the setup, a warm triumphant lift at the '1 July 1852, Asia's first stamp' reveal around 25 seconds, a light comic touch for the cracking wax, then a jaunty upbeat groove for the loop. No vocals."
+ },
+ "avoid": [
+  "calling it a stamp of today's India without context",
+  "'world's first circular stamp'",
+  "auction prices"
+ ],
+ "verify_note": "Penny Black 1840; Frere's Sindh postal reform; Scinde Dawk 1 July 1852 = Asia's first adhesive stamps; ½ anna; red wax then white/blue paper; used to 1854; Sindh now in Pakistan (Wikipedia, India Post, Barcelona Gabinet Postal, Dawn).",
+ "caption": "Asia ka pehla postage stamp British India se aaya, 1852 mein! Aur woh bana tha laal mom se ✉️\n\nDuniya ka pehla stamp, Britain ka Penny Black, 1840 mein aaya. Sirf 12 saal baad Sindh mein Sir Bartle Frere ne daak ke dhaavakon ki jagah ghode aur oont lagaaye aur ek sasta rate rakha. 1 July 1852 ko shuru hue 'Scinde Dawk' stamps: poore Asia ke pehle chipakne waale stamp! Keemat aadha aana. Pehle laal sealing mom par bane, par mom toot-ta tha, toh baad mein safed kaagaz par. Yeh 1854 tak chale. Sindh aaj Pakistan mein hai.\n\nSources: Wikipedia (Scinde Dawk, Penny Black, Postal history of India), India Post, Barcelona Gabinet Postal, Dawn.\nPhotos: Wikimedia Commons, public domain.\n\nComment karo: tumne kabhi stamp collect kiye hain? 👇",
+ "youtube_title": "Asia Ka Pehla Stamp: Laal Mom Ka! Scinde Dawk 1852 ✉️ | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kabhi stamp collect kiye? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#BharatKaPehla",
+  "#ScindeDawk",
+  "#Stamps",
+  "#History",
+  "#HindiFacts"
+ ],
+ "media": []
+}
