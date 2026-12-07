@@ -305,8 +305,8 @@ function st6(c, T, B) {   // end card (CTA)
 const STATIONS = [st0, st1, st2, st3, st4, st5, st6];
 
 // small paper brand tag (top-left, inside the safe zone)
-function vxTag(c, T) { c.save(); paper(c, 330, 250, 340, 64, VC.CREAM, { rot: -0.03, seed: 5, lift: 0.8 }); c.translate(330, 250); c.rotate(-0.03); kbEyes(c, -125, 0, 16, T, 'kya', 1);
-  c.font = '800 26px Montserrat'; c.letterSpacing = '4px'; c.fillStyle = VC.INK; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText('KYA BAAT FACTS', -95, 2); c.restore(); }
+function vxTag(c, T) { c.save(); paper(c, 350, 250, 400, 64, VC.CREAM, { rot: -0.03, seed: 5, lift: 0.8 }); c.translate(350, 250); c.rotate(-0.03); kbEyes(c, -158, 0, 15, T, 'kya', 1);
+  c.font = '800 26px Montserrat'; c.letterSpacing = '4px'; c.fillStyle = VC.INK; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText('KYA BAAT FACTS', -118, 2); c.restore(); }
 
 function world(c, T) {
   const B = beats(), cam = camera(T);
@@ -316,11 +316,24 @@ function world(c, T) {
   c.restore();
   if (T < B.st[6]) vxTag(c, T);
 }
+// the cover: same paper world, cover type (Instagram grid crop = centre 1080 x 1440, so words stay between y 300 and 1600)
+function voxCover(c, T) {
+  document.querySelectorAll('#rough0 feDisplacementMap, #rough1 feDisplacementMap, #rough2 feDisplacementMap').forEach(e => e.setAttribute('scale', '0'));   // crisp type on the cover
+  const cam = { y: 0, x: 0 }; c.save(); desk(c, cam); blocks(c, cam);
+  glyph(c, '₹', 560, 1010, 760, VC.PAPER, { rot: -0.05, lift: 1.8 });
+  head(c, 'Kisne', 430, 470, { size: 150, italic: true, col: VC.PAPER, rot: -0.03 });
+  head(c, 'banaya?', 560, 610, { size: 150, italic: true, col: VC.PAPER, rot: -0.03 });
+  marker(c, 300, 635, 520, 32, VC.TERRA, 1, 4);
+  doodle(c, [[870, 400], [915, 370], [940, 410], [915, 460], [890, 490], [890, 530]], 1, VC.SKY, 12); c.fillStyle = VC.SKY; c.beginPath(); c.arc(890, 570, 9, 0, Math.PI * 2); c.fill();
+  strip(c, 'EK STUDENT NE!', 540, 1440, { col: VC.MUSTARD, font: '900 64px Montserrat', ls: '4px', rot: -0.04, padX: 46, padY: 26 });
+  strip(c, 'THE STORY OF THE RUPEE SIGN', 540, 1560, { col: VC.CREAM, font: '800 34px Montserrat', ls: '4px', rot: 0.02 });
+  vxTag(c, T); c.restore();
+}
 const SHOTS = {};
 [1, 2, 3, 4, 5, 6, 7].forEach(id => { SHOTS[id] = (ctx, u, p, sh, t, post) => {
   ctx.fillStyle = VC.NAVY; ctx.fillRect(0, 0, W, H);
   post.noLogo = true; const T = sh.start + u;
-  if (window.CLEAN) world(ctx, T);          // cover / art-only frames: the world goes straight into the scene
+  if (window.CLEAN) voxCover(ctx, T);       // cover (art-only frame, thumbnail "plain": true): this reel draws its own paper cover
   else post.ui = c => world(c, T);
 }; });
 

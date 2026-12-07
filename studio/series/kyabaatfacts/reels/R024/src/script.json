@@ -209,7 +209,8 @@
   "stamp": "EK STUDENT NE!",
   "line": "The story of the rupee sign",
   "badge": "KISNE BANAYA?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",
