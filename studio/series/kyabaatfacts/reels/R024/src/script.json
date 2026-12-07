@@ -204,7 +204,7 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "₹ KISNE BANAYA?",
   "stamp": "EK STUDENT NE!",
   "line": "The story of the rupee sign",
@@ -244,5 +244,23 @@
   "#Design",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_iitb.jpg",
+   "what": "Main building, IIT Bombay (where D. Udaya Kumar studied)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=148639189",
+   "license": "CC BY-SA 4.0",
+   "credit": "Shishirdasika / Wikimedia Commons",
+   "shot": 3
+  },
+  {
+   "file": "src/proof_flag.jpg",
+   "what": "The Indian national flag (tricolour) waving",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=49357305",
+   "license": "CC BY-SA 4.0",
+   "credit": "Sisheer Philip / Wikimedia Commons",
+   "shot": 5
+  }
+ ],
+ "look": "vox-cut (bespoke compositor in shots.js)"
 }
