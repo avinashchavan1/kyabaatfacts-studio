@@ -44,7 +44,9 @@ function st1(c, T, B) {   // "In 2009 the government held a contest: design a si
     c.strokeStyle = 'rgba(20,24,35,0.18)'; c.lineWidth = 3; for (let i = 0; i < 4; i++) { const q = inn(T, tn + 0.5 + i * 0.45, 0.4); if (q <= 0) continue; c.beginPath(); c.moveTo(-300, -30 + i * 44); c.lineTo(-300 + (600 - (i === 3 ? 180 : 0)) * q, -30 + i * 44); c.stroke(); }
     c.restore();
     tape(c, 230, y + 600, -0.5); tape(c, 850, y + 610, 0.45); }
-  marker(c, 420, y + 812, 240, 16, VC.MUSTARD, inn(T, B.rupee2, 0.4), 31);   // "rupee" is said → highlight it on the notice
+  marker(c, 420, y + 812, 240, 16, VC.MUSTARD, inn(T, B.rupee2, 0.4), 31);
+  if (T < B.contest2 - 0.2) strip(c, 'NEW SIGN = ?', 330, y + 1185, { s: pop(T, B.nishan2, 0.3), col: VC.MUSTARD, font: '900 44px Montserrat', ls: '3px', rot: -0.06 });   // "design a SIGN for the rupee"
+   // "rupee" is said → highlight it on the notice
   VOX.buddy(c, 880, y + 1200, 0.62, T, { pose: 'point', at: B.contestW, out: B.contest2 - 0.3, target: [700, y + 800], look: [540, y + 820], seed: 6 });
   // sketches being tried on the notice
   const tsk = B.design;
@@ -184,7 +186,7 @@ const SHOTS = VOX.reel({
   tagText: 'KYA BAAT FACTS',
   // every cue is a SPOKEN WORD (timeline words from build_voice.py): the art lands when Bunty says it
   beats: () => { const w = VOX.word; return { hook2: w(1, 'तो'), y2010: w(1, 'दो'), before1: w(1, 'पहले'), nahi1: w(1, 'नहीं!'),
-    y2009: w(2, 'दो'), govt: w(2, 'सरकार'), contestW: w(2, 'मुक़ाबला'), rupee2: w(2, 'रुपये'), design: w(2, 'निशान'), contest2: w(2, 'तीन'),
+    y2009: w(2, 'दो'), govt: w(2, 'सरकार'), contestW: w(2, 'मुक़ाबला'), rupee2: w(2, 'रुपये'), rakha: w(2, 'रखा:'), nishan2: w(2, 'निशान'), design: w(2, 'निशान'), contest2: w(2, 'तीन'),
     won: w(3, 'जीता...'), iit: w(3, 'आईआईटी'), student: w(3, 'स्टूडेंट,'), name: w(3, 'डी.'), winner2: w(3, 'पंद्रह'), cabinet: w(3, 'केंद्रीय'), cabinet2: w(3, 'मंत्रिमंडल'), chose: w(3, 'चुन'),
     ra: w(4, "'र'"), R: w(4, "'आर'"), look2: w(4, 'एक'), scripts: w(4, 'लिपियाँ!'), kya: w(4, 'क्या'),
     top: w(5, 'ऊपर'), lines: w(5, 'लाइनें?'), lines2: w(5, 'सरकार'), govt5: w(5, 'सरकार'), flag: w(5, 'तिरंगे'), equals: w(5, 'बराबरी'),
@@ -215,7 +217,7 @@ const SHOTS = VOX.reel({
     5: [['And', 'और'], ['two', 'दो'], ['lines', 'लाइनें?'], ['According', 'सरकार'], ['they', 'ये'], ['tricolour...', 'तिरंगे'], ['and', 'और'], ["'equals'", 'बराबरी'], ['sign.', 'निशान']],
     6: [['So', 'तो'], ['next', 'अगली'], ['write', 'रुपये'], ['sign...', 'लिखो...'], ['remember,', 'याद'], ['student\'s', 'स्टूडेंट'], ['design', 'डिज़ाइन'], ['whole', 'पूरे'], ['country', 'देश'], ['adopted!', 'अपनाया!']],
   },
-  punches: B => [[B.chose, 0.05], [B.kya, 0.06], [B.contest2, 0.025]],
+  punches: B => [[B.rakha, 0.035], [B.chose, 0.05], [B.kya, 0.06], [B.contest2, 0.025]],
   sounds: B => [[B.contest2, 'riffle'], [B.chose, 'stamp'], [B.chose, 'hit', { g: 0.8 }], [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.st[6], 'sting', { g: 0.6 }], [B.kya, 'kyaburst'], [B.design, 'scribble'], [B.write, 'scribble', { d: 1.6 }]],
   // collage blocks on the desk (far, soft focus) and out-of-focus scraps passing the lens (near)
   blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [180, 1500, 460, 700, 'CREAM', -0.08], [40, 2700, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09],
