@@ -189,4 +189,4 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R193 | Singapore mein chewing gum bechna mana hai | Ajeeb Duniya | **prepared** (no photos: drawn art) |
 | R194 | Tandoori chicken aur butter chicken: Delhi ke ek dhaabe ki kahani | Khaane Ka Itihaas | **prepared** (photos TODO: drawn art for now) |
 | R195 | Gorilla saamne tha, phir bhi aadhe logon ko nahi dikha! | Dimaag Ka Khel | **prepared** (no photos: drawn art) |
-| R196 | Agar tum black hole mein gir jao toh? (spaghettification) | Agar Aisa Ho Toh? | to prepare |
+| R196 | Agar tum black hole mein gir jao toh? (spaghettification) | Agar Aisa Ho Toh? | **prepared** (photos TODO: drawn art for now) |
