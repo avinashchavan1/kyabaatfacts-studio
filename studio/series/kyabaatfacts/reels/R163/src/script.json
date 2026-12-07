@@ -1,0 +1,253 @@
+{
+ "reel": "R163",
+ "title": "Chheenk kyun aati hai?",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Sneeze) · Wikipedia (Photic sneeze reflex)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Sneeze) · Wikipedia (Photic sneeze reflex)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Sharir Ka Sach",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "A sneeze is usually caused by irritants of the nasal mucosa; signals travel via the trigeminal nerve to the brainstem",
+   "ref": "Wikipedia (Sneeze); Songu & Cingi 2009, PubMed 19617285",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sneeze",
+    "https://pubmed.ncbi.nlm.nih.gov/19617285/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Motor phase: deep inhalation, then chest and abdominal muscles compress the lungs, forcing air out through nose and mouth",
+   "ref": "Wikipedia (Sneeze); PubMed 19617285",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sneeze",
+    "https://pubmed.ncbi.nlm.nih.gov/19617285/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Eyelids close reflexively during a sneeze (sneezing with eyes open is possible); sneezing cannot occur during sleep due to REM atonia, a person must wake first",
+   "ref": "Wikipedia (Sneeze); PubMed 19617285",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sneeze",
+    "https://pubmed.ncbi.nlm.nih.gov/19617285/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Photic sneeze reflex: sneezing on exposure to bright light; estimates range from about 10% to 35% of people; mechanism not proven",
+   "ref": "Wikipedia (Photic sneeze reflex); PBS NewsHour",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Photic_sneeze_reflex",
+    "https://www.pbs.org/newshour/science/does-the-sun-make-you-sneeze"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "A sneeze can produce about 40,000 droplets; in 2020 sneeze plumes were recorded travelling up to about 8 m",
+   "ref": "Wikipedia (Sneeze); Bourouiba, JAMA 2020",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sneeze",
+    "https://jamanetwork.com/journals/jama/fullarticle/2763852"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "छींक, तुम्हारी नाक का, सिक्योरिटी गार्ड है! और ये गार्ड, नींद में काम नहीं करता!",
+   "en": "A sneeze is your nose's security guard! And it can't work while you sleep!",
+   "units": [
+    "[excited] छींक, तुम्हारी नाक का, सिक्योरिटी गार्ड है!",
+    "[playfully] और ये गार्ड, नींद में काम नहीं करता!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "CHHEENK = NAAK KA",
+     null
+    ],
+    [
+     "SECURITY GUARD!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "जब धूल, पराग, या काली मिर्च, नाक के अंदर की परत को चुभती है... तो एक नस, दिमाग़ के निचले हिस्से को, अलार्म भेजती है!",
+   "en": "When dust, pollen or pepper irritates the inside of your nose, a nerve sends an alarm to your brainstem.",
+   "units": [
+    "[curious] जब धूल, पराग, या काली मिर्च, नाक के अंदर की परत को चुभती है...",
+    "[excited] तो एक नस, दिमाग़ के निचले हिस्से को, अलार्म भेजती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Sneeze) · Songu & Cingi, PubMed 2009"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "दिमाग़ हुक्म देता है: लंबी साँस अंदर! फिर छाती और पेट की मांसपेशियाँ, ज़ोर से दबाती हैं, और हवा, नाक और मुँह से धमाके से बाहर, साथ में घुसपैठिया भी!",
+   "en": "The brain orders: take a big breath in! Then your chest and belly muscles squeeze hard, and air bursts out through the nose and mouth, throwing the troublemaker out.",
+   "units": [
+    "[curious] दिमाग़ हुक्म देता है: लंबी साँस अंदर!",
+    "[energetic] फिर छाती और पेट की मांसपेशियाँ, ज़ोर से दबाती हैं, और हवा, नाक और मुँह से धमाके से बाहर, साथ में घुसपैठिया भी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Sneeze)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "छींकते वक़्त, आँखें अपने-आप बंद हो जाती हैं. और नींद में, छींक आ ही नहीं सकती! शरीर के ये सिग्नल बंद रहते हैं. पहले, जागना पड़ता है! क्या बात है!",
+   "en": "Your eyelids shut by reflex during a sneeze. And in deep sleep you can't sneeze at all, because the body's reflex signals are switched off. You'd have to wake up first! Kya baat hai!",
+   "units": [
+    "[curious] छींकते वक़्त, आँखें अपने-आप बंद हो जाती हैं.",
+    "[amazed] और नींद में, छींक आ ही नहीं सकती! शरीर के ये सिग्नल बंद रहते हैं. पहले, जागना पड़ता है!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Sneeze)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "कुछ लोग, तेज़ धूप में निकलते ही छींकते हैं! इसे कहते हैं, फ़ोटिक स्नीज़ रिफ़्लेक्स. अंदाज़े हैं, दस से पैंतीस परसेंट लोग. और असली वजह, अब तक पक्की नहीं!",
+   "en": "Some people sneeze when they step into bright sunlight! It's called the photic sneeze reflex. Estimates range from about 10 to 35 percent of people, and the exact reason is still not proven.",
+   "units": [
+    "[surprised] कुछ लोग, तेज़ धूप में निकलते ही छींकते हैं! इसे कहते हैं, फ़ोटिक स्नीज़ रिफ़्लेक्स.",
+    "[thoughtfully] अंदाज़े हैं, दस से पैंतीस परसेंट लोग. और असली वजह, अब तक पक्की नहीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Photic sneeze reflex) · PBS NewsHour"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "एक छींक से, करीब चालीस हज़ार बूँदें निकल सकती हैं! और दो हज़ार बीस की एक स्टडी में, छींक का बादल, लगभग आठ मीटर तक जाता दिखा! तो कोहनी में छींको.",
+   "en": "One sneeze can release around 40,000 droplets, and a 2020 study filmed sneeze clouds travelling up to about 8 metres! So sneeze into your elbow.",
+   "units": [
+    "[amazed] एक छींक से, करीब चालीस हज़ार बूँदें निकल सकती हैं!",
+    "[serious] और दो हज़ार बीस की एक स्टडी में, छींक का बादल, लगभग आठ मीटर तक जाता दिखा! तो कोहनी में छींको."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Sneeze) · Bourouiba, JAMA 2020"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार छींक आए... समझना, तुम्हारा सिक्योरिटी गार्ड, ड्यूटी पर है! बस, कोहनी तैयार रखना!",
+   "en": "So next time you sneeze... your security guard is on duty! Just keep your elbow ready!",
+   "units": [
+    "[playfully] तो अगली बार छींक आए...",
+    "[excited] समझना, तुम्हारा सिक्योरिटी गार्ड, ड्यूटी पर है! बस, कोहनी तैयार रखना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] छींक, तुम्हारी नाक का, सिक्योरिटी गार्ड है!",
+   "en": "A sneeze is your nose's security guard!",
+   "card": [
+    "CHHEENK = NAAK KA",
+    "SECURITY GUARD!"
+   ]
+  },
+  {
+   "hi": "[curious] पता है, नींद में छींक आ ही नहीं सकती?",
+   "en": "You can't sneeze in your sleep!",
+   "card": [
+    "NEEND MEIN",
+    "CHHEENK NAHI AATI!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "CHHEENK = NAAK KA",
+  "stamp": "SECURITY GUARD!",
+  "line": "Why do we sneeze?",
+  "badge": "SHARIR KA SACH",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Quirky body-science underscore: tickly pizzicato and a building snare roll with a comic 'ah... ah...' tension under the setup, a big cartoonish 'achoo' hit then a bright magical lift at the 'you can't sneeze in your sleep' reveal around 25 seconds, a sunny shimmer for the sunlight-sneeze line, then a bouncy upbeat groove for the loop. No vocals."
+ },
+ "avoid": [
+  "'sneezes travel at 100 mph'",
+  "'heart stops when you sneeze'",
+  "'eyes pop out if open'"
+ ],
+ "verify_note": "Nasal irritant + trigeminal/brainstem, breath-in then squeeze, eyelids close by reflex, no sneezing in sleep (REM atonia), photic sneeze 10-35% unproven mechanism, 40,000 droplets, ~8 m plume 2020 (Wikipedia read; PubMed, PBS, JAMA snippets).",
+ "caption": "Chheenk tumhaari naak ka security guard hai! Aur yeh guard neend mein kaam nahi karta 🤧\n\nDhool, paraag ya kaali mirch naak ki andar ki parat ko chubhe, toh ek nas dimaag ko alarm bhejti hai. Dimaag kehta hai: lambi saans andar, phir chhaati aur pet zor se dabaate hain aur hawa dhamaake se bahar! Chheenkte waqt aankhen apne-aap band hoti hain, aur neend mein chheenk aa hi nahi sakti, pehle jaagna padta hai. Kuch log tez dhoop mein chheenkte hain (photic sneeze reflex, andaaze 10-35% log). Ek chheenk se ~40,000 boondein, aur 2020 ki study mein badal ~8 metre tak gaya. Kohni mein chheenko!\n\nSources: Wikipedia (Sneeze, Photic sneeze reflex), Songu & Cingi 2009 (PubMed), PBS NewsHour, Bourouiba (JAMA 2020).\nPhoto credit on screen (Wikimedia Commons).\n\nComment karo: kya tumhe dhoop mein chheenk aati hai? 👇",
+ "youtube_title": "Chheenk Kyun Aati Hai? 🤧 Naak Ka Security Guard | Kya Baat Facts #Shorts",
+ "comment_prompt": "Dhoop mein chheenk aati hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#SharirKaSach",
+  "#Sneeze",
+  "#HumanBody",
+  "#Health",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_pollen.jpg",
+   "what": "Pollen grains from common plants, scanning electron microscope (Dartmouth EM Facility)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=24407",
+   "license": "Public domain",
+   "credit": "Dartmouth College Electron Microscope Fa / Wikimedia Commons",
+   "shot": 2
+  }
+ ]
+}
