@@ -266,6 +266,36 @@
    "license": "CC BY 2.0",
    "credit": "HungryHuy / Wikimedia Commons",
    "shot": 2
+  },
+  {
+   "file": "src/clip_cellsclip",
+   "type": "video",
+   "what": "Red onion cells under a microscope (plasmolysis timelapse)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=98044967",
+   "license": "CC0",
+   "credit": "Gabe Classon / Wikimedia Commons",
+   "shot": 2,
+   "clip": {
+    "start_s": 0.0,
+    "dur_s": 6.0,
+    "frames": 72
+   }
+  },
+  {
+   "file": "src/proof_gas.jpg",
+   "what": "3D ball-and-stick model of syn-propanethial S-oxide, the tear gas from onions (sulfur in yellow)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=2536378",
+   "license": "public domain",
+   "credit": "Ben Mills / Wikimedia Commons",
+   "shot": 3
+  },
+  {
+   "file": "src/proof_goggles.jpg",
+   "what": "Clear protective safety glasses",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=131782321",
+   "license": "CC BY-SA 4.0",
+   "credit": "Jacek Halicki / Wikimedia Commons",
+   "shot": 6
   }
  ]
 }
