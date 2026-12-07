@@ -213,11 +213,18 @@
  },
  "score": {
   "engine": "elevenlabs music_v1",
-  "file": "audio/score.mp3",
+  "file": "score.mp3",
   "duration_s": 70,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Proud, light and inspiring underscore for a short about a student who designed India's rupee sign: warm sitar and piano over soft strings and a gentle beat, a hopeful build through the contest and the student's win, a bright 'aha' swell at the 'Hindi ra and English R together' reveal around 30 seconds, ending warm and patriotic without being heavy. No vocals."
+  "prompt": "Proud, light and inspiring underscore for a short about a student who designed India's rupee sign: warm sitar and piano over soft strings and a gentle beat, a hopeful build through the contest and the student's win, a bright 'aha' swell at the 'Hindi ra and English R together' reveal around 30 seconds, ending warm and patriotic without being heavy. No vocals.",
+  "take": "take2.mp3",
+  "pick": {
+   "lift": 1.97,
+   "tail": 1.55,
+   "dur_s": 70.0,
+   "reveal_s": 33.2
+  }
  },
  "avoid": [
   "the unverified '3,331 entries'",
