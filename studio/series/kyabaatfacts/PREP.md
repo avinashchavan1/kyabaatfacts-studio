@@ -185,7 +185,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R189 | Bungalow ka matlab: 'Bengal waala ghar' | Shabdon Ki Kahani | **prepared** |
 | R190 | Coral: paudha nahi, jaanwar hai! | Samundar Ke Raaz | **prepared** (photos TODO: drawn art for now) |
 | R191 | 29 February har 4 saal mein - par 2100 mein nahi! | Numbers Ka Jaadu | **prepared** |
-| R192 | Bharat ka pehla ATM: 1987, Mumbai | Bharat Ka Pehla | to prepare |
+| R192 | Bharat ka pehla ATM: 1987, Mumbai | Bharat Ka Pehla | **prepared** (photos TODO: drawn art for now) |
 | R193 | Singapore mein chewing gum bechna mana hai | Ajeeb Duniya | **prepared** (no photos: drawn art) |
 | R194 | Tandoori chicken aur butter chicken: Delhi ke ek dhaabe ki kahani | Khaane Ka Itihaas | to prepare |
 | R195 | Gorilla saamne tha, phir bhi aadhe logon ko nahi dikha! | Dimaag Ka Khel | **prepared** (no photos: drawn art) |
