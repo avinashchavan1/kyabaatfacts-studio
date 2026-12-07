@@ -158,7 +158,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R162 | Pehli vaccine: Edward Jenner aur gaay ki chechak (1796) | Kisne Banaya? | **prepared** (no photos: drawn art) |
 | R163 | Chheenk kyun aati hai? | Sharir Ka Sach | **prepared** |
 | R164 | Golconda qila: neeche taali bajao, upar sunai de | Desh Ke Ajoobe | **prepared** |
-| R165 | Garam paani thande se jaldi jamta hai? (Mpemba) | Myth or Fact? | to prepare |
+| R165 | Garam paani thande se jaldi jamta hai? (Mpemba) | Myth or Fact? | **prepared** |
 | R166 | Razia Sultan: Delhi ki pehli mahila sultan | Itihaas Ke Raaz | to prepare |
 | R167 | Purani khidkiyon ka kaanch neeche mota kyun? Kaanch behta hai? | Science Wala Sach | **prepared** |
 | R168 | Notes par ubhre nishaan kyun? Na dekh paane waalon ke liye | Paise Ki Kahani | **prepared** (no photos: drawn art) |
