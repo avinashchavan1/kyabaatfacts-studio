@@ -45,7 +45,17 @@ function st1(c, T, B) {   // "Work began in 1631... and finished in 1653!"
     tape(c, x, y + 662, seed % 2 ? 0.06 : -0.08, 130);
     strip(c, lab, x, y + 900, { s: pop(T, t0 + 0.3), col, ink, font: '800 32px Montserrat', ls: '4px', rot: seed % 2 ? 0.03 : -0.03 }); };
   card(x0, '1631', 'WORK BEGINS', B.solah1, VC.CREAM, VC.INK, 12);
+  // "1631" said: a START stamp slaps onto the card
+  const sst = T > B.ikattis ? (T < B.ikattis + 0.17 ? 1.4 : 1) : 0;
+  if (sst) strip(c, 'START', x0 + 120, y + 670, { font: '900 40px Montserrat', col: VC.MUSTARD, ls: '4px', rot: 0.12, s: sst, padX: 26 });
+  // "poora hua…": the end year is still a mystery card; "solah sau…" half-fills it (16??); "tirpan" lands the real 1653 card on top
+  if (T < B.tirpan + 0.1) { const sq = pop(T, B.poora, 0.4), half = T > B.solah2, sh = half ? Math.sin(stp(T) * 30) * 0.03 * (1 - inn(T, B.solah2, 0.5)) : 0;
+    if (sq > 0) { paper(c, x1, y + 760, 330, 200, half ? VC.MUSTARD : VC.CREAM, { rot: 0.05 + sh, seed: 14, s: sq, lift: 1.3 });
+      glyph(c, half ? '16??' : '?', x1, y + 765, half ? 110 : 140, VC.INK, { font: 'Playfair', weight: 800, s: half ? pop(T, B.solah2, 0.3) : sq, rot: 0.05 + sh, lift: 0.2 }); } }
   card(x1, '1653', 'FINISHED!', B.tirpan, VC.TERRA, VC.PAPER, 13);
+  // Bean peeks up on "aur" to watch the years tick by, then points at the end card on "solah sau…"
+  const pt = T > B.solah2;
+  VOX.buddy(c, 150, y + 1120, 0.6, T, { pose: pt ? 'point' : 'peek', at: B.aur2, out: B.tirpan + 0.35, target: [x1 - 160, y + 760], look: pt ? [x1, y + 760] : [x0 + (x1 - x0) * 0.6, ly], seed: 4 });
   // the timeline draws itself from 1631 to 1653 with the year ticking at its tip
   const p = smo(T, B.aur2, Math.max(0.6, B.tirpan - B.aur2));
   if (p > 0) { doodle(c, [[x0, ly], [x1, ly]], p, VC.CREAM, 8);
@@ -187,7 +197,7 @@ const SHOTS = VOX.reel({
   // every cue is a SPOKEN WORD (timeline words from build_voice.py)
   beats: () => { const w = VOX.word; return {
     taj: w(1, 'ताज'), mahal: w(1, 'महल'), y22: w(1, 'बाईस'), saal: w(1, 'साल!'), aur1: w(1, 'और'), lagbhag: w(1, 'लगभग'), bees1: w(1, 'बीस'), log1: w(1, 'लोग!'),
-    kaam: w(2, 'काम'), solah1: w(2, 'सोलह'), ikattis: w(2, 'इकतीस'), aur2: w(2, 'और'), poora: w(2, 'पूरा'), tirpan: w(2, 'तिरपन'),
+    kaam: w(2, 'काम'), solah1: w(2, 'सोलह'), ikattis: w(2, 'इकतीस'), aur2: w(2, 'और'), poora: w(2, 'पूरा'), solah2: w(2, 'सोलह', 2), tirpan: w(2, 'तिरपन'),
     bees3: w(3, 'बीस'), mazdoor: w(3, 'मज़दूरों'), karigar: w(3, 'कारीगरों'), poore3: w(3, 'पूरे'), uttar: w(3, 'उत्तर'),
     y22b: w(4, 'बाईस'), bees4: w(4, 'बीस'), log4: w(4, 'लोग...'), ek: w(4, 'एक'), imarat: w(4, 'इमारत'), kya: SENT(4, 2),   // the signature clip: its recorded unit start
     safed: w(5, 'सफ़ेद'), sangmarmar: w(5, 'संगमरमर'), rajasthan: w(5, 'राजस्थान'), makrana: w(5, 'मकराना'), vahi: w(5, 'वही'), chamakta: w(5, 'चमकता'),
@@ -217,8 +227,8 @@ const SHOTS = VOX.reel({
     6: [['But', 'लेकिन'], ['twist.', 'twist'], ['main', 'असली'], ['tomb', 'मकबरा'], ['1648...', 'सोलह'], ['gardens', 'बाग़'], ['and', 'और'], ['buildings', 'इमारतें,'], ['five', 'पाँच'], ['years!', 'साल']],
     7: [['And', 'और'], ['Shah', 'शाहजहाँ'], ['built', 'बनवाया...'], ['his', 'अपनी'], ['wife', 'पत्नी'], ['Mumtaz', 'मुमताज़'], ['Mahal.', 'महल']],
   },
-  punches: B => [[B.tirpan + 0.55, 0.04], [B.imarat, 0.05], [B.kya, 0.06], [B.twist, 0.04], [B.saal6, 0.03]],
-  sounds: B => [[B.tirpan + 0.55, 'stamp'], [B.aur2, 'scribble', { d: 1.8 }], [B.bees3, 'riffle'], [B.imarat, 'stamp'], [B.imarat, 'hit', { g: 0.8 }], [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.kya, 'kyaburst'],
+  punches: B => [[B.ikattis, 0.03], [B.solah2, 0.025], [B.tirpan + 0.55, 0.04], [B.imarat, 0.05], [B.kya, 0.06], [B.twist, 0.04], [B.saal6, 0.03]],
+  sounds: B => [[B.ikattis, 'stamp'], [B.tirpan + 0.55, 'stamp'], [B.aur2, 'scribble', { d: 1.8 }], [B.bees3, 'riffle'], [B.imarat, 'stamp'], [B.imarat, 'hit', { g: 0.8 }], [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.kya, 'kyaburst'],
     [B.twist, 'hit', { g: 0.6 }], [B.asli, 'scribble', { d: 0.7 }], [B.saal6, 'stamp'], [B.uttar, 'scribble', { d: 0.8 }], [B.st[7], 'sting', { g: 0.6 }]],
   // collage blocks on the desk (far, soft focus) and out-of-focus scraps passing the lens (near; no SKY)
   blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [180, 1500, 460, 700, 'CREAM', -0.08], [40, 2700, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09],

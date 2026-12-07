@@ -68,6 +68,20 @@ function r14Pen(c, x, y, sc, rot = -0.6) {
   const p = new Path2D(); p.moveTo(0, 0); p.lineTo(24, -60); p.lineTo(24, -380); p.lineTo(-24, -380); p.lineTo(-24, -60); p.closePath(); r14Cut(c, p, '#C98F4A', 1.6);
   c.fillStyle = VC.INK; c.beginPath(); c.moveTo(0, 0); c.lineTo(13, -36); c.lineTo(-13, -36); c.closePath(); c.fill(); c.restore();
 }
+// a hunting bow with an arrow (cut paper), centred at (x, y)
+function r14Bow(c, x, y, sc, T, s = 1) {
+  if (s <= 0) return; c.save(); c.translate(x, y - VOX.air(s) * 46); c.rotate(-0.5); c.scale(sc * s, sc * s); c.lineCap = 'round';
+  c.save(); shadow(c, 0.8); c.strokeStyle = '#C98F4A'; c.lineWidth = 16; c.beginPath(); c.arc(-40, 0, 90, -1.25, 1.25); c.stroke(); noShadow(c); c.restore();
+  c.strokeStyle = VC.CREAM; c.lineWidth = 4; c.beginPath(); c.moveTo(-40 + 90 * Math.cos(-1.25), 90 * Math.sin(-1.25)); c.lineTo(-40 + 90 * Math.cos(1.25), 90 * Math.sin(1.25)); c.stroke();
+  c.strokeStyle = VC.INK; c.lineWidth = 7; c.beginPath(); c.moveTo(-30, 0); c.lineTo(90, 0); c.stroke();
+  c.fillStyle = VC.TERRA; c.beginPath(); c.moveTo(108, 0); c.lineTo(84, -14); c.lineTo(84, 14); c.closePath(); c.fill(); c.restore();
+}
+// a sword (cut paper), centred at (x, y)
+function r14Sword(c, x, y, sc, T, s = 1) {
+  if (s <= 0) return; c.save(); c.translate(x, y - VOX.air(s) * 46); c.rotate(0.6); c.scale(sc * s, sc * s);
+  const b = new Path2D(); b.moveTo(-14, -20); b.lineTo(14, -20); b.lineTo(10, -130); b.lineTo(0, -150); b.lineTo(-10, -130); b.closePath(); r14Cut(c, b, '#D9DDE3', 0.9);
+  r14Cut(c, r14Rect(-46, -24, 92, 16, 8), VC.MUSTARD, 0.6); r14Cut(c, r14Rect(-9, -8, 18, 56, 6), VC.TERRA2, 0.5); r14Cut(c, r14Ell(0, 54, 14, 14), VC.MUSTARD, 0.4); c.restore();
+}
 // a gold coin
 function r14Coin(c, x, y, sc, s = 1) {
   if (s <= 0) return; c.save(); c.translate(x, y - VOX.air(s) * 46); c.scale(sc * s, sc * s); r14Cut(c, r14Ell(0, 0, 66, 26), VC.MUSTARD, 0.8);
@@ -121,8 +135,18 @@ function st1(c, T, B) {   // "He became emperor at 13... childhood went into hun
     c.save(); c.translate(540, y + 1060); c.rotate(0.015); c.scale(sl, sl); c.font = '800 30px Montserrat'; c.letterSpacing = '4px'; c.fillStyle = VC.TERRA2; c.textAlign = 'left'; c.fillText('CHILDHOOD', -290, -110);
     c.letterSpacing = '0px'; c.font = '700 54px Playfair'; c.fillStyle = VC.INK; [['Hunting', B.shikaar], ['Fighting', B.ladai], ['Reading', B.padhai]].forEach(([w, t], i) => { if (T > t - 0.05) c.fillText(w, -290, -30 + i * 78); }); c.restore();
     r14Tick(c, 760, y + 1012, 30, inn(T, B.shikaar + 0.2, 0.35)); r14Tick(c, 760, y + 1090, 30, inn(T, B.ladai + 0.2, 0.35));
-    r14Cross(c, 760, y + 1166, 28, inn(T, B.nahi, 0.35), VC.TERRA, 14); }
+    r14Cross(c, 760, y + 1166, 28, inn(T, B.nahi, 0.35), VC.TERRA, 14);
+    // a cut-paper icon lands beside each line as it is said: bow (hunting), sword (fighting), book (reading)
+    // each icon lands big in the open space above the sheet, then flies down into its row
+    const fly = (t, sx, sy) => { const k = inn(T, t + 0.45, 0.4); return [lerp(540, sx, k), lerp(y + 860, sy, k), 1 + 1.3 * (1 - k)]; };
+    { const [x_, y_, z_] = fly(B.shikaar, 590, y + 1000); r14Bow(c, x_, y_, 0.42 * z_, T, pop(T, B.shikaar, 0.3)); }
+    { const [x_, y_, z_] = fly(B.ladai, 590, y + 1086); r14Sword(c, x_, y_, 0.42 * z_, T, pop(T, B.ladai, 0.3)); }
+    { const [x_, y_, z_] = fly(B.padhai, 592, y + 1162); r14Book(c, x_, y_, 80 * z_, T, { s: pop(T, B.padhai, 0.3), closed: true, rot: 0.08 }); }
+    // "...not books": a terra stamp slams across the sheet
+    const sn = pop(T, B.nahi, 0.25); if (sn > 0) { c.save(); c.globalAlpha *= 0.92; strip(c, 'NO BOOKS!', 700, y + 930, { s: sn, col: VC.TERRA, ink: VC.PAPER, font: '900 48px Montserrat', ls: '5px', rot: -0.12, padY: 16 }); c.restore(); } }
   c.restore();
+  // Bean watches the checklist fill up, then gasps at "not books"
+  VOX.buddy(c, 950, y + 900, 0.42, T, { pose: T < B.nahi ? 'peek' : 'shock', at: B.ladai, out: tq - 0.15, look: [540, y + 1080], seed: 4 });
   // "So instead of his eyes... he studied with his ears!"
   if (T > tq) {
     paper(c, 300, y + 640, 360, 300, VC.NAVY2, { seed: 23, s: pop(T, B.aankhon - 0.1, 0.35), lift: 1.2, rot: -0.03 });
@@ -148,6 +172,14 @@ function st2(c, T, B) {   // "Every evening someone read books aloud to him... r
   r14Book(c, 540, y + 780, 560, T, { s: pop(T, B.kitaabein, 0.4), read: rd });
   if (T > B.sunata) for (let k = 0; k < 3; k++) { const ph = (stp(T) * 1.2 + k / 3) % 1; c.save(); c.strokeStyle = `rgba(241,234,221,${0.85 * (1 - ph)})`; c.lineWidth = 8; c.lineCap = 'round';
     c.beginPath(); c.arc(540, y + 600 - ph * 130, 80 + ph * 180, -2.4, -0.74); c.stroke(); c.restore(); }
+  // someone reads aloud (a faceless paper reader, left) to Akbar (the turban symbol, right): the voice travels across
+  const rb = Math.sin(stp(T) * 5) * 6 * clamp((T - B.sunata) / 0.3);
+  r14Person(c, 140, y + 780 + rb, 0.78, VC.CREAM, pop(T, B.padhkar, 0.35), 5);
+  r14Turban(c, 962, y + 800, 0.3, T, pop(T, B.sunata, 0.35));
+  if (T > B.tha3) { c.save(); c.globalAlpha *= 1 - inn(T, B.chune - 0.25, 0.25); vxArrow(c, 230, y + 1010, 870, y + 990, inn(T, B.tha3, 0.4), VC.MUSTARD, 7);
+    strip(c, 'READ ALOUD TO HIM', 540, y + 1000, { s: pop(T, B.tha3 + 0.15), col: VC.MUSTARD, font: '800 30px Montserrat', ls: '3px', rot: -0.02, padY: 14 }); c.restore(); }
+  strip(c, 'READER', 140, y + 900, { s: pop(T, B.padhne3), col: VC.SKY, font: '800 28px Montserrat', ls: '3px', rot: -0.05, padY: 12 });
+  strip(c, 'AKBAR', 962, y + 900, { s: pop(T, B.sunata + 0.3), col: VC.TERRA, ink: VC.PAPER, font: '800 28px Montserrat', ls: '3px', rot: 0.05, padY: 12 });
   // readers picked for their sweet voices
   c.save(); c.globalAlpha *= outB;
   strip(c, 'READERS CHOSEN FOR THEIR', 540, y + 1040, { s: pop(T, B.chune), col: VC.CREAM, font: '800 32px Montserrat', ls: '3px', rot: -0.02 });
@@ -274,7 +306,7 @@ const SHOTS = VOX.reel({
   beats: () => { const w = VOX.word; return {
     pachaas: w(1, 'पचास'), raaj: w(1, 'राज'), bina: w(1, 'बिना'), ek: w(1, 'एक'), shabd: w(1, 'शब्द'), phir1: w(1, 'फिर'), empire: w(1, 'empire'), kaise: w(1, 'कैसे?'),
     terah: w(2, 'तेरह'), badshah: w(2, 'बादशाह'), bachpan: w(2, 'बचपन'), shikaar: w(2, 'शिकार'), ladai: w(2, 'लड़ाई'), padhai: w(2, 'पढ़ाई'), nahi: w(2, 'नहीं।'), to2: w(2, 'तो'), aankhon: w(2, 'आँखों'), kaanon: w(2, 'कानों'), padhai2: w(2, 'पढ़ाई', 2),
-    har: w(3, 'हर'), shaam: w(3, 'शाम'), kitaabein: w(3, 'किताबें'), sunata: w(3, 'सुनाता'), chune: w(3, 'चुने'), meethi: w(3, 'मीठी'), aawaaz: w(3, 'आवाज़'), jo3: w(3, 'जो'), suna3: w(3, 'सुना,'), yaad: w(3, 'याद'),
+    har: w(3, 'हर'), shaam: w(3, 'शाम'), kitaabein: w(3, 'किताबें'), padhkar: w(3, 'पढ़कर'), sunata: w(3, 'सुनाता'), tha3: w(3, 'था...'), padhne3: w(3, 'पढ़ने'), chune: w(3, 'चुने'), meethi: w(3, 'मीठी'), aawaaz: w(3, 'आवाज़'), jo3: w(3, 'जो'), suna3: w(3, 'सुना,'), yaad: w(3, 'याद'),
     suno: w(4, 'सुनो...'), rukti: w(4, 'रुकती,'), akbar4: w(4, 'अकबर'), pen: w(4, 'pen'), nishaan: w(4, 'निशान'), padhne4: w(4, 'पढ़ने'), panno: w(4, 'पन्नों'), paise: w(4, 'पैसे'), kya: w(4, 'क्या'),
     hazaaron: w(5, 'हज़ारों'), library: w(5, 'library'), translation: w(5, 'translation'), pandrah: w(5, 'पंद्रह'), mahabharat: w(5, 'महाभारत'), persian: w(5, 'Persian'), dekho: w(5, 'देखो,'), razm: w(5, "'रज़्मनामा'"),
     upar: w(5, 'ऊपर'), persian2: w(5, 'Persian', 2), arjun: w(5, 'अर्जुन'), nishana: w(5, 'निशाना!'),
@@ -305,7 +337,7 @@ const SHOTS = VOX.reel({
     7: [['So', 'यानी'], ['Akbar', 'अकबर'], ['read', 'पढ़-लिख'], ['but', 'पर'], ['listening,', 'सुनना'], ['right', 'सही'], ['people,', 'लोग'], ['knew', 'जानते']],
   },
   punches: B => [[B.shabd, 0.03], [B.pen, 0.04], [B.kya, 0.06], [B.dekho, 0.03]],
-  sounds: B => [[B.shabd - 0.2, 'scribble'], [B.hazaaron, 'riffle'], [B.padhne4, 'riffle'], [B.nishaan - 0.15, 'scribble'], [B.paise, 'hit', { g: 0.5 }], [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.kya, 'kyaburst'],
+  sounds: B => [[B.shabd - 0.2, 'scribble'], [B.nahi, 'stamp', { g: 0.6 }], [B.padhkar, 'paper'],[B.hazaaron, 'riffle'], [B.padhne4, 'riffle'], [B.nishaan - 0.15, 'scribble'], [B.paise, 'hit', { g: 0.5 }], [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.kya, 'kyaburst'],
     [B.naapi, 'marker'], [B.padhlikh + 0.4, 'scribble'], [B.st[7], 'sting', { g: 0.6 }]],
   // collage blocks on the desk (far, soft focus) and out-of-focus scraps passing the lens (near)
   blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [180, 1500, 460, 700, 'CREAM', -0.08], [40, 2700, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09],
