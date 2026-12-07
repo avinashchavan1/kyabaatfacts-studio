@@ -134,7 +134,7 @@ function st3(c, T, B) {   // "Then it went to the Afghan rulers... and in 1813 i
   node(1, B.afghan, VC.SKY2); card(1, B.afghan, 'THEN', 'Afghan rulers', VC.SKY2, 32);
   node(2, B.y1813, VC.MUSTARD); card(2, B.y1813, '1813 · LAHORE', 'Maharaja Ranjit Singh', '#9A6A1C', 33);
   if (T > B.lahore) strip(c, 'LAHORE', 860, N[2] - 92, { s: pop(T, B.lahore), col: VC.MUSTARD, font: '800 30px Montserrat', ls: '4px', rot: 0.05 });
-  if (T > B.maharaja) ring(c, 590, N[2] + 26, 330, 52, inn(T, B.maharaja, 0.6), VC.TERRA, 7);
+  if (T > B.maharaja) ring(c, 590, N[2] + 30, 320, 40, inn(T, B.maharaja, 0.6), VC.TERRA, 7);
   node(3, B.aaya, VC.GREY); if (T > B.aaya) strip(c, 'NEXT OWNER?', 470, N[3], { s: pop(T, B.aaya), col: VC.CREAM, font: '800 36px Montserrat', ls: '4px', rot: -0.03 });
   // the gem rides down the timeline to the current owner
   const k = T < B.afghan ? 0 : T < B.y1813 ? smo(T, B.afghan, 0.6) : 1 + smo(T, B.y1813, 0.6), gy = k < 1 ? lerp(N[0], N[1], k) : lerp(N[1], N[2], k - 1);
