@@ -146,7 +146,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R150 | Seahorse: jahan papa bachche paida karte hain | Samundar Ke Raaz | **prepared** |
 | R151 | Googol: 1 ke baad 100 zero - aur Google ka naam | Numbers Ka Jaadu | **prepared** (no photos: drawn art) |
 | R152 | Scinde Dawk: Asia ka pehla postage stamp (1852) | Bharat Ka Pehla | **prepared** (photos TODO: drawn art for now) |
-| R153 | Iceland mein machhar nahi the... phir 2025 mein mil gaye! | Ajeeb Duniya | to prepare |
+| R153 | Iceland mein machhar nahi the... phir 2025 mein mil gaye! | Ajeeb Duniya | **prepared** (1 NASA photo; mosquito photo TODO) |
 | R154 | Rasgulla kiska? Bengal vs Odisha | Khaane Ka Itihaas | to prepare |
 | R155 | Ek shabd baar-baar bolo, ajeeb lagne lagta hai (semantic satiation) | Dimaag Ka Khel | **prepared** (no photos: drawn art) |
 | R156 | Agar tum Mars par jao toh tumhara wazan kitna hoga? | Agar Aisa Ho Toh? | **prepared** |
