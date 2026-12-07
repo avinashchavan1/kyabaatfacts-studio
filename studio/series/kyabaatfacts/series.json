@@ -105,11 +105,20 @@
     "॥ इति कथा ॥"
   ],
   "mascot": {
-    "name": "Googly eyes buddy",
-    "look": "the logo's googly eyes on a mustard cut-paper body with terracotta paper arms and navy brows (VOX.buddy)",
-    "chosen_by_owner": "2026-12-07: Living googly eyes",
-    "first_shown": "R024 v3",
-    "status": "awaiting owner sign-off on R024 v3, then locked"
+    "name": "Bean",
+    "look": "round brand-yellow (#FFC83D) cut-paper bean with a thin ink outline, big low googly eyes with sparkles, pink blush, a hair curl, amber nub arms and little feet; :3 smile (VOX.buddy)",
+    "poses": [
+      "idle",
+      "peek",
+      "point",
+      "hold",
+      "cheer",
+      "shock",
+      "wave"
+    ],
+    "chosen_by_owner": "2026-12-07: 'More cuter buddy' → picked 1 · Bean from three cute options",
+    "first_shown": "R024 v4",
+    "status": "locked"
   },
   "narration_energy": "excited",
   "cover": {

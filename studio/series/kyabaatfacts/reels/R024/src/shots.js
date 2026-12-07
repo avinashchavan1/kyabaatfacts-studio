@@ -26,7 +26,7 @@ function st0(c, T, B) {   // "This rupee sign... didn't even exist before 2010! 
     marker(c, 330, y + 625, 480, 30, VC.TERRA, inn(T, tq + 0.35, 0.45), 4);
     doodle(c, [[850, y + 400], [895, y + 370], [920, y + 410], [895, y + 460], [870, y + 490], [870, y + 530]], inn(T, tq + 0.5, 0.6), VC.SKY, 12);
     if (T > tq + 1.1) { c.save(); c.fillStyle = VC.SKY; c.beginPath(); c.arc(870, y + 570, 9, 0, Math.PI * 2); c.fill(); c.restore(); }
-    VOX.buddy(c, 900, y + 1020, 0.95, T, { pose: T < tq + 1.4 ? 'peek' : 'shock', at: tq + 0.2, out: B.st[1] - 0.4, look: [470, y + 520], seed: 1 });
+    VOX.buddy(c, 900, y + 990, 0.9, T, { pose: T < tq + 1.4 ? 'peek' : 'shock', at: tq + 0.2, out: B.st[1] - 0.4, look: [470, y + 520], seed: 1 });
     strip(c, 'WHO DESIGNED IT?', 540, y + 1150, { s: pop(T, tq + 0.6), col: VC.MUSTARD, font: '800 38px Montserrat', ls: '4px', rot: -0.02 }); }
 }
 function st1(c, T, B) {   // "In 2009 the government held a contest: design a sign for the rupee! Over 3,000 designs came in!"
@@ -130,7 +130,7 @@ function st3(c, T, B) {   // "Now look closely... it has the Hindi 'र' and the
     strip(c, 'Kya baat hai!', 540, y + 900, { font: 'italic 800 110px PlayfairI, Playfair', col: VC.PAPER, ink: VC.INK, s: pop(T, tk + 0.05, 0.3), rot: -0.04, padX: 50, padY: 30, ls: '0px' });
     const r = rng(9); for (let i = 0; i < 40; i++) { const x = r() * W, sp = 300 + r() * 500, yy = y + 200 + ((stp(T) - tk) * sp + r() * 600) % 1500, col = [VC.PAPER, VC.SKY, VC.TERRA2, VC.CREAM][i % 4];
       if (T > tk) paper(c, x, yy, 26 + r() * 20, 14 + r() * 10, col, { rot: r() * 6 + stp(T) * (r() - 0.5) * 4, seed: 100 + i, lift: 0.4 }); } }
-  VOX.buddy(c, 235, y + 1110, 0.8, T, { pose: T < tk ? 'point' : 'cheer', at: tr + 0.5, out: B.st[4] - 0.3, target: [175, y + 700], look: T < tR ? [175, y + 700] : [905, y + 700], seed: 2 });
+  VOX.buddy(c, 215, y + 1080, 0.85, T, { pose: T < tk ? 'point' : 'cheer', at: tr + 0.5, out: B.st[4] - 0.3, target: [175, y + 700], look: T < tR ? [175, y + 700] : [905, y + 700], seed: 2 });
 }
 function st4(c, T, B) {   // "And the two lines on top? According to the government, they recall the tricolour... and are also an 'equals' sign."
   const y = SY(4), t0 = B.st[4], t2 = B.flag, te = B.equals;
@@ -174,7 +174,7 @@ function st6(c, T, B) {   // end card (CTA)
   if (s > 0) { c.save(); c.translate(540, y + 780); c.rotate(-0.02); c.scale(s, s); kbEyes(c, 0, -170, 70, T, 'kya', 3);
     c.font = '900 110px Playfair'; c.textAlign = 'center'; c.fillStyle = VC.INK; c.fillText('Kya Baat', 0, 40); c.font = '800 44px Montserrat'; c.letterSpacing = '12px'; c.fillStyle = VC.TERRA2; c.fillText('FACTS', 0, 120);
     c.letterSpacing = '0px'; c.font = 'italic 600 40px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.fillText('Aise aur facts ke liye', 0, 230); c.restore(); }
-  VOX.buddy(c, 880, y + 440, 0.8, T, { pose: 'wave', at: t0 + 0.4, look: [540, y + 1220], seed: 3 });
+  VOX.buddy(c, 890, y + 440, 0.78, T, { pose: 'wave', at: t0 + 0.4, look: [540, y + 1220], seed: 3 });
   const b = pop(T, t0 + 0.7, 0.4), pulse = 1 + Math.sin(T * 5) * 0.03;
   strip(c, CTA.button, 540, y + 1220, { s: b * pulse, col: VC.TERRA, ink: VC.PAPER, font: '900 64px Montserrat', ls: '6px', rot: -0.03, padX: 60, padY: 28 });
   const hl = CTA.handles_line || SERIES.handles_line; if (hl) [].concat(hl).forEach((l, i) => credit(c, l, 540, y + 1320 + i * 40, inn(T, t0 + 1.1)));
@@ -218,10 +218,10 @@ const SHOTS = VOX.reel({
   punches: B => [[B.chose, 0.05], [B.kya, 0.06], [B.contest2, 0.025]],
   sounds: B => [[B.contest2, 'riffle'], [B.chose, 'stamp'], [B.chose, 'hit', { g: 0.8 }], [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.st[6], 'sting', { g: 0.6 }], [B.kya, 'kyaburst'], [B.design, 'scribble'], [B.write, 'scribble', { d: 1.6 }]],
   // collage blocks on the desk (far, soft focus) and out-of-focus scraps passing the lens (near)
-  blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [180, 1500, 460, 700, 'CREAM', -0.08], [140, 2700, 520, 1200, 'SKY', -0.1], [900, 3500, 420, 600, 'MUSTARD', 0.09],
-    [860, 4600, 560, 1000, 'TERRA', 0.07], [160, 6300, 500, 1300, 'SKY', -0.06], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09]],
-  near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [-80, 3900, 300, 480, 'SKY', -0.25], [1150, 5200, 260, 560, 'MUSTARD', 0.18],
-    [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-60, 9300, 260, 560, 'SKY', 0.22], [1150, 10700, 280, 480, 'CREAM', -0.12], [-80, 12000, 300, 600, 'TERRA', 0.16]],
+  blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [180, 1500, 460, 700, 'CREAM', -0.08], [40, 2700, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09],
+    [860, 4600, 560, 1000, 'TERRA', 0.07], [50, 6300, 320, 1200, 'SKY', -0.05], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09]],
+  near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [-80, 3900, 300, 480, 'CREAM', -0.25], [1150, 5200, 260, 560, 'MUSTARD', 0.18],
+    [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-60, 9300, 260, 560, 'MUSTARD', 0.22], [1150, 10700, 280, 480, 'CREAM', -0.12], [-80, 12000, 300, 600, 'TERRA', 0.16]],
   // cover (art-only frame, thumbnail "plain": true); Instagram grid crop = centre 1080 x 1440, so words stay between y 300 and 1600
   cover: (c, T) => {
     VOX.backdrop(c, 0); glyph(c, '₹', 560, 1010, 760, VC.PAPER, { rot: -0.05, lift: 1.8 });

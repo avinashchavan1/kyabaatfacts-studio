@@ -13,8 +13,9 @@
 - **Vox style by topic (owner, 7 Dec 2026: "mix by topic"):** history, money, words/language, inventions and "firsts" reels are made in the
   Vox cut-paper look on the shared kit (`studio/engine/art/vox.js`, PLAYBOOK 44; R024 is the reference); nature, animals, space and places stay
   in the photo + clip style (kbAuto). Vox reels still carry real photos (taped prints), the source on screen and per-reel citations.
-- **Mascot (owner, 7 Dec 2026: "Living googly eyes"):** the logo's googly eyes come alive as a cut-paper buddy with tiny arms (`VOX.buddy`:
-  peek, point, hold, cheer, shock, wave). First shown in R024 v3; locked in `series.json → mascot` once the owner signs off on R024 v3.
+- **Mascot "Bean" (owner, 7 Dec 2026: asked for a cuter buddy, picked "1 · Bean"):** a round brand-yellow cut-paper bean with a thin ink
+  outline, big low googly eyes, blush, a hair curl, nub arms and little feet (`VOX.buddy`: idle, peek, point, hold, cheer, shock, wave;
+  blinks, bobs, squishes on landing). LOCKED (`series.json → mascot`); its look changes only when the owner asks. First shown in R024 v4.
 - **Narrator (overrides the calm-narrator rule below):** Bunty (ElevenLabs, eleven_v4, stability 0.5), excited, chatty Hinglish like
   telling a friend; every reveal ends on the fixed clip `cast/signature/kya_baat_hai.mp3` ("क्या बात है!"). See `cast/cast.json`.
 - **v2 reel rules (owner-approved):** claim-first hook (no "अरे, एक बात बताऊँ?"), easy everyday Hinglish words, loop ending that echoes the hook,
