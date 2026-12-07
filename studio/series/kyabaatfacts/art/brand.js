@@ -472,7 +472,7 @@ function kbAuto(VIS) {
             c.fillStyle = KB.INK; c.fillRect(224, y - 6, w, 60); c.fillStyle = col; c.strokeStyle = KB.INK; c.lineWidth = 8; c.fillRect(220, y - 10, w, 60); c.strokeRect(220, y - 10, w, 60);
             if (k > 0.95) text(c, `${val.toLocaleString('en-IN')}${Cm.unit ? ' ' + Cm.unit : ''}`, 220 + w + 20, y + 34, { size: 44, weight: 900, color: KB.Y, align: 'left', stroke: 10, strokeCol: KB.INK, shadow: 0 }); }); }
         if (v.stamp) for (const St of [].concat(v.stamp)) { const a = kbT(St.at, sh, 0.5); if (u >= a && u < kbT(St.until, sh, 1e9)) { kbStamp(c, St.text, 540, St.y ?? 470, u, a, St.col ?? KB.RED, St.size ?? 84, St.rot ?? -0.1); kbBurst(c, 540, St.y ?? 470, u, a + 0.1, 12, 300, [KB.Y, KB.W, KB.RED], +id); } }
-        if (v.proof) for (const P of [].concat(v.proof)) { const a = kbT(P.at, sh, 0.6), len = P.len !== undefined ? kbT(P.len, sh) : 4.2;
+        if (v.proof) for (const P of [].concat(v.proof)) { const a = kbT(P.at, sh, 0.6), len = P.len !== undefined ? kbT(P.len, sh) : 4.2; kbClipFrame(P.key, u - a);
           kbProof(c, P.key, u, a, Math.max(3.6, typeof P.len === 'string' ? len - a : len), P.label ?? 'ASLI PHOTO', P.credit ?? '', P.rot ?? -0.03, { focus: P.focus ?? [0.5, 0.5], zoomTo: P.zoom ?? 1.35, notes: P.notes ?? [] }); }
         if (v.ui) v.ui(c, u, t, sh);
         if (v.kya) kbKyaBaat(c, u, t, kbT(v.kya, sh));
@@ -482,4 +482,16 @@ function kbAuto(VIS) {
   }
   return S;
 }
-function kbAutoScenes() { return Promise.all(Object.entries(typeof PHOTOS !== 'undefined' ? PHOTOS : {}).map(([k, f]) => kbLoadImg(k, f))); }
+// CLIPS (optional, in a reel's shots.js): { key: { dir: 'clip_key', n: 48, fps: 12 } } = a short real video clip cut to frames
+// (dir/f001.jpg … by scripts/clip_add.py). Use it like a photo: proof: { key, ... } — the frame shown follows time, so it plays.
+const KB_CLIP = {};
+function kbClipFrame(key, s) { const C = KB_CLIP[key]; if (!C || !C.frames.length) return; const i = Math.max(0, Math.floor(s * C.fps)) % C.frames.length; if (C.frames[i]) KB_IMG[key] = C.frames[i]; }
+function kbAutoScenes() {
+  const clips = typeof CLIPS !== 'undefined' ? CLIPS : {};
+  const loads = Object.entries(typeof PHOTOS !== 'undefined' ? PHOTOS : {}).map(([k, f]) => kbLoadImg(k, f));
+  for (const [k, C] of Object.entries(clips)) {
+    KB_CLIP[k] = { fps: C.fps || 12, frames: new Array(C.n) };
+    for (let i = 0; i < C.n; i++) loads.push(new Promise(res => { const im = new Image(); im.onload = () => { KB_CLIP[k].frames[i] = im; if (i === 0) KB_IMG[k] = im; res(); }; im.onerror = () => { console.log('CLIP FRAME MISSING', C.dir, i + 1); res(); }; im.src = `${C.dir}/f${String(i + 1).padStart(3, '0')}.jpg`; }));
+  }
+  return Promise.all(loads);
+}

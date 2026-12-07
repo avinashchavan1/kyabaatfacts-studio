@@ -283,6 +283,20 @@
    "license": "CC BY-SA 4.0",
    "credit": "Vikas Talwar / Wikimedia Commons",
    "shot": 4
+  },
+  {
+   "file": "src/clip_monsoon",
+   "type": "video",
+   "what": "Monsoon clouds over India and the Bay of Bengal (NASA GPM visualisation)",
+   "source": "https://images.nasa.gov/details/GSFC_20160516_GPM_m12252_Monsoon",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 3,
+   "clip": {
+    "start_s": 12.5,
+    "dur_s": 6.0,
+    "frames": 72
+   }
   }
  ]
 }
