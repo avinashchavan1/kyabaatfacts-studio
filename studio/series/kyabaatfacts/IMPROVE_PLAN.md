@@ -14,7 +14,8 @@ Checklist (tick + commit after each):
 - [x] 3. Tighter pacing: a change every 1.5–2 s (kit check that flags still stretches > 2 s; fix them in R024 + new reels).
 - [x] 4. Vox look per category: paper palette per category (channel.json categories → `VOX` palette), applied by `VOX.reel({ category })`.
 - [x] 5. Cover style with Bean: Bean + one bold claim on every Vox cover (kit `VOX.coverCard`).
-- [ ] 6. Bean profile picture + YouTube banner: make, show owner, upload after yes (`brand/kit`, `scripts/brand.py`).
+- [x] 6. Bean profile picture + YouTube banner: make, show owner, upload after yes (`brand/kit`, `scripts/brand.py`).
+  (done 7 Dec: owner picked the ink avatar + banner; files uploaded to the studio. The owner taps "Apply brand to YouTube" (banner); profile pictures on Instagram/YouTube are set by hand: the APIs do not allow it.)
 - [x] 7. Captions: key words bigger, numbers pop in the brand colour (kit caption).
 - [ ] 8. Remake the next 5 Vox-topic queued reels in the Vox look (render, check, upload for review).
 - [x] 9. Apply DB migrations 0019–0021 (approved).
