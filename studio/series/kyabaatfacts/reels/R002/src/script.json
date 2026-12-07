@@ -186,12 +186,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "2s",
+  "frame": "1.5s",
   "hook": "TAJ MAHAL: KITNE SAAL?",
   "stamp": "22 SAAL!",
   "line": "And about 20,000 workers",
   "badge": "ITIHAAS KE RAAZ",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",
