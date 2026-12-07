@@ -23,10 +23,11 @@ const VOX = (() => {
   // ---------- timing ----------
   const SHOT = id => TL.shots.find(s => s.id === id);
   const SENT = (id, k = 1, off = 0) => { const s = SHOT(id); return s.start + sentenceStarts(s, Math.max(k, (s.sent || []).length || 1))[k - 1] + off; };
-  // word-exact cue (recordings made with timestamps): the absolute time the narrator starts `text` in shot `id`; fallback: the sentence start
+  // word-exact cue: the absolute time the narrator starts saying `text` (a word of the script line, as written) in shot `id`, k-th time;
+  // from timeline words (build_voice.py aligns the script to the finished track); fallback: the shot's first sentence start
   function word(id, text, k = 1, off = 0) {
     const s = SHOT(id); const W_ = (s.words || []).filter(w => w.w.replace(/[^\p{L}\p{N}]/gu, '') === text.replace(/[^\p{L}\p{N}]/gu, ''));
-    return W_.length >= k ? s.start + W_[k - 1].t + off : SENT(id, 1, off);
+    return W_.length >= k ? s.vStart + W_[k - 1].t + off : SENT(id, 1, off);
   }
   const beats = () => BT || (BT = Object.assign({ st: TL.shots.map(s => s.start), end: TL.shots[TL.shots.length - 1].start + TL.shots[TL.shots.length - 1].dur }, CFG.beats ? CFG.beats(TL) : {}));
 
@@ -315,10 +316,11 @@ const VOX = (() => {
     // which word is being said: English sentences are mapped onto the recorded units (sent starts), then spread by length inside each
     const sents = sh.en.match(/[^.!?]+[.!?]+["')]*|[^.!?]+$/g) || [sh.en], st = (sh.sent || [0]).map(x => x + lead), nU = st.length;
     let ci = 0;
-    if (sents.length === nU && nU > 1) { let k = 0; for (let i = 0; i < nU; i++) if (u >= st[i]) k = i; const a = st[k], b = k + 1 < nU ? st[k + 1] : lead + sh.speech;
+    if (sents.length === nU && nU > 1) { let k = 0; for (let i = 0; i < nU; i++) if (u >= st[i]) k = i; let a = st[k], b = k + 1 < nU ? st[k + 1] : lead + sh.speech;
+      if (sh.words && sh.words.length) { const inS = sh.words.filter(w => w.t + lead >= a - 0.05 && w.t + lead < b); if (inS.length) { a = inS[0].t + lead; b = Math.min(b, inS[inS.length - 1].e + lead + 0.1); } }   // the spoken span, without the pause
       const before = sents.slice(0, k).join(' ').trim().split(/\s+/).filter(Boolean).length, sw = sents[k].trim().split(/\s+/), wts = sw.map(w => w.replace(/[^\w]/g, '').length + 1.5 + (/[,.:!?]/.test(w) ? 2.2 : 0)), tot = wts.reduce((x, y) => x + y, 0);
       const f = clamp((u - a) / Math.max(0.1, b - a - 0.15), 0, 0.9999) * tot; let acc = 0, j = 0; for (let i = 0; i < sw.length; i++) { if (f >= acc) j = i; acc += wts[i]; } ci = before + j; }
-    else { const wts = words.map(w => w.replace(/[^\w]/g, '').length + 1.5 + (/[,.:!?]/.test(w) ? 2.2 : 0)), tot = wts.reduce((a, b) => a + b, 0), f = clamp((u - lead) / sh.speech, 0, 0.9999) * tot; let acc = 0; for (let i = 0; i < words.length; i++) { if (f >= acc) ci = i; acc += wts[i]; } }
+    else { const wts = words.map(w => w.replace(/[^\w]/g, '').length + 1.5 + (/[,.:!?]/.test(w) ? 2.2 : 0)), tot = wts.reduce((a, b) => a + b, 0), W0 = sh.words && sh.words.length ? sh.words[0].t : 0, W1 = sh.words && sh.words.length ? sh.words[sh.words.length - 1].e : sh.speech, f = clamp((u - lead - W0) / Math.max(0.2, W1 - W0), 0, 0.9999) * tot; let acc = 0; for (let i = 0; i < words.length; i++) { if (f >= acc) ci = i; acc += wts[i]; } }
     let idx = 0, li0 = 0; for (let l = 0; l < lines.length; l++) { if (ci >= idx && ci < idx + lines[l].length) { li0 = l; break; } idx += lines[l].length; }
     const g0 = li0 - (li0 % 2), grp = lines.slice(g0, g0 + 2); let wi = lines.slice(0, g0).reduce((a, l) => a + l.length, 0);
     const al = Math.min(map(u, t0, t0 + 0.1), 1 - map(u, t1 - 0.1, t1)); ctx.globalAlpha = al;
