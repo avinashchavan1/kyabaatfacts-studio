@@ -166,11 +166,11 @@ function st5(c, T, B) {   // "And one drain was so big a person could walk insid
   if (out > 0) { c.save(); c.globalAlpha *= out;
     // the Great Bath, then its brick channel (a real photo) with the arched opening ringed
     const g1 = inn(T, B.badi - 0.1, 0.35);
-    print(c, 'bath', 540 - g1 * 120, y + 560 - g1 * 40, 600 - g1 * 140, T, t0 + 0.2, { rot: -0.03, focus: [0.4, 0.6], push: 0.12, s: pop(T, t0 + 0.2, 0.4), cap: 'Great Bath, Mohenjo-daro · Soban · Wikimedia · CC BY-SA 3.0' });
+    print(c, 'bath', 540 - g1 * 120, y + 560 - g1 * 40, 600 - g1 * 140, T, t0 + 0.2, { rot: -0.03, focus: [0.4, 0.6], push: 0.12, s: pop(T, t0 + 0.2, 0.4), cap: g1 > 0.05 ? '' : 'Great Bath, Mohenjo-daro · Soban · Wikimedia · CC BY-SA 3.0' });
     strip(c, 'ONE DRAIN AT THE GREAT BATH', 560, y + 375, { s: pop(T, B.naali6), col: VC.CREAM, font: '800 30px Montserrat', ls: '3px', rot: -0.02 });
-    if (T > B.badi - 0.1) { print(c, 'canal', 650, y + 760, 470, T, B.badi, { style: 'torn', rot: 0.04, focus: [0.3, 0.25], push: 0.18, s: pop(T, B.badi, 0.4), cap: 'Brick channel, Great Bath · Quratulain · Wikimedia · CC BY-SA 3.0' });
+    if (T > B.badi - 0.1) { print(c, 'canal', 650, y + 760, 470, T, B.badi, { style: 'torn', rot: 0.04, focus: [0.3, 0.25], push: 0.18, s: pop(T, B.badi, 0.4), cap: 'Quratulain · Wikimedia · CC BY-SA 3.0' });
       ring(c, 540, y + 600, 85, 90, inn(T, B.badi + 0.6, 0.5), VC.MUSTARD, 8);
-      credit(c, 'Great Bath: Soban · Wikimedia', 235, y + 735, inn(T, B.badi + 0.3)); credit(c, 'CC BY-SA 3.0', 235, y + 763, inn(T, B.badi + 0.3)); }
+      credit(c, 'Great Bath: Soban', 235, y + 768, inn(T, B.badi)); credit(c, 'Wikimedia · CC BY-SA 3.0', 235, y + 794, inn(T, B.badi)); }
     // how big? a cut-paper corbelled drain with a paper walker inside it
     const sA = pop(T, B.aadmi - 0.3, 0.4);
     if (sA > 0) { corbel(c, 230, y + 1150, 170, 170, sA); walker(c, 200 + 40 * smo(T, B.chal, 1.2), y + 1150, 190, T, pop(T, B.aadmi, 0.35)); }
