@@ -11,7 +11,6 @@ const vxArrow = VOX.arrowTo;
 // ---------- stations ----------
 function st0(c, T, B) {   // "This rupee sign... didn't even exist before 2010! So who made it?"
   const y = SY(0), tb = B.y2010 - 0.2, mv = inn(T, tb, 0.5), tq = B.hook2;
-  strip(c, 'THIS SIGN', 540, y + 470, { s: pop(T, 0.05), rot: -0.04, col: VC.CREAM, font: '800 40px Montserrat', ls: '6px', alpha: 1 - inn(T, tb, 0.3) });
   glyph(c, '₹', lerp(540, 300, mv) + Math.sin(T * 1.3) * 6, y + lerp(900, 880, mv), lerp(700, 380, mv), VC.PAPER, { s: T < 0.04 ? 1.06 : 1 + (1 - pop(T, 0, 0.3)) * 0.06, rot: -0.05 + Math.sin(stp(T) * 2) * 0.01, lift: 1.6 });
   // before 2010 people wrote "Rs."
   if (T > tb + 0.2) { strip(c, 'AFTER 2010', 300, y + 640, { s: pop(T, tb + 0.55), rot: -0.05, col: VC.TERRA, ink: VC.PAPER, font: '800 40px Montserrat', ls: '4px', alpha: 1 - inn(T, tq - 0.1, 0.3) });
@@ -42,6 +41,8 @@ function st1(c, T, B) {   // "In 2009 the government held a contest: design a si
     c.strokeStyle = 'rgba(20,24,35,0.18)'; c.lineWidth = 3; for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(-300, -30 + i * 44); c.lineTo(300 - (i === 3 ? 180 : 0), -30 + i * 44); c.stroke(); }
     c.restore();
     tape(c, 230, y + 600, -0.5); tape(c, 850, y + 610, 0.45); }
+  marker(c, 420, y + 812, 240, 16, VC.MUSTARD, inn(T, B.rupee2, 0.4), 31);   // "rupee" is said → highlight it on the notice
+  VOX.buddy(c, 880, y + 1200, 0.62, T, { pose: 'point', at: B.contestW, out: B.contest2 - 0.3, target: [700, y + 800], look: [540, y + 820], seed: 6 });
   // sketches being tried on the notice
   const tsk = B.design;
   const S1 = [[300, y + 1050], [330, y + 990], [380, y + 1000], [360, y + 1060], [410, y + 1080]], S2 = [[500, y + 1080], [520, y + 1000], [560, y + 1060], [600, y + 990], [610, y + 1090]], S3 = [[700, y + 1000], [760, y + 1000], [700, y + 1040], [760, y + 1040], [720, y + 1100], [790, y + 1110]];
@@ -82,6 +83,8 @@ function st2(c, T, B) {   // "And the winner... an IIT Bombay student, D. Udaya 
     strip(c, '2009', x0 + 20, ly - 70, { s: pop(T, tw), font: '800 34px Montserrat', col: VC.CREAM, rot: -0.04 });
     if (p > 0.95) { c.save(); c.fillStyle = VC.TERRA; c.beginPath(); c.arc(x1 - 60, ly, 18, 0, Math.PI * 2); c.fill(); c.restore();
       strip(c, '15 JULY 2010', x1 - 160, ly - 80, { s: pop(T, tw + 0.85), font: '800 40px Montserrat', col: VC.TERRA, ink: VC.PAPER, rot: 0.03 }); } }
+  strip(c, 'UNION CABINET', 560, y + 1045, { s: pop(T, B.cabinet), col: VC.CREAM, font: '800 34px Montserrat', ls: '4px', rot: 0.03 });
+  ring(c, 700, y + 1120, 175, 52, inn(T, B.cabinet2, 0.5), VC.MUSTARD, 7);
   const ta = B.chose, sa = T > ta ? (T < ta + 0.17 ? 1.5 : 1) : 0;
   if (sa) { c.save(); c.translate(300, y + 680); c.rotate(-0.22); c.scale(sa, sa); c.globalAlpha = 0.92; c.strokeStyle = VC.TERRA2; c.lineWidth = 10; c.beginPath(); c.arc(0, 0, 130, 0, Math.PI * 2); c.stroke();
     c.beginPath(); c.arc(0, 0, 108, 0, Math.PI * 2); c.lineWidth = 3; c.stroke(); c.font = '900 40px Montserrat'; c.letterSpacing = '3px'; c.fillStyle = VC.TERRA2; c.textAlign = 'center'; c.textBaseline = 'middle';
@@ -123,6 +126,7 @@ function st3(c, T, B) {   // "Now look closely... it has the Hindi 'र' and the
   // "One sign, two scripts!"
   if (T > t2) { head(c, 'One sign.', 540, y + 440, { size: 92, s: pop(T, t2), rot: -0.02 }); head(c, 'Two scripts.', 540, y + 540, { size: 92, italic: true, s: pop(T, t2 + 0.35), rot: -0.02 });
     marker(c, 290, y + 558, 500, 22, VC.TERRA, inn(T, t2 + 0.7, 0.5), 12); }
+  if (T > B.scripts && T < tk + 0.1) strip(c, "र + R = ₹", 540, y + 1250, { s: pop(T, B.scripts, 0.3), col: VC.MUSTARD, font: '900 54px Montserrat', ls: '2px', rot: -0.03 });
   // Kya baat hai! — a paper sunburst + confetti
   if (T > tk - 0.05) { const a = inn(T, tk, 0.25) * (1 - inn(T, B.st[4] - 0.3, 0.6)); c.save(); c.globalAlpha = a; c.translate(540, y + 960); c.rotate(stp(T) * 0.25);
       for (let i = 0; i < 18; i++) { c.fillStyle = i % 2 ? VC.MUSTARD : VC.TERRA; c.beginPath(); c.moveTo(0, 0); c.arc(0, 0, 1500, (i / 18) * Math.PI * 2, ((i + 1) / 18) * Math.PI * 2); c.closePath(); c.fill(); }
@@ -137,6 +141,7 @@ function st4(c, T, B) {   // "And the two lines on top? According to the governm
   const lift = 140 * inn(T, t0 + 0.6, 0.6) * (1 - inn(T, te, 0.5));
   anatomy(c, 540, y + 980, 400, T, { bars: inn(T, B.top, 0.3), lift, s: pop(T, t0 + 0.05, 0.4) * (1 - inn(T, te, 0.4) * 0.15) });
   if (T > B.lines && T < t2) { vxArrow(c, 300, y + 540, 420, y + 720, inn(T, B.lines, 0.5), VC.MUSTARD, 8); strip(c, 'THE TWO LINES?', 340, y + 480, { s: pop(T, B.lines), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: -0.04 }); }
+  if (T > B.govt5 && T < te) strip(c, 'AS PER GOVT. OF INDIA', 720, y + 400, { s: pop(T, B.govt5), col: VC.CREAM, font: '800 32px Montserrat', ls: '3px', rot: -0.02 });
   // the tricolour (real photo + three paper stripes)
   if (T > t2 - 0.1 && T < te + 0.3) { print(c, 'flag', 600, y + 590, 400, T, t2, { rot: 0.04, focus: [0.58, 0.45], push: 0.16, s: pop(T, t2, 0.4) * (1 - inn(T, te, 0.3)), cap: 'Sisheer Philip · Wikimedia · CC BY-SA 4.0' });
     strip(c, 'TIRANGE KI YAAD', 330, y + 790, { s: pop(T, t2 + 0.5) * (1 - inn(T, te, 0.3)), col: VC.CREAM, font: '800 34px Montserrat', ls: '4px', rot: -0.05 }); }
@@ -168,17 +173,7 @@ function st5(c, T, B) {   // "So next time you write the rupee sign... remember,
   strip(c, "ONE STUDENT'S DESIGN", 540, y + 410, { s: pop(T, B.student6), col: VC.CREAM, font: '800 46px Montserrat', ls: '4px', rot: -0.03 });
   strip(c, 'adopted by the whole country', 560, y + 1110, { font: 'italic 700 50px PlayfairI, Playfair', col: VC.TERRA, ink: VC.PAPER, s: pop(T, B.adopted, 0.4), rot: -0.04, ls: '0px' });
 }
-function st6(c, T, B) {   // end card (CTA)
-  const y = SY(6), t0 = B.st[6], s = pop(T, t0 + 0.05, 0.45);
-  paper(c, 540, y + 780, 820, 700, VC.PAPER, { rot: -0.02, seed: 111, s, lift: 1.4, crease: true });
-  if (s > 0) { c.save(); c.translate(540, y + 780); c.rotate(-0.02); c.scale(s, s); kbEyes(c, 0, -170, 70, T, 'kya', 3);
-    c.font = '900 110px Playfair'; c.textAlign = 'center'; c.fillStyle = VC.INK; c.fillText('Kya Baat', 0, 40); c.font = '800 44px Montserrat'; c.letterSpacing = '12px'; c.fillStyle = VC.TERRA2; c.fillText('FACTS', 0, 120);
-    c.letterSpacing = '0px'; c.font = 'italic 600 40px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.fillText('Aise aur facts ke liye', 0, 230); c.restore(); }
-  VOX.buddy(c, 890, y + 440, 0.78, T, { pose: 'wave', at: t0 + 0.4, look: [540, y + 1220], seed: 3 });
-  const b = pop(T, t0 + 0.7, 0.4), pulse = 1 + Math.sin(T * 5) * 0.03;
-  strip(c, CTA.button, 540, y + 1220, { s: b * pulse, col: VC.TERRA, ink: VC.PAPER, font: '900 64px Montserrat', ls: '6px', rot: -0.03, padX: 60, padY: 28 });
-  const hl = CTA.handles_line || SERIES.handles_line; if (hl) [].concat(hl).forEach((l, i) => credit(c, l, 540, y + 1320 + i * 40, inn(T, t0 + 1.1)));
-}
+function st6(c, T, B) { VOX.endCard(c, T, SY(6), B.st[6]); }   // end card: Bean holds up FOLLOW / SUBSCRIBE
 const STATIONS = [st0, st1, st2, st3, st4, st5, st6];
 
 const SHOTS = VOX.reel({
@@ -186,10 +181,10 @@ const SHOTS = VOX.reel({
   tagText: 'KYA BAAT FACTS',
   // every cue is a SPOKEN WORD (timeline words from build_voice.py): the art lands when Bunty says it
   beats: () => { const w = VOX.word; return { hook2: w(1, 'तो'), y2010: w(1, 'दो'),
-    y2009: w(2, 'दो'), govt: w(2, 'सरकार'), design: w(2, 'निशान'), contest2: w(2, 'तीन'),
-    won: w(3, 'जीता...'), iit: w(3, 'आईआईटी'), student: w(3, 'स्टूडेंट,'), name: w(3, 'डी.'), winner2: w(3, 'पंद्रह'), chose: w(3, 'चुन'),
-    ra: w(4, "'र'"), R: w(4, "'आर'"), look2: w(4, 'एक'), kya: w(4, 'क्या'),
-    top: w(5, 'ऊपर'), lines: w(5, 'लाइनें?'), lines2: w(5, 'सरकार'), flag: w(5, 'तिरंगे'), equals: w(5, 'बराबरी'),
+    y2009: w(2, 'दो'), govt: w(2, 'सरकार'), contestW: w(2, 'मुक़ाबला'), rupee2: w(2, 'रुपये'), design: w(2, 'निशान'), contest2: w(2, 'तीन'),
+    won: w(3, 'जीता...'), iit: w(3, 'आईआईटी'), student: w(3, 'स्टूडेंट,'), name: w(3, 'डी.'), winner2: w(3, 'पंद्रह'), cabinet: w(3, 'केंद्रीय'), cabinet2: w(3, 'मंत्रिमंडल'), chose: w(3, 'चुन'),
+    ra: w(4, "'र'"), R: w(4, "'आर'"), look2: w(4, 'एक'), scripts: w(4, 'लिपियाँ!'), kya: w(4, 'क्या'),
+    top: w(5, 'ऊपर'), lines: w(5, 'लाइनें?'), lines2: w(5, 'सरकार'), govt5: w(5, 'सरकार'), flag: w(5, 'तिरंगे'), equals: w(5, 'बराबरी'),
     write: w(6, 'रुपये'), next2: w(6, 'याद'), student6: w(6, 'स्टूडेंट'), whole: w(6, 'पूरे'), adopted: w(6, 'अपनाया!') }; },
   stations: STATIONS,
   // camera push-ins: [time, x, station, y at frame centre (station-relative), zoom]; zooms grow from just above the captions
@@ -202,8 +197,10 @@ const SHOTS = VOX.reel({
     add(s[5], 540, 5, 960, 1.0); add(B.write, 540, 5, 940, 1.06); add(B.next2, 540, 5, 960, 0.99); add(B.whole, 540, 5, 900, 1.04);
     add(s[6], 540, 6, 960, 1.0); },
   // frame 1 is a cream sheet with the old way of writing it ("Rs."); it tears open onto the ₹ (before → after), and closes again on the last frame (loop)
-  hook: { tear: true, print: (c, sign, k) => { c.save(); c.font = 'italic 800 300px PlayfairI, Playfair'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = VC.INK; c.fillText('Rs.', 540, 900);
-    c.font = '800 40px Montserrat'; c.letterSpacing = '8px'; c.fillStyle = VC.TERRA2; c.fillText('BEFORE 2010', 540, 640); c.restore(); } },
+  // frame 1 = the surprising claim in big type on a paper sheet (Bean pops up shocked); it tears open onto the ₹, and closes again at the end
+  // (Union Cabinet approved the sign on 15 July 2010 → 16 years old in 2026)
+  hook: { tear: true, kicker: 'THIS SIGN ₹', claim: ['is only', '16 years old!'], size: 132 },
+  theme: 'INV',
   loop: true,
   capAnchors: {
     1: [['This', 'ये'], ['rupee', 'रुपये'], ['sign...', 'निशान...'], ["didn't", 'दो'], ['2010!', 'नहीं!'], ['So', 'तो'], ['made', 'बनाया'], ['it?', 'किसने?']],
@@ -223,13 +220,7 @@ const SHOTS = VOX.reel({
   near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [-80, 3900, 300, 480, 'CREAM', -0.25], [1150, 5200, 260, 560, 'MUSTARD', 0.18],
     [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-60, 9300, 260, 560, 'MUSTARD', 0.22], [1150, 10700, 280, 480, 'CREAM', -0.12], [-80, 12000, 300, 600, 'TERRA', 0.16]],
   // cover (art-only frame, thumbnail "plain": true); Instagram grid crop = centre 1080 x 1440, so words stay between y 300 and 1600
-  cover: (c, T) => {
-    VOX.backdrop(c, 0); glyph(c, '₹', 560, 1010, 760, VC.PAPER, { rot: -0.05, lift: 1.8 });
-    head(c, 'Kisne', 430, 470, { size: 150, italic: true, col: VC.PAPER, rot: -0.03 }); head(c, 'banaya?', 560, 610, { size: 150, italic: true, col: VC.PAPER, rot: -0.03 });
-    marker(c, 300, 635, 520, 32, VC.TERRA, 1, 4);
-    doodle(c, [[870, 400], [915, 370], [940, 410], [915, 460], [890, 490], [890, 530]], 1, VC.SKY, 12); c.fillStyle = VC.SKY; c.beginPath(); c.arc(890, 570, 9, 0, Math.PI * 2); c.fill();
-    strip(c, 'EK STUDENT NE!', 540, 1440, { col: VC.MUSTARD, font: '900 64px Montserrat', ls: '4px', rot: -0.04, padX: 46, padY: 26 });
-    strip(c, 'THE STORY OF THE RUPEE SIGN', 540, 1560, { col: VC.CREAM, font: '800 34px Montserrat', ls: '4px', rot: 0.02 });
-    VOX.tag(c, T); },
+  cover: c => VOX.coverCard(c, { claim: ['Kisne', 'banaya?'], sub: 'EK STUDENT NE!', bean: 'point',
+    art: c => glyph(c, '₹', 470, 1010, 640, VC.PAPER, { rot: -0.05, lift: 1.8 }) }),
 });
 function buildScenes() { return VOX.load(); }

@@ -584,3 +584,7 @@ function voxBg(ctx, t, bg, seed = 1) {
     return r;
   };
 }
+
+// Vox look per category (owner, 7 Dec 2026: "all 8"): the desk takes a dark tint of the category colour, so a history reel reads
+// differently from a money reel at a glance. Used by VOX.reel({ theme: '<category code>' }) in studio/engine/art/vox.js.
+const VOX_THEMES = {"HIS": {"NAVY": "#342A27", "NAVY2": "#251D1A", "CAT": "#C47832"}, "FOOD": {"NAVY": "#382234", "NAVY2": "#281724", "CAT": "#E24682"}, "MON": {"NAVY": "#1B2F2C", "NAVY2": "#12211E", "CAT": "#289650"}, "WRD": {"NAVY": "#1C2B42", "NAVY2": "#131F2F", "CAT": "#3282DC"}, "TECH": {"NAVY": "#142C36", "NAVY2": "#0D1F25", "CAT": "#00838F"}, "INV": {"NAVY": "#282629", "NAVY2": "#1C1A1B", "CAT": "#7B5E3B"}, "NUM": {"NAVY": "#1D222C", "NAVY2": "#14171E", "CAT": "#37474F"}, "FIRST": {"NAVY": "#331B2E", "NAVY2": "#24121F", "CAT": "#C2185B"}};
