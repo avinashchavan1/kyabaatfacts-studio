@@ -144,7 +144,7 @@ function st3(c, T, B) {   // "Then it went to the Afghan rulers... and in 1813 i
   stampMark(c, 850, N[1] - 30, T, B.gaya4, '1751', '', 0.18, VC.SKY2, 0.7, 62);
   if (T > B.ranjit) crown(c, 300, N[2] - 108, 110, pop(T, B.ranjit, 0.35));
   stampMark(c, 870, N[2] + 125, T, B.singh, '1813', 'LAHORE', -0.16, VC.TERRA2, 0.7, 52);
-  if (T > B.maharaja - 0.05) VOX.buddy(c, 680, N[3] + 40, 0.55, T, { pose: 'point', at: B.maharaja, target: [590, N[2]], look: [590, N[2]], seed: 13 });
+  if (T > B.maharaja - 0.05) VOX.buddy(c, 680, N[3] + 40, 0.55, T, { pose: 'point', at: B.maharaja, out: B.aaya - 0.15, target: [590, N[2]], look: [590, N[2]], seed: 13 });
   node(3, B.aaya, VC.GREY); if (T > B.aaya) strip(c, 'NEXT OWNER?', 470, N[3], { s: pop(T, B.aaya), col: VC.CREAM, font: '800 36px Montserrat', ls: '4px', rot: -0.03 });
   // the gem rides down the timeline to the current owner
   const k = T < B.afghan ? 0 : T < B.y1813 ? smo(T, B.afghan, 0.6) : 1 + smo(T, B.y1813, 0.6), gy = k < 1 ? lerp(N[0], N[1], k) : lerp(N[1], N[2], k - 1);
