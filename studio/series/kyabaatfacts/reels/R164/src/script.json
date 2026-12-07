@@ -1,0 +1,270 @@
+{
+ "reel": "R164",
+ "title": "Golconda qila: neeche taali bajao, upar sunai de",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Golconda) · Studio Matrx architecture guide",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Golconda) · Studio Matrx architecture guide",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Desh Ke Ajoobe",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Golconda began as a Kakatiya mud fort; from 1518 the Qutb Shahis expanded it into a granite fortification about 5 km in circumference",
+   "ref": "Wikipedia (Golconda); Indian Culture portal",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Golconda",
+    "https://www.indianculture.gov.in/node/2801275"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "About 10 km outer wall with 87 bastions; Fateh Darwaza studded with giant iron spikes against elephants",
+   "ref": "Wikipedia (Golconda); Indian Culture portal",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Golconda",
+    "https://www.indianculture.gov.in/node/2801275"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Reported acoustic effect: a clap at a point under the entrance dome is said to be heard at the Bala Hisar pavilion, the highest point almost a kilometre away (no measured study found)",
+   "ref": "Wikipedia (Golconda); Indian Culture portal; Deccan Herald",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Golconda",
+    "https://www.indianculture.gov.in/node/2801275",
+    "https://www.deccanherald.com/archives/an-enigma-ruins-2086339"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Commentators say only a sharp clap carries and only from specific spots; the warning-system purpose is a popular account, not documented",
+   "ref": "Studio Matrx architecture guide; Deccan Herald",
+   "sources": [
+    "https://www.studiomatrx.org/architecture-canon/golconda-fort",
+    "https://www.deccanherald.com/archives/an-enigma-ruins-2086339"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "In 1687 the fort fell to Aurangzeb after an eight-month siege",
+   "ref": "Wikipedia (Golconda); Wikipedia (Siege of Golconda)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Golconda",
+    "https://en.wikipedia.org/wiki/Siege_of_Golconda"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "हैदराबाद के एक क़िले के दरवाज़े पर, ताली बजाओ... तो कहते हैं, आवाज़, करीब एक किलोमीटर दूर, सबसे ऊपर तक पहुँचती है!",
+   "en": "Clap at the gate of a fort in Hyderabad... and it's said the sound reaches the top, almost a kilometre away!",
+   "units": [
+    "[excited] हैदराबाद के एक क़िले के दरवाज़े पर, ताली बजाओ...",
+    "[amazed] तो कहते हैं, आवाज़, करीब एक किलोमीटर दूर, सबसे ऊपर तक पहुँचती है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "NEECHE TAALI,",
+     null
+    ],
+    [
+     "UPAR AAWAAZ?!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये है, गोलकोंडा का क़िला. शुरुआत में ये, काकतीय राजाओं का, मिट्टी का क़िला था. फिर पंद्रह सौ अठारह से, क़ुतुब शाही सुल्तानों ने, इसे ग्रेनाइट का, करीब पाँच किलोमीटर घेरे वाला, विशाल क़िला बना दिया!",
+   "en": "This is Golconda Fort. It began as a Kakatiya mud fort, and from 1518 the Qutb Shahi sultans turned it into a giant granite fort, about 5 kilometres around.",
+   "units": [
+    "[curious] ये है, गोलकोंडा का क़िला. शुरुआत में ये, काकतीय राजाओं का, मिट्टी का क़िला था.",
+    "[excited] फिर पंद्रह सौ अठारह से, क़ुतुब शाही सुल्तानों ने, इसे ग्रेनाइट का, करीब पाँच किलोमीटर घेरे वाला, विशाल क़िला बना दिया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Golconda) · ASI"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "बाहरी दीवार, लगभग दस किलोमीटर लंबी, सत्तासी बुर्जों के साथ. और फ़तेह दरवाज़े पर, बड़ी-बड़ी लोहे की कीलें, ताकि हाथी इसे तोड़ न सकें!",
+   "en": "Its outer wall is about 10 kilometres long with 87 bastions. And the Fateh Darwaza gate has giant iron spikes, so elephants couldn't break it down.",
+   "units": [
+    "[curious] बाहरी दीवार, लगभग दस किलोमीटर लंबी, सत्तासी बुर्जों के साथ.",
+    "[excited] और फ़तेह दरवाज़े पर, बड़ी-बड़ी लोहे की कीलें, ताकि हाथी इसे तोड़ न सकें!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Golconda)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "अब मशहूर कमाल: एंट्रेंस के गुंबद के नीचे, एक ख़ास जगह पर ताली बजाओ... तो कहा जाता है, वो सबसे ऊँचे, बाला हिसार मंडप तक सुनाई देती है, करीब एक किलोमीटर दूर! क्या बात है!",
+   "en": "Now the famous trick: clap at one spot under the dome at the entrance, and it's said the sound can be heard at the Bala Hisar pavilion, the highest point, almost a kilometre away! Kya baat hai!",
+   "units": [
+    "[curious] अब मशहूर कमाल: एंट्रेंस के गुंबद के नीचे, एक ख़ास जगह पर ताली बजाओ...",
+    "[amazed] तो कहा जाता है, वो सबसे ऊँचे, बाला हिसार मंडप तक सुनाई देती है, करीब एक किलोमीटर दूर!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Golconda) · Indian Culture portal (Govt. of India)",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "सच बताऊँ: गाइड ये रोज़ टूरिस्टों को दिखाते हैं, पर इसका कोई वैज्ञानिक माप, हमें नहीं मिला. जानकार कहते हैं, सिर्फ़ तेज़ ताली ही, सही जगह से पहुँचती है. और ख़तरे की घंटी वाली बात, एक मशहूर कहानी है.",
+   "en": "To be honest: guides show this to visitors every day, but we found no scientific measurement of it. Experts say only a sharp clap carries, from the right spot. And the 'warning system' is a popular story.",
+   "units": [
+    "[thoughtfully] सच बताऊँ: गाइड ये रोज़ टूरिस्टों को दिखाते हैं, पर इसका कोई वैज्ञानिक माप, हमें नहीं मिला.",
+    "[serious] जानकार कहते हैं, सिर्फ़ तेज़ ताली ही, सही जगह से पहुँचती है. और ख़तरे की घंटी वाली बात, एक मशहूर कहानी है."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Studio Matrx architecture guide · Deccan Herald"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "और इस क़िले की ताक़त, सच्ची थी: सोलह सौ सत्तासी में, मुग़ल बादशाह औरंगज़ेब को, इसे जीतने में, आठ महीने की घेराबंदी लगी.",
+   "en": "And this fort's strength was real: in 1687, Mughal emperor Aurangzeb needed an eight-month siege to take it.",
+   "units": [
+    "[serious] और इस क़िले की ताक़त, सच्ची थी: सोलह सौ सत्तासी में, मुग़ल बादशाह औरंगज़ेब को, इसे जीतने में, आठ महीने की घेराबंदी लगी."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Golconda, Siege of Golconda)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो गोलकोंडा जाओ, तो दरवाज़े पर ताली ज़रूर बजाना... और ऊपर खड़े दोस्त से पूछना: सुनाई दी?",
+   "en": "So if you visit Golconda, clap at the gate... and ask your friend at the top: did you hear it?",
+   "units": [
+    "[playfully] तो गोलकोंडा जाओ, तो दरवाज़े पर ताली ज़रूर बजाना...",
+    "[laughs] और ऊपर खड़े दोस्त से पूछना: सुनाई दी?"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] हैदराबाद के एक क़िले के दरवाज़े पर, ताली बजाओ, तो कहते हैं, ऊपर तक सुनाई देती है!",
+   "en": "Clap at the gate, heard at the top?",
+   "card": [
+    "NEECHE TAALI,",
+    "UPAR AAWAAZ?!"
+   ]
+  },
+  {
+   "hi": "[curious] एक ताली, जो एक किलोमीटर दूर सुनाई दे? सच या कहानी?",
+   "en": "A clap heard 1 km away? True or tale?",
+   "card": [
+    "1 KM DOOR TAALI?",
+    "SACH YA KAHAANI?"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "NEECHE TAALI,",
+  "stamp": "UPAR AAWAAZ?!",
+  "line": "Golconda Fort, Hyderabad",
+  "badge": "DESH KE AJOOBE",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Deccan fort underscore: echoing hand-clap percussion, deep dhol and a shehnai-like reed melody with stone-hall reverb, mysterious tension under the setup, a grand echoing lift at the 'heard almost a kilometre away' reveal around 30 seconds, a thoughtful hush for the honest line, then an energetic dhol groove with claps for the loop. No vocals."
+ },
+ "avoid": [
+  "the clap effect as a measured fact",
+  "'warning system' as documented history",
+  "Iranian architects claim",
+  "Koh-i-Noor vault claim"
+ ],
+ "verify_note": "Kakatiya origin, 1518 Qutb Shahi granite fort ~5 km, 10 km wall/87 bastions, iron spikes, reported clap effect (no measurement), 1687 siege (Wikipedia read; Indian Culture portal, Deccan Herald, Studio Matrx snippets).",
+ "caption": "Hyderabad ke ek qile ke darwaaze par taali bajao, toh kehte hain aawaaz kareeb 1 km door, sabse upar tak pahunchti hai! 👏🏰\n\nGolconda qila pehle Kakatiya rajaon ka mitti ka qila tha; 1518 se Qutb Shahi sultanon ne ise granite ka ~5 km ghere wala qila bana diya. Baahri deewar ~10 km, 87 burj, aur Fateh Darwaza par haathi-rok lohe ki keelen! Entrance ke gumbad ke neeche ek khaas jagah taali bajao, toh kaha jaata hai Bala Hisar mandap tak sunai deti hai. Sach: guide yeh roz dikhaate hain, par iska koi vaigyanik maap humein nahi mila; sirf tez taali hi sahi jagah se pahunchti hai. 1687 mein Aurangzeb ko ise jeetne mein 8 mahine lage.\n\nSources: Wikipedia (Golconda), Indian Culture portal (Govt. of India), Deccan Herald, Studio Matrx.\nPhotos: Wikimedia Commons (credits on screen).\n\nComment karo: tumne Golconda mein taali bajaayi hai? Sunai di? 👇",
+ "youtube_title": "Golconda Qila: Neeche Taali, Upar Aawaaz?! 👏 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Taali bajaayi hai? Sunai di? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#DeshKeAjoobe",
+  "#Golconda",
+  "#Hyderabad",
+  "#IndianHistory",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_dome.jpg",
+   "what": "Ceiling of the echo dome at the entrance of Golconda Fort",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=178499022",
+   "license": "CC BY-SA 4.0",
+   "credit": "Kuldeepburjbhalaike / Wikimedia Commons",
+   "shot": 4
+  },
+  {
+   "file": "src/proof_fort.jpg",
+   "what": "Golconda Fort, Hyderabad",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=28476296",
+   "license": "CC BY-SA 3.0",
+   "credit": "Joydeep / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_top.jpg",
+   "what": "The Baradari at the summit (Bala Hisar) of Golconda Fort",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=34139140",
+   "license": "CC BY-SA 3.0",
+   "credit": "Bernard Gagnon / Wikimedia Commons",
+   "shot": 5
+  }
+ ]
+}
