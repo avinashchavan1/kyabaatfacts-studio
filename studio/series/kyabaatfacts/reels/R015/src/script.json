@@ -240,11 +240,18 @@
  },
  "score": {
   "engine": "elevenlabs music_v1",
-  "file": "audio/score.mp3",
+  "file": "score.mp3",
   "duration_s": 65,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Epic but playful cinematic science underscore for a 'what if Earth stopped spinning' short: low pulsing synths and a ticking clock under the hook, a sudden whoosh and rising wind-like strings with big drums as the winds and waves hit around 8-25 seconds, a hushed airy pad then a bright magical swell at the 'one day lasts a year' reveal around 30 seconds, wonder and warmth for the land-belt image, then a light bouncy groove for the funny ending. No vocals."
+  "prompt": "Epic but playful cinematic science underscore for a 'what if Earth stopped spinning' short: low pulsing synths and a ticking clock under the hook, a sudden whoosh and rising wind-like strings with big drums as the winds and waves hit around 8-25 seconds, a hushed airy pad then a bright magical swell at the 'one day lasts a year' reveal around 30 seconds, wonder and warmth for the land-belt image, then a light bouncy groove for the funny ending. No vocals.",
+  "take": "take1.mp3",
+  "pick": {
+   "lift": 1.55,
+   "tail": 0.13,
+   "dur_s": 65.0,
+   "reveal_s": 38.0
+  }
  },
  "avoid": [
   "magnetic field claims (speculative)",

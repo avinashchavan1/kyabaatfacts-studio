@@ -169,7 +169,7 @@ Full content plan: PLAN.md (same folder)
 - Regenerate: python3 brand/make_kyabaat_brand.py brand brand/kit
 
 ## Studio app access
-- App: https://kyabaatfacts-studio.netlify.app (email login link)
+- App: https://kyabaatfacts.netlify.app (email login link)
 - Admins (public.app_admins): sonamrathod888@gmail.com, avinashchavan1433@gmail.com
 
 ## Narrator (locked Nov 24 2026)

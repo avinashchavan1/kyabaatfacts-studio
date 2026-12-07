@@ -3,7 +3,7 @@
  "id": "kyabaatfacts",
  "name": "Kya Baat Facts",
  "app_title": "Kya Baat Facts Studio",
- "app_url": "https://kyabaatfacts-studio.netlify.app",
+ "app_url": "https://kyabaatfacts.netlify.app",
  "series": {
   "id": "kyabaatfacts",
   "name": "Kya Baat Facts",
@@ -47,7 +47,7 @@
   "supabase_ref": "vrhcofbhrcqthbacixpb",
   "supabase_url": "https://vrhcofbhrcqthbacixpb.supabase.co",
   "hf_masters_repo": "Avinash1443/kyabaatfacts-masters",
-  "netlify_site_id": "5f2cf191-7017-44d4-b4a0-1375ebfbf40f",
+  "netlify_site_id": "aae28cf7-0136-4d8c-85f5-5a2c55690d8c",
   "supabase_publishable_key": "sb_publishable_-iWE7Mx4X-CtPR8GewC4Yw__uGDxzB8",
   "github_repo": "avinashchavan1/kyabaatfacts-studio",
   "_supabase_note": "Shared project 'avinash-all-aps' (free-plan limit). Studio tables live in public alongside other apps; no name clashes (checked)."
