@@ -137,13 +137,10 @@ function st1(c, T, B) {   // "He became emperor at 13... childhood went into hun
     r14Tick(c, 760, y + 1012, 30, inn(T, B.shikaar + 0.2, 0.35)); r14Tick(c, 760, y + 1090, 30, inn(T, B.ladai + 0.2, 0.35));
     r14Cross(c, 760, y + 1166, 28, inn(T, B.nahi, 0.35), VC.TERRA, 14);
     // a cut-paper icon lands beside each line as it is said: bow (hunting), sword (fighting), book (reading)
-    // each icon lands big in the open space above the sheet, then flies down into its row
-    const fly = (t, sx, sy) => { const k = inn(T, t + 0.45, 0.4); return [lerp(540, sx, k), lerp(y + 860, sy, k), 1 + 1.3 * (1 - k)]; };
-    { const [x_, y_, z_] = fly(B.shikaar, 590, y + 1000); r14Bow(c, x_, y_, 0.42 * z_, T, pop(T, B.shikaar, 0.3)); }
-    { const [x_, y_, z_] = fly(B.ladai, 590, y + 1086); r14Sword(c, x_, y_, 0.42 * z_, T, pop(T, B.ladai, 0.3)); }
-    { const [x_, y_, z_] = fly(B.padhai, 592, y + 1162); r14Book(c, x_, y_, 80 * z_, T, { s: pop(T, B.padhai, 0.3), closed: true, rot: 0.08 }); }
+    r14Bow(c, 600, y + 996, 0.55, T, pop(T, B.shikaar, 0.3)); r14Sword(c, 600, y + 1090, 0.52, T, pop(T, B.ladai, 0.3));
+    r14Book(c, 602, y + 1164, 96, T, { s: pop(T, B.padhai, 0.3), closed: true, rot: 0.08 });
     // "...not books": a terra stamp slams across the sheet
-    const sn = pop(T, B.nahi, 0.25); if (sn > 0) { c.save(); c.globalAlpha *= 0.92; strip(c, 'NO BOOKS!', 700, y + 930, { s: sn, col: VC.TERRA, ink: VC.PAPER, font: '900 48px Montserrat', ls: '5px', rot: -0.12, padY: 16 }); c.restore(); } }
+    const sn = pop(T, B.nahi, 0.25); if (sn > 0) { c.save(); c.globalAlpha *= 0.92; strip(c, 'NO BOOKS!', 640, y + 925, { s: sn, col: VC.TERRA, ink: VC.PAPER, font: '900 48px Montserrat', ls: '5px', rot: -0.12, padY: 16 }); c.restore(); } }
   c.restore();
   // Bean watches the checklist fill up, then gasps at "not books"
   VOX.buddy(c, 950, y + 900, 0.42, T, { pose: T < B.nahi ? 'peek' : 'shock', at: B.ladai, out: tq - 0.15, look: [540, y + 1080], seed: 4 });
