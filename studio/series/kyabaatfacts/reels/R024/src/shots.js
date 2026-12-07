@@ -15,7 +15,10 @@ function st0(c, T, B) {   // "This rupee sign... didn't even exist before 2010! 
   // before 2010 people wrote "Rs."
   if (T > tb + 0.2) { strip(c, 'AFTER 2010', 300, y + 640, { s: pop(T, tb + 0.55), rot: -0.05, col: VC.TERRA, ink: VC.PAPER, font: '800 40px Montserrat', ls: '4px', alpha: 1 - inn(T, tq - 0.1, 0.3) });
     paper(c, 520, y + 880, 16, 460 * inn(T, tb + 0.3, 0.4), VC.CREAM, { seed: 402, rot: 0.03, alpha: 1 - inn(T, tq - 0.1, 0.3) }); }   // before | after
+  if (T < B.hook2) {
+    strip(c, 'NOT YET!', 300, y + 1090, { s: pop(T, B.nahi1, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 44px Montserrat', ls: '4px', rot: -0.12 }); }
   strip(c, 'BEFORE 2010', 720, y + 700, { s: pop(T, tb + 0.2), rot: 0.05, col: VC.SKY, font: '800 40px Montserrat', ls: '4px' });
+  if (T < B.hook2) ring(c, 720, y + 700, 215, 72, inn(T, B.before1, 0.4), VC.MUSTARD, 8);   // on "पहले": circle BEFORE 2010
   if (T > tb + 0.45) { const sR = pop(T, tb + 0.45); paper(c, 720, y + 880, 330, 220, VC.PAPER, { rot: 0.05, seed: 8, s: sR, lift: 1.2 });
     head(c, 'Rs.', 720, y + 925, { size: 120, col: VC.INK, rot: 0.05, s: sR }); credit(c, 'how it was written', 720, y + 1030, inn(T, tb + 0.9)); }
   // "So who made it?"
@@ -38,7 +41,7 @@ function st1(c, T, B) {   // "In 2009 the government held a contest: design a si
     c.translate(540, y + 900); c.rotate(-0.025); c.scale(sN, sN);
     c.fillStyle = VC.TERRA2; c.fillRect(-380, -300, 760, 86); c.font = '800 40px Montserrat'; c.letterSpacing = '6px'; c.fillStyle = VC.PAPER; c.textAlign = 'center'; c.fillText('OPEN CONTEST · 2009', 0, -244);
     c.letterSpacing = '0px'; c.font = '700 38px Playfair'; c.fillStyle = VC.INK; c.fillText('Design a symbol for the', 0, -150); c.fillText('Indian Rupee', 0, -100);
-    c.strokeStyle = 'rgba(20,24,35,0.18)'; c.lineWidth = 3; for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(-300, -30 + i * 44); c.lineTo(300 - (i === 3 ? 180 : 0), -30 + i * 44); c.stroke(); }
+    c.strokeStyle = 'rgba(20,24,35,0.18)'; c.lineWidth = 3; for (let i = 0; i < 4; i++) { const q = inn(T, tn + 0.5 + i * 0.45, 0.4); if (q <= 0) continue; c.beginPath(); c.moveTo(-300, -30 + i * 44); c.lineTo(-300 + (600 - (i === 3 ? 180 : 0)) * q, -30 + i * 44); c.stroke(); }
     c.restore();
     tape(c, 230, y + 600, -0.5); tape(c, 850, y + 610, 0.45); }
   marker(c, 420, y + 812, 240, 16, VC.MUSTARD, inn(T, B.rupee2, 0.4), 31);   // "rupee" is said → highlight it on the notice
@@ -141,7 +144,7 @@ function st4(c, T, B) {   // "And the two lines on top? According to the governm
   const lift = 140 * inn(T, t0 + 0.6, 0.6) * (1 - inn(T, te, 0.5));
   anatomy(c, 540, y + 980, 400, T, { bars: inn(T, B.top, 0.3), lift, s: pop(T, t0 + 0.05, 0.4) * (1 - inn(T, te, 0.4) * 0.15) });
   if (T > B.lines && T < t2) { vxArrow(c, 300, y + 540, 420, y + 720, inn(T, B.lines, 0.5), VC.MUSTARD, 8); strip(c, 'THE TWO LINES?', 340, y + 480, { s: pop(T, B.lines), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: -0.04 }); }
-  if (T > B.govt5 && T < te) strip(c, 'AS PER GOVT. OF INDIA', 720, y + 400, { s: pop(T, B.govt5), col: VC.CREAM, font: '800 32px Montserrat', ls: '3px', rot: -0.02 });
+  if (T > B.govt5 && T < te) strip(c, 'AS PER GOVT. OF INDIA', 640, y + 395, { s: pop(T, B.govt5), col: VC.CREAM, font: '800 32px Montserrat', ls: '3px', rot: -0.02 });
   // the tricolour (real photo + three paper stripes)
   if (T > t2 - 0.1 && T < te + 0.3) { print(c, 'flag', 600, y + 590, 400, T, t2, { rot: 0.04, focus: [0.58, 0.45], push: 0.16, s: pop(T, t2, 0.4) * (1 - inn(T, te, 0.3)), cap: 'Sisheer Philip · Wikimedia · CC BY-SA 4.0' });
     strip(c, 'TIRANGE KI YAAD', 330, y + 790, { s: pop(T, t2 + 0.5) * (1 - inn(T, te, 0.3)), col: VC.CREAM, font: '800 34px Montserrat', ls: '4px', rot: -0.05 }); }
@@ -180,7 +183,7 @@ const SHOTS = VOX.reel({
   photos: { iitb: 'proof_iitb.jpg', flag: 'proof_flag.jpg' },
   tagText: 'KYA BAAT FACTS',
   // every cue is a SPOKEN WORD (timeline words from build_voice.py): the art lands when Bunty says it
-  beats: () => { const w = VOX.word; return { hook2: w(1, 'तो'), y2010: w(1, 'दो'),
+  beats: () => { const w = VOX.word; return { hook2: w(1, 'तो'), y2010: w(1, 'दो'), before1: w(1, 'पहले'), nahi1: w(1, 'नहीं!'),
     y2009: w(2, 'दो'), govt: w(2, 'सरकार'), contestW: w(2, 'मुक़ाबला'), rupee2: w(2, 'रुपये'), design: w(2, 'निशान'), contest2: w(2, 'तीन'),
     won: w(3, 'जीता...'), iit: w(3, 'आईआईटी'), student: w(3, 'स्टूडेंट,'), name: w(3, 'डी.'), winner2: w(3, 'पंद्रह'), cabinet: w(3, 'केंद्रीय'), cabinet2: w(3, 'मंत्रिमंडल'), chose: w(3, 'चुन'),
     ra: w(4, "'र'"), R: w(4, "'आर'"), look2: w(4, 'एक'), scripts: w(4, 'लिपियाँ!'), kya: w(4, 'क्या'),
