@@ -1,0 +1,254 @@
+{
+ "reel": "R166",
+ "title": "Razia Sultan: Delhi ki pehli mahila sultan",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Razia Sultan) · Wikipedia (Razia Sultan), citing Peter Jackson 2003 and K. A. Nizami 1992",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Razia Sultan) · Wikipedia (Razia Sultan), citing ",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Itihaas Ke Raaz",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Razia, daughter of Iltutmish, administered Delhi in 1231-32 during his Gwalior campaign; the story that he then named her heir may be apocryphal",
+   "ref": "Wikipedia (Razia Sultan); K. A. Nizami 1992; World History Encyclopedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Razia_Sultan",
+    "https://www.worldhistory.org/Razia_Sultan/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Nobles crowned her half-brother Ruknuddin Firuz; his mother Shah Turkan planned to execute Razia; Razia roused the public and took the throne on 19 November 1236",
+   "ref": "Wikipedia (Razia Sultan); World History Encyclopedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Razia_Sultan",
+    "https://www.worldhistory.org/Razia_Sultan/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "First Muslim woman to rule the Indian subcontinent and the only female Muslim ruler of Delhi; her coins call her Sultan; 'Sultana' means king's wife",
+   "ref": "Wikipedia (Razia Sultan); World History Encyclopedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Razia_Sultan",
+    "https://www.worldhistory.org/Razia_Sultan/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "By 1237-38 she issued coins solely in her own name; she gave up purdah, wore a cloak (qaba) and hat (kulah) and rode elephants through Delhi",
+   "ref": "Wikipedia (Razia Sultan), citing Peter Jackson 2003 and K. A. Nizami 1992",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Razia_Sultan",
+    "https://www.ebsco.com/research-starters/womens-studies-and-feminism/reign-raziya"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Turkic nobles resented her assertiveness and non-Turkic appointments; deposed April 1240 after less than four years; defeated by Muizuddin Bahram and killed in October 1240",
+   "ref": "Wikipedia (Razia Sultan); World History Encyclopedia",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Razia_Sultan",
+    "https://www.worldhistory.org/Razia_Sultan/"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "दिल्ली की गद्दी पर, एक औरत बैठी थी! और उसके सिक्कों पर, 'सुल्ताना' नहीं, 'सुल्तान' लिखा था!",
+   "en": "A woman once sat on Delhi's throne, and her coins called her 'Sultan', not 'Sultana'!",
+   "units": [
+    "[excited] दिल्ली की गद्दी पर, एक औरत बैठी थी!",
+    "[amazed] और उसके सिक्कों पर, 'सुल्ताना' नहीं, 'सुल्तान' लिखा था!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "DELHI KI GADDI PAR",
+     null
+    ],
+    [
+     "EK MAHILA SULTAN!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "ये थी रज़िया, सुल्तान इल्तुतमिश की बेटी. बारह सौ इकत्तीस में, पिता ग्वालियर की जंग पर गए, तो दिल्ली रज़िया ने संभाली. कहा जाता है, पिता इतने ख़ुश हुए, कि उसे ही अपना वारिस बना दिया.",
+   "en": "She was Razia, daughter of Sultan Iltutmish. In 1231, when her father went on the Gwalior campaign, she ran Delhi. It's said he was so impressed he named her his heir.",
+   "units": [
+    "[curious] ये थी रज़िया, सुल्तान इल्तुतमिश की बेटी. बारह सौ इकत्तीस में, पिता ग्वालियर की जंग पर गए, तो दिल्ली रज़िया ने संभाली.",
+    "[curious] कहा जाता है, पिता इतने ख़ुश हुए, कि उसे ही अपना वारिस बना दिया."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Razia Sultan) · K. A. Nizami"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "पर उनकी मौत के बाद, अमीरों ने, उसके सौतेले भाई रुक्नुद्दीन को राजा बना दिया. और उसकी माँ ने, रज़िया को मारने की साज़िश रची. रज़िया ने जनता से मदद माँगी, जनता उठ खड़ी हुई, और नवंबर बारह सौ छत्तीस में, रज़िया गद्दी पर बैठी!",
+   "en": "But after his death, the nobles crowned her half-brother Ruknuddin, and his mother planned to kill Razia. Razia went to the people for help, the people rose up, and in November 1236 she took the throne.",
+   "units": [
+    "[serious] पर उनकी मौत के बाद, अमीरों ने, उसके सौतेले भाई रुक्नुद्दीन को राजा बना दिया. और उसकी माँ ने, रज़िया को मारने की साज़िश रची.",
+    "[excited] रज़िया ने जनता से मदद माँगी, जनता उठ खड़ी हुई, और नवंबर बारह सौ छत्तीस में, रज़िया गद्दी पर बैठी!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Razia Sultan) · World History Encyclopedia"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "वो बनी, भारतीय उपमहाद्वीप पर राज करने वाली, पहली मुस्लिम महिला! और दिल्ली की, अकेली महिला सुल्तान! 'सुल्ताना' मतलब राजा की बीवी, इसलिए वो कहलाईं, 'सुल्तान'! क्या बात है!",
+   "en": "She became the first Muslim woman to rule the Indian subcontinent, and the only woman ever to rule Delhi as Sultan! 'Sultana' means a king's wife, so she was called 'Sultan'. Kya baat hai!",
+   "units": [
+    "[excited] वो बनी, भारतीय उपमहाद्वीप पर राज करने वाली, पहली मुस्लिम महिला!",
+    "[amazed] और दिल्ली की, अकेली महिला सुल्तान! 'सुल्ताना' मतलब राजा की बीवी, इसलिए वो कहलाईं, 'सुल्तान'!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Razia Sultan) · World History Encyclopedia",
+   "signature_unit": 2,
+   "no_cut": [
+    2
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और वो असली राज करती थीं: बारह सौ सैंतीस-अड़तीस तक, सिक्कों पर, सिर्फ़ उनका नाम. उन्होंने पर्दा छोड़ा, पुराने सुल्तानों जैसा चोगा और टोपी पहनी, और हाथी पर बैठकर, दिल्ली की गलियों में निकलीं!",
+   "en": "She ruled for real: by 1237-38 her coins carried only her own name. She left the purdah, wore a cloak and hat like earlier sultans, and rode elephants through Delhi's streets.",
+   "units": [
+    "[excited] और वो असली राज करती थीं: बारह सौ सैंतीस-अड़तीस तक, सिक्कों पर, सिर्फ़ उनका नाम.",
+    "[amazed] उन्होंने पर्दा छोड़ा, पुराने सुल्तानों जैसा चोगा और टोपी पहनी, और हाथी पर बैठकर, दिल्ली की गलियों में निकलीं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Razia Sultan) · Peter Jackson, K. A. Nizami"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "पर कई तुर्क अमीरों को, उनकी ताक़त और ग़ैर-तुर्क अफ़सरों की तरक़्क़ी, पसंद नहीं आई. अप्रैल बारह सौ चालीस में, चार साल से भी कम में, उन्हें हटा दिया गया. गद्दी वापस लेने की जंग लड़ी, पर उसी अक्टूबर, हार और मौत.",
+   "en": "But many Turkic nobles resented her power and her non-Turkic appointments. In April 1240, after less than four years, they deposed her. She fought to win back the throne, but was defeated and killed that October.",
+   "units": [
+    "[serious] पर कई तुर्क अमीरों को, उनकी ताक़त और ग़ैर-तुर्क अफ़सरों की तरक़्क़ी, पसंद नहीं आई.",
+    "[sadly] अप्रैल बारह सौ चालीस में, चार साल से भी कम में, उन्हें हटा दिया गया. गद्दी वापस लेने की जंग लड़ी, पर उसी अक्टूबर, हार और मौत."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Razia Sultan)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो दिल्ली की गद्दी पर, चार साल से भी कम... पर इतिहास में, हमेशा के लिए: सुल्तान रज़िया!",
+   "en": "So she sat on Delhi's throne for less than four years... but in history, forever: Sultan Razia!",
+   "units": [
+    "[thoughtfully] तो दिल्ली की गद्दी पर, चार साल से भी कम...",
+    "[excited] पर इतिहास में, हमेशा के लिए: सुल्तान रज़िया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] दिल्ली की गद्दी पर, एक औरत बैठी थी!",
+   "en": "A woman once ruled Delhi as Sultan!",
+   "card": [
+    "DELHI KI GADDI PAR",
+    "EK MAHILA SULTAN!"
+   ]
+  },
+  {
+   "hi": "[curious] 'सुल्ताना' नहीं, 'सुल्तान'! जानते हो किसके सिक्कों पर ऐसा लिखा था?",
+   "en": "Not 'Sultana' but 'Sultan'!",
+   "card": [
+    "SULTANA NAHI,",
+    "SULTAN RAZIA!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "DELHI KI GADDI PAR",
+  "stamp": "EK MAHILA SULTAN!",
+  "line": "Razia, 1236-1240",
+  "badge": "ITIHAAS KE RAAZ",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "Medieval Delhi court underscore: nagara drums, sarangi and santoor with a regal yet tense mood under the setup, rising conspiracy strings for the plot, a triumphant royal brass-and-drums lift at the 'only woman Sultan of Delhi' reveal around 30 seconds, a sombre dip for her fall, then a proud energetic drum finish for the loop. No vocals."
+ },
+ "avoid": [
+  "'first woman ruler of India'",
+  "Yaqut romance as fact",
+  "exact killers / grave location",
+  "imagined portraits"
+ ],
+ "verify_note": "Ran Delhi 1231, heir story possibly apocryphal, Ruknuddin/Shah Turkan, public support, 19 Nov 1236, first Muslim woman ruler of subcontinent and only woman Sultan of Delhi, 'Sultan' not 'Sultana', own-name coins 1237-38, purdah/qaba/kulah/elephants, deposed Apr 1240, killed Oct 1240 (Wikipedia read; World History Encyclopedia, EBSCO snippets).",
+ "caption": "Dilli ki gaddi par ek aurat baithi thi, aur uske sikkon par 'Sultana' nahi, 'Sultan' likha tha! 👑\n\nRazia, Sultan Iltutmish ki beti. 1231 mein pita Gwalior gaye toh Dilli Razia ne sambhaali (kaha jaata hai, isi se khush hokar unhe waaris banaaya). Pita ki maut ke baad ameeron ne sautele bhai Ruknuddin ko raja banaaya; Razia ne janta se madad maangi aur Nov 1236 mein gaddi par baithi. Woh bani upmahadweep par raaj karne waali pehli Muslim mahila, aur Dilli ki akeli mahila Sultan. Sikkon par sirf apna naam, parda chhoda, haathi par Dilli ki galiyon mein! April 1240 mein, 4 saal se kam mein, unhe hata diya gaya.\n\nSources: Wikipedia (Razia Sultan, citing K. A. Nizami and Peter Jackson), World History Encyclopedia, EBSCO Research Starters.\nPhoto: Wikimedia Commons (credit on screen).\n\nComment karo: itihaas ki kaunsi mahila ruler tumhe sabse pasand hai? 👇",
+ "youtube_title": "Razia Sultan: Dilli Ki Akeli Mahila Sultan 👑 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Kaunsi mahila ruler pasand hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#ItihaasKeRaaz",
+  "#RaziaSultan",
+  "#DelhiSultanate",
+  "#IndianHistory",
+  "#HindiFacts"
+ ],
+ "media": [
+  {
+   "file": "src/proof_coin.jpg",
+   "what": "A coin of Razia (Delhi Sultanate, 13th century) (cropped to remove an added caption)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=3797670",
+   "license": "CC BY-SA 3.0",
+   "credit": "Drnsreedhar at English Wikipedia / Wikimedia Commons",
+   "shot": 4
+  }
+ ]
+}
