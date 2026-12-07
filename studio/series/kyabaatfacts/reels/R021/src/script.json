@@ -223,11 +223,18 @@
  },
  "score": {
   "engine": "elevenlabs music_v1",
-  "file": "audio/score.mp3",
+  "file": "score.mp3",
   "duration_s": 70,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Regal, dramatic historical underscore with Indian and Persian colours: santoor and sarangi over low strings, a mysterious opening, war drums and a darker turn at Nadir Shah's looting of Delhi around 12 seconds, a stately Punjabi-flavoured section for Ranjit Singh, a tense build into the 1849 treaty and a big emotional swell at the 'cut to half' reveal around 40 seconds, ending on a proud, slightly wistful note. No vocals."
+  "prompt": "Regal, dramatic historical underscore with Indian and Persian colours: santoor and sarangi over low strings, a mysterious opening, war drums and a darker turn at Nadir Shah's looting of Delhi around 12 seconds, a stately Punjabi-flavoured section for Ranjit Singh, a tense build into the 1849 treaty and a big emotional swell at the 'cut to half' reveal around 40 seconds, ending on a proud, slightly wistful note. No vocals.",
+  "take": "take1.mp3",
+  "pick": {
+   "lift": 1.42,
+   "tail": 0.89,
+   "dur_s": 69.8,
+   "reveal_s": 51.0
+  }
  },
  "avoid": [
   "stating the origin mine as certain",

@@ -212,11 +212,18 @@
  },
  "score": {
   "engine": "elevenlabs music_v1",
-  "file": "audio/score.mp3",
+  "file": "score.mp3",
   "duration_s": 70,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Quirky, bouncy body-science underscore: playful bassoon and pizzicato with little hiccup-like percussive pops (woodblock and bubbly synth plinks), curious and light under the explanation, a comic stop-start rhythm around the 'hic!' moment at ~20 seconds, a bright wondrous swell at the '68 years, 430 million hiccups' reveal around 35 seconds, then a cheerful bouncy ending. No vocals."
+  "prompt": "Quirky, bouncy body-science underscore: playful bassoon and pizzicato with little hiccup-like percussive pops (woodblock and bubbly synth plinks), curious and light under the explanation, a comic stop-start rhythm around the 'hic!' moment at ~20 seconds, a bright wondrous swell at the '68 years, 430 million hiccups' reveal around 35 seconds, then a cheerful bouncy ending. No vocals.",
+  "take": "take2.mp3",
+  "pick": {
+   "lift": 1.18,
+   "tail": 0.92,
+   "dur_s": 70.0,
+   "reveal_s": 47.1
+  }
  },
  "avoid": [
   "alcohol as a trigger in narration",
