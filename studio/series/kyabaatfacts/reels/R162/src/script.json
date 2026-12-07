@@ -1,0 +1,246 @@
+{
+ "reel": "R162",
+ "title": "Pehli vaccine: Edward Jenner aur gaay ki chechak (1796)",
+ "series": "kyabaatfacts",
+ "fps": 24,
+ "status": "PREPARED — sources checked by web search; voice pending",
+ "source": "Wikipedia (Smallpox) · Wikipedia (Edward Jenner)",
+ "source_card": {
+  "title": [
+   "KYA BAAT",
+   "FACTS"
+  ],
+  "sub": "Wikipedia (Smallpox) · Wikipedia (Edward Jenner)",
+  "edition": "SOURCES CHECKED"
+ },
+ "category": "Kisne Banaya?",
+ "layout": "safe_v2",
+ "claims": [
+  {
+   "claim": "Smallpox killed about 30% of patients and is estimated to have killed up to 300 million people in the 20th century",
+   "ref": "Wikipedia (Smallpox); WHO",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Smallpox",
+    "https://www.who.int/health-topics/smallpox"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Prior cowpox infection was known to protect against smallpox (e.g. John Fewster by 1768)",
+   "ref": "Wikipedia (Edward Jenner); Riedel 2005 (PMC)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edward_Jenner",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "On 14 May 1796 Jenner inoculated 8-year-old James Phipps with cowpox material from milkmaid Sarah Nelmes's hand; on 1 July 1796 variolous material caused no disease",
+   "ref": "Wikipedia (Edward Jenner); Riedel 2005 (PMC)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edward_Jenner",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1200696/"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Sarah Nelmes caught cowpox from a cow called Blossom; 'vaccine' derives from Variolae vaccinae (Latin vacca, cow), Jenner's 1798 term; Pasteur extended it in 1881",
+   "ref": "Wikipedia (Edward Jenner); Wikipedia (Vaccine)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edward_Jenner",
+    "https://en.wikipedia.org/wiki/Vaccine"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Benjamin Jesty vaccinated his family with cowpox in 1774; Jenner's work made the procedure widely understood; WHO declared smallpox eradicated in 1980",
+   "ref": "Wikipedia (Edward Jenner); Wikipedia (Smallpox)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Edward_Jenner",
+    "https://en.wikipedia.org/wiki/Smallpox",
+    "https://en.wikipedia.org/wiki/Benjamin_Jesty"
+   ],
+   "verified": true
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "voice": "narrator",
+   "hi": "दुनिया की पहली वैक्सीन, एक गाय की बीमारी से आई थी! और 'वैक्सीन' शब्द भी, 'गाय' से ही बना है!",
+   "en": "The world's first vaccine came from a cow's disease! Even the word 'vaccine' comes from 'cow'!",
+   "units": [
+    "[excited] दुनिया की पहली वैक्सीन, एक गाय की बीमारी से आई थी!",
+    "[amazed] और 'वैक्सीन' शब्द भी, 'गाय' से ही बना है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "card": [
+    [
+     "PEHLI VACCINE",
+     null
+    ],
+    [
+     "GAAY SE AAYI!",
+     "#FF4B3E"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "voice": "narrator",
+   "hi": "दुश्मन था, चेचक. इसमें करीब तीस परसेंट मरीज़ों की जान चली जाती थी. अकेले बीसवीं सदी में, इसने शायद तीस करोड़ तक लोगों की जान ली.",
+   "en": "The enemy was smallpox. About 30 percent of patients died, and it may have killed up to 300 million people in the 20th century alone.",
+   "units": [
+    "[serious] दुश्मन था, चेचक. इसमें करीब तीस परसेंट मरीज़ों की जान चली जाती थी.",
+    "[serious] अकेले बीसवीं सदी में, इसने शायद तीस करोड़ तक लोगों की जान ली."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Smallpox)"
+  },
+  {
+   "id": 3,
+   "voice": "narrator",
+   "hi": "लोगों ने देखा था, कि जिन्हें गाय वाली हल्की चेचक, यानी काऊपॉक्स हो जाए... उन्हें असली चेचक, नहीं होती.",
+   "en": "People had noticed that those who caught cowpox, a mild cow disease, didn't get smallpox.",
+   "units": [
+    "[curious] लोगों ने देखा था, कि जिन्हें गाय वाली हल्की चेचक, यानी काऊपॉक्स हो जाए...",
+    "[curious] उन्हें असली चेचक, नहीं होती."
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Edward Jenner)"
+  },
+  {
+   "id": 4,
+   "voice": "narrator",
+   "hi": "चौदह मई, सत्रह सौ छियानवे. अंग्रेज़ डॉक्टर एडवर्ड जेनर ने, ग्वालिन सारा नेल्म्स के हाथ के, काऊपॉक्स छालों से थोड़ा मवाद लिया... और आठ साल के जेम्स फिप्स को लगा दिया. कुछ हफ़्ते बाद, उसे चेचक वाला मटीरियल दिया... और उसे, बीमारी हुई ही नहीं! क्या बात है!",
+   "en": "On 14 May 1796, English doctor Edward Jenner took cowpox material from milkmaid Sarah Nelmes's hand and put it into 8-year-old James Phipps. Weeks later he exposed him to smallpox material... and he didn't get sick! Kya baat hai!",
+   "units": [
+    "[curious] चौदह मई, सत्रह सौ छियानवे. अंग्रेज़ डॉक्टर एडवर्ड जेनर ने, ग्वालिन सारा नेल्म्स के हाथ के, काऊपॉक्स छालों से थोड़ा मवाद लिया...",
+    "[curious] और आठ साल के जेम्स फिप्स को लगा दिया. कुछ हफ़्ते बाद, उसे चेचक वाला मटीरियल दिया...",
+    "[amazed] और उसे, बीमारी हुई ही नहीं!",
+    "क्या बात है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.45,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Edward Jenner)",
+   "signature_unit": 3,
+   "no_cut": [
+    3
+   ],
+   "reveal": true
+  },
+  {
+   "id": 5,
+   "voice": "narrator",
+   "hi": "और सारा को काऊपॉक्स, ब्लॉसम नाम की गाय से लगा था! जेनर ने इसे नाम दिया, वैरियोली वैक्सिनी, यानी गाय की चेचक. लैटिन में, 'वक्का' मतलब गाय. वहीं से बना, 'वैक्सीन'!",
+   "en": "Sarah got cowpox from a cow named Blossom! Jenner called it 'Variolae vaccinae', cow's smallpox, from Latin 'vacca', cow. And that's how we got the word 'vaccine'.",
+   "units": [
+    "[playfully] और सारा को काऊपॉक्स, ब्लॉसम नाम की गाय से लगा था!",
+    "[excited] जेनर ने इसे नाम दिया, वैरियोली वैक्सिनी, यानी गाय की चेचक. लैटिन में, 'वक्का' मतलब गाय. वहीं से बना, 'वैक्सीन'!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Edward Jenner, Vaccine)"
+  },
+  {
+   "id": 6,
+   "voice": "narrator",
+   "hi": "सच्चा ट्विस्ट: किसान बेंजामिन जेस्टी ने, सत्रह सौ चौहत्तर में ही, अपने परिवार पर काऊपॉक्स आज़माया था. पर जेनर के काम से, ये तरीका दुनिया भर में फैला. और उन्नीस सौ अस्सी में, चेचक को ख़त्म घोषित कर दिया गया!",
+   "en": "Honest twist: farmer Benjamin Jesty tried cowpox on his family back in 1774. But Jenner's work made the method known worldwide, and in 1980 smallpox was declared eradicated.",
+   "units": [
+    "[thoughtfully] सच्चा ट्विस्ट: किसान बेंजामिन जेस्टी ने, सत्रह सौ चौहत्तर में ही, अपने परिवार पर काऊपॉक्स आज़माया था.",
+    "[excited] पर जेनर के काम से, ये तरीका दुनिया भर में फैला. और उन्नीस सौ अस्सी में, चेचक को ख़त्म घोषित कर दिया गया!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Edward Jenner, Smallpox)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तो अगली बार वैक्सीन लगवाओ... तो ब्लॉसम नाम की गाय को, थैंक यू ज़रूर बोलना!",
+   "en": "So next time you get a vaccine... say a little thank you to a cow named Blossom!",
+   "units": [
+    "[playfully] तो अगली बार वैक्सीन लगवाओ...",
+    "[laughs] तो ब्लॉसम नाम की गाय को, थैंक यू ज़रूर बोलना!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3
+  },
+  {
+   "id": 8,
+   "voice": "narrator",
+   "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
+   "en": "",
+   "units": [
+    "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+   ],
+   "cta": true,
+   "lead": 0.3,
+   "tail": 0.7,
+   "min": 3.7
+  }
+ ],
+ "hook_options": [
+  {
+   "hi": "[excited] दुनिया की पहली वैक्सीन, एक गाय की बीमारी से आई थी!",
+   "en": "The first vaccine came from a cow!",
+   "card": [
+    "PEHLI VACCINE",
+    "GAAY SE AAYI!"
+   ]
+  },
+  {
+   "hi": "[curious] 'वैक्सीन' शब्द का मतलब पता है? गाय!",
+   "en": "'Vaccine' literally means cow!",
+   "card": [
+    "VACCINE KA MATLAB?",
+    "GAAY!"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "frame": "3.0s",
+  "hook": "PEHLI VACCINE",
+  "stamp": "GAAY SE AAYI!",
+  "line": "Edward Jenner, 1796",
+  "badge": "KISNE BANAYA?",
+  "art_shift": 0
+ },
+ "score": {
+  "engine": "elevenlabs music_v1",
+  "file": "audio/score.mp3",
+  "duration_s": 70,
+  "gain": 2.0,
+  "duck": 0.6,
+  "prompt": "18th-century English countryside underscore: harpsichord and gentle strings with a soft pastoral flute, a serious low cello tension for the smallpox setup, a warm hopeful orchestral lift at the 'he didn't get sick' reveal around 30 seconds, a light playful pizzicato for the cow-named-Blossom line, then a cheerful bouncy finish for the loop. No vocals."
+ },
+ "avoid": [
+  "milkmaid clear-skin legend as fact",
+  "'Jenner was the very first to try cowpox'",
+  "judging the Phipps experiment"
+ ],
+ "verify_note": "Smallpox ~30% fatality and up to 300M deaths in 1900s, cowpox protection known, 14 May 1796 Phipps/Nelmes/Blossom, Variolae vaccinae/vacca, Jesty 1774, 1980 eradication (Wikipedia read; WHO, PMC snippets).",
+ "caption": "Duniya ki pehli vaccine ek gaay ki beemaari se aayi thi! Aur 'vaccine' shabd bhi 'gaay' se bana hai 🐄💉\n\nChechak mein kareeb 30% mareezon ki jaan jaati thi. Log dekh chuke the ki jinhe gaay waali halki chechak (cowpox) ho, unhe chechak nahi hoti. 14 May 1796 ko Dr Edward Jenner ne gwaalin Sarah Nelmes ke haath ke cowpox chhaalon se 8 saal ke James Phipps ko teeka lagaaya. Baad mein chechak ka material diya: beemaari hui hi nahi! Sarah ko cowpox Blossom naam ki gaay se laga tha. Latin 'vacca' = gaay, wahin se 'vaccine'. Sachcha twist: kisaan Benjamin Jesty ne 1774 mein hi apne parivaar par cowpox aazmaaya tha. 1980 mein chechak khatam ghoshit hui.\n\nSources: Wikipedia (Edward Jenner, Smallpox, Vaccine), WHO, Riedel 2005 (PubMed Central).\n\nComment karo: tumhe kaunsi vaccine yaad hai? 👇",
+ "youtube_title": "Pehli Vaccine Gaay Se Aayi! 🐄 Edward Jenner 1796 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhe kaunsi vaccine yaad hai? 👇",
+ "hashtags": [
+  "#KyaBaatFacts",
+  "#KisneBanaya",
+  "#Vaccine",
+  "#EdwardJenner",
+  "#History",
+  "#HindiFacts"
+ ],
+ "media": []
+}
