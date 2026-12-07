@@ -221,11 +221,18 @@
  },
  "score": {
   "engine": "elevenlabs music_v1",
-  "file": "audio/score.mp3",
+  "file": "score.mp3",
   "duration_s": 70,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Lush, rainy, uplifting underscore with Northeast Indian colour: soft rain-like marimba droplets, bamboo flute and gentle hand percussion, building with rolling thunder-like drums as the monsoon winds hit the hills around 15-20 seconds, a big bright joyful swell at the 'over a metre in 24 hours' reveal around 30 seconds, then a playful folk-flavoured groove for the knup and ending. No vocals."
+  "prompt": "Lush, rainy, uplifting underscore with Northeast Indian colour: soft rain-like marimba droplets, bamboo flute and gentle hand percussion, building with rolling thunder-like drums as the monsoon winds hit the hills around 15-20 seconds, a big bright joyful swell at the 'over a metre in 24 hours' reveal around 30 seconds, then a playful folk-flavoured groove for the knup and ending. No vocals.",
+  "take": "take1.mp3",
+  "pick": {
+   "lift": 1.72,
+   "tail": 1.59,
+   "dur_s": 70.0,
+   "reveal_s": 39.2
+  }
  },
  "avoid": [
   "calling it the undisputed wettest place",
