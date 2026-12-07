@@ -17,5 +17,5 @@ Checklist (tick + commit after each):
 - [ ] 6. Bean profile picture + YouTube banner: make, show owner, upload after yes (`brand/kit`, `scripts/brand.py`).
 - [ ] 7. Captions: key words bigger, numbers pop in the brand colour (kit caption).
 - [ ] 8. Remake the next 5 Vox-topic queued reels in the Vox look (render, check, upload for review).
-- [ ] 9. Apply DB migrations 0019–0021 (approved).
+- [x] 9. Apply DB migrations 0019–0021 (approved).
 - [ ] 10. R024 v5 with 1–5 + 7, template sync, CLAUDE.md rules.
