@@ -20,4 +20,10 @@ Checklist (tick + commit after each):
 - [x] 8. Remake the next 5 Vox-topic queued reels in the Vox look (render, check, upload for review).
   (art done 7 Dec for R002, R008, R012, R014, R021, stills checked; renders run one at a time from the queue)
 - [x] 9. Apply DB migrations 0019–0021 (approved).
-- [ ] 10. R024 v5 with 1–5 + 7, template sync, CLAUDE.md rules.
+- [x] 10. R024 v5 with 1–5 + 7, template sync, CLAUDE.md rules.
+
+## Status (7 Dec 2026, 21:55 UTC)
+All items done. In the app for review: R024 v6, R002, R008, R012, R014, R021 (Vox remakes, rendered, checked, uploaded).
+Owner to do: tap "Apply brand to YouTube" (banner); set the Bean profile picture on Instagram/YouTube by hand.
+Next pass: pace_check still flags a few 2–3 s soft spots (R008 ~30 s blank plan sheet, R012 29.7 s / 40.7 s, R021 ×3, R014 ×2, R024 9–11.7 s);
+more real photos for R012/R014/R002 when Wikimedia Commons stops refusing requests (HTTP 429).
