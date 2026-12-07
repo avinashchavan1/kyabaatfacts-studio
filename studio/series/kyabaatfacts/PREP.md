@@ -179,7 +179,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R183 | Plane mein kaan kyun band ho jaate hain? | Sharir Ka Sach | **prepared** |
 | R184 | Majuli: duniya ke sabse bade river islands mein se ek | Desh Ke Ajoobe | **prepared** |
 | R185 | Gaajar khaane se andhere mein dikhne lagta hai? | Myth or Fact? | **prepared** |
-| R186 | Bhikaji Cama: 1907 mein videsh mein lehraya Bharat ka jhanda | Itihaas Ke Raaz | to prepare |
+| R186 | Bhikaji Cama: 1907 mein videsh mein lehraya Bharat ka jhanda | Itihaas Ke Raaz | **prepared** (no photos: drawn art) |
 | R187 | Pahadon par paani 100°C se pehle ubal jaata hai | Science Wala Sach | **prepared** |
 | R188 | ₹1 ka note RBI nahi, sarkar chhaapti hai! | Paise Ki Kahani | **prepared** (no photos: drawn art) |
 | R189 | Bungalow ka matlab: 'Bengal waala ghar' | Shabdon Ki Kahani | **prepared** |
