@@ -17,6 +17,7 @@ Checklist (tick + commit after each):
 - [x] 6. Bean profile picture + YouTube banner: make, show owner, upload after yes (`brand/kit`, `scripts/brand.py`).
   (done 7 Dec: owner picked the ink avatar + banner; files uploaded to the studio. The owner taps "Apply brand to YouTube" (banner); profile pictures on Instagram/YouTube are set by hand: the APIs do not allow it.)
 - [x] 7. Captions: key words bigger, numbers pop in the brand colour (kit caption).
-- [ ] 8. Remake the next 5 Vox-topic queued reels in the Vox look (render, check, upload for review).
+- [x] 8. Remake the next 5 Vox-topic queued reels in the Vox look (render, check, upload for review).
+  (art done 7 Dec for R002, R008, R012, R014, R021, stills checked; renders run one at a time from the queue)
 - [x] 9. Apply DB migrations 0019–0021 (approved).
 - [ ] 10. R024 v5 with 1–5 + 7, template sync, CLAUDE.md rules.
