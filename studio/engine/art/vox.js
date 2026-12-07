@@ -1,5 +1,5 @@
 // ===== VOX kit: cut-paper explainer reels (one continuous paper world, stop-motion paper, type set in the world) =====
-// First built for R024 (owner, 7 Dec 2026: "take full liberty, best vox style reel" → "keep upgrading" → "do all, no compromises").
+// Built for a channel's first Vox-style reel (owner's brief: "take full liberty, best vox style reel", then "keep upgrading").
 // A reel opts in by calling VOX.reel({...}) from its shots.js; everything lives under VOX.* so nothing clashes with engine names.
 // Load order: engine/js/index.html loads vox.js after brand.js and before the reel's shots.js (reel/src > series/art > engine/art).
 //
@@ -212,7 +212,7 @@ const VOX = (() => {
       if (lab) strip(c, lab, px, py + 34, { s, font: '800 26px Montserrat', col: C.CREAM, ls: '2px' }); });
   }
 
-  // ---------- the mascot: our logo's googly eyes, alive, as a cut-paper buddy with tiny arms ----------
+  // ---------- the mascot: a pair of googly eyes, alive, as a cut-paper buddy with tiny arms (a series can lock its own look) ----------
   // pose: 'idle' | 'peek' (rises from behind an edge) | 'point' (arm to target) | 'hold' (both arms up, holding a card above) | 'cheer' | 'shock' | 'wave'
   // look: [x, y] the pupils follow; enter/exit: times; side: which way it leans
   function buddy(c, x, y, s, T, { pose = 'idle', look = null, at = 0, out = 1e9, target = null, seed = 1, scale = 1 } = {}) {
@@ -336,7 +336,7 @@ const VOX = (() => {
   function tag(c, T) {   // brand tag (top-left, inside the safe zone): the logo's googly eyes + the name on a cream strip
     const x = 350, y = 250; paper(c, x, y, 400, 64, C.CREAM, { rot: -0.03, seed: 5, lift: 0.8 }); c.save(); c.translate(x, y); c.rotate(-0.03);
     if (typeof kbEyes === 'function') kbEyes(c, -158, 0, 15, T, 'kya', 1);
-    c.font = '800 26px Montserrat'; c.letterSpacing = '4px'; c.fillStyle = C.INK; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText(CFG.tagText || 'KYA BAAT FACTS', -118, 2); c.restore();
+    c.font = '800 26px Montserrat'; c.letterSpacing = '4px'; c.fillStyle = C.INK; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText(CFG.tagText || String((typeof SERIES !== 'undefined' && (SERIES.short_name || SERIES.name)) || '').toUpperCase(), -118, 2); c.restore();
   }
   function load() {
     const cfg = CFG;
