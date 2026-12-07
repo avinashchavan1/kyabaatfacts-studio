@@ -183,7 +183,7 @@ Status: **prepared** = ready to record · todo = not started · from L01 = cut f
 | R187 | Pahadon par paani 100°C se pehle ubal jaata hai | Science Wala Sach | **prepared** |
 | R188 | ₹1 ka note RBI nahi, sarkar chhaapti hai! | Paise Ki Kahani | **prepared** (no photos: drawn art) |
 | R189 | Bungalow ka matlab: 'Bengal waala ghar' | Shabdon Ki Kahani | **prepared** |
-| R190 | Coral: paudha nahi, jaanwar hai! | Samundar Ke Raaz | to prepare |
+| R190 | Coral: paudha nahi, jaanwar hai! | Samundar Ke Raaz | **prepared** (photos TODO: drawn art for now) |
 | R191 | 29 February har 4 saal mein - par 2100 mein nahi! | Numbers Ka Jaadu | **prepared** |
 | R192 | Bharat ka pehla ATM: 1987, Mumbai | Bharat Ka Pehla | to prepare |
 | R193 | Singapore mein chewing gum bechna mana hai | Ajeeb Duniya | **prepared** (no photos: drawn art) |
