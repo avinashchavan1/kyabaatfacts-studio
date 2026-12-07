@@ -30,7 +30,18 @@ function beats() {
 }
 const STEP = 12;                                           // stop-motion: paper pieces move on 12 fps steps
 const stp = T => Math.floor(T * STEP) / STEP;
-const pop = (T, t0, d = 0.32) => backOut(map(stp(T), t0, t0 + d));
+// v2 (owner, 7 Dec 2026: "keep upgrading"): sound events for the foley pass (scripts/foley.py): one per moment, only on the frame being rendered
+let MAIN_PASS = true; const SFX_DONE = new Set();
+function sfxOnce(key, T, type) { if (SFX_DONE.has('K' + key)) return; const before = EV.length; sfx(T, T, type); if (EV.length > before) SFX_DONE.add('K' + key); }
+function sfx(T, t0, type, o) {
+  if (!MAIN_PASS || typeof EV === 'undefined' || (typeof RENDER_T !== 'undefined' && NOW_T !== RENDER_T) || (typeof window !== 'undefined' && window.OVERLAY)) return;
+  if (t0 > T || T - t0 >= 1 / FPS - 1e-6) return; const k = type + '@' + t0.toFixed(2); if (SFX_DONE.has(k)) return; SFX_DONE.add(k); EV.push(Object.assign({ t: +t0.toFixed(3), type }, o || {}));
+}
+// paper lands: a piece appears lifted (bigger, big soft shadow, slightly turned, a little above), drops onto the desk in stop-motion steps,
+// squashes a hair and settles. Values above 1 mean "still in the air"; the paper primitives turn that into height, shadow and tilt.
+const pop = (T, t0, d = 0.32) => { const st = stp(T); if (st < t0) return 0; sfx(T, t0, 'paper'); const k = map(st, t0, t0 + d); return 1 + 0.14 * (1 - k) * (1 - k) - 0.022 * Math.sin(Math.PI * clamp((k - 0.55) / 0.45)); };
+const air = s => clamp((s - 1) / 0.14);          // 0 on the desk … 1 just placed
+const breathe = (seed) => 0.004 * Math.sin(stp(typeof NOW_T !== 'undefined' ? NOW_T : 0) * 1.7 + seed);   // paper never sits dead still
 const inn = (T, t0, d = 0.4) => easeOut(map(stp(T), t0, t0 + d));
 const smo = (T, t0, d = 0.5) => sm(map(T, t0, t0 + d));
 
@@ -47,8 +58,8 @@ function shadow(c, lift = 1) { c.shadowColor = `rgba(4,8,18,${0.38 + 0.12 * lift
 function noShadow(c) { c.shadowColor = 'transparent'; c.shadowBlur = 0; c.shadowOffsetY = 0; c.shadowOffsetX = 0; }
 // torn or clean paper rectangle centred on (x, y): fill, a lighter cut edge, grain on top
 function paper(c, x, y, w, h, col, { rot = 0, seed = 1, torn = 0, lift = 1, s = 1, alpha = 1 } = {}) {
-  if (s <= 0 || alpha <= 0) return;
-  c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); c.globalAlpha *= alpha;
+  if (s <= 0 || alpha <= 0) return; const a = air(s); lift = lift * (1 + a * 2.4);
+  c.save(); c.translate(x, y - a * 46); c.rotate(rot + a * 0.07 + breathe(seed)); c.scale(s, s); c.globalAlpha *= alpha;
   const path = new Path2D(), r = rng(seed);
   if (torn) {
     const st = 30, pts = [];
@@ -68,8 +79,8 @@ function paper(c, x, y, w, h, col, { rot = 0, seed = 1, torn = 0, lift = 1, s = 
 function strip(c, str, x, y, { font = '800 46px Montserrat', col = VC.CREAM, ink = VC.INK, rot = -0.02, seed = 3, s = 1, padX = 34, padY = 22, ls = '2px', alpha = 1, lift = 1, torn = 6 } = {}) {
   if (s <= 0 || alpha <= 0) return;
   c.save(); c.font = font; c.letterSpacing = ls; const m = c.measureText(str), w = m.width + padX * 2, fs = parseInt(font.match(/(\d+)px/)[1]), h = fs * 1.05 + padY * 2; c.restore();
-  paper(c, x, y, w, h, col, { rot, seed, torn, lift, s, alpha });
-  c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); c.globalAlpha *= alpha; c.font = font; c.letterSpacing = ls; c.fillStyle = ink; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(str, 0, fs * 0.06); c.restore();
+  paper(c, x, y, w, h, col, { rot, seed, torn, lift, s, alpha }); const a = air(s);
+  c.save(); c.translate(x, y - a * 46); c.rotate(rot + a * 0.07 + breathe(seed)); c.scale(s, s); c.globalAlpha *= alpha; c.font = font; c.letterSpacing = ls; c.fillStyle = ink; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(str, 0, fs * 0.06); c.restore();
   return w;
 }
 // headline type straight on the desk (Playfair), optional marker swipe behind one word range
@@ -82,7 +93,7 @@ function head(c, str, x, y, { size = 120, font = 'Playfair', weight = 800, col =
 function headW(str, size, italic = false, weight = 800) { const c = sctx; c.save(); c.font = `${italic ? 'italic ' : ''}${weight} ${size}px ${italic ? 'PlayfairI, Playfair' : 'Playfair'}`; const w = c.measureText(str).width; c.restore(); return w; }
 // a marker swipe (rough-edged band) drawn left → right with progress p
 function marker(c, x, y, w, h, col, p, seed = 1) {
-  if (p <= 0) return; const r = rng(seed), ww = w * p;
+  if (p <= 0) return; if (p < 0.3 && typeof NOW_T !== 'undefined') sfxOnce('mk' + seed + ':' + Math.round(x) + ':' + Math.round(y), NOW_T, 'marker'); const r = rng(seed), ww = w * p;
   c.save(); c.globalAlpha *= 0.82; c.fillStyle = col; c.beginPath(); c.moveTo(x, y - h / 2 + r() * 6);
   for (let i = 0; i <= 10; i++) c.lineTo(x + ww * i / 10, y - h / 2 + (r() - 0.5) * 8);
   for (let i = 10; i >= 0; i--) c.lineTo(x + ww * i / 10, y + h / 2 + (r() - 0.5) * 8);
@@ -122,17 +133,39 @@ function print(c, key, x, y, w, T, t0, { rot = -0.03, focus = [0.5, 0.5], push =
 }
 function credit(c, str, x, y, alpha = 1) { c.save(); c.globalAlpha *= alpha; c.font = '600 22px Montserrat'; c.fillStyle = 'rgba(241,234,221,0.75)'; c.textAlign = 'center'; c.fillText(str, x, y); c.restore(); }
 function glyph(c, ch, x, y, size, col, { font = 'Montserrat', weight = 900, rot = 0, s = 1, lift = 1.2, alpha = 1 } = {}) {   // a cut-paper letter
-  if (s <= 0) return; c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); c.globalAlpha *= alpha; c.font = `${weight} ${size}px ${font}`; c.textAlign = 'center'; c.textBaseline = 'middle';
-  shadow(c, lift); c.fillStyle = col; c.fillText(ch, 0, 0); noShadow(c); c.globalAlpha *= 0.35; c.globalCompositeOperation = 'source-atop'; c.drawImage(grainTile(), -size, -size, size * 2, size * 2); c.restore();
+  if (s <= 0) return; const a = air(s); c.save(); c.translate(x, y - a * 46); c.rotate(rot + a * 0.07 + breathe(size)); c.scale(s, s); c.globalAlpha *= alpha; c.font = `${weight} ${size}px ${font}`; c.textAlign = 'center'; c.textBaseline = 'middle';
+  shadow(c, lift * (1 + a * 2.4)); c.fillStyle = col; c.fillText(ch, 0, 0); noShadow(c); c.globalAlpha *= 0.35; c.globalCompositeOperation = 'source-atop'; c.drawImage(grainTile(), -size, -size, size * 2, size * 2); c.restore();
 }
 
 // ---------- the world: stations down a long desk; the camera glides between them ----------
 const SY = i => i * 2000;                                   // station i's top (world y)
+// focus moments: [time, world x, world y (station-relative), zoom]; the camera eases toward each and back out at the next
+let FOCUS = null;
+function focusList() {
+  if (FOCUS) return FOCUS; const B = beats(), s = B.st, F = [];
+  const add = (t, x, i, yy, z) => F.push([t, x, SY(i) + yy, z]);
+  // [time, x, y at frame centre (station-relative), zoom] — zooms grow from just above the captions (AY), sideways shifts stay small
+  add(s[0], 540, 0, 960, 1.0); add(B.hook2 - 1.4, 560, 0, 960, 1.04); add(B.hook2, 540, 0, 940, 1.06);
+  add(s[1], 540, 1, 960, 1.0); add(s[1] + 1.1, 540, 1, 960, 1.05); add(B.contest2, 540, 1, 950, 1.0);
+  add(s[2], 490, 2, 960, 1.04); add(s[2] + 1.7, 600, 2, 960, 1.07); add(B.winner2, 540, 2, 980, 1.0); add(B.winner2 + 2.2, 450, 2, 960, 1.07);
+  add(s[3], 540, 3, 960, 1.02); add(s[3] + 2.3, 450, 3, 960, 1.07); add(s[3] + 4.0, 630, 3, 960, 1.07); add(B.look2, 540, 3, 960, 1.0); add(B.kya, 540, 3, 960, 1.05);
+  add(s[4], 540, 4, 960, 1.03); add(B.lines2, 590, 4, 960, 1.06); add(B.lines2 + 2.6, 540, 4, 960, 1.02);
+  add(s[5], 540, 5, 960, 1.0); add(s[5] + 0.7, 540, 5, 940, 1.06); add(B.next2, 540, 5, 960, 0.99);
+  add(s[6], 540, 6, 960, 1.0);
+  return (FOCUS = F);
+}
+function camRaw(T) {
+  const F = focusList(); let fx = F[0][1], fy = F[0][2], z = F[0][3];
+  for (const [t, x, y, zz] of F) { const k = sm(map(T, t - 0.25, t + 0.75)); if (k <= 0) break; fx = lerp(fx, x, k); fy = lerp(fy, y, k); z = lerp(z, zz, k); }
+  return { fx, fy, z };
+}
 function camera(T) {
-  const B = beats(); let y = 0, rot = 0;
-  for (let i = 0; i < B.st.length; i++) { const k = i === 0 ? 1 : sm(map(T, B.st[i] - 0.45, B.st[i] + 0.55)); if (k > 0) { y = lerp(y, SY(i), k); rot = lerp(rot, (i % 2 ? 0.012 : -0.01), k); } }
-  const cur = B.st.filter(s => s <= T).length - 1, since = T - (B.st[Math.max(0, cur)] || 0);
-  return { y: y + since * 7, x: Math.sin(T * 0.37) * 14, rot: rot + Math.sin(T * 0.21) * 0.004, z: 1 + 0.016 * Math.sin(T * 0.6) };
+  const B = beats(), r = camRaw(T);
+  let rot = 0; for (let i = 0; i < B.st.length; i++) { const k = i === 0 ? 1 : sm(map(T, B.st[i] - 0.45, B.st[i] + 0.55)); rot = lerp(rot, (i % 2 ? 0.012 : -0.01), k); }
+  const punch = (t0, amt) => { const d = T - t0; return d >= 0 && d < 0.45 ? amt * Math.exp(-d * 9) * Math.cos(d * 38) : 0; };
+  const pz = punch(B.winner2 + 2.2, 0.05) + punch(B.kya, 0.06) + punch(B.contest2, 0.025);
+  const fx = r.fx + Math.sin(T * 0.37) * 12, fy = r.fy + Math.sin(T * 0.29) * 10;
+  return { fx, fy, z: r.z * (1 + pz) * (1 + 0.012 * Math.sin(T * 0.6)), rot: rot + Math.sin(T * 0.21) * 0.004, y: fy - H / 2, x: 0 };
 }
 function desk(c, cam) {
   c.fillStyle = VC.NAVY; c.fillRect(-200, cam.y - 400, W + 400, H + 800);
@@ -188,8 +221,8 @@ function st1(c, T, B) {   // "In 2009 the government held a contest: design a si
     c.save(); for (let i = 0; i < cols * rows; i++) { if (order[i] * cols * rows > shown) continue;
       c.fillStyle = palette[i % 5]; c.fillRect(gx + (i % cols) * pitch, y + 470 + Math.floor(i / cols) * 9.6, cw, 7); } c.restore();
     const n = Math.round(3000 * easeOut(k));
-    strip(c, n.toLocaleString('en-IN') + (n >= 3000 ? '+ DESIGNS' : ' DESIGNS'), 540, y + 1150, { font: '800 72px Playfair', col: VC.TERRA, ink: VC.PAPER, s: pop(T, tc), rot: -0.03, ls: '1px' });
-    strip(c, 'ENTRIES CAME IN', 540, y + 1260, { s: pop(T, tc + 0.4), col: VC.CREAM, font: '800 34px Montserrat', ls: '5px', rot: 0.02 });
+    strip(c, n.toLocaleString('en-IN') + (n >= 3000 ? '+ DESIGNS' : ' DESIGNS'), 540, y + 1095, { font: '800 72px Playfair', col: VC.TERRA, ink: VC.PAPER, s: pop(T, tc), rot: -0.03, ls: '1px' });
+    strip(c, 'ENTRIES CAME IN', 540, y + 1190, { s: pop(T, tc + 0.4), col: VC.CREAM, font: '800 34px Montserrat', ls: '5px', rot: 0.02 });
   }
 }
 function st2(c, T, B) {   // "And the winner... an IIT Bombay student, D. Udaya Kumar! On 15 July 2010, the Union Cabinet chose his design."
@@ -308,12 +341,39 @@ const STATIONS = [st0, st1, st2, st3, st4, st5, st6];
 function vxTag(c, T) { c.save(); paper(c, 350, 250, 400, 64, VC.CREAM, { rot: -0.03, seed: 5, lift: 0.8 }); c.translate(350, 250); c.rotate(-0.03); kbEyes(c, -158, 0, 15, T, 'kya', 1);
   c.font = '800 26px Montserrat'; c.letterSpacing = '4px'; c.fillStyle = VC.INK; c.textAlign = 'left'; c.textBaseline = 'middle'; c.fillText('KYA BAAT FACTS', -118, 2); c.restore(); }
 
+// near layer: big out-of-focus paper scraps at the frame edges, moving faster than the desk (they are closer to the lens)
+const NEAR = [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [-80, 3900, 300, 480, 'SKY', -0.25], [1150, 5200, 260, 560, 'MUSTARD', 0.18],
+  [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-60, 9300, 260, 560, 'SKY', 0.22], [1150, 10700, 280, 480, 'CREAM', -0.12], [-80, 12000, 300, 600, 'TERRA', 0.16]];
+const AY = 1150;   // zoom anchor (screen y): just above the captions, so pushing in moves content UP, never into the captions
+function layerT(c, cam, k) { c.translate(W / 2, AY); c.rotate(cam.rot * k); c.scale(1 + (cam.z - 1) * k, 1 + (cam.z - 1) * k); c.translate(-(W / 2 + (cam.fx - W / 2) * k), -(cam.fy * k + AY - H / 2)); }   // the focus point (fx, fy) lands at the frame centre; k = depth (parallax)
+function drawWorld(c, T, cam) {
+  const B = beats();
+  // far: the coloured blocks sit lower than the desk surface → they move a little slower and are softly out of focus
+  c.save(); layerT(c, cam, 1); desk(c, { y: cam.fy - H / 2 }); c.restore();
+  c.save(); layerT(c, cam, 0.82); c.filter = 'blur(1.6px) brightness(0.92)'; blocks(c, { y: cam.fy * 0.82 - H / 2 }); c.filter = 'none'; c.restore();
+  // mid: everything that is talked about
+  c.save(); layerT(c, cam, 1); STATIONS.forEach((fn, i) => { if (Math.abs(SY(i) + 960 - cam.fy) < 2300) fn(c, T, B); }); c.restore();
+  // near: out-of-focus scraps passing the lens
+  c.save(); layerT(c, cam, 1.35); c.filter = 'blur(7px)';
+  NEAR.forEach(([x, y, w, h, col, rot], i) => { if (Math.abs(y - cam.fy * 1.35) < H * 1.2) paper(c, x, y, w, h, VC[col], { rot, seed: 300 + i, torn: 22, lift: 2.2, alpha: 0.95 }); });
+  c.filter = 'none'; c.restore();
+}
+let MB = null;   // motion-blur buffer
 function world(c, T) {
-  const B = beats(), cam = camera(T);
-  c.save(); c.translate(W / 2, H / 2); c.rotate(cam.rot); c.scale(cam.z, cam.z); c.translate(-W / 2 + cam.x, -H / 2 - cam.y);
-  desk(c, cam); blocks(c, cam);
-  STATIONS.forEach((fn, i) => { if (Math.abs(SY(i) + 960 - (cam.y + 960)) < 2300) fn(c, T, B); });
-  c.restore();
+  const B = beats(), cam = camera(T), prev = camera(T - 1 / FPS), v = Math.hypot(cam.fx - prev.fx, cam.fy - prev.fy) + Math.abs(cam.z - prev.z) * 900;
+  if (v > 45 && !window.CLEAN) {   // only the fast glides between stations          // camera moving fast: blend three sub-frames (shutter) into a buffer
+    if (!MB) MB = mk(W, H); const m = MB.getContext('2d'), n = 3;
+    for (let k = 0; k < n; k++) { const tk = T - (k / n) * 0.45 / FPS; MAIN_PASS = k === 0; m.save(); m.globalAlpha = k === 0 ? 1 : 1 / (k + 1); drawWorld(m, tk, camera(tk)); m.restore(); }
+    MAIN_PASS = true; c.drawImage(MB, 0, 0);
+  } else drawWorld(c, T, cam);
+  B.st.slice(1).forEach(t => sfx(T, t - 0.3, 'glide'));                                   // the camera's swish between stations
+  sfx(T, B.contest2, 'riffle'); sfx(T, B.winner2 + 2.2, 'stamp'); sfx(T, B.kya, 'kyaburst'); sfx(T, B.st[1] + 2.6, 'scribble'); sfx(T, B.st[5] + 0.7, 'scribble', { d: 1.6 });
+  // light: a soft warm pool drifting over the desk + edge falloff; hand-made grain that changes on every step
+  c.save(); const lx = 540 + Math.sin(T * 0.23) * 300, ly = 760 + Math.cos(T * 0.17) * 260, g = c.createRadialGradient(lx, ly, 80, lx, ly, 1100);
+  g.addColorStop(0, 'rgba(255,214,160,0.16)'); g.addColorStop(0.6, 'rgba(255,214,160,0.03)'); g.addColorStop(1, 'rgba(0,0,0,0.30)');
+  c.globalCompositeOperation = 'soft-light'; c.fillStyle = g; c.fillRect(0, 0, W, H); c.globalCompositeOperation = 'source-over';
+  const G = grainTile(), j = Math.floor(stp(T) * STEP) % 4; c.globalAlpha = 0.22; c.globalCompositeOperation = 'overlay';
+  for (let gx = -(j * 97 % 540); gx < W; gx += 540) for (let gy = -(j * 131 % 540); gy < H; gy += 540) c.drawImage(G, gx, gy); c.restore();
   if (T < B.st[6]) vxTag(c, T);
 }
 // the cover: same paper world, cover type (Instagram grid crop = centre 1080 x 1440, so words stay between y 300 and 1600)
@@ -349,6 +409,8 @@ subtitle = function (ctx, sh, u) {
   const g0 = li0 - (li0 % 2), grp = lines.slice(g0, g0 + 2); let wi = lines.slice(0, g0).reduce((a, l) => a + l.length, 0);
   const a = Math.min(map(u, t0, t0 + 0.1), 1 - map(u, t1 - 0.1, t1)); ctx.globalAlpha = a;
   const lh = 62, yb = SUB_STYLE.bottom - (grp.length - 1) * lh;
+  { const bw = Math.max(...grp.map(ln => ctx.measureText(ln.join(' ')).width)) + 56, bh = grp.length * lh + 26;   // dark paper strip: captions stay readable over anything
+    ctx.save(); ctx.globalAlpha = a * 0.78; ctx.fillStyle = VC.NAVY2; ctx.translate(FW / 2, yb - 44 + bh / 2 - 13); ctx.rotate(-0.008); ctx.fillRect(-bw / 2, -bh / 2, bw, bh); ctx.restore(); ctx.globalAlpha = a; }
   grp.forEach((ln, k) => { const sp = ctx.measureText(' ').width, ws = ln.map(w => ctx.measureText(w).width), full = ws.reduce((x, y) => x + y, 0) + sp * (ln.length - 1); let x = FW / 2 - full / 2; const y = yb + k * lh;
     ln.forEach((w, j) => { const on = wi === ci && u >= lead; ctx.textAlign = 'left'; ctx.shadowColor = 'rgba(0,0,0,0.85)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 3; ctx.fillStyle = VC.PAPER; ctx.fillText(w, x, y);
       ctx.shadowColor = 'transparent'; if (on) { ctx.fillStyle = VC.TERRA; ctx.fillRect(x, y + 10, ws[j], 7); } x += ws[j] + sp; wi++; }); });
