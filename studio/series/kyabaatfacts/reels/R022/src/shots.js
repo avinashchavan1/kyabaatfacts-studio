@@ -3,7 +3,7 @@ const KB_SAFE = true;                                   // safe-zone layout (v2)
 const KB_MOTION = true;                                 // motion kit: living camera, whip cuts, progress bar, beat sparkles
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
 const CAT = { label: "DUNIYA KE RECORD", col: '#B8860B' };
-const PHOTOS = { hills: 'proof_hills.jpg', mawsyn: 'proof_mawsyn.jpg', space: 'proof_space.jpg', falls: 'proof_falls.jpg' };
+const PHOTOS = { hills: 'proof_hills.jpg', mawsyn: 'proof_mawsyn.jpg', space: 'proof_space.jpg', falls: 'proof_falls.jpg', forest: 'proof_forest.jpg' };
 const CLIPS = { monsoon: { dir: 'clip_monsoon', n: 72, fps: 12 } };
 function buildScenes() { return kbAutoScenes(); }
 const VIS = {
@@ -22,6 +22,7 @@ const VIS = {
   5: { bg: 'yellow', hero: { emoji: '🛡️', anim: 'bob' }, labels: [{ text: 'CHHAATA NAHI · KNUP!', at: 0.2, until: 's2+0.7', fill: KB.Y }],
        stamp: { text: 'HAATH KHAALI!', at: 's2+0.7', y: 620, size: 76 } },
   6: { bg: 'sky', hero: { emoji: '🏆', anim: 'pulse' }, labels: [{ text: 'CHERRAPUNJI BHI DAAVEDAAR', at: 0.2, until: 's2' }],
+       proof: { key: 'forest', at: 0.3, len: 's2', label: 'CHERRAPUNJI KE JUNGLE', credit: 'Ashwin Kumar · Wikimedia · CC BY-SA 2.0', focus: [0.45, 0.4], zoom: 1.25, notes: [{ x: 0.42, y: 0.34, r: 0.14, at: 0.8, text: 'JADON KA PUL!', tx: 0.3, ty: 0.85 }] },
        hero2: { emoji: '🌧️', at: 's2', anim: 'shake' }, stamp: { text: '"12 METER JHELTE HAIN!"', at: 's2+0.3' } },
   7: { cta: true },
 };
