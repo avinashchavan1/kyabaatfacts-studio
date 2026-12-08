@@ -126,8 +126,11 @@ function st0(c, T, B) {   // "Akbar ruled for almost 50 years... without reading
 function st1(c, T, B) {   // "He became emperor at 13... childhood went into hunting and fighting, not books. So instead of his eyes... he studied with his ears!"
   const y = SY(1), tq = B.to2, outA = 1 - inn(T, tq - 0.1, 0.35);
   c.save(); c.globalAlpha *= outA;
-  glyph(c, '13', 320, y + 560, 300, VC.MUSTARD, { font: 'Playfair', weight: 800, s: pop(T, B.terah, 0.35), rot: -0.05 });
-  r14Turban(c, 760, y + 600, 0.62, T, pop(T, B.badshah, 0.4));
+  // the "13" and the turban fly off on "...gaya," (the childhood list takes over; clears the space for the eye and ear)
+  const go = inn(T, B.gaya2, 0.3);
+  if (go < 1) { c.save(); c.globalAlpha *= 1 - go; c.translate(0, -go * 120);
+    glyph(c, '13', 320, y + 560, 300, VC.MUSTARD, { font: 'Playfair', weight: 800, s: pop(T, B.terah, 0.35), rot: -0.05 });
+    r14Turban(c, 760, y + 600, 0.62, T, pop(T, B.badshah, 0.4)); c.restore(); }
   strip(c, 'EMPEROR AT 13', 540, y + 790, { s: pop(T, B.badshah + 0.3), col: VC.TERRA, ink: VC.PAPER, font: '800 46px Montserrat', ls: '4px', rot: -0.03 });
   // his childhood: a checklist on a sheet of paper
   const sl = pop(T, B.bachpan, 0.4);
@@ -138,7 +141,8 @@ function st1(c, T, B) {   // "He became emperor at 13... childhood went into hun
     r14Cross(c, 760, y + 1166, 28, inn(T, B.nahi, 0.35), VC.TERRA, 14);
     // a cut-paper icon lands beside each line as it is said: bow (hunting), sword (fighting), book (reading)
     r14Bow(c, 600, y + 996, 0.55, T, pop(T, B.shikaar, 0.3)); r14Sword(c, 600, y + 1090, 0.52, T, pop(T, B.ladai, 0.3));
-    r14Book(c, 602, y + 1164, 96, T, { s: pop(T, B.padhai, 0.3), closed: true, rot: 0.08 });
+    r14Book(c, 606, y + 1162, 120, T, { s: pop(T, B.padhai, 0.3), closed: true, rot: 0.08 });
+    ring(c, 470, y + 1046, 250, 82, inn(T, B.gaya2, 0.45), VC.MUSTARD, 8);   // "...went into hunting and fighting": both circled
     // "...not books": a terra stamp slams across the sheet
     const sn = pop(T, B.nahi, 0.25); if (sn > 0) { c.save(); c.globalAlpha *= 0.92; strip(c, 'NO BOOKS!', 640, y + 925, { s: sn, col: VC.TERRA, ink: VC.PAPER, font: '900 48px Montserrat', ls: '5px', rot: -0.12, padY: 16 }); c.restore(); } }
   c.restore();
@@ -302,7 +306,7 @@ const SHOTS = VOX.reel({
   // every cue is a SPOKEN WORD (timeline words from build_voice.py): the art lands when Bunty says it
   beats: () => { const w = VOX.word; return {
     pachaas: w(1, 'पचास'), raaj: w(1, 'राज'), bina: w(1, 'बिना'), ek: w(1, 'एक'), shabd: w(1, 'शब्द'), phir1: w(1, 'फिर'), empire: w(1, 'empire'), kaise: w(1, 'कैसे?'),
-    terah: w(2, 'तेरह'), badshah: w(2, 'बादशाह'), bachpan: w(2, 'बचपन'), shikaar: w(2, 'शिकार'), ladai: w(2, 'लड़ाई'), padhai: w(2, 'पढ़ाई'), nahi: w(2, 'नहीं।'), to2: w(2, 'तो'), aankhon: w(2, 'आँखों'), kaanon: w(2, 'कानों'), padhai2: w(2, 'पढ़ाई', 2),
+    terah: w(2, 'तेरह'), badshah: w(2, 'बादशाह'), bachpan: w(2, 'बचपन'), shikaar: w(2, 'शिकार'), ladai: w(2, 'लड़ाई'), gaya2: w(2, 'गया,'), padhai: w(2, 'पढ़ाई'), nahi: w(2, 'नहीं।'), to2: w(2, 'तो'), aankhon: w(2, 'आँखों'), kaanon: w(2, 'कानों'), padhai2: w(2, 'पढ़ाई', 2),
     har: w(3, 'हर'), shaam: w(3, 'शाम'), kitaabein: w(3, 'किताबें'), padhkar: w(3, 'पढ़कर'), sunata: w(3, 'सुनाता'), tha3: w(3, 'था...'), padhne3: w(3, 'पढ़ने'), chune: w(3, 'चुने'), meethi: w(3, 'मीठी'), aawaaz: w(3, 'आवाज़'), jo3: w(3, 'जो'), suna3: w(3, 'सुना,'), yaad: w(3, 'याद'),
     suno: w(4, 'सुनो...'), rukti: w(4, 'रुकती,'), akbar4: w(4, 'अकबर'), pen: w(4, 'pen'), nishaan: w(4, 'निशान'), padhne4: w(4, 'पढ़ने'), panno: w(4, 'पन्नों'), paise: w(4, 'पैसे'), kya: w(4, 'क्या'),
     hazaaron: w(5, 'हज़ारों'), library: w(5, 'library'), translation: w(5, 'translation'), pandrah: w(5, 'पंद्रह'), mahabharat: w(5, 'महाभारत'), persian: w(5, 'Persian'), dekho: w(5, 'देखो,'), razm: w(5, "'रज़्मनामा'"),

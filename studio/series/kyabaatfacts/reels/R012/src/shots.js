@@ -149,6 +149,16 @@ function st3(c, T, B) {   // "But his wife Caroline said: six numbers? I can onl
       vxArrow(c, kx - 230, ky + 250, kx - 70, ky + 60, inn(T, B.n4 + 0.2, 0.4), VC.MUSTARD, 8); } }
   if (T > B.became && T < tk) { const sa = T < B.became + 0.17 ? 1.4 : 1; c.save(); c.translate(540, y + 1115); c.rotate(-0.05); c.scale(sa, sa); strip(c, 'PIN = 4 DIGITS', 0, 0, { col: VC.MUSTARD, font: '900 56px Montserrat', ls: '4px', rot: 0 }); c.restore(); }
   if (T > B.story && T < tk) strip(c, "JOHN'S OWN STORY · BBC, 2007", 540, y + 375, { s: pop(T, B.story), col: VC.CREAM, font: '800 34px Montserrat', ls: '3px', rot: -0.02 });
+  // "ये किस्सा जॉन ने खुद सुनाया था": a paper news clipping (BBC, 2007) lands on "जॉन", quote marks on "खुद", "6 → 4" is written in on "सुनाया"
+  if (T > B.john4 && T < tk) { const cs = pop(T, B.john4, 0.35), ca = 1 - inn(T, tk - 0.1, 0.2);
+    paper(c, 205, y + 790, 280, 190, VC.CREAM, { rot: -0.07, seed: 181, s: cs, alpha: ca, lift: 1.3, crease: true });
+    c.save(); c.globalAlpha *= ca; c.translate(205, y + 790); c.rotate(-0.07); c.scale(cs, cs); c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = VC.INK;
+    c.font = '800 24px Montserrat'; c.letterSpacing = '4px'; c.fillText('BBC · 2007', 0, -62); c.letterSpacing = '0px';
+    c.strokeStyle = 'rgba(20,24,35,0.3)'; c.lineWidth = 4; [-36, 66].forEach(yy => { c.beginPath(); c.moveTo(-105, yy); c.lineTo(105, yy); c.stroke(); });
+    const wk = inn(T, B.sunaya, 0.3); if (wk > 0) { c.globalAlpha *= wk; c.font = '900 84px Playfair'; c.fillStyle = VC.TERRA2; c.fillText('6', -72, 16); c.fillText('4', 72, 16);
+      c.strokeStyle = VC.TERRA2; c.lineWidth = 8; c.lineCap = 'round'; c.beginPath(); c.moveTo(-34, 14); c.lineTo(30, 14); c.moveTo(12, -4); c.lineTo(32, 14); c.lineTo(12, 32); c.stroke(); }
+    c.restore();
+    if (T > B.khud) head(c, '\u201C', 165, y + 600, { size: 300, col: VC.MUSTARD, s: pop(T, B.khud, 0.3), rot: -0.08, alpha: ca }); }
   // Kya baat hai! — a paper sunburst + confetti
   if (T > tk - 0.05) { const a = inn(T, tk, 0.25) * (1 - inn(T, B.st[4] - 0.3, 0.6)); c.save(); c.globalAlpha = a; c.translate(540, y + 900); c.rotate(stp(T) * 0.25);
       for (let i = 0; i < 18; i++) { c.fillStyle = i % 2 ? VC.MUSTARD : VC.TERRA; c.beginPath(); c.moveTo(0, 0); c.arc(0, 0, 1500, (i / 18) * Math.PI * 2, ((i + 1) / 18) * Math.PI * 2); c.closePath(); c.fill(); }
@@ -172,9 +182,17 @@ function st4(c, T, B) {   // "And the first machine had no card... you put in a 
   const up = inn(T, tten - 0.1, 0.5);
   cheque(c, 540, y + 720 - up * 110, pop(T, tq, 0.4) * (1 - up * 0.2), T, inn(T, B.radio, 0.4));
   if (T > tq && T < tten) strip(c, 'A SPECIAL CHEQUE', 380, y + 540, { s: pop(T, tq + 0.3), col: VC.MUSTARD, font: '800 36px Montserrat', ls: '4px', rot: -0.05, alpha: 1 - inn(T, tten - 0.2, 0.2) });
-  if (T > B.radio && T < tten) { strip(c, 'MILDLY RADIOACTIVE', 540, y + 960, { s: pop(T, B.radio + 0.1), col: VC.CREAM, font: '800 38px Montserrat', ls: '4px', rot: 0.03, alpha: 1 - inn(T, tten - 0.2, 0.2) });
-    vxArrow(c, 870, y + 940, 760, y + 790, inn(T, B.radio + 0.3, 0.4), VC.MUSTARD, 8); }
-  if (T > B.carbon && T < tten) strip(c, 'CARBON-14', 540, y + 1070, { s: pop(T, B.carbon), col: VC.GREEN, ink: VC.PAPER, font: '900 56px Montserrat', ls: '4px', rot: -0.03, alpha: 1 - inn(T, tten - 0.2, 0.2) });
+  const rOut = 1 - inn(T, B.aur5, 0.25);   // the radioactive labels clear away on the second "और" (makes room for "one go")
+  if (T > B.radio && T < tten && rOut > 0) { strip(c, 'MILDLY RADIOACTIVE', 540, y + 960, { s: pop(T, B.radio + 0.1), col: VC.CREAM, font: '800 38px Montserrat', ls: '4px', rot: 0.03, alpha: rOut });
+    c.save(); c.globalAlpha *= rOut; vxArrow(c, 870, y + 940, 760, y + 790, inn(T, B.radio + 0.3, 0.4), VC.MUSTARD, 8); c.restore(); }
+  if (T > B.carbon && T < tten && rOut > 0) strip(c, 'CARBON-14', 540 - 320 * (1 - rOut), y + 1070, { s: pop(T, B.carbon), col: VC.GREEN, ink: VC.PAPER, font: '900 56px Montserrat', ls: '4px', rot: -0.03 - 0.2 * (1 - rOut), alpha: rOut });
+  // "लगा होता था": rings ripple out of the mark (12 fps steps; phase guarded so it is never negative)
+  if (T > B.laga && T < B.aur5 + 0.3) { const fade = 1 - inn(T, B.aur5, 0.3); c.save(); c.strokeStyle = VC.MUSTARD; c.lineWidth = 12;
+    for (let k = 0; k < 3; k++) { const ph = (Math.max(0, stp(T) - B.laga) / 0.75 + k / 3) % 1; c.globalAlpha = (1 - ph) * fade; c.beginPath(); c.arc(725, y + 728, 95 + ph * 230, 0, 6.283); c.stroke(); }
+    c.restore(); }
+  // "एक बार में सिर्फ़...": IN ONE GO... → ONLY → (the £10 note lands on "दस")
+  if (T > B.ek5 && T < tten) strip(c, 'IN ONE GO...', 540, y + 975, { s: pop(T, B.ek5), col: VC.CREAM, font: '900 58px Montserrat', ls: '4px', rot: 0.02 });
+  if (T > B.sirf && T < tten) { const sa = T < B.sirf + 0.17 ? 1.35 : 1; c.save(); c.translate(330, y + 1085); c.scale(sa, sa); strip(c, 'ONLY', 0, 0, { col: VC.TERRA, ink: VC.PAPER, font: '900 52px Montserrat', ls: '4px', rot: -0.08 }); c.restore(); }
   // only £10 at a time
   if (T > tten) { note(c, 540, y + 960, pop(T, tten, 0.4), 0.05);
     strip(c, 'ONLY £10 AT A TIME', 540, y + 1150, { s: pop(T, B.out), col: VC.TERRA, ink: VC.PAPER, font: '900 46px Montserrat', ls: '3px', rot: -0.03 }); }
@@ -207,8 +225,8 @@ const SHOTS = VOX.reel({
     atm: w(1, 'ATM'), pin: w(1, 'PIN'), four: w(1, '4'), digit: w(1, 'digit'), why: w(1, 'वजह'), wife: w(1, 'पत्नी'), memory: w(1, 'याददाश्त!'),
     first: w(2, 'पहली'), cash: w(2, 'cash'), y1967: w(2, 'उन्नीस'), london: w(2, 'लंदन'), enfield: w(2, 'एनफ़ील्ड'), installed: w(2, 'लगी!'),
     made: w(3, 'बनाया'), john: w(3, 'जॉन'), ne: w(3, 'ने...'), wanted: w(3, 'चाहते'), six: w(3, 'छह'), digit3: w(3, 'digit'),
-    wife4: w(4, 'पत्नी'), caroline: w(4, 'कैरोलिन'), said: w(4, 'बोलीं:'), six4: w(4, 'छह'), me: w(4, 'मुझे'), four4: w(4, 'चार'), pin4: w(4, 'PIN'), became: w(4, 'बन'), n4: w(4, '4'), story: w(4, 'किस्सा'), kya: w(4, 'क्या'),
-    card: w(5, 'card'), no: w(5, 'नहीं'), cheque: w(5, 'चेक'), radio: w(5, 'रेडियोएक्टिव'), carbon: w(5, 'कार्बन-चौदह'), ten: w(5, 'दस'), out: w(5, 'निकलते'),
+    wife4: w(4, 'पत्नी'), caroline: w(4, 'कैरोलिन'), said: w(4, 'बोलीं:'), six4: w(4, 'छह'), me: w(4, 'मुझे'), four4: w(4, 'चार'), pin4: w(4, 'PIN'), became: w(4, 'बन'), n4: w(4, '4'), story: w(4, 'किस्सा'), john4: w(4, 'जॉन'), khud: w(4, 'खुद'), sunaya: w(4, 'सुनाया'), tha4: w(4, 'था।'), kya: w(4, 'क्या'),
+    card: w(5, 'card'), no: w(5, 'नहीं'), cheque: w(5, 'चेक'), radio: w(5, 'रेडियोएक्टिव'), carbon: w(5, 'कार्बन-चौदह'), laga: w(5, 'लगा'), tha5: w(5, 'था!', 2), aur5: w(5, 'और', 2), ek5: w(5, 'एक', 2), sirf: w(5, 'सिर्फ़'), ten: w(5, 'दस'), out: w(5, 'निकलते'),
     four6: w(6, '4'), dalo: w(6, 'डालो...'), caro6: w(6, 'कैरोलिन'), thank: w(6, 'thank') }; },
   stations: STATIONS,
   // camera push-ins: [time, x, station, y at frame centre (station-relative), zoom]
@@ -216,8 +234,8 @@ const SHOTS = VOX.reel({
     add(s[0], 540, 0, 900, 1.0); add(B.four, 540, 0, 820, 1.05); add(B.why, 540, 0, 960, 1.0); add(B.wife, 540, 0, 950, 1.04);
     add(s[1], 540, 1, 900, 1.0); add(B.y1967, 540, 1, 860, 1.05); add(B.london, 540, 1, 960, 1.02); add(B.enfield, 600, 1, 980, 1.06);
     add(s[2], 540, 2, 900, 1.02); add(B.john, 540, 2, 860, 1.06); add(B.wanted, 540, 2, 960, 1.0); add(B.six, 540, 2, 980, 1.05);
-    add(s[3], 540, 3, 900, 1.0); add(B.said, 540, 3, 880, 1.04); add(B.four4, 540, 3, 960, 1.05); add(B.pin4, 540, 3, 900, 1.0); add(B.n4, 500, 3, 860, 1.06); add(B.kya, 540, 3, 960, 1.04);
-    add(s[4], 540, 4, 900, 1.0); add(B.cheque, 540, 4, 880, 1.04); add(B.radio, 620, 4, 880, 1.07); add(B.ten, 540, 4, 960, 1.03);
+    add(s[3], 540, 3, 900, 1.0); add(B.said, 540, 3, 880, 1.04); add(B.four4, 540, 3, 960, 1.05); add(B.pin4, 540, 3, 900, 1.0); add(B.n4, 500, 3, 860, 1.06); add(B.tha4, 480, 3, 840, 1.1); add(B.kya, 540, 3, 960, 1.04);
+    add(s[4], 540, 4, 900, 1.0); add(B.cheque, 540, 4, 880, 1.04); add(B.radio, 620, 4, 880, 1.07); add(B.tha5, 680, 4, 790, 1.13); add(B.ek5, 540, 4, 930, 1.02); add(B.ten, 540, 4, 960, 1.03);
     add(s[5], 540, 5, 880, 1.03); add(B.four6, 540, 5, 860, 1.06); add(B.caro6, 540, 5, 960, 1.0);
     add(s[6], 540, 6, 960, 1.0); },
   // frame 1 = the surprising claim on a paper sheet (Bean pops up shocked); it tears open onto the keypad, and closes again at the end (loop)
@@ -237,7 +255,7 @@ const SHOTS = VOX.reel({
   },
   punches: B => [[B.wife, 0.04], [B.became, 0.05], [B.kya, 0.06], [B.radio, 0.04]],
   sounds: B => [[B.four, 'riffle'], [B.four4, 'rip'], [B.became, 'stamp'], [B.became, 'hit', { g: 0.8 }], [B.kya - 0.9, 'riser'], [B.kya, 'hit'], [B.kya, 'kyaburst'],
-    [B.no, 'scribble'], [B.radio, 'hit', { g: 0.5 }], [B.memory + 0.3, 'marker'], [B.st[6], 'sting', { g: 0.6 }]],
+    [B.no, 'scribble'], [B.radio, 'hit', { g: 0.5 }], [B.sunaya, 'scribble'], [B.sirf, 'stamp'], [B.memory + 0.3, 'marker'], [B.st[6], 'sting', { g: 0.6 }]],
   // collage blocks on the desk (far, soft focus) and out-of-focus scraps passing the lens (near)
   blocks: [[840, 600, 520, 1100, 'TERRA', 0.12], [160, 1500, 460, 700, 'CREAM', -0.08], [40, 2700, 340, 1100, 'MUSTARD', -0.06], [900, 3500, 420, 600, 'TERRA', 0.09],
     [860, 4600, 560, 1000, 'CREAM', 0.07], [50, 6300, 320, 1200, 'TERRA', -0.05], [900, 8300, 480, 1100, 'MUSTARD', 0.1], [200, 9500, 420, 700, 'CREAM', -0.12], [880, 10600, 520, 1000, 'TERRA', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09]],
