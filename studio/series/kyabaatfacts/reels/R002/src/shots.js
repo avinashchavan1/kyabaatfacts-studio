@@ -10,6 +10,7 @@ const { C: VC, SY, stp, pop, inn, smo, SHOT, SENT, paper, strip, head, marker, d
 const vxArrow = VOX.arrowTo;
 const CR_TAJ = 'Taj Mahal · Paul and Jill / Flickr · CC BY 2.0';
 const CR_INLAY = 'Taj Mahal marble inlay · gregor_y / Flickr · CC BY-SA 2.0';
+const CR_GARDEN = 'Gardens & main gate · Biswarup Ganguly · Commons · CC BY 3.0';
 const DOME = [[0.49, 0.0], [0.51, 0.0], [0.56, 0.11], [0.62, 0.19], [0.645, 0.3], [0.64, 0.44], [0.36, 0.44], [0.355, 0.3], [0.38, 0.19], [0.44, 0.11]];   // the dome, in photo units
 const fade = (T, t1, d = 0.3) => 1 - inn(T, t1, d);
 
@@ -157,16 +158,15 @@ function st5(c, T, B) {   // "But here's a twist. The main tomb was ready in 164
   if (T > t48) { const s = pop(T, t48, 0.3), x = X(1648); c.save(); c.fillStyle = VC.TERRA; c.beginPath(); c.arc(x, ly, 18 * Math.min(s, 1.2), 0, 6.283); c.fill(); c.restore();
     strip(c, '1648 · READY', x - 100, ly + 66, { s, font: '800 32px Montserrat', col: VC.TERRA, ink: VC.PAPER, rot: 0.03 });
     vxArrow(c, 470, y + 870, x - 10, ly - 30, inn(T, t48 + 0.15, 0.4), VC.TERRA, 6); }
-  // gardens + other buildings (cut paper) → 1653
-  const tg = B.bagh;
-  if (T > B.baaki - 0.05) { const sg = pop(T, B.baaki, 0.4); paper(c, 835, y + 690, 260, 280, VC.CREAM, { rot: 0.04, seed: 55, s: sg, lift: 1.2 });
-    c.save(); c.translate(835, y + 690); c.rotate(0.04); c.scale(sg, sg);
-    c.fillStyle = VC.SKY2; c.fillRect(-14, -120, 28, 230);                                      // water channel
-    for (let i = 0; i < 4; i++) for (const d of [-1, 1]) { const q = inn(T, tg + i * 0.1, 0.25); if (q <= 0) continue;
-      c.fillStyle = VC.GREEN; c.beginPath(); c.ellipse(d * (55 + (i % 2) * 35), -90 + i * 60, 18 * q, 30 * q, 0, 0, 6.283); c.fill(); }
-    c.restore(); }
+  // gardens + other buildings (real photo: the charbagh garden and the main gateway) → 1653
+  const tg = B.bagh, gx = 830, gy = y + 690, gw = 390;
+  const gp = print(c, 'garden', gx, gy, gw, T, B.baaki, { style: 'torn', rot: 0.04, focus: [0.5, 0.35], push: 0.08, dur: 4, s: pop(T, B.baaki, 0.4), torn: 12 });
+  strip(c, CR_GARDEN, 600, y + 396, { s: pop(T, B.baaki + 0.3), col: VC.INK, ink: VC.PAPER, font: '600 18px Montserrat', ls: '0px', rot: 0, padX: 14, padY: 6 });
+  if (gp) { const gh = gp.h;   // ring on the water channel (gardens), then on the gateway (other buildings)
+    ring(c, gx + (0.52 - 0.5) * gw, gy + (0.7 - 0.5) * gh, 46, 60, inn(T, tg, 0.4) * fade(T, B.imaratein, 0.25), VC.GREEN, 6);
+    ring(c, gx + (0.515 - 0.5) * gw, gy + (0.29 - 0.5) * gh, 52, 34, inn(T, B.imaratein + 0.05, 0.4), VC.TERRA, 6); }
   strip(c, 'GARDENS', 835, y + 505, { s: pop(T, tg), col: VC.GREEN, ink: VC.PAPER, font: '800 34px Montserrat', ls: '4px', rot: -0.03 });
-  strip(c, '+ OTHER BUILDINGS', 800, y + 870, { s: pop(T, B.imaratein), col: VC.CREAM, font: '800 28px Montserrat', ls: '3px', rot: 0.03 });
+  strip(c, '+ OTHER BUILDINGS', 800, y + 905, { s: pop(T, B.imaratein), col: VC.CREAM, font: '800 28px Montserrat', ls: '3px', rot: 0.03 });
   // +5 years
   const t5 = B.paanch;
   if (T > t5 - 0.05) { const x48 = X(1648), x53 = X(1653), q = inn(T, t5, 0.4);
@@ -192,7 +192,7 @@ function st7(c, T, B) { VOX.endCard(c, T, SY(7), B.st[7]); }   // end card: Bean
 const STATIONS = [st0, st1, st2, st3, st4, st5, st6, st7];
 
 const SHOTS = VOX.reel({
-  photos: { taj: 'proof_taj.jpg', inlay: 'proof_inlay.jpg' },
+  photos: { taj: 'proof_taj.jpg', inlay: 'proof_inlay.jpg', garden: 'proof_garden.jpg' },
   tagText: 'KYA BAAT FACTS',
   // every cue is a SPOKEN WORD (timeline words from build_voice.py)
   beats: () => { const w = VOX.word; return {
