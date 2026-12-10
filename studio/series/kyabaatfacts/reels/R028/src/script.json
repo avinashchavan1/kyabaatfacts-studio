@@ -194,12 +194,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.5s",
+  "frame": "1.5s",
   "hook": "SAMOSA BHARAT KA NAHI!",
   "stamp": "TO KAHAN KA?",
   "line": "The samosa's 1000-year journey",
   "badge": "KHAANE KA ITIHAAS",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

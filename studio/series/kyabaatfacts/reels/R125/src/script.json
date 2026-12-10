@@ -185,12 +185,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "UNGLIYAN CHATKAANA",
   "stamp": "= GATHIYA?",
   "line": "A doctor tested it on himself",
   "badge": "MYTH OR FACT?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

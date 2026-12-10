@@ -1,21 +1,61 @@
-// ===== R145 · Konark mein chumbak tha? (Myth or Fact?) — data-driven (kbAuto in series/art) =====
-const KB_SAFE = true;                                   // safe-zone layout (v2)
-const KB_MOTION = true;                                 // motion kit: living camera, whip cuts, progress bar, beat sparkles
+// ===== R145 · Konark mein chumbak tha? — VOX draft (scripts/vox_draft.py, Myth or Fact?). Refine the stations, then check with stills. =====
+const KB_SAFE = true;
+const KB_MOTION = false;
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
-const CAT = { label: "MYTH OR FACT?", col: '#FF4B3E' };
-const PHOTOS = { konark: 'proof_konark.jpg' };
-function buildScenes() { return kbAutoScenes(); }
-const VIS = {
-  1: { bg: 'ocean', hero: { emoji: '🧲', anim: 'shake' }, card: true },
-  2: { bg: 'ocean', hero: { emoji: '🧭', anim: 'shake' }, labels: [{ text: 'KAHAANI: ~52 TON CHUMBAK', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: 'COMPASS GADBAD!', at: 's2+0.3', y: 560, size: 90 } },
-  3: { bg: 'ocean', hero: { emoji: '🌊', anim: 'bob' }, labels: [{ text: 'CHUMBAK NIKAALA → MANDIR GIRA?', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: 'KAHAANIYAN BHI ALAG!', at: 's2+0.3', y: 560, size: 78 } },
-  4: { bg: 'ocean', hero: { emoji: '📜', anim: 'pulse' }, stamp: { text: 'KOI RECORD NAHI!', at: 0.8, y: 560, size: 100 }, kya: 's2' },
-  5: { bg: 'ocean', hero: { emoji: '⚖️', anim: 'bob' }, labels: [{ text: '52 TON? 53 TON?', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: 'KINVADANTI KI NISHAANI', at: 's2+0.3', y: 560, size: 70 } },
-  6: { bg: 'ocean', proof: { key: 'konark', at: 0.3, len: 's2+1', label: 'ASLI · KONARK SURYA MANDIR', credit: 'Subhrajyoti07 · Wikimedia · CC BY-SA 4.0', focus: [0.55, 0.58], zoom: 1.4, notes: [{ x: 0.6, y: 0.6, r: 0.12, at: 1.2, shape: 'box', text: 'PATTHAR KI NAKKASHI', tx: 0.5, ty: 0.14 }] },
-       hero: { emoji: '🛞', anim: 'bob' }, stamp: { text: 'ASLI JAADU: PATTHAR KI KALA!', at: 's2+1', y: 560, size: 60 } },
-  7: { cta: true },
-};
-const SHOTS = kbAuto(VIS);
+const { C: VC, SY, stp, pop, inn, SENT, paper, strip, head, marker, doodle, ring, tape, credit, glyph, print } = VOX;
+
+function st0(c, T, B) {   // A giant magnet on top of the Konark temple, pulling ships to the shore? It's a famous story. But is it true?
+  const y = SY(0), t0 = B.st[0], cue = k => SENT(1, Math.min(k, 2));
+  head(c, "KONARK MEIN", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  strip(c, "VISHAAL CHUMBAK?", 540, y + 560, { s: pop(T, cue(2) + 0.2), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: -0.03 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 40, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "A giant magnet on top of the Konark temple, pulling ships to the shore?".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st1(c, T, B) {   // The legend says a huge lodestone, around 52 tons, sat at the top, holding the temple together and confusing sh
+  const y = SY(1), t0 = B.st[1], cue = k => SENT(2, Math.min(k, 2));
+  head(c, "THE LEGEND SAYS", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "52", 540, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+}
+function st2(c, T, B) {   // Then, the story goes, sailors removed the magnet, and the temple fell. But even the stories disagree: some bla
+  const y = SY(2), t0 = B.st[2], cue = k => SENT(3, Math.min(k, 2));
+  head(c, "THEN THE STORY", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 42, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "But even the stories disagree: some blame Portuguese sailors, others different voyagers.".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st3(c, T, B) {   // The truth: no historical record of such a magnet has ever been found! Kya baat hai!
+  const y = SY(3), t0 = B.st[3], cue = k => SENT(4, Math.min(k, 2));
+  head(c, "THE TRUTH NO", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 43, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "The truth: no historical record of such a magnet has ever been found!".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+  VOX.buddy(c, 860, y + 1120, 0.8, T, { pose: 'cheer', at: cue(2), out: B.st[4] - 0.3, look: [540, y + 600], seed: 3 });
+}
+function st4(c, T, B) {   // Even the weight changes from telling to telling, 52 tons or 53. That's usually a sign of a legend, not a recor
+  const y = SY(4), t0 = B.st[4], cue = k => SENT(5, Math.min(k, 2));
+  head(c, "EVEN THE WEIGHT", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "52", 310, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  glyph(c, "53", 770, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(2) + 0.3), rot: 0.04 });
+}
+function st5(c, T, B) {   // So the Konark magnet is a great story... but no proof! The temple's real magic is its stone art.
+  const y = SY(5), t0 = B.st[5], cue = k => SENT(6, Math.min(k, 2));
+  head(c, "SO THE KONARK", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  const pr = print(c, 'konark', 540, y + 930, 560, T, cue(1) + 0.4, { rot: 0.03, push: 0.12, s: pop(T, cue(1) + 0.4, 0.4), cap: "Subhrajyoti07 / Wikimedia Commons" });
+  if (pr) ring(c, 540, y + 930, 150, 90, inn(T, cue(2) + 0.3, 0.5), VC.TERRA, 8);
+}
+function st6(c, T, B) { VOX.endCard(c, T, SY(6), B.st[6]); }
+
+const STATIONS = [st0, st1, st2, st3, st4, st5, st6];
+
+const SHOTS = VOX.reel({
+  photos: {"konark": "proof_konark.jpg"},
+  tagText: "KYA BAAT FACTS",
+  theme: "MYT",
+  hook: { tear: true, kicker: "KONARK MEIN", claim: ["VISHAAL CHUMBAK?"] },
+  loop: true,
+  stations: STATIONS,
+  focus: (B, add) => B.st.forEach((t, i) => { add(t, 540, i, 960, 1.0); add(t + 1.2, 540, i, 940, 1.04); }),
+  punches: B => [], sounds: B => [],
+  blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [60, 2600, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09], [860, 4600, 560, 1000, 'TERRA', 0.07], [60, 6300, 320, 1200, 'SKY', -0.05], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09], [880, 14300, 480, 1000, 'CREAM', 0.08]],
+  near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [1150, 5200, 260, 560, 'MUSTARD', 0.18], [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-80, 12000, 300, 600, 'TERRA', 0.16]],
+  cover: c => VOX.coverCard(c, { claim: ["Konark", "mein"], sub: "VISHAAL CHUMBAK?", bean: 'point' }),
+});
+function buildScenes() { return VOX.load(); }

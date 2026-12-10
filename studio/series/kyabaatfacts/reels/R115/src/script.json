@@ -17,12 +17,13 @@
  "category": "Desh Ke Ajoobe",
  "layout": "safe_v2",
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "TAIRTA HUA",
   "stamp": "NATIONAL PARK!",
   "line": "Loktak Lake, Manipur",
   "badge": "DESH KE AJOOBE",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

@@ -194,12 +194,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "ACHANAK EVEREST PAR?",
   "stamp": "SIRF 2-3 MINUTE KA HOSH!",
   "line": "What science says",
   "badge": "AGAR AISA HO TOH?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

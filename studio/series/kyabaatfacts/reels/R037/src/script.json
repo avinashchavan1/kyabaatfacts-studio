@@ -194,12 +194,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "HOWRAH BRIDGE",
   "stamp": "EK BHI NUT-BOLT NAHI!",
   "line": "No nuts, no bolts, only rivets",
   "badge": "DESH KE AJOOBE",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

@@ -201,12 +201,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "DIMAAG: 2% VAZAN",
   "stamp": "20% ENERGY!",
   "line": "Your brain eats 20% of your energy",
   "badge": "DIMAAG KA KHEL",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

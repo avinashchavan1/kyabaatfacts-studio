@@ -173,12 +173,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "SABSE THANDI JAGAH?",
   "stamp": "−89.2°C!",
   "line": "The coldest temperature on Earth",
   "badge": "DUNIYA KE RECORD",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

@@ -184,12 +184,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "BARF KYUN TAIRTI HAI?",
   "stamp": "PAANI ULTA HAI!",
   "line": "Why ice floats on water",
   "badge": "AISA KYUN?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

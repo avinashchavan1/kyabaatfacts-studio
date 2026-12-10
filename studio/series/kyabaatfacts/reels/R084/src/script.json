@@ -176,12 +176,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "GULAB JAMUN MEIN...",
   "stamp": "NA GULAB, NA JAMUN!",
   "line": "Where gulab jamun got its name",
   "badge": "KHAANE KA ITIHAAS",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

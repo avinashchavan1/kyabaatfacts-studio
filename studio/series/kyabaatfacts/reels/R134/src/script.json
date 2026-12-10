@@ -186,12 +186,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "100 RUPAYE KE NOTE PE",
   "stamp": "YEH KAHAN HAI?",
   "line": "Rani ki Vav, Patan",
   "badge": "DESH KE AJOOBE",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

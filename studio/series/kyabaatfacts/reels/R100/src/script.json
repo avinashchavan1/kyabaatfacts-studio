@@ -185,12 +185,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "RASHTRAPATI BHAVAN SE CHHOTA",
   "stamp": "EK POORA DESH!",
   "line": "The world's smallest country",
   "badge": "AJEEB DUNIYA",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

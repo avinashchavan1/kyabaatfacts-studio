@@ -208,12 +208,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "BLACK HOLE MEIN GIRE?",
   "stamp": "NOODLE BAN JAOGE!",
   "line": "What physicists and NASA say",
   "badge": "AGAR AISA HO TOH?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

@@ -1,28 +1,69 @@
-// ===== R163 · Chheenk kyun aati hai? (Sharir Ka Sach) — data-driven (kbAuto in series/art) =====
-const KB_SAFE = true;                                   // safe-zone layout (v2)
-const KB_MOTION = true;                                 // motion kit: living camera, whip cuts, progress bar, beat sparkles
+// ===== R163 · Chheenk kyun aati hai? — VOX draft (scripts/vox_draft.py, Sharir Ka Sach). Refine the stations, then check with stills. =====
+const KB_SAFE = true;
+const KB_MOTION = false;
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
-const CAT = { label: "SHARIR KA SACH", col: '#D6336C' };
-const PHOTOS = { pollen: 'proof_pollen.jpg' };
-function buildScenes() { return kbAutoScenes(); }
-const VIS = {
-  1: { bg: 'sky', hero: { emoji: '🤧', anim: 'shake' }, hero2: { emoji: '💂', at: 's2', anim: 'bob' }, card: true },
-  2: { bg: 'sky', proof: { key: 'pollen', at: 0.3, len: 's2+0.3', label: 'ASLI · PARAAG KE DAANE (MICROSCOPE)', credit: 'Dartmouth College Electron Microscope Fa · Wikimedia · Public domain', focus: [0.5, 0.32], zoom: 1.5, notes: [{ x: 0.5, y: 0.31, r: 0.13, at: 1.3, text: 'KAANTEDAAR PARAAG!', tx: 0.5, ty: 0.7 }] },
-       hero: { emoji: '👃', anim: 'pulse' }, stamp: { text: 'ALARM → DIMAAG!', at: 's2+0.3', y: 560, size: 84 } },
-  3: { bg: 'sky', hero: { emoji: '🫁', anim: 'pulse' }, hero2: { emoji: '💨', at: 's2', anim: 'shake' },
-       labels: [{ text: 'LAMBI SAANS ANDAR!', at: 0.2, until: 's2', fill: KB.Y }],
-       stamp: { text: 'DHAMAAKA! BAHAR!', at: 's2+0.4', y: 560, size: 90 } },
-  4: { bg: 'night', hero: { emoji: '😣', anim: 'shake' }, hero2: { emoji: '😴', at: 's2', anim: 'bob' },
-       labels: [{ text: 'AANKHEN APNE-AAP BAND', at: 0.2, until: 's2', fill: KB.Y }],
-       stamp: { text: 'NEEND MEIN CHHEENK NAHI!', at: 's2+0.3', y: 560, size: 70 }, kya: 's3' },
-  5: { bg: 'sky', hero: { emoji: '☀️', anim: 'spin' }, hero2: { emoji: '🤧', at: 's2', anim: 'shake' },
-       labels: [{ text: 'PHOTIC SNEEZE REFLEX', at: 0.2, until: 's2', fill: KB.Y }],
-       big: { text: '~10-35% LOG', at: 's2+0.2', y: 640, size: 100, col: KB.W, stroke: 14 } },
-  6: { bg: 'sky', hero: { emoji: '💦', anim: 'shake' }, hero2: { emoji: '💪', at: 's2+1.5', anim: 'bob' },
-       counter: { from: 0, to: 40000, unit: 'BOONDEN', at: 0.6, until: 's2', y: 640, size: 96, col: KB.W },
-       stamp: { text: '~8 METRE TAK!', at: 's2+0.3', y: 560, size: 100 } },
-  7: { bg: 'sky', hero: { emoji: '💂', anim: 'bob' }, labels: [{ text: 'AGLI BAAR CHHEENK...', at: 0.2, until: 's2' }],
-       stamp: { text: 'GUARD DUTY PAR! KOHNI READY!', at: 's2+0.3', size: 60 } },
-  8: { cta: true },
-};
-const SHOTS = kbAuto(VIS);
+const { C: VC, SY, stp, pop, inn, SENT, paper, strip, head, marker, doodle, ring, tape, credit, glyph, print } = VOX;
+
+function st0(c, T, B) {   // A sneeze is your nose's security guard! And it can't work while you sleep!
+  const y = SY(0), t0 = B.st[0], cue = k => SENT(1, Math.min(k, 2));
+  head(c, "CHHEENK = NAAK KA", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  strip(c, "SECURITY GUARD!", 540, y + 560, { s: pop(T, cue(2) + 0.2), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: -0.03 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 40, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "A sneeze is your nose's security guard!".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st1(c, T, B) {   // When dust, pollen or pepper irritates the inside of your nose, a nerve sends an alarm to your brainstem.
+  const y = SY(1), t0 = B.st[1], cue = k => SENT(2, Math.min(k, 2));
+  head(c, "WHEN DUST POLLEN", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  const pr = print(c, 'pollen', 540, y + 930, 560, T, cue(1) + 0.4, { rot: 0.03, push: 0.12, s: pop(T, cue(1) + 0.4, 0.4), cap: "Dartmouth College Electron Microscope Fa / Wikimedia Commons" });
+  if (pr) ring(c, 540, y + 930, 150, 90, inn(T, cue(2) + 0.3, 0.5), VC.TERRA, 8);
+}
+function st2(c, T, B) {   // The brain orders: take a big breath in! Then your chest and belly muscles squeeze hard, and air bursts out thr
+  const y = SY(2), t0 = B.st[2], cue = k => SENT(3, Math.min(k, 2));
+  head(c, "THE BRAIN ORDERS", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 42, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "Then your chest and belly muscles squeeze hard, and air bursts out through the nose and mo".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st3(c, T, B) {   // Your eyelids shut by reflex during a sneeze. And in deep sleep you can't sneeze at all, because the body's ref
+  const y = SY(3), t0 = B.st[3], cue = k => SENT(4, Math.min(k, 3));
+  head(c, "YOUR EYELIDS SHUT", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 43, s: pop(T, cue(3) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(3) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "And in deep sleep you can't sneeze at all, because the body's reflex signals are switched ".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+  VOX.buddy(c, 860, y + 1120, 0.8, T, { pose: 'cheer', at: cue(3), out: B.st[4] - 0.3, look: [540, y + 600], seed: 3 });
+}
+function st4(c, T, B) {   // Some people sneeze when they step into bright sunlight! It's called the photic sneeze reflex. Estimates range 
+  const y = SY(4), t0 = B.st[4], cue = k => SENT(5, Math.min(k, 2));
+  head(c, "SOME PEOPLE SNEEZE", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "10", 310, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  glyph(c, "35", 770, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(2) + 0.3), rot: 0.04 });
+  strip(c, "PERCENT", 770, y + 1050, { s: pop(T, cue(2) + 0.5), col: VC.SKY, font: '800 36px Montserrat', ls: '4px', rot: 0.02 });
+}
+function st5(c, T, B) {   // One sneeze can release around 40,000 droplets, and a 2020 study filmed sneeze clouds travelling up to about 8 
+  const y = SY(5), t0 = B.st[5], cue = k => SENT(6, Math.min(k, 2));
+  head(c, "ONE SNEEZE CAN", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "40,000", 310, y + 900, 140, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  glyph(c, "2020", 770, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(2) + 0.3), rot: 0.04 });
+}
+function st6(c, T, B) {   // So next time you sneeze... your security guard is on duty! Just keep your elbow ready!
+  const y = SY(6), t0 = B.st[6], cue = k => SENT(7, Math.min(k, 2));
+  head(c, "SO NEXT TIME", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 46, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "So next time you sneeze… your security guard is on duty!".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st7(c, T, B) { VOX.endCard(c, T, SY(7), B.st[7]); }
+
+const STATIONS = [st0, st1, st2, st3, st4, st5, st6, st7];
+
+const SHOTS = VOX.reel({
+  photos: {"pollen": "proof_pollen.jpg"},
+  tagText: "KYA BAAT FACTS",
+  theme: "BODY",
+  hook: { tear: true, kicker: "CHHEENK = NAAK KA", claim: ["SECURITY GUARD!"] },
+  loop: true,
+  stations: STATIONS,
+  focus: (B, add) => B.st.forEach((t, i) => { add(t, 540, i, 960, 1.0); add(t + 1.2, 540, i, 940, 1.04); }),
+  punches: B => [], sounds: B => [],
+  blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [60, 2600, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09], [860, 4600, 560, 1000, 'TERRA', 0.07], [60, 6300, 320, 1200, 'SKY', -0.05], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09], [880, 14300, 480, 1000, 'CREAM', 0.08]],
+  near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [1150, 5200, 260, 560, 'MUSTARD', 0.18], [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-80, 12000, 300, 600, 'TERRA', 0.16]],
+  cover: c => VOX.coverCard(c, { claim: ["Chheenk", "kyun"], sub: "SECURITY GUARD!", bean: 'point' }),
+});
+function buildScenes() { return VOX.load(); }

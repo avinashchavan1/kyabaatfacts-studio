@@ -217,12 +217,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "SEAHORSE MEIN",
   "stamp": "PAPA PREGNANT!",
   "line": "Dad carries the babies",
   "badge": "SAMUNDAR KE RAAZ",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

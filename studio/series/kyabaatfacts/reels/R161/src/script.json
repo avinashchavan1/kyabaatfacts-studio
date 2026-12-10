@@ -206,12 +206,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "LOHA THANDA NAHI,",
   "stamp": "BAS THANDA LAGTA HAI!",
   "line": "Metal vs wood: why?",
   "badge": "AISA KYUN?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

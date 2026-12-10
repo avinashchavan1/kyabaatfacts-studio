@@ -186,12 +186,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "NADI KE BEECH",
   "stamp": "POORA EK ZILA!",
   "line": "Majuli, Assam",
   "badge": "DESH KE AJOOBE",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

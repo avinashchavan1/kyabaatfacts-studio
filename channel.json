@@ -356,10 +356,25 @@
     ]
   },
   "vox_categories": [
+    "SCI",
     "HIS",
+    "ANI",
+    "SPC",
+    "WON",
+    "MYT",
+    "FOOD",
     "MON",
     "WRD",
+    "WHATIF",
+    "WHY",
+    "BODY",
+    "TECH",
+    "REC",
     "INV",
+    "ODD",
+    "MIND",
+    "SEA",
+    "NUM",
     "FIRST"
   ]
 }

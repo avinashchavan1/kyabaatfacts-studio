@@ -192,12 +192,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "DUNIYA KI SABSE UNCHI",
   "stamp": "182 METER!",
   "line": "The world's tallest statue",
   "badge": "DUNIYA KE RECORD",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

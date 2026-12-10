@@ -1,23 +1,63 @@
-// ===== R176 · Agar tumhe achanak Everest ki choti par pahuncha diya jaaye toh? (Agar Aisa Ho Toh?) — data-driven (kbAuto in series/art) =====
-const KB_SAFE = true;                                   // safe-zone layout (v2)
-const KB_MOTION = true;                                 // motion kit: living camera, whip cuts, progress bar, beat sparkles
+// ===== R176 · Agar tumhe achanak Everest ki choti par pahuncha diya jaaye toh? — VOX draft (scripts/vox_draft.py, Agar Aisa Ho Toh?). Refine the stations, then check with stills. =====
+const KB_SAFE = true;
+const KB_MOTION = false;
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
-const CAT = { label: "AGAR AISA HO TOH?", col: '#E65100' };
-const PHOTOS = { everest: 'proof_everest.jpg' };
-function buildScenes() { return kbAutoScenes(); }
-const VIS = {
-  1: { bg: 'sky', hero: { emoji: '🏔️', anim: 'bob' }, hero2: { emoji: '⏱️', at: 's2', anim: 'shake' }, card: true },
-  2: { bg: 'sky', proof: { key: 'everest', at: 0.3, len: 's2+1.0', label: 'ASLI · MOUNT EVEREST', credit: 'Fabien1309 · Wikimedia · Public domain', focus: [0.49, 0.3], zoom: 1.5, notes: [{ x: 0.49, y: 0.16, r: 0.08, at: 1.2, text: 'YE HAI CHOTI · 8,849 m', tx: 0.42, ty: 0.75 }] },
-       hero: { emoji: '🫁', anim: 'pulse' }, stamp: { text: 'OXYGEN DABAAV < 1/3!', at: 's2+1.1', y: 560, size: 76 } },
-  3: { bg: 'night', hero: { emoji: '🧠', anim: 'pulse' }, labels: [{ text: 'TIME OF USEFUL CONSCIOUSNESS', at: 0.2, until: 's2', fill: KB.W, size: 46 }],
-       big: { text: '~2.5 - 3 MINUTE!', at: 's2+0.2', y: 725, size: 84, col: KB.Y, stroke: 12 },
-       stamp: { text: 'BAS ITNA HOSH!', at: 's2+1.4', y: 500, size: 72 }, kya: 's3' },
-  4: { bg: 'sky', hero: { emoji: '😵‍💫', anim: 'shake' }, hero2: { emoji: '🧗', at: 's2', anim: 'bob' }, labels: [{ text: 'ULJHAN... PHIR BEHOSHI', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: 'HAFTON KI ACCLIMATIZATION', at: 's2+0.3', y: 560, size: 64 } },
-  5: { bg: 'night', hero: { emoji: '☠️', anim: 'pulse' }, hero2: { emoji: '🫁', at: 's2', anim: 'pulse' }, labels: [{ text: '8,000 m KE UPAR', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: 'DEATH ZONE!', at: 's2', y: 560, size: 100 } },
-  6: { bg: 'sky', hero: { emoji: '🏔️', anim: 'bob' }, hero2: { emoji: '🐢', at: 's2', anim: 'bob' }, labels: [{ text: 'ACHANAK NAHI...', at: 0.2, until: 's2' }],
-       stamp: { text: 'DHEERE-DHEERE PAHUNCHO!', at: 's2+0.3', size: 74 } },
-  7: { cta: true },
-};
-const SHOTS = kbAuto(VIS);
+const { C: VC, SY, stp, pop, inn, SENT, paper, strip, head, marker, doodle, ring, tape, credit, glyph, print } = VOX;
+
+function st0(c, T, B) {   // If you were suddenly dropped on top of Everest, your brain would have only about 2 to 3 minutes of clear think
+  const y = SY(0), t0 = B.st[0], cue = k => SENT(1, Math.min(k, 2));
+  head(c, "ACHANAK EVEREST PAR?", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  strip(c, "SIRF 2-3 MINUTE KA HOSH!", 540, y + 560, { s: pop(T, cue(2) + 0.2), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: -0.03 });
+  glyph(c, "2", 310, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  glyph(c, "3", 770, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(2) + 0.3), rot: 0.04 });
+  strip(c, "MINUTES", 770, y + 1050, { s: pop(T, cue(2) + 0.5), col: VC.SKY, font: '800 36px Montserrat', ls: '4px', rot: 0.02 });
+}
+function st1(c, T, B) {   // Everest is 8,849 metres high. Up there the air is so thin that the oxygen pressure is less than a third of wha
+  const y = SY(1), t0 = B.st[1], cue = k => SENT(2, Math.min(k, 2));
+  head(c, "EVEREST IS 8849", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  const pr = print(c, 'everest', 540, y + 930, 560, T, cue(1) + 0.4, { rot: 0.03, push: 0.12, s: pop(T, cue(1) + 0.4, 0.4), cap: "Fabien1309 / Wikimedia Commons" });
+  if (pr) ring(c, 540, y + 930, 150, 90, inn(T, cue(2) + 0.3, 0.5), VC.TERRA, 8);
+}
+function st2(c, T, B) {   // Aviation medicine tables say that at about this height, a person who arrives without getting used to it has on
+  const y = SY(2), t0 = B.st[2], cue = k => SENT(3, Math.min(k, 3));
+  head(c, "AVIATION MEDICINE TABLES", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 42, s: pop(T, cue(3) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(3) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "Aviation medicine tables say that at about this height, a person who arrives without getti".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+  VOX.buddy(c, 860, y + 1120, 0.8, T, { pose: 'cheer', at: cue(3), out: B.st[3] - 0.3, look: [540, y + 600], seed: 2 });
+}
+function st3(c, T, B) {   // After that comes confusion, and then you can pass out. So how do climbers make it? Slowly, over weeks! The bod
+  const y = SY(3), t0 = B.st[3], cue = k => SENT(4, Math.min(k, 2));
+  head(c, "AFTER THAT COMES", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 43, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "The body makes more red blood cells and the heart beats faster.".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st4(c, T, B) {   // Even then, above 8,000 metres is the Death Zone: stay too long without bottled oxygen and the body starts shut
+  const y = SY(4), t0 = B.st[4], cue = k => SENT(5, Math.min(k, 2));
+  head(c, "EVEN THEN ABOVE", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "8,000", 540, y + 900, 140, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  strip(c, "METRES", 540, y + 1050, { s: pop(T, cue(1) + 0.5), col: VC.TERRA, font: '800 36px Montserrat', ls: '4px', rot: 0.02 });
+}
+function st5(c, T, B) {   // So don't reach Everest's top suddenly... climb it slowly, over weeks!
+  const y = SY(5), t0 = B.st[5], cue = k => SENT(6, Math.min(k, 2));
+  head(c, "SO DON'T REACH", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 45, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "So don't reach Everest's top suddenly… climb it slowly, over weeks!".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st6(c, T, B) { VOX.endCard(c, T, SY(6), B.st[6]); }
+
+const STATIONS = [st0, st1, st2, st3, st4, st5, st6];
+
+const SHOTS = VOX.reel({
+  photos: {"everest": "proof_everest.jpg"},
+  tagText: "KYA BAAT FACTS",
+  theme: "WHATIF",
+  hook: { tear: true, kicker: "ACHANAK EVEREST PAR?", claim: ["SIRF 2-3 MINUTE KA HOS"] },
+  loop: true,
+  stations: STATIONS,
+  focus: (B, add) => B.st.forEach((t, i) => { add(t, 540, i, 960, 1.0); add(t + 1.2, 540, i, 940, 1.04); }),
+  punches: B => [], sounds: B => [],
+  blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [60, 2600, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09], [860, 4600, 560, 1000, 'TERRA', 0.07], [60, 6300, 320, 1200, 'SKY', -0.05], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09], [880, 14300, 480, 1000, 'CREAM', 0.08]],
+  near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [1150, 5200, 260, 560, 'MUSTARD', 0.18], [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-80, 12000, 300, 600, 'TERRA', 0.16]],
+  cover: c => VOX.coverCard(c, { claim: ["Agar", "tumhe"], sub: "SIRF 2-3 MINUTE KA HOS", bean: 'point' }),
+});
+function buildScenes() { return VOX.load(); }

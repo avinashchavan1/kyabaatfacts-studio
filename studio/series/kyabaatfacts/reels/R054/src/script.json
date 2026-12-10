@@ -181,12 +181,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "8 ARAB LOG, EK JUMP!",
   "stamp": "DHARTI HILEGI?",
   "line": "What if everyone jumped at once",
   "badge": "AGAR AISA HO TOH?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

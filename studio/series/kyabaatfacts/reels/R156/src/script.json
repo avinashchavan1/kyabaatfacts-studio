@@ -208,12 +208,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "MARS PAR WAZAN?",
   "stamp": "SIRF 38%!",
   "line": "60 kg becomes ~23",
   "badge": "AGAR AISA HO TOH?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

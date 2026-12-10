@@ -195,12 +195,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "SIRF 23 LOG",
   "stamp": "50% SAME BIRTHDAY!",
   "line": "The birthday paradox",
   "badge": "NUMBERS KA JAADU",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

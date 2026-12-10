@@ -185,12 +185,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "HAWAI JAHAZ SAFED KYUN?",
   "stamp": "SMART REASONS!",
   "line": "Why most planes are white",
   "badge": "AISA KYUN?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

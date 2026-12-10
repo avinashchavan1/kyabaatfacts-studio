@@ -183,12 +183,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "EINSTEIN KE BINA GPS?",
   "stamp": "ROZ 10 KM GALAT!",
   "line": "Why GPS needs relativity",
   "badge": "TECH KA JAADU",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

@@ -188,12 +188,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "SATURN PAANI MEIN",
   "stamp": "TAIR SAKTA HAI!",
   "line": "Lighter than water?",
   "badge": "ANTRIKSH",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

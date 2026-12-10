@@ -199,12 +199,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "NIGHT MODE = EK PHOTO?",
   "stamp": "NAHI, KAI PHOTOS!",
   "line": "How phones shoot in the dark",
   "badge": "TECH KA JAADU",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

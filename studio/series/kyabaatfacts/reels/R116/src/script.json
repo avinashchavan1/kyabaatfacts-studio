@@ -183,12 +183,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "SHAVE SE BAAL",
   "stamp": "GHANE? MYTH!",
   "line": "What science found in 1928",
   "badge": "MYTH OR FACT?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

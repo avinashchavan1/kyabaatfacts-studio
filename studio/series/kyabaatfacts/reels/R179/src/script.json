@@ -211,12 +211,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "CHAAND HAR SAAL",
   "stamp": "3.8 CM DOOR!",
   "line": "Measured with lasers",
   "badge": "ANTRIKSH",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

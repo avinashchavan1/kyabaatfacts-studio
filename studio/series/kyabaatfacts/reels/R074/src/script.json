@@ -184,12 +184,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "GAADI KHUD UPAR CHADHE?",
   "stamp": "SACH KUCH AUR HAI!",
   "line": "The truth about Magnetic Hill",
   "badge": "DESH KE AJOOBE",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

@@ -190,12 +190,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "42 BAAR MODO",
   "stamp": "CHAAND TAK!",
   "line": "Fold paper 42 times to reach the Moon",
   "badge": "NUMBERS KA JAADU",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

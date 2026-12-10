@@ -184,12 +184,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "SIRF 5 SENSES?",
   "stamp": "NAHI! 33 TAK!",
   "line": "Your hidden senses",
   "badge": "MYTH OR FACT?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

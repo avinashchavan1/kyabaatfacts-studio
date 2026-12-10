@@ -200,12 +200,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "GAAJAR = NIGHT VISION?",
   "stamp": "MYTH!",
   "line": "The WWII radar story",
   "badge": "MYTH OR FACT?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

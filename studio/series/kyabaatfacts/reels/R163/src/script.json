@@ -208,12 +208,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "CHHEENK = NAAK KA",
   "stamp": "SECURITY GUARD!",
   "line": "Why do we sneeze?",
   "badge": "SHARIR KA SACH",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

@@ -232,12 +232,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "TICK TEST NAHI HAI!",
   "stamp": "JAANCH PEHLE SHURU!",
   "line": "How 'I'm not a robot' works",
   "badge": "TECH KA JAADU",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

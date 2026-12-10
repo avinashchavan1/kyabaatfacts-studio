@@ -232,12 +232,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "CORAL PAUDHA NAHI,",
   "stamp": "JAANWAR HAI!",
   "line": "Jellyfish ka rishtedaar",
   "badge": "SAMUNDAR KE RAAZ",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

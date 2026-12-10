@@ -183,12 +183,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "SUGAR CUBE JITNA",
   "stamp": "= 1 ARAB TON!",
   "line": "Neutron stars, explained",
   "badge": "ANTRIKSH",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

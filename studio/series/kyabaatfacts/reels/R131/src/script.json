@@ -185,12 +185,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "CHEWING GUM",
   "stamp": "7 SAAL PET MEIN? MYTH!",
   "line": "What really happens",
   "badge": "MYTH OR FACT?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

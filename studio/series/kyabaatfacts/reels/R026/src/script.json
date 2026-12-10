@@ -203,12 +203,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.5s",
+  "frame": "1.5s",
   "hook": "20 SECOND JALDI GAYI",
   "stamp": "AUR MAAFI!",
   "line": "Japan's train apology",
   "badge": "AJEEB DUNIYA",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

@@ -192,12 +192,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "PATTHAR KI GHADI",
   "stamp": "2 SECOND TAK SAHI!",
   "line": "Jantar Mantar, Jaipur",
   "badge": "DESH KE AJOOBE",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

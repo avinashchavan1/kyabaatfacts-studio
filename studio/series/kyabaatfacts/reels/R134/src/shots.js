@@ -1,32 +1,60 @@
-// ===== R134 · Rani ki Vav: Rs 100 ke note wali baori (Desh Ke Ajoobe) — data-driven (kbAuto in series/art) =====
-const KB_SAFE = true;                                   // safe-zone layout (v2)
-const KB_MOTION = true;                                 // motion kit: living camera, whip cuts, progress bar, beat sparkles
+// ===== R134 · Rani ki Vav: Rs 100 ke note wali baori — VOX draft (scripts/vox_draft.py, Desh Ke Ajoobe). Refine the stations, then check with stills. =====
+const KB_SAFE = true;
+const KB_MOTION = false;
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
-const CAT = { label: "DESH KE AJOOBE", col: '#F06E28' };
-const PHOTOS = { vav: 'proof_vav.jpg' };
-function buildScenes() { return kbAutoScenes(); }
-function r134Note(c, u, t, at = 0.05, y = 980) {
-  const q = backOut(map(u, at, at + 0.45)); if (q <= 0) return;
-  c.save(); c.translate(540, y + Math.sin(t * 2.2) * 12); c.rotate(-0.06 + Math.sin(t * 1.7) * 0.03); c.scale(q, q);
-  c.fillStyle = KB.INK; c.beginPath(); c.roundRect(-300 + 14, -150 + 18, 600, 300, 26); c.fill();
-  c.fillStyle = '#C9B6E8'; c.strokeStyle = KB.INK; c.lineWidth = 12; c.beginPath(); c.roundRect(-300, -150, 600, 300, 26); c.fill(); c.stroke();
-  c.strokeStyle = '#7E62B5'; c.lineWidth = 6; c.beginPath(); c.roundRect(-260, -112, 520, 224, 18); c.stroke();
-  c.fillStyle = '#EFE7FA'; c.beginPath(); c.arc(150, 0, 80, 0, Math.PI * 2); c.fill();
-  text(c, '100', -90, 50, { size: 150, font: 'Montserrat', weight: 900, color: KB.INK, shadow: 0 });
-  c.restore();
+const { C: VC, SY, stp, pop, inn, SENT, paper, strip, head, marker, doodle, ring, tape, credit, glyph, print } = VOX;
+
+function st0(c, T, B) {   // Take out a lavender 100-rupee note and flip it over. That's a real place, and it was buried under mud for cent
+  const y = SY(0), t0 = B.st[0], cue = k => SENT(1, Math.min(k, 2));
+  head(c, "100 RUPAYE KE NOTE PE", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  strip(c, "YEH KAHAN HAI?", 540, y + 560, { s: pop(T, cue(2) + 0.2), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: -0.03 });
+  glyph(c, "100", 540, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
 }
-const VIS = {
-  1: { bg: 'sunset', draw: (c, u, t) => r134Note(c, u, t), card: true },
-  2: { bg: 'sunset', proof: { key: 'vav', at: 0.3, len: 's2+1.5', label: 'ASLI · RANI KI VAV', credit: 'Bernard Gagnon · Wikimedia · CC BY-SA 3.0', focus: [0.5, 0.5], zoom: 1.2 },
-       hero: { emoji: '🪜', anim: 'bob' }, stamp: { text: '100 RUPAYE · 2018', at: 's2+1.5', y: 560, size: 84 } },
-  3: { bg: 'sunset', hero: { emoji: '👑', anim: 'bob' }, labels: [{ text: '11VI SADI', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: 'RANI UDAYAMATI (PARAMPARA)', at: 's2+0.3', y: 560, size: 60 } },
-  4: { bg: 'sunset', hero: { emoji: '🌊', anim: 'shake' }, labels: [{ text: 'BAADH + GAAD', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: '1940s TAK CHHUPI!', at: 's2+0.3', y: 560, size: 84 }, kya: 's3' },
-  5: { bg: 'sunset', hero: { emoji: '🔍', anim: 'bob' }, labels: [{ text: '500+ BADI MOORTIYAN', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: 'UNESCO · 2014', at: 's2+0.3', y: 560, size: 96 } },
-  6: { bg: 'sunset', hero: { emoji: '👛', anim: 'bob' }, labels: [{ text: 'BATUE KI TASVEER...', at: 0.2, until: 's2' }],
-       stamp: { text: 'KABHI MITTI MEIN THI!', at: 's2+0.3', size: 74 } },
-  7: { cta: true },
-};
-const SHOTS = kbAuto(VIS);
+function st1(c, T, B) {   // It's Rani ki Vav, the Queen's Stepwell, in Patan, Gujarat, on the banks of the Saraswati river. It appeared on
+  const y = SY(1), t0 = B.st[1], cue = k => SENT(2, Math.min(k, 2));
+  head(c, "IT'S RANI KI", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  const pr = print(c, 'vav', 540, y + 930, 560, T, cue(1) + 0.4, { rot: 0.03, push: 0.12, s: pop(T, cue(1) + 0.4, 0.4), cap: "Bernard Gagnon / Wikimedia Commons" });
+  if (pr) ring(c, 540, y + 930, 150, 90, inn(T, cue(2) + 0.3, 0.5), VC.TERRA, 8);
+}
+function st2(c, T, B) {   // It was built in the 11th century as a memorial to a king. Tradition credits Queen Udayamati with building it.
+  const y = SY(2), t0 = B.st[2], cue = k => SENT(3, Math.min(k, 2));
+  head(c, "IT WAS BUILT", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "11th", 540, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  strip(c, "CENTURY", 540, y + 1050, { s: pop(T, cue(1) + 0.5), col: VC.TERRA, font: '800 36px Montserrat', ls: '4px', rot: 0.02 });
+}
+function st3(c, T, B) {   // Later, the Saraswati flooded it and filled it with silt. It stayed hidden until excavations in the 1940s! Kya 
+  const y = SY(3), t0 = B.st[3], cue = k => SENT(4, Math.min(k, 3));
+  head(c, "LATER THE SARASWATI", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "1940", 540, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  VOX.buddy(c, 860, y + 1120, 0.8, T, { pose: 'cheer', at: cue(3), out: B.st[4] - 0.3, look: [540, y + 600], seed: 3 });
+}
+function st4(c, T, B) {   // Inside are more than 500 main sculptures, and over a thousand smaller ones. Since 2014, it's a UNESCO World He
+  const y = SY(4), t0 = B.st[4], cue = k => SENT(5, Math.min(k, 2));
+  head(c, "INSIDE ARE MORE", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "500", 310, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  glyph(c, "2014", 770, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(2) + 0.3), rot: 0.04 });
+}
+function st5(c, T, B) {   // So that picture in your wallet... was once buried under mud!
+  const y = SY(5), t0 = B.st[5], cue = k => SENT(6, Math.min(k, 2));
+  head(c, "SO THAT PICTURE", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 45, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "So that picture in your wallet… was once buried under mud!".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st6(c, T, B) { VOX.endCard(c, T, SY(6), B.st[6]); }
+
+const STATIONS = [st0, st1, st2, st3, st4, st5, st6];
+
+const SHOTS = VOX.reel({
+  photos: {"vav": "proof_vav.jpg"},
+  tagText: "KYA BAAT FACTS",
+  theme: "WON",
+  hook: { tear: true, kicker: "100 RUPAYE KE NOTE PE", claim: ["YEH KAHAN HAI?"] },
+  loop: true,
+  stations: STATIONS,
+  focus: (B, add) => B.st.forEach((t, i) => { add(t, 540, i, 960, 1.0); add(t + 1.2, 540, i, 940, 1.04); }),
+  punches: B => [], sounds: B => [],
+  blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [60, 2600, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09], [860, 4600, 560, 1000, 'TERRA', 0.07], [60, 6300, 320, 1200, 'SKY', -0.05], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09], [880, 14300, 480, 1000, 'CREAM', 0.08]],
+  near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [1150, 5200, 260, 560, 'MUSTARD', 0.18], [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-80, 12000, 300, 600, 'TERRA', 0.16]],
+  cover: c => VOX.coverCard(c, { claim: ["Rani", "ki"], sub: "YEH KAHAN HAI?", bean: 'point' }),
+});
+function buildScenes() { return VOX.load(); }

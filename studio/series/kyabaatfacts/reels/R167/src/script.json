@@ -193,12 +193,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "KAANCH BEHTA HAI?",
   "stamp": "MYTH!",
   "line": "Why old windows are thicker at the bottom",
   "badge": "SCIENCE WALA SACH",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

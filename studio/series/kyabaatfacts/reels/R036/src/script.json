@@ -204,12 +204,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "SHARK PEDON SE PURANI!",
   "stamp": "SACH MEIN!",
   "line": "Sharks are older than trees",
   "badge": "JAANWARON KI DUNIYA",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",
