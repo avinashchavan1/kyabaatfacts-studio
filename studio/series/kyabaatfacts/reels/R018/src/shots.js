@@ -8,7 +8,7 @@ const PHOTOS = { l2014: 'proof_l2014.jpg', l2019: 'proof_l2019.jpg', esb: 'proof
 const CLIPS = { towers: { dir: 'clip_towers', n: 48, fps: 12 } };
 function buildScenes() { return kbAutoScenes(); }
 // lightning flash on a spoken word (soft white flicker over the whole frame, ~0.2 s, at most one every ~0.5 s)
-function r18Flash(c, u, ats, a = 0.42) { for (const at of ats) { const d = u - at; if (d < 0 || d > 0.22) continue; const k = d < 0.05 ? 1 : d < 0.09 ? 0.35 : d < 0.13 ? 0.8 : 1 - (d - 0.13) / 0.09;
+function r18Flash(c, u, ats, a = 0.25) { for (const at of ats) { const d = u - at; if (d < 0 || d > 0.22) continue; const k = 1 - d / 0.22;   // one soft fade per word (photosensitivity: never a double flicker, ≤ ~1 per second)
   c.save(); c.globalAlpha = a * Math.max(0, k); c.fillStyle = '#FFFFFF'; c.fillRect(0, 0, W, H); c.restore(); } }
 const VIS = {
   // hook: "kehte hain bijli EK JAGAH pe DO BAAR nahi girti... BILKUL GALAT! kuch jagahon pe har saal 20 se zyada baar"
