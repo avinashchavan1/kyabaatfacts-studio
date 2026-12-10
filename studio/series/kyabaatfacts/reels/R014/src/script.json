@@ -284,6 +284,15 @@
    "license": "Public domain (PD-India)",
    "credit": "Daswant and Kesho, Razmnama, 16th c. / Wikimedia Commons",
    "shot": 5
+  },
+  {
+   "file": "src/proof_hunt.jpg",
+   "type": "image",
+   "what": "\"Akbar Hunting with Cheetahs\", folio from an Akbarnama (16th century), painted by Manohar Das",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=60902135",
+   "license": "CC0",
+   "credit": "Manohar Das / The Metropolitan Museum of Art (Wikimedia Commons)",
+   "shot": 2
   }
  ]
 }

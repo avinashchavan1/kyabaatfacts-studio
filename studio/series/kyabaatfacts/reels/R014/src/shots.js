@@ -126,8 +126,11 @@ function st0(c, T, B) {   // "Akbar ruled for almost 50 years... without reading
 function st1(c, T, B) {   // "He became emperor at 13... childhood went into hunting and fighting, not books. So instead of his eyes... he studied with his ears!"
   const y = SY(1), tq = B.to2, outA = 1 - inn(T, tq - 0.1, 0.35);
   c.save(); c.globalAlpha *= outA;
+  // the real Akbarnama folio of Akbar hunting lands on "शिकार" (hunting) — a 16th-century painting, credited on its print
+  if (T > B.shikaar) { const pr = print(c, 'hunt', 620, y + 430, 235, T, B.shikaar, { rot: 0.04, focus: [0.62, 0.72], push: 0.16, s: pop(T, B.shikaar, 0.4), cap: 'Manohar Das · The Met · CC0' });
+    if (pr) ring(c, 670, y + 545, 62, 54, inn(T, B.ladai, 0.4), VC.TERRA, 6); }   // ring the riding hunter on "लड़ाई"
   // the "13" and the turban fly off on "...gaya," (the childhood list takes over; clears the space for the eye and ear)
-  const go = inn(T, B.gaya2, 0.3);
+  const go = inn(T, B.shikaar - 0.15, 0.3);   // they make room for the real Akbarnama painting on "शिकार"
   if (go < 1) { c.save(); c.globalAlpha *= 1 - go; c.translate(0, -go * 120);
     glyph(c, '13', 320, y + 560, 300, VC.MUSTARD, { font: 'Playfair', weight: 800, s: pop(T, B.terah, 0.35), rot: -0.05 });
     r14Turban(c, 760, y + 600, 0.62, T, pop(T, B.badshah, 0.4)); c.restore(); }
@@ -301,7 +304,7 @@ function st7(c, T, B) { VOX.endCard(c, T, SY(7), B.st[7]); }   // end card: Bean
 const STATIONS = [st0, st1, st2, st3, st4, st5, st6, st7];
 
 const SHOTS = VOX.reel({
-  photos: { razm: 'proof_razmnama.jpg' },
+  photos: { razm: 'proof_razmnama.jpg', hunt: 'proof_hunt.jpg' },
   tagText: 'KYA BAAT FACTS',
   // every cue is a SPOKEN WORD (timeline words from build_voice.py): the art lands when Bunty says it
   beats: () => { const w = VOX.word; return {
