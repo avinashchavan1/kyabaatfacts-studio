@@ -259,6 +259,22 @@
    "license": "CC BY 2.0",
    "credit": "Andrew The Professor / Flickr",
    "shot": 4
+  },
+  {
+   "file": "src/proof_gray.jpg",
+   "what": "Gray's Anatomy (1918) plate 391: the diaphragm seen from below, legend removed",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=607814",
+   "license": "Public domain",
+   "credit": "Henry Vandyke Carter / Wikimedia Commons",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_steth.jpg",
+   "what": "A doctor's stethoscope (no people) (cropped above the engraved chest piece)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=4540865",
+   "license": "CC BY-SA 3.0",
+   "credit": "Stethoscopes / Wikimedia Commons",
+   "shot": 6
   }
  ]
 }
