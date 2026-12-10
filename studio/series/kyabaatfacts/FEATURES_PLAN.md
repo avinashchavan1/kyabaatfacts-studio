@@ -14,10 +14,10 @@ Published reels are frozen (PLAYBOOK 45) — never touched.
 - [ ] PLAYBOOK + skill note; template sync.
 
 ## 2. Photo finder in the app
-- [ ] Backend: `scripts/photo_suggest.py <ID>` searches Commons/NASA per shot (query from the shot's English line + claims),
+- [x] Backend: `scripts/photo_suggest.py <ID>` searches Commons/NASA per shot (query from the shot's English line + claims),
       filters licences, stores candidates in a new `photo_candidates` table (migration), with thumb URL, licence, author, source.
-- [ ] App: "Photos" tab on the reel page: candidates per shot with licence/credit; owner taps Approve / Skip.
-- [ ] Approved candidates are installed by `scripts/photo_apply.py <ID>` (photo_add for kbAuto, print slot for Vox) on the next session.
+- [x] App: "Photos" tab on the reel page: candidates per shot with licence/credit; owner taps Approve / Skip.
+- [x] Approved candidates are installed by `scripts/photo_apply.py <ID>` (photo_add for kbAuto, print slot for Vox) on the next session.
 - [ ] Template sync; app deploy (Netlify credits — see below).
 
 ## 3. Performance → ideas
@@ -28,3 +28,5 @@ Published reels are frozen (PLAYBOOK 45) — never touched.
 - [ ] Template sync; deploy.
 
 Note: app deploys go to Netlify (kyabaatfacts.netlify.app); that account ran out of build credits on 7 Dec — check before deploying.
+
+Deploy status (10 Dec 2026): app builds; Netlify refuses new deploys (account credits exhausted). Template has both features (PR #93).
