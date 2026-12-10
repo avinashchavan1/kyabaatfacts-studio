@@ -305,6 +305,42 @@
    "license": "CC BY-SA 2.0",
    "credit": "Ashwin Kumar / Wikimedia Commons",
    "shot": 6
+  },
+  {
+   "file": "src/proof_knup.jpg",
+   "what": "A person (seen from behind) wearing a Khasi knup, the bamboo rain shield, in Sohra during the monsoon (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=145840039",
+   "license": "CC0",
+   "credit": "Wann Majaw / Wikimedia Commons",
+   "shot": 5
+  },
+  {
+   "file": "src/clip_storm",
+   "type": "video",
+   "what": "Heavy monsoon rain sweeping over hills (NASA 'Life of the Monsoon' footage; similar-looking, not Mawsynram)",
+   "source": "https://images.nasa.gov/details/GSFC_20160623_GPM_m12254_Monsoon",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 4,
+   "clip": {
+    "start_s": 159.2,
+    "dur_s": 4.0,
+    "frames": 48
+   }
+  },
+  {
+   "file": "src/clip_paddy",
+   "type": "video",
+   "what": "Rice paddy fields in the monsoon (NASA 'Life of the Monsoon' footage; similar-looking, not Meghalaya)",
+   "source": "https://images.nasa.gov/details/GSFC_20160623_GPM_m12254_Monsoon",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 5,
+   "clip": {
+    "start_s": 73.2,
+    "dur_s": 4.4,
+    "frames": 53
+   }
   }
  ]
 }
