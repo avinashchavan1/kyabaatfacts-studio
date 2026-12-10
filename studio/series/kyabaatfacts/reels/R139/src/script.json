@@ -184,12 +184,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "EK COMPANY KI",
   "stamp": "APNI ARMY!",
   "line": "The East India Company",
   "badge": "ITIHAAS KE RAAZ",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

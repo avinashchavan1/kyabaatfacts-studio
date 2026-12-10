@@ -203,12 +203,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "SHAMPOO · JUNGLE · PYJAMA",
   "stamp": "HINDI SE GAYE!",
   "line": "English words that came from Hindi",
   "badge": "SHABDON KI KAHANI",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

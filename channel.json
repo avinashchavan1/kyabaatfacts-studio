@@ -1,358 +1,365 @@
 {
- "_doc": "One channel per copy of this template. Every script, the engine and the app read this file. setup.sh fills it in.",
- "id": "kyabaatfacts",
- "name": "Kya Baat Facts",
- "app_title": "Kya Baat Facts Studio",
- "app_url": "https://kyabaatfacts.netlify.app",
- "series": {
+  "_doc": "One channel per copy of this template. Every script, the engine and the app read this file. setup.sh fills it in.",
   "id": "kyabaatfacts",
   "name": "Kya Baat Facts",
-  "book": "9 categories",
-  "edition": "every fact sourced"
- },
- "handles": {
-  "instagram": {
-   "handle": "@kyabaatfacts",
-   "url": "https://www.instagram.com/kyabaatfacts/"
+  "app_title": "Kya Baat Facts Studio",
+  "app_url": "https://kyabaatfacts.netlify.app",
+  "series": {
+    "id": "kyabaatfacts",
+    "name": "Kya Baat Facts",
+    "book": "9 categories",
+    "edition": "every fact sourced"
   },
-  "youtube": {
-   "handle": "@kyabaatfacts",
-   "url": "https://www.youtube.com/@kyabaatfacts"
-  }
- },
- "language": {
-  "narration": "hi",
-  "screen": "en"
- },
- "hashtags": [
-  "#KyaBaatFacts",
-  "#Facts",
-  "#HindiFacts",
-  "#DidYouKnow"
- ],
- "source": {
-  "title": "Mixed sources (cited per reel)",
-  "edition": "Primary and reputable sources",
-  "citation": "per reel: sources[] with title, publisher, url, accessed date",
-  "verse_url": "",
-  "_doc": "Mixed facts channel: there is no single base text. Every claim lists its own source(s) (museum, government, NASA/ISRO, peer-reviewed paper, reputable encyclopedia or history book) and is checked by reading that source, never from memory. Studio change still to do: let make_reel.py check accept per-reel sources instead of source_verse.py."
- },
- "captions": {
-  "instagram_follow": "Follow {instagram} for a new 'kya baat!' fact every day.",
-  "youtube_subscribe": "Subscribe to {name} for a new 'kya baat!' fact every day.",
-  "youtube_title_suffix": "#Shorts #KyaBaatFacts",
-  "refs_label": "Facts checked"
- },
- "infra": {
-  "supabase_ref": "vrhcofbhrcqthbacixpb",
-  "supabase_url": "https://vrhcofbhrcqthbacixpb.supabase.co",
-  "hf_masters_repo": "Avinash1443/kyabaatfacts-masters",
-  "netlify_site_id": "aae28cf7-0136-4d8c-85f5-5a2c55690d8c",
-  "supabase_publishable_key": "sb_publishable_-iWE7Mx4X-CtPR8GewC4Yw__uGDxzB8",
-  "github_repo": "avinashchavan1/kyabaatfacts-studio",
-  "_supabase_note": "Shared project 'avinash-all-aps' (free-plan limit). Studio tables live in public alongside other apps; no name clashes (checked)."
- },
- "owner": {
-  "contact_email": "sonamrathod888@gmail.com",
-  "_doc": "Shown on the app's privacy/terms pages and seeded as the first app admin."
- },
- "brand": {
-  "tagline": "Har fact pe bologe: kya baat!",
-  "logo": "Hairaan Aankhen: KYA / BAAT! with googly eyes over the AA + FACTS pill",
-  "palette": {
-   "yellow": "#FFC83D",
-   "dots": "#F5BA28",
-   "ink": "#14123A",
-   "punch": "#FF4B3E",
-   "white": "#FFFFFF"
-  },
-  "fonts": {
-   "title": "Montserrat Black",
-   "body": "Montserrat Bold",
-   "hindi": "Mukta"
-  },
-  "app_theme": {
-   "_doc": "Look of the studio web app (read by tailwind.config.js and vite.config.ts). Token names are the app's: night = dark shell, gold = accent, parchment = light background, ink = text, vermilion = alert.",
-   "icon": "brand/app_icon.png",
-   "theme_color": "#14123A",
-   "google_fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Mukta:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap",
-   "fonts": {
-    "display": [
-     "\"Montserrat\"",
-     "system-ui",
-     "sans-serif"
-    ],
-    "sans": [
-     "\"Montserrat\"",
-     "\"Mukta\"",
-     "\"Noto Sans Devanagari\"",
-     "system-ui",
-     "sans-serif"
-    ]
-   },
-   "colors": {
-    "ink": {
-     "DEFAULT": "#14123A",
-     "soft": "#5E5A80"
+  "handles": {
+    "instagram": {
+      "handle": "@kyabaatfacts",
+      "url": "https://www.instagram.com/kyabaatfacts/"
     },
-    "night": {
-     "950": "#0C0A26",
-     "900": "#14123A",
-     "800": "#1F1C52",
-     "700": "#2B276A",
-     "600": "#3B3585"
-    },
-    "gold": {
-     "DEFAULT": "#FFC83D",
-     "deep": "#9A6400",
-     "soft": "#FFE9A8"
-    },
-    "parchment": {
-     "DEFAULT": "#FFF6E4",
-     "deep": "#FBE8C0"
-    },
-    "vermilion": "#FF4B3E"
-   },
-   "style": "sticker",
-   "palettes": {
-    "amber": {
-     "50": "#FFF9E6",
-     "100": "#FFF0C2",
-     "200": "#FFE38A",
-     "300": "#FFD45C",
-     "400": "#FFC83D",
-     "500": "#F5B000",
-     "600": "#D99400",
-     "700": "#A86F00",
-     "800": "#7A5000",
-     "900": "#5C3B00",
-     "950": "#3A2400"
-    },
-    "violet": {
-     "50": "#F1EEFE",
-     "100": "#E3DCFD",
-     "200": "#C7B9FB",
-     "300": "#A894F7",
-     "400": "#8A70F4",
-     "500": "#6E50F0",
-     "600": "#5638D6",
-     "700": "#432BA8",
-     "800": "#32207D",
-     "900": "#241759",
-     "950": "#160E38"
-    },
-    "stone": {
-     "50": "#F7F6FB",
-     "100": "#ECEBF4",
-     "200": "#D6D4E6",
-     "300": "#B4B1CC",
-     "400": "#8B87AA",
-     "500": "#67638A",
-     "600": "#4E4A70",
-     "700": "#3A3758",
-     "800": "#262444",
-     "900": "#191733",
-     "950": "#0E0D22"
-    },
-    "emerald": {
-     "50": "#EAF8EF",
-     "100": "#CDEFD9",
-     "200": "#9EDFB4",
-     "300": "#6BCB8D",
-     "400": "#3FB46A",
-     "500": "#289650",
-     "600": "#1F7A41",
-     "700": "#186034",
-     "800": "#124827",
-     "900": "#0C321B",
-     "950": "#061C0F"
-    },
-    "sky": {
-     "50": "#EBF4FD",
-     "100": "#D2E6FA",
-     "200": "#A6CCF4",
-     "300": "#74AEEC",
-     "400": "#4A93E4",
-     "500": "#3282DC",
-     "600": "#2467B8",
-     "700": "#1C508F",
-     "800": "#153B69",
-     "900": "#0E2747",
-     "950": "#08172B"
+    "youtube": {
+      "handle": "@kyabaatfacts",
+      "url": "https://www.youtube.com/@kyabaatfacts"
     }
-   }
-  }
- },
- "categories": [
-  {
-   "id": "SCI",
-   "name": "Science Wala Sach",
-   "day": "rotation",
-   "color": "#20B2A6",
-   "hashtag": "#ScienceWalaSach",
-   "highlight": "SCIENCE"
   },
-  {
-   "id": "HIS",
-   "name": "Itihaas Ke Raaz",
-   "day": "rotation",
-   "color": "#C47832",
-   "hashtag": "#ItihaasKeRaaz",
-   "highlight": "ITIHAAS"
+  "language": {
+    "narration": "hi",
+    "screen": "en"
   },
-  {
-   "id": "ANI",
-   "name": "Jaanwaron Ki Duniya",
-   "day": "rotation",
-   "color": "#58AA32",
-   "hashtag": "#JaanwaronKiDuniya",
-   "highlight": "JAANWAR"
-  },
-  {
-   "id": "SPC",
-   "name": "Antriksh",
-   "day": "rotation",
-   "color": "#6E50F0",
-   "hashtag": "#Antriksh",
-   "highlight": "ANTRIKSH"
-  },
-  {
-   "id": "WON",
-   "name": "Desh Ke Ajoobe",
-   "day": "rotation",
-   "color": "#F06E28",
-   "hashtag": "#DeshKeAjoobe",
-   "highlight": "AJOOBE"
-  },
-  {
-   "id": "MYT",
-   "name": "Myth or Fact?",
-   "day": "rotation",
-   "color": "#FF4B3E",
-   "hashtag": "#MythOrFact",
-   "highlight": "MYTH?"
-  },
-  {
-   "id": "FOOD",
-   "name": "Khaane Ka Itihaas",
-   "day": "rotation",
-   "color": "#E24682",
-   "hashtag": "#KhaaneKaItihaas",
-   "highlight": "KHAANA"
-  },
-  {
-   "id": "MON",
-   "name": "Paise Ki Kahani",
-   "day": "rotation",
-   "color": "#289650",
-   "hashtag": "#PaiseKiKahani",
-   "highlight": "PAISA"
-  },
-  {
-   "id": "WRD",
-   "name": "Shabdon Ki Kahani",
-   "day": "rotation",
-   "color": "#3282DC",
-   "hashtag": "#ShabdonKiKahani",
-   "highlight": "SHABD"
-  },
-  {
-   "id": "WHATIF",
-   "name": "Agar Aisa Ho Toh?",
-   "day": "rotation",
-   "color": "#E65100",
-   "hashtag": "#AgarAisaHoToh",
-   "highlight": "WHAT IF"
-  },
-  {
-   "id": "WHY",
-   "name": "Aisa Kyun?",
-   "day": "rotation",
-   "color": "#00897B",
-   "hashtag": "#AisaKyun",
-   "highlight": "KYUN?"
-  },
-  {
-   "id": "BODY",
-   "name": "Sharir Ka Sach",
-   "day": "rotation",
-   "color": "#D6336C",
-   "hashtag": "#SharirKaSach",
-   "highlight": "SHARIR"
-  },
-  {
-   "id": "TECH",
-   "name": "Tech Ka Jaadu",
-   "day": "rotation",
-   "color": "#00838F",
-   "hashtag": "#TechKaJaadu",
-   "highlight": "TECH"
-  },
-  {
-   "id": "REC",
-   "name": "Duniya Ke Record",
-   "day": "rotation",
-   "color": "#B8860B",
-   "hashtag": "#DuniyaKeRecord",
-   "highlight": "RECORD"
-  },
-  {
-   "id": "INV",
-   "name": "Kisne Banaya?",
-   "day": "rotation",
-   "color": "#7B5E3B",
-   "hashtag": "#KisneBanaya",
-   "highlight": "KISNE?"
-  },
-  {
-   "id": "ODD",
-   "name": "Ajeeb Duniya",
-   "day": "rotation",
-   "color": "#5C6BC0",
-   "hashtag": "#AjeebDuniya",
-   "highlight": "AJEEB"
-  },
-  {
-   "id": "MIND",
-   "name": "Dimaag Ka Khel",
-   "day": "rotation",
-   "color": "#6A1B9A",
-   "hashtag": "#DimaagKaKhel",
-   "highlight": "DIMAAG"
-  },
-  {
-   "id": "SEA",
-   "name": "Samundar Ke Raaz",
-   "day": "rotation",
-   "color": "#0277BD",
-   "hashtag": "#SamundarKeRaaz",
-   "highlight": "SAMUNDAR"
-  },
-  {
-   "id": "NUM",
-   "name": "Numbers Ka Jaadu",
-   "day": "rotation",
-   "color": "#37474F",
-   "hashtag": "#NumbersKaJaadu",
-   "highlight": "NUMBERS"
-  },
-  {
-   "id": "FIRST",
-   "name": "Bharat Ka Pehla",
-   "day": "rotation",
-   "color": "#C2185B",
-   "hashtag": "#BharatKaPehla",
-   "highlight": "PEHLA"
-  }
- ],
- "category_rotation": "fair: every category gets one reel per turn before any repeats; Autopilot gives each posting day to the checked reel whose category has waited longest (PLAN.md → Fair rotation)",
- "prep": {
-  "cta_units": [
-   "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+  "hashtags": [
+    "#KyaBaatFacts",
+    "#Facts",
+    "#HindiFacts",
+    "#DidYouKnow"
   ],
-  "source_title": [
-   "KYA BAAT",
-   "FACTS"
+  "source": {
+    "title": "Mixed sources (cited per reel)",
+    "edition": "Primary and reputable sources",
+    "citation": "per reel: sources[] with title, publisher, url, accessed date",
+    "verse_url": "",
+    "_doc": "Mixed facts channel: there is no single base text. Every claim lists its own source(s) (museum, government, NASA/ISRO, peer-reviewed paper, reputable encyclopedia or history book) and is checked by reading that source, never from memory. Studio change still to do: let make_reel.py check accept per-reel sources instead of source_verse.py."
+  },
+  "captions": {
+    "instagram_follow": "Follow {instagram} for a new 'kya baat!' fact every day.",
+    "youtube_subscribe": "Subscribe to {name} for a new 'kya baat!' fact every day.",
+    "youtube_title_suffix": "#Shorts #KyaBaatFacts",
+    "refs_label": "Facts checked"
+  },
+  "infra": {
+    "supabase_ref": "vrhcofbhrcqthbacixpb",
+    "supabase_url": "https://vrhcofbhrcqthbacixpb.supabase.co",
+    "hf_masters_repo": "Avinash1443/kyabaatfacts-masters",
+    "netlify_site_id": "aae28cf7-0136-4d8c-85f5-5a2c55690d8c",
+    "supabase_publishable_key": "sb_publishable_-iWE7Mx4X-CtPR8GewC4Yw__uGDxzB8",
+    "github_repo": "avinashchavan1/kyabaatfacts-studio",
+    "_supabase_note": "Shared project 'avinash-all-aps' (free-plan limit). Studio tables live in public alongside other apps; no name clashes (checked)."
+  },
+  "owner": {
+    "contact_email": "sonamrathod888@gmail.com",
+    "_doc": "Shown on the app's privacy/terms pages and seeded as the first app admin."
+  },
+  "brand": {
+    "tagline": "Har fact pe bologe: kya baat!",
+    "logo": "Hairaan Aankhen: KYA / BAAT! with googly eyes over the AA + FACTS pill",
+    "palette": {
+      "yellow": "#FFC83D",
+      "dots": "#F5BA28",
+      "ink": "#14123A",
+      "punch": "#FF4B3E",
+      "white": "#FFFFFF"
+    },
+    "fonts": {
+      "title": "Montserrat Black",
+      "body": "Montserrat Bold",
+      "hindi": "Mukta"
+    },
+    "app_theme": {
+      "_doc": "Look of the studio web app (read by tailwind.config.js and vite.config.ts). Token names are the app's: night = dark shell, gold = accent, parchment = light background, ink = text, vermilion = alert.",
+      "icon": "brand/app_icon.png",
+      "theme_color": "#14123A",
+      "google_fonts": "https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Mukta:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap",
+      "fonts": {
+        "display": [
+          "\"Montserrat\"",
+          "system-ui",
+          "sans-serif"
+        ],
+        "sans": [
+          "\"Montserrat\"",
+          "\"Mukta\"",
+          "\"Noto Sans Devanagari\"",
+          "system-ui",
+          "sans-serif"
+        ]
+      },
+      "colors": {
+        "ink": {
+          "DEFAULT": "#14123A",
+          "soft": "#5E5A80"
+        },
+        "night": {
+          "950": "#0C0A26",
+          "900": "#14123A",
+          "800": "#1F1C52",
+          "700": "#2B276A",
+          "600": "#3B3585"
+        },
+        "gold": {
+          "DEFAULT": "#FFC83D",
+          "deep": "#9A6400",
+          "soft": "#FFE9A8"
+        },
+        "parchment": {
+          "DEFAULT": "#FFF6E4",
+          "deep": "#FBE8C0"
+        },
+        "vermilion": "#FF4B3E"
+      },
+      "style": "sticker",
+      "palettes": {
+        "amber": {
+          "50": "#FFF9E6",
+          "100": "#FFF0C2",
+          "200": "#FFE38A",
+          "300": "#FFD45C",
+          "400": "#FFC83D",
+          "500": "#F5B000",
+          "600": "#D99400",
+          "700": "#A86F00",
+          "800": "#7A5000",
+          "900": "#5C3B00",
+          "950": "#3A2400"
+        },
+        "violet": {
+          "50": "#F1EEFE",
+          "100": "#E3DCFD",
+          "200": "#C7B9FB",
+          "300": "#A894F7",
+          "400": "#8A70F4",
+          "500": "#6E50F0",
+          "600": "#5638D6",
+          "700": "#432BA8",
+          "800": "#32207D",
+          "900": "#241759",
+          "950": "#160E38"
+        },
+        "stone": {
+          "50": "#F7F6FB",
+          "100": "#ECEBF4",
+          "200": "#D6D4E6",
+          "300": "#B4B1CC",
+          "400": "#8B87AA",
+          "500": "#67638A",
+          "600": "#4E4A70",
+          "700": "#3A3758",
+          "800": "#262444",
+          "900": "#191733",
+          "950": "#0E0D22"
+        },
+        "emerald": {
+          "50": "#EAF8EF",
+          "100": "#CDEFD9",
+          "200": "#9EDFB4",
+          "300": "#6BCB8D",
+          "400": "#3FB46A",
+          "500": "#289650",
+          "600": "#1F7A41",
+          "700": "#186034",
+          "800": "#124827",
+          "900": "#0C321B",
+          "950": "#061C0F"
+        },
+        "sky": {
+          "50": "#EBF4FD",
+          "100": "#D2E6FA",
+          "200": "#A6CCF4",
+          "300": "#74AEEC",
+          "400": "#4A93E4",
+          "500": "#3282DC",
+          "600": "#2467B8",
+          "700": "#1C508F",
+          "800": "#153B69",
+          "900": "#0E2747",
+          "950": "#08172B"
+        }
+      }
+    }
+  },
+  "categories": [
+    {
+      "id": "SCI",
+      "name": "Science Wala Sach",
+      "day": "rotation",
+      "color": "#20B2A6",
+      "hashtag": "#ScienceWalaSach",
+      "highlight": "SCIENCE"
+    },
+    {
+      "id": "HIS",
+      "name": "Itihaas Ke Raaz",
+      "day": "rotation",
+      "color": "#C47832",
+      "hashtag": "#ItihaasKeRaaz",
+      "highlight": "ITIHAAS"
+    },
+    {
+      "id": "ANI",
+      "name": "Jaanwaron Ki Duniya",
+      "day": "rotation",
+      "color": "#58AA32",
+      "hashtag": "#JaanwaronKiDuniya",
+      "highlight": "JAANWAR"
+    },
+    {
+      "id": "SPC",
+      "name": "Antriksh",
+      "day": "rotation",
+      "color": "#6E50F0",
+      "hashtag": "#Antriksh",
+      "highlight": "ANTRIKSH"
+    },
+    {
+      "id": "WON",
+      "name": "Desh Ke Ajoobe",
+      "day": "rotation",
+      "color": "#F06E28",
+      "hashtag": "#DeshKeAjoobe",
+      "highlight": "AJOOBE"
+    },
+    {
+      "id": "MYT",
+      "name": "Myth or Fact?",
+      "day": "rotation",
+      "color": "#FF4B3E",
+      "hashtag": "#MythOrFact",
+      "highlight": "MYTH?"
+    },
+    {
+      "id": "FOOD",
+      "name": "Khaane Ka Itihaas",
+      "day": "rotation",
+      "color": "#E24682",
+      "hashtag": "#KhaaneKaItihaas",
+      "highlight": "KHAANA"
+    },
+    {
+      "id": "MON",
+      "name": "Paise Ki Kahani",
+      "day": "rotation",
+      "color": "#289650",
+      "hashtag": "#PaiseKiKahani",
+      "highlight": "PAISA"
+    },
+    {
+      "id": "WRD",
+      "name": "Shabdon Ki Kahani",
+      "day": "rotation",
+      "color": "#3282DC",
+      "hashtag": "#ShabdonKiKahani",
+      "highlight": "SHABD"
+    },
+    {
+      "id": "WHATIF",
+      "name": "Agar Aisa Ho Toh?",
+      "day": "rotation",
+      "color": "#E65100",
+      "hashtag": "#AgarAisaHoToh",
+      "highlight": "WHAT IF"
+    },
+    {
+      "id": "WHY",
+      "name": "Aisa Kyun?",
+      "day": "rotation",
+      "color": "#00897B",
+      "hashtag": "#AisaKyun",
+      "highlight": "KYUN?"
+    },
+    {
+      "id": "BODY",
+      "name": "Sharir Ka Sach",
+      "day": "rotation",
+      "color": "#D6336C",
+      "hashtag": "#SharirKaSach",
+      "highlight": "SHARIR"
+    },
+    {
+      "id": "TECH",
+      "name": "Tech Ka Jaadu",
+      "day": "rotation",
+      "color": "#00838F",
+      "hashtag": "#TechKaJaadu",
+      "highlight": "TECH"
+    },
+    {
+      "id": "REC",
+      "name": "Duniya Ke Record",
+      "day": "rotation",
+      "color": "#B8860B",
+      "hashtag": "#DuniyaKeRecord",
+      "highlight": "RECORD"
+    },
+    {
+      "id": "INV",
+      "name": "Kisne Banaya?",
+      "day": "rotation",
+      "color": "#7B5E3B",
+      "hashtag": "#KisneBanaya",
+      "highlight": "KISNE?"
+    },
+    {
+      "id": "ODD",
+      "name": "Ajeeb Duniya",
+      "day": "rotation",
+      "color": "#5C6BC0",
+      "hashtag": "#AjeebDuniya",
+      "highlight": "AJEEB"
+    },
+    {
+      "id": "MIND",
+      "name": "Dimaag Ka Khel",
+      "day": "rotation",
+      "color": "#6A1B9A",
+      "hashtag": "#DimaagKaKhel",
+      "highlight": "DIMAAG"
+    },
+    {
+      "id": "SEA",
+      "name": "Samundar Ke Raaz",
+      "day": "rotation",
+      "color": "#0277BD",
+      "hashtag": "#SamundarKeRaaz",
+      "highlight": "SAMUNDAR"
+    },
+    {
+      "id": "NUM",
+      "name": "Numbers Ka Jaadu",
+      "day": "rotation",
+      "color": "#37474F",
+      "hashtag": "#NumbersKaJaadu",
+      "highlight": "NUMBERS"
+    },
+    {
+      "id": "FIRST",
+      "name": "Bharat Ka Pehla",
+      "day": "rotation",
+      "color": "#C2185B",
+      "hashtag": "#BharatKaPehla",
+      "highlight": "PEHLA"
+    }
+  ],
+  "category_rotation": "fair: every category gets one reel per turn before any repeats; Autopilot gives each posting day to the checked reel whose category has waited longest (PLAN.md → Fair rotation)",
+  "prep": {
+    "cta_units": [
+      "[excited] ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!"
+    ],
+    "source_title": [
+      "KYA BAAT",
+      "FACTS"
+    ]
+  },
+  "vox_categories": [
+    "HIS",
+    "MON",
+    "WRD",
+    "INV",
+    "FIRST"
   ]
- }
 }

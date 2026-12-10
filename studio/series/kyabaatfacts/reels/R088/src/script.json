@@ -184,12 +184,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "PIN CODE KE 6 ANK",
   "stamp": "HAR ANK EK PATA!",
   "line": "What your PIN code means",
   "badge": "BHARAT KA PEHLA",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

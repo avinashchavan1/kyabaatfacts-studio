@@ -1,22 +1,62 @@
-// ===== R129 · Button 5,000 saal pehle Sindhu ghaati mein! (Kisne Banaya?) — data-driven (kbAuto in series/art) =====
-const KB_SAFE = true;                                   // safe-zone layout (v2)
-const KB_MOTION = true;                                 // motion kit: living camera, whip cuts, progress bar, beat sparkles
+// ===== R129 · Button 5,000 saal pehle Sindhu ghaati mein! — VOX draft (scripts/vox_draft.py, Kisne Banaya?). Refine the stations, then check with stills. =====
+const KB_SAFE = true;
+const KB_MOTION = false;
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
-const CAT = { label: "KISNE BANAYA?", col: '#7B5E3B' };
-const PHOTOS = { button: 'proof_button.jpg' };
-function buildScenes() { return kbAutoScenes(); }
-const VIS = {
-  1: { bg: 'sunset', hero: { emoji: '🔘', anim: 'shake' }, card: true },
-  2: { bg: 'sunset', hero: { emoji: '🐚', anim: 'bob' }, labels: [{ text: 'MOHENJO-DARO', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: 'SEEP + CHHED', at: 's2+0.3', y: 560, size: 100 } },
-  3: { bg: 'sunset', hero: { emoji: '👕', anim: 'shake' }, labels: [{ text: 'KAPDE BAND KARNE? SHAAYAD NAHI', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: 'SAJAAVAT!', at: 's2+0.3', y: 560, size: 110 } },
-  4: { bg: 'sunset', hero: { emoji: '📿', anim: 'pulse' }, stamp: { text: 'BUTTON = GEHNA!', at: 0.6, y: 560, size: 96 }, kya: 's2',
-       proof: { key: 'button', at: 's2+0.2', len: 3.8, label: 'ASLI · HARAPPA KE SEEP GEHNE', credit: 'Gary Todd · Wikimedia · CC0', focus: [0.5, 0.5], zoom: 1.2 } },
-  5: { bg: 'sunset', hero: { emoji: '🧥', anim: 'bob' }, labels: [{ text: 'KAAJ WALE BUTTON: BAAD MEIN', at: 0.2, until: 's2', fill: KB.W }],
-       stamp: { text: '"SABSE PURAANA" BADAL SAKTA', at: 's2+0.3', y: 560, size: 60 } },
-  6: { bg: 'sunset', hero: { emoji: '👔', anim: 'bob' }, labels: [{ text: 'AGLI BAAR BUTTON LAGAO...', at: 0.2, until: 's2' }],
-       stamp: { text: 'SINDHU GHAATI YAAD KARO!', at: 's2+0.3', size: 66 } },
-  7: { cta: true },
-};
-const SHOTS = kbAuto(VIS);
+const { C: VC, SY, stp, pop, inn, SENT, paper, strip, head, marker, doodle, ring, tape, credit, glyph, print } = VOX;
+
+function st0(c, T, B) {   // One of the oldest buttons ever found is about 5,000 years old, from the Indus Valley!
+  const y = SY(0), t0 = B.st[0], cue = k => SENT(1, Math.min(k, 2));
+  head(c, "5,000 SAAL PURAANA", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  strip(c, "BUTTON!", 540, y + 560, { s: pop(T, cue(2) + 0.2), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: -0.03 });
+  glyph(c, "5,000", 540, y + 900, 140, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  strip(c, "YEARS", 540, y + 1050, { s: pop(T, cue(1) + 0.5), col: VC.TERRA, font: '800 36px Montserrat', ls: '4px', rot: 0.02 });
+}
+function st1(c, T, B) {   // It was found at Mohenjo-daro, one of the great cities of the Indus Valley Civilisation. It's made of shell, wi
+  const y = SY(1), t0 = B.st[1], cue = k => SENT(2, Math.min(k, 2));
+  head(c, "IT WAS FOUND", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 41, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "It was found at Mohenjo-daro, one of the great cities of the Indus Valley Civilisation.".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st2(c, T, B) {   // But here's the surprise: it was probably not used to close clothes. It was more likely an ornament, a decorati
+  const y = SY(2), t0 = B.st[2], cue = k => SENT(3, Math.min(k, 2));
+  head(c, "BUT HERE'S THE", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 42, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "But here's the surprise: it was probably not used to close clothes.".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st3(c, T, B) {   // So the button began as jewellery! Kya baat hai!
+  const y = SY(3), t0 = B.st[3], cue = k => SENT(4, Math.min(k, 2));
+  head(c, "SO THE BUTTON", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  const pr = print(c, 'button', 540, y + 930, 560, T, cue(1) + 0.4, { rot: 0.03, push: 0.12, s: pop(T, cue(1) + 0.4, 0.4), cap: "Gary Todd / Wikimedia Commons" });
+  if (pr) ring(c, 540, y + 930, 150, 90, inn(T, cue(2) + 0.3, 0.5), VC.TERRA, 8);
+  VOX.buddy(c, 860, y + 1120, 0.8, T, { pose: 'cheer', at: cue(2), out: B.st[4] - 0.3, look: [540, y + 600], seed: 3 });
+}
+function st4(c, T, B) {   // Buttons with buttonholes for fastening clothes became common much later, in medieval Europe. And archaeologist
+  const y = SY(4), t0 = B.st[4], cue = k => SENT(5, Math.min(k, 2));
+  head(c, "BUTTONS WITH BUTTONHOLES", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 44, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "Buttons with buttonholes for fastening clothes became common much later, in medieval Europ".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st5(c, T, B) {   // So next time you button your shirt... remember, it started 5,000 years ago, in the Indus Valley!
+  const y = SY(5), t0 = B.st[5], cue = k => SENT(6, Math.min(k, 2));
+  head(c, "SO NEXT TIME", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "5,000", 540, y + 900, 140, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  strip(c, "YEARS", 540, y + 1050, { s: pop(T, cue(1) + 0.5), col: VC.TERRA, font: '800 36px Montserrat', ls: '4px', rot: 0.02 });
+}
+function st6(c, T, B) { VOX.endCard(c, T, SY(6), B.st[6]); }
+
+const STATIONS = [st0, st1, st2, st3, st4, st5, st6];
+
+const SHOTS = VOX.reel({
+  photos: {"button": "proof_button.jpg"},
+  tagText: "KYA BAAT FACTS",
+  theme: "INV",
+  hook: { tear: true, kicker: "5,000 SAAL PURAANA", claim: ["BUTTON!"] },
+  loop: true,
+  stations: STATIONS,
+  focus: (B, add) => B.st.forEach((t, i) => { add(t, 540, i, 960, 1.0); add(t + 1.2, 540, i, 940, 1.04); }),
+  punches: B => [], sounds: B => [],
+  blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [60, 2600, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09], [860, 4600, 560, 1000, 'TERRA', 0.07], [60, 6300, 320, 1200, 'SKY', -0.05], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09], [880, 14300, 480, 1000, 'CREAM', 0.08]],
+  near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [1150, 5200, 260, 560, 'MUSTARD', 0.18], [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-80, 12000, 300, 600, 'TERRA', 0.16]],
+  cover: c => VOX.coverCard(c, { claim: ["Button", "5,000"], sub: "BUTTON!", bean: 'point' }),
+});
+function buildScenes() { return VOX.load(); }

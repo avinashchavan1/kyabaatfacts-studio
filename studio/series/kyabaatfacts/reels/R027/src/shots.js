@@ -1,32 +1,62 @@
-// ===== R027 · Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd (Shabdon Ki Kahani) — Kya Baat look, data-driven (kbAuto in series/art/brand.js) =====
-const KB_SAFE = true;                                   // safe-zone layout (v2)
-const KB_MOTION = true;                                 // motion kit: living camera, whip cuts, progress bar, beat sparkles
+// ===== R027 · Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd — VOX draft (scripts/vox_draft.py, Shabdon Ki Kahani). Refine the stations, then check with stills. =====
+const KB_SAFE = true;
+const KB_MOTION = false;
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
-const CAT = { label: "SHABDON KI KAHANI", col: '#3282DC' };
-const PHOTOS = {  };
-function buildScenes() { return kbAutoScenes(); }
-// a word card: Hindi above, English below with an arrow
-function r27Word(c, u, at, hi, en, y = 1040) {
-  const q = backOut(map(u, at, at + 0.45)); if (q <= 0) return;
-  c.save(); c.translate(540, y); c.scale(q, q);
-  kbPanel(c, -380, -200, 760, 400, KB.W, 40, 14);
-  text(c, hi, 0, -70, { size: 92, font: 'Mukta', weight: 700, color: KB.INK, shadow: 0 });
-  text(c, '↓', 0, 20, { size: 64, font: 'Montserrat', weight: 900, color: KB.RED, shadow: 0 });
-  text(c, en, 0, 140, { size: 96, font: 'Montserrat', weight: 900, color: KB.RED, shadow: 0 });
-  c.restore();
+const { C: VC, SY, stp, pop, inn, SENT, paper, strip, head, marker, doodle, ring, tape, credit, glyph, print } = VOX;
+
+function st0(c, T, B) {   // Shampoo, jungle, pyjama, thug... these English words actually came from Hindi! Don't believe it? Let's go one 
+  const y = SY(0), t0 = B.st[0], cue = k => SENT(1, Math.min(k, 2));
+  head(c, "SHAMPOO · JUNGLE · PYJAMA ", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  strip(c, "HINDI SE GAYE!", 540, y + 560, { s: pop(T, cue(2) + 0.2), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: -0.03 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 40, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "Shampoo, jungle, pyjama, thug… these English words actually came from Hindi!".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
 }
-const VIS = {
-  1: { bg: 'yellow', hero: { emoji: ['🧴', '🌳', '👖', '🦹'], anim: 'bob' }, card: true },
-  2: { bg: 'sky', draw: (c, u) => r27Word(c, u, 0.1, 'चाँपो', 'SHAMPOO'), labels: [{ text: 'MATLAB: DABAO, MAALISH KARO', at: 0.8, until: 's2', size: 46 }],
-       stamp: { text: 'PEHLE MATLAB: MAALISH!', at: 's2+0.3', y: 560, size: 64 } },
-  3: { bg: 'yellow', draw: (c, u) => r27Word(c, u, 0.1, 'जंगल', 'JUNGLE'), labels: [{ text: 'SANSKRIT: JANGALA', at: 0.8, until: 's2', fill: KB.Y }],
-       stamp: { text: 'MATLAB: SOOKHI ZAMEEN!', at: 's2+0.3', y: 560, size: 64 } },
-  4: { bg: 'night', draw: (c, u, t, sh) => { if (u < kbT('s2', sh)) r27Word(c, u, 0.1, 'पायजामा', 'PYJAMA'); else r27Word(c, u, kbT('s2', sh), 'ठग', 'THUG'); },
-       labels: [{ text: 'PAY = PAIR · JAMA = KAPDA', at: 0.9, until: 's2', fill: KB.Y }], kya: 's3' },
-  5: { bg: 'sky', draw: (c, u, t, sh) => { if (u < kbT('s2', sh) + 1.6) r27Word(c, u, kbT('s2', sh) - 0.2, 'बंगला', 'BUNGALOW'); else r27Word(c, u, kbT('s2', sh) + 1.6, 'लूट', 'LOOT'); },
-       hero: { emoji: '📚', anim: 'bob', at: 0, y: 1040 }, hero2: { emoji: '🏠', at: 's2-0.2', disc: false, size: 1 }, labels: [{ text: 'LIST LAMBI HAI...', at: 0.2, until: 's2' }] },
-  6: { bg: 'yellow', hero: { emoji: '🧴', anim: 'pulse' }, labels: [{ text: 'AGLI BAAR "SHAMPOO" SUNO...', at: 0.2, until: 's2' }],
-       stamp: { text: '"YE SHABD HUMARA HAI!"', at: 's2+0.3' } },
-  7: { cta: true },
-};
-const SHOTS = kbAuto(VIS);
+function st1(c, T, B) {   // Shampoo came from 'champo'... meaning press, massage! In English too it first meant massage... washing hair ca
+  const y = SY(1), t0 = B.st[1], cue = k => SENT(2, Math.min(k, 2));
+  head(c, "SHAMPOO CAME FROM", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 41, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "In English too it first meant massage… washing hair came later!".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st2(c, T, B) {   // Jungle came from the Hindi 'jangal', which came from Sanskrit 'jangala'. The fun part? In Sanskrit it meant dr
+  const y = SY(2), t0 = B.st[2], cue = k => SENT(3, Math.min(k, 2));
+  head(c, "JUNGLE CAME FROM", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 42, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "Jungle came from the Hindi 'jangal', which came from Sanskrit 'jangala'.".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st3(c, T, B) {   // Pyjama? 'Pay' means leg and 'jama' means garment... a leg garment! And thug? Straight from Hindi 'thag', it be
+  const y = SY(3), t0 = B.st[3], cue = k => SENT(4, Math.min(k, 3));
+  head(c, "PYJAMA 'PAY' MEANS", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 43, s: pop(T, cue(3) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(3) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "'Pay' means leg and 'jama' means garment… a leg garment!".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+  VOX.buddy(c, 860, y + 1120, 0.8, T, { pose: 'cheer', at: cue(3), out: B.st[4] - 0.3, look: [540, y + 600], seed: 3 });
+}
+function st4(c, T, B) {   // And the list doesn't end there... 'bangla' became bungalow, and 'loot' stayed loot! English says 'loot' too!
+  const y = SY(4), t0 = B.st[4], cue = k => SENT(5, Math.min(k, 2));
+  head(c, "AND THE LIST", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 44, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "And the list doesn't end there… 'bangla' became bungalow, and 'loot' stayed loot!".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st5(c, T, B) {   // So next time someone says 'shampoo' in English... say: bro, that word is ours!
+  const y = SY(5), t0 = B.st[5], cue = k => SENT(6, Math.min(k, 2));
+  head(c, "SO NEXT TIME", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 45, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "So next time someone says 'shampoo' in English… say: bro, that word is ours!".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st6(c, T, B) { VOX.endCard(c, T, SY(6), B.st[6]); }
+
+const STATIONS = [st0, st1, st2, st3, st4, st5, st6];
+
+const SHOTS = VOX.reel({
+  photos: {},
+  tagText: "KYA BAAT FACTS",
+  theme: "WRD",
+  hook: { tear: true, kicker: "SHAMPOO · JUNGLE · PYJAMA · TH", claim: ["HINDI SE GAYE!"] },
+  loop: true,
+  stations: STATIONS,
+  focus: (B, add) => B.st.forEach((t, i) => { add(t, 540, i, 960, 1.0); add(t + 1.2, 540, i, 940, 1.04); }),
+  punches: B => [], sounds: B => [],
+  blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [60, 2600, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09], [860, 4600, 560, 1000, 'TERRA', 0.07], [60, 6300, 320, 1200, 'SKY', -0.05], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09], [880, 14300, 480, 1000, 'CREAM', 0.08]],
+  near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [1150, 5200, 260, 560, 'MUSTARD', 0.18], [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-80, 12000, 300, 600, 'TERRA', 0.16]],
+  cover: c => VOX.coverCard(c, { claim: ["Shampoo,", "Jungle,"], sub: "HINDI SE GAYE!", bean: 'point' }),
+});
+function buildScenes() { return VOX.load(); }

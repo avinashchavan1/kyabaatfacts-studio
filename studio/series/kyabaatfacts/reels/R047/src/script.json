@@ -184,12 +184,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "'RUPEE' KA MATLAB?",
   "stamp": "CHAANDI!",
   "line": "Where the word rupee comes from",
   "badge": "SHABDON KI KAHANI",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

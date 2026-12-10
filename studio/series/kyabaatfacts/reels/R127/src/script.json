@@ -195,12 +195,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "SAMUNDAR KE BEECH",
   "stamp": "SHIVAJI KA KILA!",
   "line": "Sindhudurg, Malvan",
   "badge": "ITIHAAS KE RAAZ",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

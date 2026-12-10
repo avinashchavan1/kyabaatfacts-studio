@@ -193,12 +193,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.0s",
+  "frame": "1.5s",
   "hook": "NOTE = KAAGAZ?",
   "stamp": "NAHI, COTTON!",
   "line": "Your banknotes are made of cotton",
   "badge": "PAISE KI KAHANI",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

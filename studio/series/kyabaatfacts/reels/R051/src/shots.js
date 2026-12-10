@@ -1,33 +1,60 @@
-// ===== R051 · Gandhi ji ki photo notes pe kab aayi? (Paise Ki Kahani) — data-driven (kbAuto in series/art) =====
-const KB_SAFE = true;                                   // safe-zone layout (v2)
-const KB_MOTION = true;                                 // motion kit: living camera, whip cuts, progress bar, beat sparkles
+// ===== R051 · Gandhi ji ki photo notes pe kab aayi? — VOX draft (scripts/vox_draft.py, Paise Ki Kahani). Refine the stations, then check with stills. =====
+const KB_SAFE = true;
+const KB_MOTION = false;
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
-const CAT = { label: "PAISE KI KAHANI", col: '#289650' };
-const PHOTOS = {  };
-function buildScenes() { return kbAutoScenes(); }
-function r51Note(c, u, t, at = 0.05, y = 1030, mark = '👓', col = '#C9B8E8') {
-  const q = backOut(map(u, at, at + 0.45)); if (q <= 0) return;
-  c.save(); c.translate(540, y + Math.sin(t * 2.2) * 12); c.rotate(-0.06 + Math.sin(t * 1.7) * 0.03); c.scale(q, q);
-  c.fillStyle = KB.INK; c.beginPath(); c.roundRect(-300 + 14, -150 + 18, 600, 300, 26); c.fill();
-  c.fillStyle = col; c.strokeStyle = KB.INK; c.lineWidth = 12; c.beginPath(); c.roundRect(-300, -150, 600, 300, 26); c.fill(); c.stroke();
-  c.strokeStyle = 'rgba(20,18,58,0.35)'; c.lineWidth = 6; c.beginPath(); c.roundRect(-260, -112, 520, 224, 18); c.stroke();
-  c.fillStyle = 'rgba(255,255,255,0.75)'; c.beginPath(); c.arc(130, 0, 92, 0, Math.PI * 2); c.fill();
-  kbSticker(c, mark, 130, 0, 150, 1, 0, false);
-  text(c, '₹', -130, 62, { size: 190, font: 'Montserrat', weight: 900, color: KB.INK, shadow: 0 });
-  c.restore();
+const { C: VC, SY, stp, pop, inn, SENT, paper, strip, head, marker, doodle, ring, tape, credit, glyph, print } = VOX;
+
+function st0(c, T, B) {   // Gandhi ji wasn't always on our notes! For over 20 years after independence, his photo wasn't on them at all!
+  const y = SY(0), t0 = B.st[0], cue = k => SENT(1, Math.min(k, 2));
+  head(c, "NOTE PE GANDHI JI?", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  strip(c, "HAMESHA NAHI!", 540, y + 560, { s: pop(T, cue(2) + 0.2), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: -0.03 });
+  glyph(c, "20", 540, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  strip(c, "YEARS", 540, y + 1050, { s: pop(T, cue(1) + 0.5), col: VC.TERRA, font: '800 36px Montserrat', ls: '4px', rot: 0.02 });
 }
-const VIS = {
-  1: { bg: 'yellow', draw: (c, u, t) => r51Note(c, u, t), card: true },
-  2: { bg: 'sky', hero: { emoji: '🦁', anim: 'pulse' }, labels: [{ text: '1949 · ₹1 KA NOTE', at: 0.2, until: 's2', fill: KB.Y }],
-       stamp: { text: 'ASHOK STAMBH!', at: 's2+0.3', y: 560, size: 84 } },
-  3: { bg: 'yellow', hero: { emoji: '🎂', anim: 'bob' }, labels: [{ text: '1969 · 100VIN JAYANTI', at: 0.2, until: 's2', fill: KB.Y }],
-       hero2: { emoji: '🏡', at: 's2+1.2', anim: 'bob' }, stamp: { text: 'PEHLI BAAR NOTE PE!', at: 's2+0.2', y: 560, size: 74 } },
-  4: { bg: 'yellow', draw: (c, u, t) => r51Note(c, u, t), labels: [{ text: '1996 · MAHATMA GANDHI SERIES', at: 0.2, until: 's2', fill: KB.Y }],
-       stamp: { text: '1946 KI ASLI PHOTO SE!', at: 's2+0.2', y: 600, size: 70 }, kya: 's3' },
-  5: { bg: 'sky', hero: { emoji: '📸', anim: 'pulse' }, labels: [{ text: 'VICEROY HOUSE · 1946', at: 0.2, until: 's2', fill: KB.Y }],
-       hero2: { emoji: '🪞', at: 's2', anim: 'shake' }, stamp: { text: 'MIRROR KIYA HUA!', at: 's2+0.3', y: 560, size: 78 } },
-  6: { bg: 'yellow', draw: (c, u, t) => r51Note(c, u, t), labels: [{ text: 'AGLI BAAR NOTE NIKAALO...', at: 0.2, until: 's2' }],
-       stamp: { text: '1946 KI MUSKAAN!', at: 's2+0.3' } },
-  7: { cta: true },
-};
-const SHOTS = kbAuto(VIS);
+function st1(c, T, B) {   // In 1949, independent India's new one-rupee note came out... and on it was the Ashoka pillar, the lions of Sarn
+  const y = SY(1), t0 = B.st[1], cue = k => SENT(2, Math.min(k, 2));
+  head(c, "IN 1949 INDEPENDENT", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "1949", 540, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+}
+function st2(c, T, B) {   // Then in 1969, for Gandhi ji's 100th birth anniversary, his picture came on notes for the first time: seated, w
+  const y = SY(2), t0 = B.st[2], cue = k => SENT(3, Math.min(k, 2));
+  head(c, "THEN IN 1969", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "1969", 310, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  glyph(c, "100th", 770, y + 900, 140, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(2) + 0.3), rot: 0.04 });
+}
+function st3(c, T, B) {   // In 1996 came the 'Mahatma Gandhi Series'. And that smiling face? It's actually cut from a real photo taken in 
+  const y = SY(3), t0 = B.st[3], cue = k => SENT(4, Math.min(k, 3));
+  head(c, "IN 1996 CAME", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "1996", 310, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+  glyph(c, "1946", 770, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(2) + 0.3), rot: 0.04 });
+  VOX.buddy(c, 860, y + 1120, 0.8, T, { pose: 'cheer', at: cue(3), out: B.st[4] - 0.3, look: [540, y + 600], seed: 3 });
+}
+function st4(c, T, B) {   // In that photo Gandhi ji was with a British leader, Lord Pethick-Lawrence, at Viceroy's House, today's Rashtrap
+  const y = SY(4), t0 = B.st[4], cue = k => SENT(5, Math.min(k, 2));
+  head(c, "IN THAT PHOTO", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 44, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "In that photo Gandhi ji was with a British leader, Lord Pethick-Lawrence, at Viceroy's Hou".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st5(c, T, B) {   // So next time you take out a note... look at Gandhi ji's smile. It's from a meeting in 1946!
+  const y = SY(5), t0 = B.st[5], cue = k => SENT(6, Math.min(k, 2));
+  head(c, "SO NEXT TIME", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  glyph(c, "1946", 540, y + 900, 200, VC.PAPER, { font: 'Playfair', weight: 800, s: pop(T, cue(1) + 0.3), rot: -0.04 });
+}
+function st6(c, T, B) { VOX.endCard(c, T, SY(6), B.st[6]); }
+
+const STATIONS = [st0, st1, st2, st3, st4, st5, st6];
+
+const SHOTS = VOX.reel({
+  photos: {},
+  tagText: "KYA BAAT FACTS",
+  theme: "MON",
+  hook: { tear: true, kicker: "NOTE PE GANDHI JI?", claim: ["HAMESHA NAHI!"] },
+  loop: true,
+  stations: STATIONS,
+  focus: (B, add) => B.st.forEach((t, i) => { add(t, 540, i, 960, 1.0); add(t + 1.2, 540, i, 940, 1.04); }),
+  punches: B => [], sounds: B => [],
+  blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [60, 2600, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09], [860, 4600, 560, 1000, 'TERRA', 0.07], [60, 6300, 320, 1200, 'SKY', -0.05], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09], [880, 14300, 480, 1000, 'CREAM', 0.08]],
+  near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [1150, 5200, 260, 560, 'MUSTARD', 0.18], [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-80, 12000, 300, 600, 'TERRA', 0.16]],
+  cover: c => VOX.coverCard(c, { claim: ["Gandhi", "ji"], sub: "HAMESHA NAHI!", bean: 'point' }),
+});
+function buildScenes() { return VOX.load(); }
