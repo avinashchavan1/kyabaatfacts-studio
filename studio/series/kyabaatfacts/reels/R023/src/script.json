@@ -231,7 +231,7 @@
   "'tear gas' as literal (it's an irritant, not the same chemical)"
  ],
  "verify_note": "Cut cells → alliinase → sulfenic acid → LF synthase → syn-propanethial-S-oxide (volatile) → eye irritation → tears; LF synthase found by Japanese researchers; sharp knife, goggles help.",
- "caption": "Pyaaz kaatte hi aansu kyun? Kyunki pyaaz tum pe ek kemikal gas chhodta hai! 🧅😭\n\n🔪 Chaaku chalte hi koshikayein phatti hain, ek enzyme sulfur waale kemikal todta hai, doosra enzyme use udne waali gas (propanethial S-oxide) bana deta hai. Gas aankhon tak pahunchti hai aur aankhein aansu se use dho deti hain. Tez chaaku ya chashma = kam aansu!\n\nSources: Library of Congress, Live Science, Smithsonian, Healthline.\n\nComment karo: pyaaz kaatne ka tumhara jugaad kya hai? 👇",
+ "caption": "Pyaaz kaatte hi aansu kyun? Kyunki pyaaz tum pe ek kemikal gas chhodta hai! 🧅😭\n\n🔪 Chaaku chalte hi koshikayein phatti hain, ek enzyme sulfur waale kemikal todta hai, doosra enzyme use udne waali gas (propanethial S-oxide) bana deta hai. Gas aankhon tak pahunchti hai aur aankhein aansu se use dho deti hain. Tez chaaku ya chashma = kam aansu!\n\nSources: Library of Congress, Live Science, Smithsonian, Healthline.\n📸 Photos/clip via Wikimedia Commons: Gabe Classon (CC0), HungryHuy (CC BY 2.0), loganrickert (CC BY 2.0), Daniel Paullll (CC BY-SA 4.0), Ben Mills (public domain), Jacek Halicki (CC BY-SA 4.0), NessaLand (CC BY 2.0).\n\nComment karo: pyaaz kaatne ka tumhara jugaad kya hai? 👇",
  "youtube_title": "Pyaaz Kaatne Pe Aansu Kyun Aate Hain? 🧅😭 | Kya Baat Facts #Shorts",
  "comment_prompt": "Pyaaz kaatne ka jugaad? 👇",
  "hashtags": [
@@ -296,6 +296,14 @@
    "license": "CC BY-SA 4.0",
    "credit": "Jacek Halicki / Wikimedia Commons",
    "shot": 6
+  },
+  {
+   "file": "src/proof_tear.jpg",
+   "what": "Close-up of a human eye with a tear running down the cheek (cropped to the eye) (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=10289122",
+   "license": "CC BY 2.0",
+   "credit": "NessaLand / Wikimedia Commons",
+   "shot": 4
   }
  ]
 }

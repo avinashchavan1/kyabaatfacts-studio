@@ -3,7 +3,7 @@ const KB_SAFE = true;                                   // safe-zone layout (v2)
 const KB_MOTION = true;                                 // motion kit: living camera, whip cuts, progress bar, beat sparkles
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
 const CAT = { label: "AISA KYUN?", col: '#00897B' };
-const PHOTOS = { onion: 'proof_onion.jpg', cells: 'proof_cells.jpg', knife: 'proof_knife.jpg', gas: 'proof_gas.jpg', goggles: 'proof_goggles.jpg' };
+const PHOTOS = { onion: 'proof_onion.jpg', cells: 'proof_cells.jpg', knife: 'proof_knife.jpg', gas: 'proof_gas.jpg', goggles: 'proof_goggles.jpg', tear: 'proof_tear.jpg' };
 const CLIPS = { cellsclip: { dir: 'clip_cellsclip', n: 72, fps: 12 } };
 function buildScenes() { return kbAutoScenes(); }
 // motion upgrade (Dec 2026): every pop / tag / ring below lands on a SPOKEN WORD (timeline words from build_voice.py; times are
@@ -37,7 +37,12 @@ const VIS = {
        big: { text: 'PROPANETHIAL S-OXIDE', at: 's2+0.2', y: 600, size: 64, col: KB.Y },
        proof: { key: 'gas', at: 0.6, len: 3.8, label: 'YEH HAI WOH GAS (3D MODEL)', credit: 'Ben Mills · Wikimedia · public domain', focus: [0.7, 0.55], zoom: 1.2, notes: [{ x: 0.82, y: 0.59, r: 0.08, at: 1.2, text: 'SULFUR = JALAN', tx: 0.45, ty: 0.92 }] } },
   4: { bg: 'sky', hero: { emoji: '👀', anim: 'shake' }, hero2: { emoji: '😭', at: 's2', anim: 'pulse' },
-       labels: [{ text: 'GAS → AANKHEIN', at: 0.2, until: 's2' }], stamp: { text: 'AANSU = SAFAAI!', at: 's2+0.3', y: 560, size: 70 }, kya: 's3' },
+       labels: [{ text: 'GAS → AANKHEIN', at: 0.2, until: 's2' }], stamp: { text: 'AANSU = SAFAAI!', at: 6.37, y: 560, size: 70 }, kya: 's3',   // stamp on "aansu"
+       proof: { key: 'tear', at: 2.4, len: 3.6, label: 'ASLI AANSU (PAAS SE)', credit: 'NessaLand · Wikimedia · CC BY 2.0', focus: [0.3, 0.55], zoom: 1.3,
+                notes: [{ x: 0.5, y: 0.36, r: 0.17, at: 0.15, text: 'AANKH', tx: 0.8, ty: 0.08 },                                // "aankhon"
+                        { x: 0.12, y: 0.72, r: 0.1, at: 2.43, shape: 'box', text: 'AANSU BAHE!', tx: 0.5, ty: 0.94 }] },         // "jalan"
+       ui: fx([{ at: 3.03, emoji: '💨', x: 880, y: 760, R: 70, until: 6.0 }, { at: 4.83, emoji: '🔥', x: 200, y: 760, R: 70, until: 6.0 },   // "pahunchti" / "jalan"
+               { at: 6.81, emoji: '💧', x: 170, y: 1000, R: 66 }]) },                                                       // "baha"
   5: { bg: 'yellow', hero: { emoji: '🔬', anim: 'bob' }, labels: [{ text: 'JAPAN KE SCIENTISTS NE KHOJA', at: 0.2, fill: KB.Y }],
        proof: [{ key: 'cells', at: 0.3, len: 3.9, label: 'PYAAZ KI KOSHIKAYEIN · PAAS SE', credit: 'loganrickert · Wikimedia · CC BY 2.0', focus: [0.5, 0.5], zoom: 1.4,
                  notes: [{ x: 0.53, y: 0.3, r: 0.13, at: 0.95, text: 'EK KOSHIKA', tx: 0.5, ty: 0.9 }] },                  // "enzyme?"
