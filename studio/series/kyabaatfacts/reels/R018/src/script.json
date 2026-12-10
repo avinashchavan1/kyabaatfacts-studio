@@ -259,6 +259,44 @@
    "license": "Public domain (NASA)",
    "credit": "NASA",
    "shot": 4
+  },
+  {
+   "file": "src/proof_storm.jpg",
+   "what": "Lightning storm near Space Shuttle Launch Complex 39A before STS-8, Kennedy Space Center, 1983 (cropped)",
+   "source": "https://images.nasa.gov/details/83p-0240",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 1
+  },
+  {
+   "file": "src/proof_l2011.jpg",
+   "what": "Lightning strike at Launch Complex 39B, Kennedy Space Center, 27 May 2011 (camera logo and timestamp cropped off) (cropped)",
+   "source": "https://images.nasa.gov/details/KSC-20110527-PH-NAS01_0001",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 6
+  },
+  {
+   "file": "src/clip_towers",
+   "type": "video",
+   "what": "Drone view of the lightning protection towers at Launch Complex 39B, Kennedy Space Center (2019)",
+   "source": "https://images.nasa.gov/details/KSC-20190530-MH-JBP01_0001_Lightning_Tower_Painting_Pad39B_Drone",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 3,
+   "clip": {
+    "start_s": 92.0,
+    "dur_s": 4.0,
+    "frames": 48
+   }
+  },
+  {
+   "file": "src/proof_esb.jpg",
+   "what": "Lightning striking the Empire State Building (NOAA NWS collection, from \"A Triumph of Thunderstorm Photography\"; caption cropped off)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=66437702",
+   "license": "Public domain",
+   "credit": "NOAA Photo Library / Wikimedia Commons",
+   "shot": 2
   }
  ],
  "kind_hint": "myth_buster"

@@ -249,6 +249,20 @@
    "license": "CC BY-SA 4.0",
    "credit": "PiDatacenters / Wikimedia Commons",
    "shot": 2
+  },
+  {
+   "file": "src/clip_servers",
+   "type": "video",
+   "what": "Server racks inside NASA Ames' modular supercomputing facility (illustration of a server room; not NPCI's)",
+   "source": "https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 3,
+   "clip": {
+    "start_s": 77.5,
+    "dur_s": 4.5,
+    "frames": 55
+   }
   }
  ]
 }
