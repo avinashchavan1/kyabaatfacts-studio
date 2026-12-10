@@ -186,13 +186,12 @@
   }
  ],
  "thumbnail": {
-  "frame": "1.5s",
+  "frame": "2s",
   "hook": "TAJ MAHAL: KITNE SAAL?",
   "stamp": "22 SAAL!",
   "line": "And about 20,000 workers",
   "badge": "ITIHAAS KE RAAZ",
-  "art_shift": 0,
-  "plain": true
+  "art_shift": 0
  },
  "score": {
   "engine": "elevenlabs music_v1",
@@ -209,7 +208,7 @@
   "the hands-cut-off legend (no evidence)"
  ],
  "verify_note": "22 years = the whole complex (1631-1653, official site). Main tomb 1648.",
- "caption": "Taj Mahal banane mein lage pure 22 saal aur lagbhag 20,000 log 🕌\n\n🕌 Pure 22 saal (1631–1653) aur lagbhag 20,000 kaarigar! Main maqbara 1648 mein ban gaya tha, baag aur baaki imaaratein 5 saal baad.\n\nSources: Taj Mahal official site (tajmahal.gov.in), National Geographic, Britannica.\nPhotos: Paul and Jill / Flickr (CC BY 2.0); gregor_y / Flickr (CC BY-SA 2.0); Biswarup Ganguly / Wikimedia Commons (CC BY 3.0).\n\nComment karo: aap Taj Mahal gaye ho? 👇",
+ "caption": "Taj Mahal banane mein lage pure 22 saal aur lagbhag 20,000 log 🕌\n\n🕌 Pure 22 saal (1631–1653) aur lagbhag 20,000 kaarigar! Main maqbara 1648 mein ban gaya tha, baag aur baaki imaaratein 5 saal baad.\n\nSources: Taj Mahal official site (tajmahal.gov.in), National Geographic, Britannica.\nPhotos: Paul and Jill / Flickr (CC BY 2.0); gregor_y / Flickr (CC BY-SA 2.0).\n\nComment karo: aap Taj Mahal gaye ho? 👇",
  "youtube_title": "Taj Mahal Banane Mein 22 Saal? 🕌 | Kya Baat Facts #Shorts",
  "comment_prompt": "Aap Taj Mahal gaye ho? Comment karo 👇",
  "hashtags": [
@@ -236,15 +235,6 @@
    "license": "CC BY-SA 2.0",
    "credit": "gregor_y / Flickr",
    "shot": 5
-  },
-  {
-   "file": "src/proof_garden.jpg",
-   "type": "image",
-   "what": "The Taj Mahal's charbagh garden and water channel, looking north to the main gateway (red sandstone) — one of the outlying buildings",
-   "source": "https://commons.wikimedia.org/wiki/File:Charbagh_Garden_with_Main_Gateway_-_Northern_View_-_Taj_Mahal_Complex_-_Agra_2014-05-14_3927.JPG",
-   "license": "CC BY 3.0",
-   "credit": "Biswarup Ganguly / Wikimedia Commons",
-   "shot": 6
   }
  ],
  "layout": "safe_v2"
