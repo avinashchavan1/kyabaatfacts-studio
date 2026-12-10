@@ -6,7 +6,7 @@ const KB_MOTION = true;                                 // motion kit: living ca
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
 const CAT = { label: "SHARIR KA SACH", col: '#D6336C' };
 const PHOTOS = { soda: 'proof_soda.jpg', pig: 'proof_pig.jpg', gray: 'proof_gray.jpg', steth: 'proof_steth.jpg' };
-const CLIPS = {};
+const CLIPS = { breath: { dir: 'clip_breath', n: 30, fps: 12 }, strobo: { dir: 'clip_strobo', n: 48, fps: 12 },};
 
 // ---------- word-exact timing ----------
 // 'w:<word>' / 'w:<word>#2' (2nd time) / 'w:<word>+0.3' → seconds into the shot when the narrator starts that word
@@ -77,12 +77,12 @@ const VIS = {
   2: { bg: 'sky', hero: { emoji: '🫁', anim: 'pulse' },
        proof: [{ key: 'gray', at: 'w:फेफड़ों', len: 'w:हर', label: "ASLI · DIAPHRAGM (GRAY'S ANATOMY)", credit: 'Henry Vandyke Carter · Wikimedia · Public domain', focus: [0.5, 0.35], zoom: 1.3,
                  notes: [{ x: 0.5, y: 0.5, r: 0.45, shape: 'box', at: 'w:बड़ी', text: 'BADI SI MAANSPESHI', tx: 0.5, ty: 1.08 }, { x: 0.5, y: 0.3, r: 0.16, at: 'w:डायफ्राम', text: 'DIAPHRAGM!', tx: 0.5, ty: -0.1 }] },
-               { key: 'breath', at: 'w:हर', len: 3.6, label: 'ANIMATION · HAR SAANS MEIN', credit: '', focus: [0.5, 0.55], zoom: 1.2,
+               { key: 'breath', at: 'w:हर', len: 3.6, label: 'ANIMATION · HAR SAANS MEIN', credit: 'User:Girabbit85 · Wikimedia · CC0', focus: [0.5, 0.55], zoom: 1.2,
                  notes: [{ x: 0.5, y: 0.4, r: 0.22, at: 'w:साँस', text: 'FEFDE', tx: 0.5, ty: -0.08 }, { x: 0.5, y: 0.66, r: 0.3, shape: 'box', at: 'w:ऊपर-नीचे', text: 'DIAPHRAGM: UPAR-NEECHE!', tx: 0.5, ty: 1.08 }] }] },
   3: { bg: 'yellow', hero: { emoji: '💨', anim: 'fly' }, hero2: { emoji: '🗣️', at: 's2', anim: 'shake' },
        labels: [{ text: 'JHATKA!', at: 'w:झटके', until: 's2', fill: KB.Y }],
        chips: [{ text: 'SIKUDTI HAI! 💥', at: 'w:सिकुड़ती', until: 'w:हवा', y: 690 }, { text: 'HAWA TEZI SE ANDAR 💨', at: 'w:हवा', until: 's2', y: 690, rot: 0.03 }],
-       proof: { key: 'strobo', at: 'w:और', len: 3.6, label: 'ASLI · AAWAZ KI DORIYAN (VOCAL CORDS)', credit: '', focus: [0.5, 0.6], zoom: 1.35,
+       proof: { key: 'strobo', at: 'w:और', len: 3.6, label: 'ASLI · AAWAZ KI DORIYAN (VOCAL CORDS)', credit: 'James P. Thomas · Wikimedia · CC BY 3.0', focus: [0.5, 0.6], zoom: 1.35,
                 notes: [{ x: 0.5, y: 0.62, r: 0.12, at: 'w:डोरियाँ', text: 'VOCAL CORDS', tx: 0.5, ty: -0.1 }, { x: 0.5, y: 0.62, r: 0.2, shape: 'box', at: 'w:बंद', text: 'YAHI BAND HOTI HAIN!', tx: 0.5, ty: 1.08 }] },
        stamp: { text: 'HIC!', at: 'w:हिक!', y: 640, size: 140 },
        hics: [{ at: 'w:झटके', x: 790, y: 900 }, { at: 'w:यही', x: 270, y: 940 }] },

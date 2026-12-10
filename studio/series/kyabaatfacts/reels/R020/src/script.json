@@ -275,6 +275,34 @@
    "license": "CC BY-SA 3.0",
    "credit": "Stethoscopes / Wikimedia Commons",
    "shot": 6
+  },
+  {
+   "file": "src/clip_strobo",
+   "type": "video",
+   "what": "Real vocal cords opening and closing (stroboscopy exam; no face)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=130350226",
+   "license": "CC BY 3.0",
+   "credit": "James P. Thomas / Wikimedia Commons",
+   "shot": 3,
+   "clip": {
+    "start_s": 16.5,
+    "dur_s": 4.0,
+    "frames": 48
+   }
+  },
+  {
+   "file": "src/clip_breath",
+   "type": "video",
+   "what": "Animated diagram: the diaphragm moves down and up as the lungs fill and empty",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=32917841",
+   "license": "CC0",
+   "credit": "User:Girabbit85 / Wikimedia Commons",
+   "shot": 2,
+   "clip": {
+    "start_s": 0.0,
+    "dur_s": 2.48,
+    "frames": 30
+   }
   }
  ]
 }
