@@ -230,7 +230,7 @@
   "calling the photo NPCI's data centre"
  ],
  "verify_note": "UPI: app → NPCI switch → payer bank debit + payee bank credit → confirmation. Sept 2026 > 80 crore/day; Aug 2026 record 2,451 crore in a month; launched 2016. Re-check the latest NPCI month before recording.",
- "caption": "UPI payment kuch hi second mein kaise pahunch jaata hai? 📱⚡\n\n🔀 PIN daalte hi tumhara app NPCI ke 'switch' ko message bhejta hai. Switch dhoondhta hai saamne wale ka bank, tumhare bank se paise katwata hai aur unke bank mein judwata hai. Aur ye ek din mein 80 crore se zyada baar hota hai!\n\nSources: NPCI data, Razorpay, Stripe, Inc42.\nPhoto: PiDatacenters (CC BY-SA 4.0), Wikimedia Commons.\n\nComment karo: tumhara sabse chhota UPI payment kitne ka tha? 👇",
+ "caption": "UPI payment kuch hi second mein kaise pahunch jaata hai? 📱⚡\n\n🔀 PIN daalte hi tumhara app NPCI ke 'switch' ko message bhejta hai. Switch dhoondhta hai saamne wale ka bank, tumhare bank se paise katwata hai aur unke bank mein judwata hai. Aur ye ek din mein 80 crore se zyada baar hota hai!\n\nSources: NPCI data, Razorpay, Stripe, Inc42.\nPhotos: PiDatacenters, Dev Jadiya (CC BY-SA 4.0, Wikimedia Commons). Server clip: NASA Ames (public domain).\n\nComment karo: tumhara sabse chhota UPI payment kitne ka tha? 👇",
  "youtube_title": "UPI Payment Kuch Second Mein Kaise? 📱⚡ | Kya Baat Facts #Shorts",
  "comment_prompt": "Sabse chhota UPI payment kitne ka tha? 👇",
  "hashtags": [
@@ -256,13 +256,21 @@
    "what": "Server racks inside NASA Ames' modular supercomputing facility (illustration of a server room; not NPCI's)",
    "source": "https://images.nasa.gov/details/ARC-20190821-AAV3214-ModularSupercomputer-BRollResource-NASAWeb",
    "license": "public domain",
-   "credit": "NASA / NASA",
+   "credit": "NASA Ames Research Center / NASA",
    "shot": 3,
    "clip": {
     "start_s": 77.5,
     "dur_s": 4.5,
     "frames": 55
    }
+  },
+  {
+   "file": "src/proof_chai.jpg",
+   "what": "A cutting glass of masala chai at a roadside tea stall in India (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=203683437",
+   "license": "CC BY-SA 4.0",
+   "credit": "Dev Jadiya / Wikimedia Commons",
+   "shot": 6
   }
  ]
 }
