@@ -21,10 +21,10 @@ Published reels are frozen (PLAYBOOK 45) — never touched.
 - [ ] Template sync; app deploy (Netlify credits — see below).
 
 ## 3. Performance → ideas
-- [ ] `scripts/perf_ideas.py`: joins stats_daily (views, watch time, saves, shares per post) with each reel's category, style
+- [x] `scripts/perf_ideas.py`: joins stats_daily (views, watch time, saves, shares per post) with each reel's category, style
       (vox/kbAuto), hook type, length, posting slot; ranks what works; writes `PERF.md` + a `perf_insights` row.
-- [ ] Idea bank scoring uses it: ideas in strong categories/styles get a boost (ideas.score_parts.perf).
-- [ ] App: Ideas page shows "Why this next" from the insights; Stats page gets a "What works" card.
+- [x] Idea bank scoring uses it: ideas in strong categories/styles get a boost (ideas.score_parts.perf).
+- [x] App: Ideas page shows "Why this next" from the insights; Stats page gets a "What works" card.
 - [ ] Template sync; deploy.
 
 Note: app deploys go to Netlify (kyabaatfacts.netlify.app); that account ran out of build credits on 7 Dec — check before deploying.
