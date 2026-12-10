@@ -293,6 +293,15 @@
    "license": "CC0",
    "credit": "Manohar Das / The Metropolitan Museum of Art (Wikimedia Commons)",
    "shot": 2
+  },
+  {
+   "file": "src/proof_ain.jpg",
+   "type": "image",
+   "what": "A double page of the Ain-i-Akbari manuscript (weapons of the period), Abu'l-Fazl's record of Akbar's reign",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=20382461",
+   "license": "Public domain",
+   "credit": "Abu'l-Fazl, Ain-i-Akbari / Wikimedia Commons",
+   "shot": 4
   }
  ]
 }

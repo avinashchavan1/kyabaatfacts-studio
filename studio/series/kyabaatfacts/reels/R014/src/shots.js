@@ -202,7 +202,11 @@ function r14Cut0(c, x, y, r, s) {   // a paper crescent moon
 }
 function st3(c, T, B) {   // "Wherever the reading stopped, Akbar marked the page himself with a pen! The reader was paid by the number of pages read! Kya baat hai!"
   const y = SY(3), t0 = B.st[3], tp = B.padhne4, tk = B.kya, mv = inn(T, tp - 0.2, 0.5);
-  strip(c, 'THE AIN-I-AKBARI SAYS', 540, y + 380, { s: pop(T, B.suno), col: VC.CREAM, font: '800 30px Montserrat', ls: '4px', rot: -0.02 });
+  strip(c, 'THE AIN-I-AKBARI SAYS', 400, y + 380, { s: pop(T, B.suno), col: VC.CREAM, font: '800 30px Montserrat', ls: '4px', rot: -0.02 });
+  // a real double page of the Ain-i-Akbari (the source of these facts), as a torn print top-right
+  if (T > B.suno + 0.3) { print(c, 'ain', 860, y + 300, 250, T, B.suno + 0.3, { style: 'torn', rot: 0.06, focus: [0.5, 0.4], push: 0.1, s: pop(T, B.suno + 0.3, 0.4), cap: "Ain-i-Akbari · Public domain" });
+    strip(c, 'A REAL PAGE', 860, y + 175, { s: pop(T, B.suno + 0.6), col: VC.MUSTARD, font: '800 22px Montserrat', ls: '3px', rot: 0.05, padY: 12 }); }
+
   // the book being read; the reading stops on a line
   const stopRow = 9, rd = Math.min(map(T, t0 + 0.4, B.rukti) * (stopRow + 0.95) / 14, (stopRow + 0.95) / 14), bx = 540, by = y + 740 - mv * 110, bw = 700 - mv * 180;
   const pt = r14Book(c, bx, by, bw, T, { s: pop(T, t0 + 0.2, 0.4), read: rd, stop: stopRow });
@@ -304,7 +308,7 @@ function st7(c, T, B) { VOX.endCard(c, T, SY(7), B.st[7]); }   // end card: Bean
 const STATIONS = [st0, st1, st2, st3, st4, st5, st6, st7];
 
 const SHOTS = VOX.reel({
-  photos: { razm: 'proof_razmnama.jpg', hunt: 'proof_hunt.jpg' },
+  photos: { razm: 'proof_razmnama.jpg', hunt: 'proof_hunt.jpg', ain: 'proof_ain.jpg' },
   tagText: 'KYA BAAT FACTS',
   // every cue is a SPOKEN WORD (timeline words from build_voice.py): the art lands when Bunty says it
   beats: () => { const w = VOX.word; return {
