@@ -40,7 +40,7 @@ def content(text):
     ws, out = words(text), []
     for i, w in enumerate(ws):
         lw = w.lower().strip("'-")
-        if lw in STOP or len(lw) < 3 or lw.endswith("'s") and lw[:-2] in STOP: continue
+        if lw in STOP or len(lw) < 3 or ("'" in lw and not lw.endswith("'s")) or lw.endswith("'s") and lw[:-2] in STOP: continue
         sc = 1 + (2 if w[0].isupper() and i > 0 else 0) + (1 if len(lw) >= 6 else 0) - (1 if re.search(r"(ing|ed|ly)$", lw) else 0)
         out.append((lw[:-2] if lw.endswith("'s") else lw, sc, i))
     seen, res = set(), []
@@ -109,7 +109,7 @@ def main():
     space = SPACE.search(" ".join(sh["en"] for sh in shots) + " " + str(s.get("category", "")))
     have = Counter(m.get("shot") for m in s.get("media", []))
     print(f"{code} · {len(shots)} shots · topic words: {', '.join(topics) or '-'} · NASA: {'yes' if space else 'no'}")
-    total, limited = 0, False
+    total, limited, taken = 0, False, set()   # taken: one photo is suggested for one shot only
     for sh in shots:
         found, qs = {}, queries(sh, topics)
         for q in qs:
@@ -120,15 +120,18 @@ def main():
                     print("  commons error:", e); hits = []
                     if "429" in str(e): limited = True; print("  Commons is rate-limiting us: skipping it for the rest of this run (rerun later; stored rows are kept).")
                 time.sleep(2)
-                for x in hits: found.setdefault(x["page_url"], {**x, "query": attempt})
+                for x in hits:
+                    if x["page_url"] not in taken: found.setdefault(x["page_url"], {**x, "query": attempt})
                 if hits: break
             if space or SPACE.search(sh["en"]):
                 try:
-                    for x in nasa(q, 2): found.setdefault(x["page_url"], {**x, "query": q})
+                    nq = " ".join(w for w in q.split() if SPACE.match(w)) or q   # NASA matches space words best ("moon", not "moon india august")
+                    for x in nasa(nq, 6):
+                        if x["page_url"] not in taken and len([1 for v in found.values() if v["source"] == "nasa"]) < 2: found.setdefault(x["page_url"], {**x, "query": nq})
                 except (Exception, SystemExit) as e: print("  nasa error:", e)
                 time.sleep(1)
             if len(found) >= per: break
-        keep = list(found.values())[:per]
+        keep = list(found.values())[:per]; taken |= {x["page_url"] for x in keep}
         if keep:
             rest("POST", "photo_candidates?on_conflict=reel_id,page_url",
                  [{**x, "reel_id": reel["id"], "series_id": SID, "shot": sh["id"]} for x in keep], "resolution=ignore-duplicates,return=minimal")
