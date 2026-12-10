@@ -232,7 +232,7 @@
   "'lightning always hits the tallest thing' (it usually does, not always)"
  ],
  "verify_note": "Myth. NOAA: lightning often strikes the same place; Empire State ~23 strikes/yr; NASA Pad 39B struck 2014 + 2019; Roy Sullivan 7 (Guinness, details doubted); safety: avoid high ground/lone trees.",
- "caption": "Bijli ek jagah do baar nahi girti? MYTH! ⚡\n\n🏙️ Empire State Building pe har saal lagbhag 23 baar bijli girti hai. NASA ke launch pad 39B pe 2014 mein giri, aur 2019 mein phir se! Bijli ko lambi, nukeeli, akeli cheezein pasand hain. Toofan mein unchi jagah aur akele ped se door raho.\n\nSources: NOAA National Weather Service, NASA, Guinness World Records.\nPhotos: NASA (public domain).\n\nComment karo: tumne sabse paas se bijli kab dekhi? 👇",
+ "caption": "Bijli ek jagah do baar nahi girti? MYTH! ⚡\n\n🏙️ Empire State Building pe har saal lagbhag 23 baar bijli girti hai. NASA ke launch pad 39B pe 2014 mein giri, aur 2019 mein phir se! Bijli ko lambi, nukeeli, akeli cheezein pasand hain. Toofan mein unchi jagah aur akele ped se door raho.\n\nSources: NOAA National Weather Service, NASA, Guinness World Records.\nPhotos + clip: NASA, NOAA Photo Library (all public domain).\n\nComment karo: tumne sabse paas se bijli kab dekhi? 👇",
  "youtube_title": "Bijli Ek Jagah Do Baar Nahi Girti? MYTH! ⚡ | Kya Baat Facts #Shorts",
  "comment_prompt": "Sabse paas se bijli kab dekhi? 👇",
  "hashtags": [
@@ -264,16 +264,16 @@
    "file": "src/proof_storm.jpg",
    "what": "Lightning storm near Space Shuttle Launch Complex 39A before STS-8, Kennedy Space Center, 1983 (cropped)",
    "source": "https://images.nasa.gov/details/83p-0240",
-   "license": "public domain",
-   "credit": "NASA / NASA",
+   "license": "Public domain (NASA)",
+   "credit": "NASA",
    "shot": 1
   },
   {
    "file": "src/proof_l2011.jpg",
-   "what": "Lightning strike at Launch Complex 39B, Kennedy Space Center, 27 May 2011 (camera logo and timestamp cropped off) (cropped)",
+   "what": "Lightning strike at Launch Complex 39B, Kennedy Space Center, 27 May 2011 (camera logo and timestamp cropped off)",
    "source": "https://images.nasa.gov/details/KSC-20110527-PH-NAS01_0001",
-   "license": "public domain",
-   "credit": "NASA / NASA",
+   "license": "Public domain (NASA)",
+   "credit": "NASA",
    "shot": 6
   },
   {
@@ -281,8 +281,8 @@
    "type": "video",
    "what": "Drone view of the lightning protection towers at Launch Complex 39B, Kennedy Space Center (2019)",
    "source": "https://images.nasa.gov/details/KSC-20190530-MH-JBP01_0001_Lightning_Tower_Painting_Pad39B_Drone",
-   "license": "public domain",
-   "credit": "NASA / NASA",
+   "license": "Public domain (NASA)",
+   "credit": "NASA",
    "shot": 3,
    "clip": {
     "start_s": 92.0,
