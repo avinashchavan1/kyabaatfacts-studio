@@ -3,7 +3,7 @@
  "title": "Japan mein train 20 second jaldi gayi - aur company ne maafi maangi!",
  "series": "kyabaatfacts",
  "fps": 24,
- "status": "PREPARED — sources checked by web search; voice pending",
+ "status": "VOICING — sources re-checked 11 Dec 2026",
  "source": "NPR · JR Central",
  "source_card": {
   "title": [
@@ -30,24 +30,26 @@
    "ref": "NPR; SBS",
    "sources": [
     "https://www.npr.org/sections/thetwo-way/2017/11/16/564558279/after-tokyo-commuter-train-leaves-20-seconds-early-company-apologizes",
-    "https://www.sbs.com.au/news/article/japan-railway-deeply-sorry-after-train-leaves-20-seconds-early/0060ly2gu"
+    "https://www.sbs.com.au/news/article/japan-railway-deeply-sorry-after-train-leaves-20-seconds-early/0060ly2gu",
+    "https://sg.news.yahoo.com/japanese-railway-company-issued-apology-204017529.html"
    ],
    "verified": true
   },
   {
-   "claim": "No one missed the train; the next northbound train was 4 minutes later",
-   "ref": "NPR",
+   "claim": "No one missed the train (company statement, AFP); the next northbound train was 4 minutes later (NPR, per the line's timetable)",
+   "ref": "NPR; AFP via Yahoo News",
    "sources": [
-    "https://www.npr.org/sections/thetwo-way/2017/11/16/564558279/after-tokyo-commuter-train-leaves-20-seconds-early-company-apologizes"
+    "https://www.npr.org/sections/thetwo-way/2017/11/16/564558279/after-tokyo-commuter-train-leaves-20-seconds-early-company-apologizes",
+    "https://sg.news.yahoo.com/japanese-railway-company-issued-apology-204017529.html"
    ],
    "verified": true
   },
   {
    "claim": "The conductor had not properly checked the timetable",
-   "ref": "NPR; The Week",
+   "ref": "Bloomberg via Irish Times; NPR",
    "sources": [
-    "https://www.npr.org/sections/thetwo-way/2017/11/16/564558279/after-tokyo-commuter-train-leaves-20-seconds-early-company-apologizes",
-    "https://theweek.com/japan/89783/japanese-rail-operator-deeply-sorry-as-train-leaves-20-seconds-early"
+    "https://www.irishtimes.com/news/world/asia-pacific/japanese-firm-deeply-sorry-after-train-leaves-20-seconds-early-1.3294849",
+    "https://www.npr.org/sections/thetwo-way/2017/11/16/564558279/after-tokyo-commuter-train-leaves-20-seconds-early-company-apologizes"
    ],
    "verified": true
   },
@@ -213,11 +215,18 @@
  },
  "score": {
   "engine": "elevenlabs music_v1",
-  "file": "audio/score.mp3",
+  "file": "score.mp3",
   "duration_s": 70,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Quirky, precise, playful underscore for a funny Japan punctuality story: ticking clock percussion and koto plucks over a light bouncy beat, a comic 'oops' brass stab when the train leaves 20 seconds early around 12 seconds, a mock-serious bow moment for the apology, a bright delighted swell at the 'whole company apologised for 20 seconds' reveal around 30 seconds, then a speedy bullet-train whoosh into a cheerful ending. No vocals."
+  "prompt": "Quirky, precise and playful underscore for a funny story about a super punctual train: soft ticking clock percussion and koto plucks over a light bouncy beat, quiet and curious under the opening claim, a playful pizzicato 'oops' when the train leaves early around 12 seconds, a mock-serious gentle bow moment for the polite apology, a bright delighted swell at the big reveal around 35 seconds, then a smooth speedy bullet-train glide into a cheerful bouncy ending. Melodic and pleasant, no vocals.",
+  "take": "take1.mp3",
+  "pick": {
+   "lift": 0.98,
+   "tail": 0.77,
+   "dur_s": 70.0,
+   "reveal_s": 38.4
+  }
  },
  "avoid": [
   "the 9:43:40 outlier time",
@@ -253,6 +262,22 @@
    "license": "CC BY-SA 2.0",
    "credit": "いぬっころ (inukkoro) / Flickr",
    "shot": 2
+  },
+  {
+   "file": "src/proof_tokyo.jpg",
+   "what": "Tokyo and Tokyo Bay at night, photographed from the International Space Station (Dec 2020)",
+   "source": "https://images.nasa.gov/details/iss064e014965",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 2
+  },
+  {
+   "file": "src/proof_route.jpg",
+   "what": "Night lights of Tokyo, Nagoya and Osaka (the cities the Tokaido Shinkansen joins) from the ISS, Nov 2022 (cropped)",
+   "source": "https://images.nasa.gov/details/iss068e021122",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 5
   }
  ]
 }
