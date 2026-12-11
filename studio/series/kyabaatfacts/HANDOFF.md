@@ -37,6 +37,11 @@ Post every day (calendar.json post_days = all 7; Autopilot too). A scheduled tas
 Limit: ElevenLabs Starter = 40k credits/month, about 4k a reel, so about 10 reels a month; daily posting needs ~100k+ (Creator plan).
 When credits are low, reuse an earlier score (allowed by the music rule) and say so.
 
+## Content analysis (owner, 11 Dec 2026: "store it in our app so we can run it again with more data")
+`python3 scripts/perf_ideas.py` stores a run (per-reel numbers, breakouts, engagement, launch-week check, CONTRAST correlation and
+CONTENT_FRAMEWORK.md) in perf_insights; the app's Analytics → Analysis page shows any run and compares it with the one before.
+The weekly batch runs it every Saturday; on the first Saturday of the month it also updates CONTENT_FRAMEWORK.md from the runs.
+
 ## "Next reel" (owner, 11 Dec 2026)
 When the owner just says "next reel": no questions. Pick the next unvoiced reel by the fair rotation (PLAN.md → Fair rotation:
 the category that has waited longest; PERF.md "favoured" reels break ties), then:
