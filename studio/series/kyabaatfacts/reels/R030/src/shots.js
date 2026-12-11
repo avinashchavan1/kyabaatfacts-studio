@@ -42,7 +42,7 @@ function grid30(c, x, y, cell, n, p, col, s = 1, label = '') {
   const lit = Math.round(n * clamp(p));
   for (let i = 0; i < 100; i++) { const r = Math.floor(i / 10), k = i % 10, cx = -G / 2 + k * (cell + 4), cy = G / 2 - (r + 1) * (cell + 4) + 4;
     c.fillStyle = i < lit ? col : 'rgba(20,24,35,0.12)'; c.fillRect(cx, cy, cell, cell); }
-  if (label) { c.font = '900 34px Montserrat'; c.letterSpacing = '3px'; c.fillStyle = VC.INK; c.textAlign = 'center'; c.fillText(label, 0, G / 2 + 64); c.letterSpacing = '0px'; }
+  if (label) { c.font = '900 34px Montserrat'; c.letterSpacing = '3px'; c.fillStyle = VC.CREAM; c.textAlign = 'center'; c.fillText(label, 0, G / 2 + 64); c.letterSpacing = '0px'; }
   c.restore();
 }
 // an energy token: a yellow paper coin with a lightning bolt
@@ -111,20 +111,19 @@ function st0(c, T, B) {   // "Your brain is just 2% of your body weight... but i
   const y = SY(0), tk = B.itna1, out = 1 - inn(T, tk - 0.15, 0.3);
   if (out > 0) { c.save(); c.globalAlpha *= out;
     // two 10x10 grids: 2 squares of 100 (weight) vs 20 of 100 (energy)
-    grid30(c, 300, y + 700, 26, 2, inn(T, B.do1, 0.4), PINK30D, pop(T, B.wazan1 - 0.2, 0.35), 'WEIGHT');
-    glyph(c, '2%', 300, y + 440, 130, PINK30, { font: 'Playfair', weight: 800, s: pop(T, B.do1, 0.3), rot: -0.05 });
-    grid30(c, 760, y + 700, 26, 20, inn(T, B.bees1, 1.0), '#FFC83D', pop(T, B.shareer1b - 0.1, 0.35), 'ENERGY');
-    glyph(c, '20%', 760, y + 440, 130, '#FFC83D', { font: 'Playfair', weight: 800, s: pop(T, B.bees1, 0.3) * (1 + 0.04 * Math.sin(stp(T) * 8)), rot: 0.05 });
-    if (T > B.do1 + 0.3) ring(c, 300 - 140, y + 700 + 140, 38, 34, inn(T, B.do1 + 0.3, 0.4), VC.TERRA, 7);
-    strip(c, 'OF THE BODY', 530, y + 1010, { s: pop(T, B.shareer1), col: VC.CREAM, font: '800 32px Montserrat', ls: '4px', rot: -0.02 });
-    brain30(c, 530, y + 1170, 0.55, pop(T, B.dimaag1, 0.35), { glow: inn(T, B.ener1, 0.5), munch: T > B.kha1 ? 1 : 0, T });
+    grid30(c, 300, y + 640, 26, 2, inn(T, B.do1, 0.4), PINK30D, pop(T, B.wazan1 - 0.2, 0.35), 'BODY WEIGHT');
+    glyph(c, '2%', 300, y + 390, 130, PINK30, { font: 'Playfair', weight: 800, s: pop(T, B.do1, 0.3), rot: -0.05 });
+    grid30(c, 760, y + 640, 26, 20, inn(T, B.bees1, 1.0), '#FFC83D', pop(T, B.shareer1b - 0.1, 0.35), 'BODY ENERGY');
+    glyph(c, '20%', 760, y + 390, 130, '#FFC83D', { font: 'Playfair', weight: 800, s: pop(T, B.bees1, 0.3) * (1 + 0.04 * Math.sin(stp(T) * 8)), rot: 0.05 });
+    if (T > B.do1 + 0.3) ring(c, 300 - 132, y + 640 + 128, 34, 26, inn(T, B.do1 + 0.3, 0.4), VC.TERRA, 7);
+    brain30(c, 530, y + 1000, 0.5, pop(T, B.dimaag1, 0.35), { glow: inn(T, B.ener1, 0.5), munch: T > B.kha1 ? 1 : 0, T });
     c.restore(); }
   // "Why so hungry?" — the brain munching big, Bean shocked
   if (T > tk - 0.15) {
     head(c, 'Itna bhookha', 540, y + 470, { size: 110, italic: true, s: pop(T, tk, 0.35), rot: -0.03 });
     head(c, 'kyon?', 540, y + 590, { size: 110, italic: true, col: '#FFC83D', s: pop(T, B.kyon1, 0.3), rot: -0.03 });
     brain30(c, 520, y + 920, 1.15, pop(T, tk + 0.05, 0.35), { munch: 1, glow: 0.6 + 0.3 * Math.sin(stp(T) * 6), T });
-    VOX.buddy(c, 840, y + 1160, 0.7, T, { pose: 'shock', at: B.bhookha1, out: B.st[1] - 0.3, look: [520, y + 920], seed: 1 });
+    VOX.buddy(c, 840, y + 1110, 0.65, T, { pose: 'shock', at: B.bhookha1, out: B.st[1] - 0.3, look: [520, y + 920], seed: 1 });
   }
 }
 function st1(c, T, B) {   // "Think: a 70-kilo person's brain is only about one and a half kilos... yet one in every five units of energy goes to the brain alone!"
@@ -135,7 +134,7 @@ function st1(c, T, B) {   // "Think: a 70-kilo person's brain is only about one 
     strip(c, 'THE WHOLE BODY', 290, y + 860, { s: pop(T, B.insaan2), col: VC.SKY, font: '800 28px Montserrat', ls: '3px', rot: 0.03 });
     const pr = print(c, 'brain', 700, y + 760, 380, T, B.dimaag2, { rot: 0.04, focus: [0.5, 0.45], push: 0.12, dur: 5, s: pop(T, B.dimaag2, 0.4), cap: 'Brain model · Edeh Sophia / Wikimedia · CC0' });
     if (pr) { strip(c, '~1.4 KG', 700, y + 1010, { s: pop(T, B.dedh2, 0.3) * (1 + 0.04 * Math.sin(stp(T) * 7)), col: VC.TERRA, ink: VC.PAPER, font: '900 64px Playfair', ls: '0px', rot: -0.04, padX: 34, padY: 16 });
-      strip(c, '= ONLY 2%', 700, y + 1110, { s: pop(T, B.aaspaas2), col: VC.CREAM, font: '800 30px Montserrat', ls: '3px', rot: 0.03 }); }
+      strip(c, '= ONLY 2%', 700, y + 1100, { s: pop(T, B.aaspaas2), col: VC.CREAM, font: '800 30px Montserrat', ls: '3px', rot: 0.03 }); }
     VOX.buddy(c, 160, y + 1150, 0.55, T, { pose: 'point', at: B.dimaag2 + 0.2, out: B.par2 - 0.2, target: [700, y + 760], look: [700, y + 760], seed: 6 });
     c.restore(); }
   // five energy tokens; on "one" the first one lifts out and flies into the brain
@@ -143,13 +142,13 @@ function st1(c, T, B) {   // "Think: a 70-kilo person's brain is only about one 
     head(c, '1 out of every 5', 540, y + 450, { size: 84, italic: true, s: pop(T, B.har2, 0.35), rot: -0.03 });
     strip(c, 'UNITS OF ENERGY', 540, y + 560, { s: pop(T, B.ener2), col: '#FFC83D', font: '900 34px Montserrat', ls: '4px', rot: 0.02 });
     const fly = smo(T, B.ek2, 0.9);
-    for (let i = 0; i < 5; i++) { const bx = 220 + i * 150, by = y + 740 + Math.sin(stp(T) * 3 + i) * 6;
-      if (i === 0) { const fx = lerp(bx, 540, fly), fy = lerp(by, y + 1040, fly) - Math.sin(fly * Math.PI) * 160; bolt30(c, fx, fy, 56 * (1 - 0.4 * fly), pop(T, B.paanch2 + i * 0.07, 0.3), VC.TERRA); }
+    for (let i = 0; i < 5; i++) { const bx = 220 + i * 150, by = y + 690 + Math.sin(stp(T) * 3 + i) * 6;
+      if (i === 0) { const fx = lerp(bx, 540, fly), fy = lerp(by, y + 930, fly) - Math.sin(fly * Math.PI) * 160; bolt30(c, fx, fy, 56 * (1 - 0.4 * fly), pop(T, B.paanch2 + i * 0.07, 0.3), VC.TERRA); }
       else bolt30(c, bx, by, 56, pop(T, B.paanch2 + i * 0.07, 0.3)); }
-    brain30(c, 540, y + 1060, 0.6, pop(T, B.ek2 - 0.2, 0.35), { glow: inn(T, B.ek2 + 0.8, 0.4), munch: T > B.akele2 ? 1 : 0, T });
-    strip(c, 'BRAIN ALONE!', 780, y + 1180, { s: pop(T, B.akele2, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 40px Montserrat', ls: '3px', rot: -0.05 });
-    source30(c, 'SOURCE: HARVARD BIONUMBERS', 320, y + 1230, pop(T, B.hisse2));
-    VOX.buddy(c, 200, y + 1080, 0.5, T, { pose: 'shock', at: B.ek2 + 0.4, out: B.st[2] - 0.3, look: [540, y + 1060], seed: 3 });
+    brain30(c, 540, y + 950, 0.6, pop(T, B.ek2 - 0.2, 0.35), { glow: inn(T, B.ek2 + 0.8, 0.4), munch: T > B.akele2 ? 1 : 0, T });
+    strip(c, 'BRAIN ALONE!', 790, y + 900, { s: pop(T, B.akele2, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 40px Montserrat', ls: '3px', rot: -0.05 });
+    source30(c, 'SOURCE: HARVARD BIONUMBERS', 540, y + 1120, pop(T, B.hisse2));
+    VOX.buddy(c, 220, y + 960, 0.5, T, { pose: 'shock', at: B.ek2 + 0.4, out: B.st[2] - 0.3, look: [540, y + 950], seed: 3 });
   }
 }
 function st2(c, T, B) {   // "And where does that energy go? Billions of neurons keep signalling each other... a big share of the energy goes into that!"
@@ -162,13 +161,13 @@ function st2(c, T, B) {   // "And where does that energy go? Billions of neurons
   if (T > tA - 0.05 && oP > 0) { const pr = print(c, 'neurons', 540, y + 760, 700, T, tA, { rot: -0.025, focus: [0.45, 0.5], push: 0.2, dur: 4, s: pop(T, tA, 0.4) * oP, cap: 'Neurons growing in a dish, fluorescence microscope · NASA/JSC · public domain' });
     if (pr && oP > 0.5) { ring(c, 470, y + 700, 90, 70, inn(T, B.neuron3 + 0.1, 0.5), '#FFC83D', 8); vxArrow30(c, 260, y + 520, 400, y + 650, inn(T, B.neuron3 + 0.3, 0.5), VC.CREAM, 7);
       strip(c, 'A NEURON', 250, y + 480, { s: pop(T, B.neuron3 + 0.3), col: '#FFC83D', font: '900 32px Montserrat', ls: '4px', rot: -0.04 }); } }
-  if (T > tA) strip(c, '~86 BILLION NEURONS', 540, y + 1080, { s: pop(T, B.lagaataar3, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 42px Montserrat', ls: '2px', rot: -0.03 });
+  if (T > tA) strip(c, '~86 BILLION NEURONS', 540, y + 1030, { alpha: 1 - inn(T, B.signal3 - 0.15, 0.3), s: pop(T, B.lagaataar3, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 42px Montserrat', ls: '2px', rot: -0.03 });
   if (T > B.signal3 - 0.2) { net30(c, y - 20, T, B.signal3 - 0.15, B.bhejte3, 1);
     strip(c, 'SIGNALS', 540, y + 360, { s: pop(T, B.signal3, 0.3), col: '#FFC83D', font: '900 40px Montserrat', ls: '6px', rot: 0.03 }); }
-  if (T > B.ener3b - 0.1) { strip(c, 'BIG SHARE OF THE ENERGY', 540, y + 1170, { s: pop(T, B.bada3, 0.3), col: '#FFC83D', font: '900 38px Montserrat', ls: '2px', rot: 0.02 });
-    for (let i = 0; i < 3; i++) bolt30(c, 290 + i * 70, y + 1000 + Math.sin(stp(T) * 4 + i) * 8, 30, pop(T, B.ener3b + i * 0.1, 0.3)); }
-  source30(c, 'ATTWELL & LAUGHLIN 2001 · AZEVEDO 2009', 540, y + 1250, pop(T, B.kharch3));
-  VOX.buddy(c, 880, y + 1110, 0.5, T, { pose: T < tA ? 'idle' : 'point', at: SHOT(3).vStart + 0.3, out: B.st[3] - 0.3, target: [540, y + 760], look: [540, y + 760], seed: 7 });
+  if (T > B.ener3b - 0.1) { strip(c, 'BIG SHARE OF THE ENERGY', 540, y + 1010, { s: pop(T, B.bada3, 0.3), col: '#FFC83D', font: '900 38px Montserrat', ls: '2px', rot: 0.02 });
+    for (let i = 0; i < 3; i++) bolt30(c, 470 + i * 70, y + 920 + Math.sin(stp(T) * 4 + i) * 8, 30, pop(T, B.ener3b + i * 0.1, 0.3)); }
+  source30(c, 'SOURCES: ATTWELL 2001 · AZEVEDO 2009', 500, y + 1100, pop(T, B.kharch3));
+  VOX.buddy(c, 920, y + 1020, 0.45, T, { pose: T < tA ? 'idle' : 'point', at: SHOT(3).vStart + 0.3, out: B.st[3] - 0.3, target: [540, y + 760], look: [540, y + 760], seed: 7 });
 }
 function st3(c, T, B) {   // "And when you're resting? Even then, about 20% of the body's oxygen goes to the brain alone! Kya baat hai!"
   const y = SY(3), tk = B.kya, tT = B.tab4b, out1 = 1 - inn(T, tT - 0.2, 0.35);
@@ -190,9 +189,9 @@ function st3(c, T, B) {   // "And when you're resting? Even then, about 20% of t
     for (let i = 0; i < 10; i++) { const bx = 160 + (i % 5) * 95, by = y + 680 + Math.floor(i / 5) * 110 + Math.sin(stp(T) * 2.5 + i) * 8, tgt = i < 2;
       const x = tgt ? lerp(bx, 720 + i * 70, fly) : bx, yy = tgt ? lerp(by, y + 880, fly) - Math.sin(fly * Math.PI) * 120 : by;
       bubble30(c, x, yy, 40, tgt ? '#FFC83D' : VC.SKY, pop(T, B.shareer4 + i * 0.05, 0.3) * (tgt ? 1 - 0.35 * fly : 1)); }
-    glyph(c, '20%', 360, y + 1050, 150, '#FFC83D', { font: 'Playfair', weight: 800, s: pop(T, B.bees4, 0.3), rot: -0.05 });
-    strip(c, 'OF THE OXYGEN', 360, y + 1160, { s: pop(T, B.oxygen4, 0.3), col: VC.SKY, font: '900 34px Montserrat', ls: '3px', rot: 0.03 });
-    source30(c, 'SOURCE: BASIC NEUROCHEMISTRY (NCBI) · SMITHSONIAN', 540, y + 1250, pop(T, B.oxygen4 + 0.3));
+    glyph(c, '20%', 360, y + 930, 150, '#FFC83D', { font: 'Playfair', weight: 800, s: pop(T, B.bees4, 0.3), rot: -0.05 });
+    strip(c, 'OF THE OXYGEN', 360, y + 1040, { s: pop(T, B.oxygen4, 0.3), col: VC.SKY, font: '900 34px Montserrat', ls: '3px', rot: 0.03 });
+    source30(c, 'SOURCE: NCBI BOOKSHELF · SMITHSONIAN', 600, y + 1150, pop(T, B.oxygen4 + 0.3));
     c.restore(); }
   kyaBurst30(c, y, T, tk, B.st[4], 900);
   VOX.buddy(c, 800, y + 1180, 0.85, T, { pose: 'cheer', at: tk + 0.1, out: B.st[4] - 0.3, look: [540, y + 840], seed: 2 });
@@ -206,10 +205,10 @@ function st4(c, T, B) {   // "Scientists say this big brain helped our ancestors
     const pr = print(c, 'skull', 650, y + 760, 380, T, B.poorvaj5, { rot: 0.03, focus: [0.5, 0.45], push: 0.15, dur: 5, s: pop(T, B.poorvaj5, 0.4), cap: 'Homo erectus skull (cast) · Rept0n1x / Wikimedia · CC BY-SA 3.0' });
     if (pr) strip(c, 'AN EARLY HUMAN', 650, y + 540, { s: pop(T, B.poorvaj5 + 0.3), col: '#FFC83D', font: '900 32px Montserrat', ls: '3px', rot: 0.03 });
     vxArrow30(c, 380, y + 650, 470, y + 700, inn(T, B.poorvaj5 + 0.4, 0.5), VC.CREAM, 7);
-    places30(c, 300, y + 1030, T, B.nai5);
-    strip(c, 'NEW PLACES', 300, y + 1150, { s: pop(T, B.jagah5, 0.3), col: VC.SKY, font: '900 34px Montserrat', ls: '3px', rot: -0.03 });
-    source30(c, 'SOURCE: SMITHSONIAN HUMAN ORIGINS', 600, y + 1240, pop(T, B.madad5));
-    VOX.buddy(c, 880, y + 1110, 0.5, T, { pose: 'point', at: B.poorvaj5 + 0.3, out: tP - 0.2, target: [650, y + 760], look: [650, y + 760], seed: 8 });
+    places30(c, 300, y + 970, T, B.nai5);
+    strip(c, 'NEW PLACES', 300, y + 1080, { s: pop(T, B.jagah5, 0.3), col: VC.SKY, font: '900 34px Montserrat', ls: '3px', rot: -0.03 });
+    source30(c, 'SOURCE: SMITHSONIAN HUMAN ORIGINS', 560, y + 1160, pop(T, B.madad5));
+    VOX.buddy(c, 900, y + 560, 0.45, T, { pose: 'point', at: B.poorvaj5 + 0.3, out: tP - 0.2, target: [650, y + 760], look: [650, y + 760], seed: 8 });
     c.restore(); }
   // "...but running it takes a lot more food!" — a real thali, the brain munching, MORE FOOD!
   if (T > tP - 0.2) {
@@ -228,7 +227,7 @@ function st5(c, T, B) {   // "So next time someone says 'don't eat my brain'... 
     if (sB > 0) shape30(c, [[320, y + 770], [270, y + 870], [400, y + 775]], VC.PAPER, 1.0);   // speech-bubble tail
     if (sB > 0) head(c, '"Dimaag mat', 540, y + 630, { size: 86, italic: true, col: VC.INK, s: sB, rot: -0.03 });
     head(c, 'khaao!"', 540, y + 730, { size: 86, italic: true, col: VC.TERRA2, s: pop(T, B.mat6, 0.3), rot: -0.03 });
-    stampMark30(c, 760, y + 1030, T, B.khao6, "DON'T", 'EAT MY BRAIN', 0.2, VC.TERRA2, 44);
+    stampMark30(c, 760, y + 990, T, B.khao6, "DON'T", 'EAT MY BRAIN', 0.2, VC.TERRA2, 44);
     VOX.buddy(c, 300, y + 1080, 0.85, T, { pose: 'wave', at: B.agli6 + 0.3, out: tb - 0.2, look: [540, y + 640], seed: 5 });
     c.restore(); }
   if (T > tb - 0.1) {
@@ -236,7 +235,7 @@ function st5(c, T, B) {   // "So next time someone says 'don't eat my brain'... 
     strip(c, 'BADA KHAAU HAI!', 540, y + 600, { s: pop(T, B.khaau6, 0.3) * (1 + 0.03 * Math.sin(stp(T) * 8)), col: VC.TERRA, ink: VC.PAPER, font: 'italic 800 80px PlayfairI, Playfair', ls: '0px', rot: 0.04, padX: 40, padY: 18 });
     brain30(c, 500, y + 920, 1.05, pop(T, tb, 0.35), { munch: 1, glow: 0.5, T });
     for (let i = 0; i < 4; i++) { const p = ((stp(T) - tb) * 0.8 + i / 4) % 1; bolt30(c, 900 - p * 360, y + 760 + i * 70 + Math.sin(p * 6) * 20, 34, T > tb ? 1 - p * 0.6 : 0); }
-    VOX.buddy(c, 820, y + 1190, 0.7, T, { pose: 'cheer', at: B.khaau6, out: B.st[6] - 0.3, look: [500, y + 920], seed: 4 });
+    VOX.buddy(c, 860, y + 1100, 0.6, T, { pose: 'cheer', at: B.khaau6, out: B.st[6] - 0.3, look: [500, y + 920], seed: 4 });
   }
 }
 function st6(c, T, B) { VOX.endCard(c, T, SY(6), B.st[6]); }   // end card: Bean holds up FOLLOW / SUBSCRIBE
@@ -258,11 +257,11 @@ const SHOTS = VOX.reel({
   stations: STATIONS,
   // camera push-ins: [time, x, station, y at frame centre (station-relative), zoom]
   focus: (B, add) => { const s = B.st;
-    add(s[0], 540, 0, 860, 1.0); add(B.bees1, 600, 0, 800, 1.04); add(B.kha1, 540, 0, 980, 1.04); add(B.itna1, 540, 0, 820, 1.0); add(B.kyon1, 520, 0, 880, 1.05);
-    add(s[1], 540, 1, 820, 1.0); add(B.dimaag2, 620, 1, 840, 1.05); add(B.dedh2, 660, 1, 900, 1.07); add(B.par2, 540, 1, 860, 1.0); add(B.ek2, 540, 1, 960, 1.05);
-    add(s[2], 540, 2, 760, 1.03); add(B.arbon3, 520, 2, 800, 1.05); add(B.signal3, 540, 2, 760, 1.0); add(B.bada3, 540, 2, 960, 1.04);
-    add(s[3], 540, 3, 860, 1.0); add(B.bhi4, 640, 3, 760, 1.05); add(B.tab4b, 540, 3, 860, 1.0); add(B.bees4, 460, 3, 960, 1.05); add(B.kya, 540, 3, 900, 1.04);
-    add(s[4], 540, 4, 800, 1.0); add(B.poorvaj5, 620, 4, 780, 1.05); add(B.nai5, 420, 4, 960, 1.04); add(B.par5, 540, 4, 820, 1.0); add(B.zyada5, 540, 4, 900, 1.05);
+    add(s[0], 540, 0, 860, 1.0); add(B.bees1, 560, 0, 760, 1.04); add(B.kha1, 540, 0, 880, 1.03); add(B.itna1, 540, 0, 820, 1.0); add(B.kyon1, 520, 0, 880, 1.05);
+    add(s[1], 540, 1, 820, 1.0); add(B.dimaag2, 560, 1, 840, 1.04); add(B.dedh2, 580, 1, 880, 1.06); add(B.par2, 540, 1, 840, 1.0); add(B.ek2, 540, 1, 880, 1.04);
+    add(s[2], 540, 2, 760, 1.03); add(B.arbon3, 520, 2, 800, 1.05); add(B.signal3, 540, 2, 760, 1.0); add(B.bada3, 540, 2, 860, 1.03);
+    add(s[3], 540, 3, 860, 1.0); add(B.bhi4, 640, 3, 760, 1.05); add(B.tab4b, 540, 3, 860, 1.0); add(B.bees4, 500, 3, 880, 1.04); add(B.kya, 540, 3, 900, 1.04);
+    add(s[4], 540, 4, 800, 1.0); add(B.poorvaj5, 620, 4, 780, 1.05); add(B.nai5, 480, 4, 880, 1.03); add(B.par5, 540, 4, 820, 1.0); add(B.zyada5, 540, 4, 900, 1.05);
     add(s[5], 540, 5, 820, 1.0); add(B.khao6, 640, 5, 900, 1.04); add(B.bolna6, 540, 5, 820, 1.0); add(B.khaau6, 520, 5, 780, 1.05);
     add(s[6], 540, 6, 960, 1.0); },
   // frame 1: the claim on a paper sheet (Bean pops up shocked); it tears open, and closes again on the last frame (loop)
@@ -273,7 +272,7 @@ const SHOTS = VOX.reel({
     1: [['brain', 'दिमाग़'], ['weight...', 'वज़न'], ['but', 'पर'], ['20%', 'बीस'], ['energy!', 'एनर्जी'], ['Why', 'इतना'], ['hungry?', 'भूखा']],
     2: [['Think', 'सोचो,'], ['70-kilo', 'सत्तर'], ['brain', 'दिमाग़,'], ['one', 'डेढ़'], ['kilos...', 'आसपास...'], ['yet', 'पर'], ['every', 'हर'], ['five', 'पाँच'], ['energy', 'एनर्जी'], ['brain', 'दिमाग़'], ['alone!', 'हिस्से!']],
     3: [['where', 'कहाँ?'], ['Billions', 'अरबों'], ['neurons', 'न्यूरॉन'], ['signals...', 'सिग्नल'], ['big', 'बड़ा'], ['share', 'हिस्सा'], ['that!', 'खर्च']],
-    4: [['resting?', 'आराम'], ['Even', 'तब'], ['brain', 'अकेला'], ['about', 'करीब'], ['20%', 'बीस'], ['oxygen!', 'ऑक्सीजन,'], ['Kya', 'क्या'], ['baat', 'बात'], ['hai!', 'है!']],
+    4: [['resting?', 'आराम'], ['Even', 'तब'], ['about', 'करीब'], ['20%', 'बीस'], ['oxygen!', 'ऑक्सीजन,'], ['Kya', 'क्या'], ['baat', 'बात'], ['hai!', 'है!']],
     5: [['Scientists', 'वैज्ञानिक'], ['big', 'बड़े'], ['brain', 'दिमाग़'], ['ancestors', 'पूर्वजों'], ['survive', 'जीने'], ['but', 'पर'], ['running', 'चलाने'], ['more', 'ज़्यादा'], ['food!', 'चाहिए!']],
     6: [['So', 'तो'], ['next', 'अगली'], ["'don't", 'दिमाग़'], ['say:', 'बोलना:'], ['brain', 'दिमाग़'], ['itself', 'ख़ुद'], ['big', 'बड़ा'], ['eater!', 'खाऊ']],
   },
