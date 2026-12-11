@@ -204,12 +204,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "4.0s",
+  "frame": "1.5s",
   "hook": "BIJLI DO BAAR NAHI GIRTI?",
   "stamp": "MYTH!",
   "line": "Lightning strikes the same place again and again",
   "badge": "MYTH OR FACT?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

@@ -203,12 +203,13 @@
   }
  ],
  "thumbnail": {
-  "frame": "3.5s",
+  "frame": "1.5s",
   "hook": "PYAAZ KA GAS HAMLA!",
   "stamp": "AANSU KYUN?",
   "line": "Why onions make you cry",
   "badge": "AISA KYUN?",
-  "art_shift": 0
+  "art_shift": 0,
+  "plain": true
  },
  "score": {
   "engine": "elevenlabs music_v1",

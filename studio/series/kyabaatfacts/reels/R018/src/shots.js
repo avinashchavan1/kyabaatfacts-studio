@@ -1,70 +1,62 @@
-// ===== R018 · Bijli ek jagah do baar nahi girti? (Myth or Fact?) — Kya Baat look, data-driven (kbAuto in series/art/brand.js) =====
-// Upgrade (10 Dec 2026): real photos/clip on almost every shot, pops timed to the spoken words (timeline.json → words).
-const KB_SAFE = true;                                   // safe-zone layout (v2)
-const KB_MOTION = true;                                 // motion kit: living camera, whip cuts, progress bar, beat sparkles
+// ===== R018 · Bijli ek jagah do baar nahi girti? — VOX draft (scripts/vox_draft.py, Myth or Fact?). Refine the stations, then check with stills. =====
+const KB_SAFE = true;
+const KB_MOTION = false;
 const SUB_STYLE = { maxW: 640, bottom: 1400 };
-const CAT = { label: "MYTH OR FACT?", col: '#FF4B3E' };
-const PHOTOS = { l2014: 'proof_l2014.jpg', l2019: 'proof_l2019.jpg', esb: 'proof_esb.jpg', storm: 'proof_storm.jpg', l2011: 'proof_l2011.jpg' };
-const CLIPS = { towers: { dir: 'clip_towers', n: 48, fps: 12 } };
-function buildScenes() { return kbAutoScenes(); }
-// lightning flash on a spoken word (soft white flicker over the whole frame, ~0.2 s, at most one every ~0.5 s)
-function r18Flash(c, u, ats, a = 0.25) { for (const at of ats) { const d = u - at; if (d < 0 || d > 0.22) continue; const k = 1 - d / 0.22;   // one soft fade per word (photosensitivity: never a double flicker, ≤ ~1 per second)
-  c.save(); c.globalAlpha = a * Math.max(0, k); c.fillStyle = '#FFFFFF'; c.fillRect(0, 0, W, H); c.restore(); } }
-const VIS = {
-  // hook: "kehte hain bijli EK JAGAH pe DO BAAR nahi girti... BILKUL GALAT! kuch jagahon pe har saal 20 se zyada baar"
-  1: { bg: 'night', hero: { emoji: '⚡', anim: 'shake', y: 1060, size: 220 }, card: true,
-       labels: [{ text: 'EK JAGAH PE...', at: 1.95, until: 's2', y: 600, fill: KB.Y }, { text: '...DO BAAR NAHI?', at: 2.6, until: 's2', y: 740 }],
-       stamp: { text: 'BILKUL GALAT!', at: 4.85, y: 690, size: 76 },
-       proof: { key: 'storm', at: 5.6, len: 3.95, label: 'ASLI · NASA LAUNCH PAD · 1983', credit: 'NASA · public domain', focus: [0.62, 0.7], zoom: 1.3,
-                notes: [{ x: 0.62, y: 0.86, r: 0.08, at: 1.0, text: 'BIJLI!', tx: 0.85, ty: 0.55 },
-                        { x: 0.42, y: 0.8, r: 0.14, at: 2.0, text: 'LAUNCH PAD 39A', tx: 0.3, ty: 0.98, shape: 'box' },
-                        { x: 0.62, y: 0.22, r: 0.1, at: 2.9, text: 'TOOFAN!', tx: 0.25, ty: 0.3 }] },
-       ui: (c, u) => r18Flash(c, u, [1.07, 6.72, 7.9, 8.79]) },
-  // "New York ki Empire State Building... har saal ausatan 23 baar"
-  2: { bg: 'night', hero: { emoji: '🏙️', anim: 'bob' },
-       proof: { key: 'esb', at: 0.3, len: 4.3, label: 'ASLI · EMPIRE STATE PE BIJLI', credit: 'NOAA Photo Library · Wikimedia · public domain', focus: [0.45, 0.62], zoom: 1.35,
-                notes: [{ x: 0.45, y: 0.69, r: 0.1, at: 0.6, text: 'EMPIRE STATE BUILDING', tx: 0.5, ty: 0.95, shape: 'box' },
-                        { x: 0.44, y: 0.55, r: 0.05, at: 2.4, text: 'BIJLI NE CHHUA!', tx: 0.3, ty: 0.3 }] },
-       labels: [{ text: 'HAR SAAL · AUSATAN', at: 4.3, fill: KB.Y }],
-       counter: { to: 23, unit: 'BAAR!', at: 4.75, dur: 1.0, col: KB.Y },
-       ui: (c, u) => r18Flash(c, u, [2.7, 5.76]) },
-  // "lambi, nukeeli aur akeli cheezein... unchi imaaratein, tower, akele ped... baar-baar nishana"
-  3: { bg: 'sky', hero: { emoji: ['🏢', '📡', '🌳'], anim: 'bob' },
-       labels: [{ text: 'LAMBI', at: 0.8, until: 's2', y: 420, fill: KB.Y }, { text: 'NUKEELI', at: 1.7, until: 's2', y: 560, fill: KB.Y }, { text: 'AKELI', at: 2.75, until: 's2', y: 700, fill: KB.Y }],
-       proof: { key: 'towers', at: 's2', len: 3.75, label: 'ASLI · NASA PAD 39B KE BIJLI-TOWER', credit: 'NASA · public domain', focus: [0.4, 0.3], zoom: 1.2,
-                notes: [{ x: 0.4, y: 0.1, r: 0.06, at: 0.9, text: 'LAMBA + NUKEELA', tx: 0.72, ty: 0.12 },
-                        { x: 0.55, y: 0.42, r: 0.06, at: 2.1, text: 'EK AUR TOWER', tx: 0.78, ty: 0.85 }] },
-       stamp: { text: 'BAAR-BAAR NISHANA!', at: 8.0, y: 640, size: 72 } },
-  // the reveal: NASA Pad 39B, 2014 ... and again 2019, same pad. Kya baat hai!
-  4: { bg: 'night', proof: [
-         { key: 'l2014', at: 0.3, len: 's2-0.1', label: 'ASLI · NASA PAD 39B · 2014', credit: 'NASA · public domain', focus: [0.5, 0.4], zoom: 1.3,
-           notes: [{ x: 0.55, y: 0.8, r: 0.12, at: 0.6, text: 'LAUNCH PAD KA TOWER', tx: 0.25, ty: 0.97, shape: 'box' },
-                   { x: 0.55, y: 0.35, r: 0.09, at: 1.95, text: 'TOWER PE BIJLI!', tx: 0.25, ty: 0.55 },
-                   { x: 0.56, y: 0.07, r: 0.08, at: 2.75, text: '2014!', tx: 0.2, ty: 0.12 }] },
-         { key: 'l2019', at: 's2', len: 's3-0.1', label: 'WAHI PAD · 2019 · PHIR SE!', credit: 'NASA · public domain', focus: [0.54, 0.45], zoom: 1.3,
-           notes: [{ x: 0.54, y: 0.36, r: 0.08, at: 0.35, text: '2019 · PHIR SE!', tx: 0.25, ty: 0.15 },
-                   { x: 0.55, y: 0.78, r: 0.1, at: 1.6, text: 'WAHI TOWER!', tx: 0.82, ty: 0.6, shape: 'box' },
-                   { x: 0.3, y: 0.08, r: 0.08, at: 2.45, text: 'USI PAD PE!', tx: 0.2, ty: 0.4 }] }], kya: 's3',
-       ui: (c, u) => r18Flash(c, u, [1.9, 3.05, 3.9, 6.65, 7.7]) },
-  // Roy Sullivan: 7 times by Guinness's count, survived; then the safety line
-  5: { bg: 'yellow', hero: { emoji: '🧍', anim: 'shake', size: 200, y: 1080 }, hero2: { emoji: '⛈️', at: 's2', anim: 'bob' },
-       labels: [{ text: 'ROY SULLIVAN', at: 1.1, until: 2.1 }, { text: 'GUINNESS RECORD', at: 2.1, until: 7.1 }, { text: 'TOOFAN MEIN...', at: 8.55, y: 410 }],
-       counter: { to: 7, unit: 'BAAR!', at: 3.9, dur: 0.8, y: 700, until: 's2' },
-       stamp: [{ text: 'HAR BAAR BACH GAYE!', at: 7.1, until: 's2', y: 470, size: 66 },
-               { text: 'UNCHI JAGAH SE DOOR!', at: 9.45, y: 650, size: 60, col: KB.INK },
-               { text: 'AKELE PED SE DOOR!', at: 10.65, y: 790, size: 60, rot: 0.06 }],
-       ui: (c, u) => { kbBurst(c, 540, 1080, u, 11.85, 12, 320, [KB.RED, KB.W, KB.INK], 55); r18Flash(c, u, [8.61]); } },
-  // loop: "agli baar koi bole bijli ek jagah do baar nahi girti... bolna: Empire State Building se poochho!"
-  6: { bg: 'night', hero: { emoji: '⚡', anim: 'pulse' }, hero2: { emoji: '🏙️', at: 's2', anim: 'shake' },
-       labels: [{ text: 'DO BAAR NAHI GIRTI?', at: 0.2, until: 1.4 }],
-       proof: { key: 'l2011', at: 1.4, len: 3.6, label: 'WAHI PAD 39B · 2011 MEIN BHI!', credit: 'NASA · public domain', focus: [0.35, 0.4], zoom: 1.3,
-                notes: [{ x: 0.33, y: 0.37, r: 0.08, at: 1.0, text: 'TOWER PE BIJLI', tx: 0.62, ty: 0.2 },
-                        { x: 0.33, y: 0.68, r: 0.1, at: 1.8, text: '2011 · 2014 · 2019!', tx: 0.6, ty: 0.85, shape: 'box' }] },
-       stamp: { text: '"EMPIRE STATE SE POOCHO!"', at: 5.7 },
-       ui: (c, u) => r18Flash(c, u, [1.43, 2.8, 3.95]) },
-  7: { cta: true },
-};
-const SHOTS = kbAuto(VIS);
-// end card: sparkle bursts + soft flashes on "follow karo" so the last seconds never sit still
-(() => { const base = SHOTS[7]; SHOTS[7] = function (ctx, u, p, sh, t, post) { base(ctx, u, p, sh, t, post); const ui0 = post.ui;
-  post.ui = c => { if (ui0) ui0(c); for (const [at, s] of [[1.9, 71], [2.45, 72], [3.3, 73], [3.9, 74]]) kbBurst(c, 540, 1140, u, at, 12, 380, [KB.RED, KB.INK, KB.W], s); r18Flash(c, u, [1.9, 2.45, 3.4], 0.35); }; }; })();
+const { C: VC, SY, stp, pop, inn, SENT, paper, strip, head, marker, doodle, ring, tape, credit, glyph, print } = VOX;
+
+function st0(c, T, B) {   // They say lightning never strikes the same place twice... Totally wrong! Some places get hit more than 20 times
+  const y = SY(0), t0 = B.st[0], cue = k => SENT(1, Math.min(k, 2));
+  head(c, "BIJLI EK JAGAH DO BAAR NAH", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  strip(c, "MYTH!", 540, y + 560, { s: pop(T, cue(2) + 0.2), col: VC.MUSTARD, font: '800 40px Montserrat', ls: '4px', rot: -0.03 });
+  const pr = print(c, 'storm', 540, y + 930, 560, T, cue(1) + 0.4, { rot: 0.03, push: 0.12, s: pop(T, cue(1) + 0.4, 0.4), cap: "NASA" });
+  if (pr) ring(c, 540, y + 930, 150, 90, inn(T, cue(2) + 0.3, 0.5), VC.TERRA, 8);
+}
+function st1(c, T, B) {   // Just look at New York's Empire State Building... it gets hit by lightning about 23 times a year!
+  const y = SY(1), t0 = B.st[1], cue = k => SENT(2, Math.min(k, 2));
+  head(c, "JUST LOOK AT", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  const pr = print(c, 'esb', 540, y + 930, 560, T, cue(1) + 0.4, { rot: 0.03, push: 0.12, s: pop(T, cue(1) + 0.4, 0.4), cap: "NOAA Photo Library / Wikimedia Commons" });
+  if (pr) ring(c, 540, y + 930, 150, 90, inn(T, cue(2) + 0.3, 0.5), VC.TERRA, 8);
+}
+function st2(c, T, B) {   // Lightning likes tall, pointy, isolated things. Tall buildings, towers, lone trees... they get hit again and ag
+  const y = SY(2), t0 = B.st[2], cue = k => SENT(3, Math.min(k, 2));
+  head(c, "LIGHTNING LIKES TALL", 540, y + 470, { size: 74, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 42, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "Tall buildings, towers, lone trees… they get hit again and again.".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st3(c, T, B) {   // Look, a tower at a NASA launch pad... lightning hit it in 2014. And again in 2019, at the same launch pad! Kya
+  const y = SY(3), t0 = B.st[3], cue = k => SENT(4, Math.min(k, 3));
+  head(c, "LOOK A TOWER", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  const pr = print(c, 'l2014', 540, y + 930, 560, T, cue(1) + 0.4, { rot: 0.03, push: 0.12, s: pop(T, cue(1) + 0.4, 0.4), cap: "NASA" });
+  if (pr) ring(c, 540, y + 930, 150, 90, inn(T, cue(2) + 0.3, 0.5), VC.TERRA, 8);
+  VOX.buddy(c, 860, y + 1120, 0.8, T, { pose: 'cheer', at: cue(3), out: B.st[4] - 0.3, look: [540, y + 600], seed: 3 });
+}
+function st4(c, T, B) {   // And one man, Roy Sullivan, was hit by lightning seven times by Guinness's count... and survived every time! So
+  const y = SY(4), t0 = B.st[4], cue = k => SENT(5, Math.min(k, 2));
+  head(c, "AND ONE MAN", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  VOX.paper(c, 540, y + 930, 760, 300, VC.PAPER, { rot: -0.015, seed: 44, s: pop(T, cue(2) + 0.1, 0.4), lift: 1.2 });
+  if (T > cue(2) + 0.1) { c.save(); c.font = 'italic 600 44px PlayfairI, Playfair'; c.fillStyle = VC.INK; c.textAlign = 'center'; const ws = "And one man, Roy Sullivan, was hit by lightning seven times by Guinness's count… and survi".split(' '); let ln = '', yy = y + 870; for (const w of ws) { if (c.measureText(ln + w).width > 660) { c.fillText(ln, 540, yy); ln = ''; yy += 56; } ln += w + ' '; } c.fillText(ln, 540, yy); c.restore(); }
+}
+function st5(c, T, B) {   // So next time someone says lightning never strikes twice... say: ask the Empire State Building!
+  const y = SY(5), t0 = B.st[5], cue = k => SENT(6, Math.min(k, 2));
+  head(c, "SO NEXT TIME", 540, y + 470, { size: 96, s: pop(T, cue(1) + 0.1, 0.35), rot: -0.02 });
+  const pr = print(c, 'l2011', 540, y + 930, 560, T, cue(1) + 0.4, { rot: 0.03, push: 0.12, s: pop(T, cue(1) + 0.4, 0.4), cap: "NASA" });
+  if (pr) ring(c, 540, y + 930, 150, 90, inn(T, cue(2) + 0.3, 0.5), VC.TERRA, 8);
+}
+function st6(c, T, B) { VOX.endCard(c, T, SY(6), B.st[6]); }
+
+const STATIONS = [st0, st1, st2, st3, st4, st5, st6];
+
+const SHOTS = VOX.reel({
+  photos: {"l2014": "proof_l2014.jpg", "l2019": "proof_l2019.jpg", "storm": "proof_storm.jpg", "l2011": "proof_l2011.jpg", "esb": "proof_esb.jpg"},
+  tagText: "KYA BAAT FACTS",
+  theme: "MYT",
+  hook: { tear: true, kicker: "BIJLI EK JAGAH DO BAAR NAHI GI", claim: ["MYTH!"] },
+  loop: true,
+  stations: STATIONS,
+  focus: (B, add) => B.st.forEach((t, i) => { add(t, 540, i, 960, 1.0); add(t + 1.2, 540, i, 940, 1.04); }),
+  punches: B => [], sounds: B => [],
+  blocks: [[820, 600, 520, 1100, 'TERRA', 0.12], [60, 2600, 340, 1100, 'SKY', -0.06], [900, 3500, 420, 600, 'MUSTARD', 0.09], [860, 4600, 560, 1000, 'TERRA', 0.07], [60, 6300, 320, 1200, 'SKY', -0.05], [900, 8300, 480, 1100, 'CREAM', 0.1], [200, 9500, 420, 700, 'TERRA', -0.12], [880, 10600, 520, 1000, 'SKY', 0.08], [160, 12300, 500, 900, 'MUSTARD', -0.09], [880, 14300, 480, 1000, 'CREAM', 0.08]],
+  near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [1150, 5200, 260, 560, 'MUSTARD', 0.18], [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-80, 12000, 300, 600, 'TERRA', 0.16]],
+  cover: c => VOX.coverCard(c, { claim: ["Bijli", "ek"], sub: "MYTH!", bean: 'point' }),
+});
+function buildScenes() { return VOX.load(); }
