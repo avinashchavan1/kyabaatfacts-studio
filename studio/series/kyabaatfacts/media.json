@@ -797,7 +797,7 @@
   {
    "code": "R018",
    "title": "Bijli ek jagah do baar nahi girti?",
-   "stage": "approved",
+   "stage": "published",
    "app": "https://kyabaatfacts.avinashchavan.com/reels/R018",
    "masters": {
     "instagram_facebook": {
@@ -824,16 +824,22 @@
     "caption": "kyabaatfacts/R018/R018_caption.txt"
    },
    "posts": {
-    "instagram": {
-     "state": "scheduled",
-     "scheduled_for": "2026-12-11T14:30:00+00:00"
-    },
     "youtube": {
-     "state": "scheduled",
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/mbELasM6VXM",
+     "posted_at": "2026-12-11T13:31:04.243+00:00",
      "scheduled_for": "2026-12-11T13:30:00+00:00"
     },
     "facebook": {
-     "state": "scheduled",
+     "state": "posted",
+     "post_url": "https://www.facebook.com/reel/985265631078994",
+     "posted_at": "2026-12-11T14:34:12.781+00:00",
+     "scheduled_for": "2026-12-11T14:30:00+00:00"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_url": "https://www.instagram.com/reel/Dgz9EXzh4FY/",
+     "posted_at": "2026-12-11T14:36:35.318+00:00",
      "scheduled_for": "2026-12-11T14:30:00+00:00"
     }
    }
@@ -1105,7 +1111,7 @@
   {
    "code": "R026",
    "title": "Japan mein train 20 second jaldi gayi - aur company ne maafi maangi!",
-   "stage": "review",
+   "stage": "approved",
    "app": "https://kyabaatfacts.avinashchavan.com/reels/R026",
    "masters": {
     "instagram_facebook": {
@@ -1130,6 +1136,50 @@
     "thumbnail": "kyabaatfacts/R026/R026_cover.jpg",
     "citations": "kyabaatfacts/R026/R026_citations.md",
     "caption": "kyabaatfacts/R026/R026_caption.txt"
+   },
+   "posts": {
+    "youtube": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-18T13:30:00+00:00"
+    },
+    "instagram": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-18T07:30:00+00:00"
+    },
+    "facebook": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-18T14:30:00+00:00"
+    }
+   }
+  },
+  {
+   "code": "R027",
+   "title": "Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd",
+   "stage": "review",
+   "app": "https://kyabaatfacts.avinashchavan.com/reels/R027",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R027/R027_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R027/R027_INSTAGRAM_MASTER.mp4",
+     "mb": 117,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R027/R027_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R027/R027_YOUTUBE_MASTER.mp4",
+     "mb": 293,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R027/R027_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R027/R027_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R027/R027_final.mp4",
+    "thumbnail": "kyabaatfacts/R027/R027_cover.jpg",
+    "citations": "kyabaatfacts/R027/R027_citations.md",
+    "caption": "kyabaatfacts/R027/R027_caption.txt"
    },
    "posts": {}
   }
