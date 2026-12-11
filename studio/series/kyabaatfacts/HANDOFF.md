@@ -22,7 +22,7 @@
 - Performance → ideas: `scripts/perf_ideas.py` (writes PERF.md + perf_insights; idea scoring). Run it by hand for now (could be added to a timer).
 - **App moves to Vercel (owner, 11 Dec 2026)**: code ready (`vercel.json`, `scripts/deploy_vercel.py`, `infra.app_host = "vercel"`,
   project `kyabaatfacts`); api.vercel.com is on the network allowlist. Waiting for the owner to add a Vercel token as a network secret
-  (host api.vercel.com, header Authorization). Then: `bash scripts/deploy.sh`; set `app_url` to the address it prints; add
+  (host api.vercel.com, header Authorization) or as the environment variable VERCEL_TOKEN. Then: `bash scripts/deploy.sh`; set `app_url` to the address it prints; add
   `<address>/**` to the Supabase auth redirect list (shared project: ADD only, never remove the other apps' entries); set the
   APP_URL function secret to it and put the old Netlify address in APP_URL_ALT. Netlify stays as fallback (`app_host: "netlify"`).
 - Wikimedia Commons and Openverse often answer 429 (rate limit); NASA works. Retry slowly, one request at a time.
