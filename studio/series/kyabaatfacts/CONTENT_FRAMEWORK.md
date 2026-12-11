@@ -1,7 +1,7 @@
 # Content framework (from the first 16 reels, 11 Dec 2026)
 
 Built from the real numbers of every posted reel (R001-R016; R018 is too new). Re-run `python3 scripts/perf_ideas.py`
-monthly and update this file. **Small sample: 16 reels. Treat these as strong hunches to test, not laws.**
+monthly and update this file. Every run is stored in the app (Analysis page) with the numbers and this file, so runs can be compared. **Small sample: 16 reels. Treat these as strong hunches to test, not laws.**
 
 ## What the numbers say
 
@@ -18,14 +18,16 @@ monthly and update this file. **Small sample: 16 reels. Treat these as strong hu
 and myth questions: Great Wall (1,402), Venus (1,369), bones (1,344), ATM PIN (1,295), 10% brain (1,238). Those same reels did
 113-144 on Instagram. The three weakest YouTube reels (R002-R004, under 110) were launch week, not bad topics.
 
-**Engagement is close to zero everywhere.** Not one real comment yet (every count of 1 is our own pinned comment). Shares: 1 each on
-R010 and R014. Saves: 9 on R014, 2 on R001. Instagram reach is driven by shares and saves, so this is the biggest gap.
+**Engagement is close to zero everywhere.** 4 real comments in total (1 on R005, 3 on R016; every other count of 1 is our own pinned
+comment). Shares: 1 each on R010 and R014. Saves: 9 on R014, 2 on R001. Instagram reach is driven by shares and saves, so this is the biggest gap.
 
 **Watch time:** YouTube average view 32-49%. The long story reels hold the most seconds: R014 34 s (76 s long), R010 30 s,
-R015 29 s, R013 28 s. Short single-fact reels (40-50 s) hold 15-22 s. Length itself showed no clear link to views.
+R015 29 s, R013 28 s. Short single-fact reels (40-50 s) hold 15-22 s. Longer reels also got more views (correlation +0.60), but
+views rise with posting date too (+0.52), so part of that is the channel growing.
 
 **Not proven (don't act on these yet):**
-- Question hooks look better than claim hooks in the app's summary, but that is the launch-week reels pulling claims down. Without them: claim 1.56×, claim + question 1.70×.
+- Question hooks look better than claim hooks in the app's summary (1.68× vs 0.95×), but that is the launch-week reels pulling claims
+  down. Without the first 3 days: claim + question 1.68× (n=3), claim 1.43× (n=6), question 1.18× (n=2). Too close to call.
 - Friday looks weak, but that is R004 (launch week) and R018 (half a day old).
 - The Vox style has no data yet; R018 was the first Vox post. Compare Vox and the old style once 4+ Vox reels are 48 h old.
 
@@ -72,7 +74,7 @@ A single-fact topic (fails Depth) gets merged with a related fact or dropped.
 | 7 Ask | 52-58 s | ONE comment question or share prompt (below) |
 | 8 Loop | last 5 s | Echo the hook + FOLLOW / SUBSCRIBE |
 
-### 4. Engagement asks (new, because there are 0 comments today)
+### 4. Engagement asks (new, because there are only 4 real comments across 16 reels)
 Use exactly one per reel, about the viewer, easy to answer in one word:
 - Comment: "Tumhare sheher mein aisa kaun sa ajooba hai? Comment karo!" / "Tumhe pata tha? Haan ya naa, comment mein!"
 - Share: "Ye us dost ko bhejo jo kehta hai [the myth]!" (best for Myth or Fact? and Aisa Kyun?)

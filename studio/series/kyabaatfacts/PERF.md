@@ -1,6 +1,6 @@
 # What works: performance → ideas
 
-Written by `scripts/perf_ideas.py` on 2026-12-10 09:50 UTC from 15 posted reels (45 posts). Re-run any time; the Stats page shows the latest as "What works" and the idea bank uses it for scoring.
+Written by `scripts/perf_ideas.py` on 2026-12-11 15:18 UTC from 15 posted reels (51 posts). Re-run any time; the Stats page shows the latest as "What works" and the idea bank uses it for scoring.
 
 **How to read it:** each post is compared with the typical (median) post on its platform at 48 hours, so 1.00× = typical, 2.00× = twice the usual views. n = how many reels are behind a number. Anything with n < 2 is a single reel: interesting, not a pattern.
 
@@ -11,6 +11,7 @@ Written by `scripts/perf_ideas.py` on 2026-12-10 09:50 UTC from 15 posted reels 
 - Every posted reel so far is photo + clip style (15 reels); Vox vs photo can't be compared until Vox reels are live.
 - Hooks: claim+question 1.68× (n=3) vs claim 0.95× (n=10).
 - Length and views: correlation +0.60 (longer reels did better). Careful: views also rise with time (correlation +0.52 with posting date) so part of this may be the channel growing, not length.
+- Hooks without launch week: claim+question 1.68× (n=3), claim 1.43× (n=6), question 1.18× (n=2).
 
 ## What's working
 
@@ -32,13 +33,13 @@ Not posted yet: Shabdon Ki Kahani, Aisa Kyun?, Sharir Ka Sach, Tech Ka Jaadu, Du
 
 | | n | views index | engagement | YT % viewed | verdict |
 |---|---|---|---|---|---|
-| Science Wala Sach | 3 | 1.37× | 0.8% | 44.8 | working |
+| Science Wala Sach | 3 | 1.37× | 0.8% | 44.7 | working |
 | Myth or Fact? | 2 | 1.19× | 1.5% | 46.4 | working |
 | Desh Ke Ajoobe | 2 | 1.15× | 1.5% | 42.5 | working |
-| Itihaas Ke Raaz | 3 | 1.03× | 1.3% | 38.4 | average |
+| Itihaas Ke Raaz | 3 | 1.03× | 1.3% | 38.6 | average |
 | Antriksh | 1 | 2.38× | 0.7% | 47.2 | too few |
 | Paise Ki Kahani | 1 | 1.27× | 1.2% | 32.7 | too few |
-| Agar Aisa Ho Toh? | 1 | 1.16× | 1.3% | — | too few |
+| Agar Aisa Ho Toh? | 1 | 1.16× | 1.3% | 41.9 | too few |
 | Khaane Ka Itihaas | 1 | 0.82× | 0.4% | 42.7 | too few |
 | Jaanwaron Ki Duniya | 1 | 0.27× | 0.0% | 46.7 | too few |
 
@@ -56,7 +57,7 @@ claim = a statement only · claim+question = claim, then a question · question 
 
 | | n | views index | engagement | YT % viewed | verdict |
 |---|---|---|---|---|---|
-| claim+question | 3 | 1.68× | 1.5% | 46.7 | working |
+| claim+question | 3 | 1.68× | 1.5% | 45.3 | working |
 | question | 2 | 1.18× | 1.8% | 39.6 | working |
 | claim | 10 | 0.95× | 0.8% | 42.4 | average |
 
@@ -66,10 +67,10 @@ Length vs views index correlation: 0.6 (−1 … +1; near 0 = no link).
 
 | | n | views index | engagement | YT % viewed | verdict |
 |---|---|---|---|---|---|
-| 60-70 s | 2 | 2.19× | 1.5% | 43.5 | working |
-| 50-60 s | 6 | 1.07× | 0.9% | 42.1 | average |
+| 60-70 s | 2 | 2.19× | 1.5% | 42.7 | working |
+| 50-60 s | 6 | 1.07× | 0.9% | 42.0 | average |
 | under 50 s | 6 | 0.75× | 0.9% | 42.7 | not working |
-| 70 s+ | 1 | 3.23× | 2.5% | 44.2 | too few |
+| 70 s+ | 1 | 3.23× | 2.5% | 44.8 | too few |
 
 ## Posting slot on instagram (IST, per post)
 
@@ -90,9 +91,9 @@ Length vs views index correlation: 0.6 (−1 … +1; near 0 = no link).
 | | n | views index | engagement | YT % viewed | verdict |
 |---|---|---|---|---|---|
 | Sat 19:00 | 2 | 1.63× | 1.3% | 46.4 | working |
-| Mon 19:00 | 2 | 1.28× | 0.9% | 46.0 | working |
-| Tue 19:00 | 2 | 0.92× | 0.8% | 31.9 | average |
-| Sun 19:00 | 2 | 0.88× | 1.2% | 43.5 | average |
+| Mon 19:00 | 2 | 1.28× | 0.9% | 45.9 | working |
+| Tue 19:00 | 2 | 0.92× | 0.8% | 36.9 | average |
+| Sun 19:00 | 2 | 0.88× | 1.2% | 43.8 | average |
 | Fri 19:00 | 2 | 0.39× | 1.1% | 37.0 | not working |
 | Thu 19:00 | 1 | 1.60× | 1.5% | 43.5 | too few |
 | Wed 19:00 | 1 | 1.38× | 0.6% | 47.2 | too few |
@@ -102,9 +103,9 @@ Length vs views index correlation: 0.6 (−1 … +1; near 0 = no link).
 
 ## Platforms
 
-- **instagram**: 15 posts, median 144 views at 48 h, 6405 views in all, engagement 1.1%
-- **youtube**: 15 posts, median 795 views at 48 h, 12622 views in all, engagement 1.0%
-- **facebook**: left out (15 posts, views read as 0 (the API isn't returning views))
+- **instagram**: 17 posts, median 144 views at 48 h, 6530 views in all, engagement 1.1%
+- **youtube**: 17 posts, median 795 views at 48 h, 13242 views in all, engagement 2.4%
+- **facebook**: left out (17 posts, views read as 0 (the API isn't returning views))
 
 ## Every reel
 
@@ -117,7 +118,7 @@ Length vs views index correlation: 0.6 (−1 … +1; near 0 = no link).
 | R011 | Myth or Fact? | kbauto | claim | 56.9 s | 1.29× | IG 136, YT 1396 |
 | R012 | Paise Ki Kahani | kbauto | question | 56.0 s | 1.27× | IG 144, YT 1292 |
 | R013 | Science Wala Sach | kbauto | claim+question | 58.7 s | 1.26× | IG 135, YT 1340 |
-| R015 | Agar Aisa Ho Toh? | kbauto | claim+question | 69.8 s | 1.16× | IG 143, YT 1083 |
+| R015 | Agar Aisa Ho Toh? | kbauto | claim+question | 69.8 s | 1.16× | IG 143, YT 1085 |
 | R005 | Myth or Fact? | kbauto | question | 48.5 s | 1.09× | IG 114, YT 1204 |
 | R008 | Itihaas Ke Raaz | kbauto | claim | 49.1 s | 0.94× | IG 203, YT 497 |
 | R007 | Science Wala Sach | kbauto | claim | 50.2 s | 0.87× | IG 113, YT 773 |
@@ -144,9 +145,9 @@ Ready or planned reels in favoured categories:
 - **R167** Purani khidkiyon ka kaanch neeche mota kyun? Kaanch behta hai? (Science Wala Sach, idea): +2
 - **R187** Pahadon par paani 100°C se pehle ubal jaata hai (Science Wala Sach, idea): +2
 - **R017** Chand Baori: 13 manzil neeche, 3,500 seedhiyan (Desh Ke Ajoobe, idea): +1
-- **R018** Bijli ek jagah do baar nahi girti? (Myth or Fact?, approved): +1
 - **R037** Howrah Bridge: ek bhi nut-bolt nahi! (Desh Ke Ajoobe, idea): +1
 - **R038** Brihadeeswarar ki parchhai zameen pe nahi padti? (Myth or Fact?, idea): +1
+- **R056** Meghalaya ke zinda pul - roots se bane bridge (Desh Ke Ajoobe, idea): +1
 
 ## How ideas are scored with this
 
