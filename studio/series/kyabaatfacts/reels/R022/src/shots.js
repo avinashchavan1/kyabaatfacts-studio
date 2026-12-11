@@ -230,7 +230,7 @@ function st3(c, T, B) {   // "And on 17 June 2022... more than a metre of rain i
   gauge(c, 830, y + 1020, 110, 320, 1.2, gl, T, { s: pop(T, B.ek - 0.1, 0.35) * go, every: 0.2, labelEvery: 1, seed: 53 });
   if (T > B.ek) { const mm = (1003.2 * sm(map(T, B.ek, B.barish4 + 0.2))).toFixed(1).replace(/^(\d)(\d{3})/, '$1,$2');
     strip(c, mm + ' mm', 820, y + 770, { s: pop(T, B.ek) * go, col: VC.TERRA, ink: VC.PAPER, font: '900 46px Montserrat', ls: '1px', rot: -0.03 }); }
-  if (T > B.zyada && T < tk) strip(c, '> 1 METRE IN A DAY!', 580, y + 1228, { s: pop(T, B.zyada, 0.3), col: VC.MUSTARD, font: '900 40px Montserrat', ls: '2px', rot: 0.03 });
+  if (T > B.zyada && T < tk) strip(c, '> 1 METRE IN A DAY!', 560, y + 1212, { s: pop(T, B.zyada, 0.3), col: VC.MUSTARD, font: '900 40px Montserrat', ls: '2px', rot: 0.03 });
   if (T > B.barish4 + 0.3 && T < tk) credit(c, 'IMD figure, as reported · 17 June 2022', 800, y + 822, inn(T, B.barish4 + 0.3));
   kyaBurst(c, y, T, tk, B.st[4]);
   VOX.buddy(c, 540, y + 1130, 0.6, T, { pose: 'cheer', at: tk + 0.15, out: B.st[4] - 0.3, look: [540, y + 840], seed: 2 });
