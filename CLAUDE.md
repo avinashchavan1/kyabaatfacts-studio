@@ -21,6 +21,7 @@
 - **Published reels are frozen (owner, 10 Dec 2026):** never touch a reel whose app stage is `published` (no remakes, renders, re-uploads or source edits; PLAYBOOK 45). The tools refuse it.
 - **Narrator (overrides the calm-narrator rule below):** Bunty (ElevenLabs, eleven_v4, stability 0.5), excited, chatty Hinglish like
   telling a friend; every reveal ends on the fixed clip `cast/signature/kya_baat_hai.mp3` ("क्या बात है!"). See `cast/cast.json`.
+- **Content framework (owner, 11 Dec 2026):** every new reel follows `studio/series/kyabaatfacts/CONTENT_FRAMEWORK.md` (CONTRAST test for topics, contrast hook, 8 beats, one engagement ask), built from what the first 16 reels showed.
 - **v2 reel rules (owner-approved):** claim-first hook (no "अरे, एक बात बताऊँ?"), easy everyday Hinglish words, loop ending that echoes the hook,
   safe-zone layout (`KB_SAFE`, `SUB_STYLE` in shots.js), caption first line ≤125 chars. Details: `studio/series/kyabaatfacts/STYLE_GUIDE.md`.
 - **Music (owner, 25 Nov 2026):** every new reel gets its OWN background score: write a prompt for that reel's topic and beats (tension under the setup, a lift at the reveal, energy for the loop), generate 2 takes (`engine/py/gen_score.py R 2`), pick by the energy curve. Reuse an old score only when ElevenLabs credits run low, and say so.

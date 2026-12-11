@@ -42,6 +42,9 @@ When the owner just says "next reel": no questions. Pick the next unvoiced reel 
 the category that has waited longest; PERF.md "favoured" reels break ties), then:
 1. `python3 scripts/audiopack.py pull` is NOT needed (new reel). Check ElevenLabs credits.
 2. Voice: `cd studio && python3 make_reel.py narration series/kyabaatfacts/reels/<ID> api`, then `import`, `pick`, `audio` (2 takes; own score via engine/py/gen_score.py).
+2b. Apply `CONTENT_FRAMEWORK.md` (owner, 11 Dec 2026): hook = the contrast in ≤15 words with a number; "Don't believe it?" proof by 3 s;
+   yardstick; reveal by ~30 s; human detail + second twist; ONE comment/share/save ask; loop. Set `"contrast": 0-5` in script.json.
+   Script wording may be tightened to fit (facts and sources unchanged; re-verify anything new).
 3. Refine `src/shots.js` (Vox draft) to R024 quality using timeline words (`VOX.word`), capAnchors, Bean, real photos/clips (photo_find/photo_add/clip_add, NASA).
 4. Stills + contact sheet → `make_reel.py render` → `scripts/pace_check.py` + loudness check → upload (render pipeline: thumb, sheet, desk, sync.py, media.py, masters.py, audiopack push) → stage review.
 5. Commit + push after each step.
