@@ -3,14 +3,14 @@
  "title": "Dimaag sharir ki 20% energy kha jaata hai",
  "series": "kyabaatfacts",
  "fps": 24,
- "status": "PREPARED — sources checked by web search; voice pending",
- "source": "Harvard BioNumbers · arithmetic from BioNumbers · PMC review · NCBI Bookshelf (Basic Neurochemistry) · Smithsonian Human Origins",
+ "status": "Sources re-checked 11 Dec 2026; voicing",
+ "source": "Harvard BioNumbers · Herculano-Houzel (PLoS ONE 2011) · Basic Neurochemistry (NCBI Bookshelf) · Attwell & Laughlin 2001 · Azevedo et al. 2009 · Smithsonian Human Origins",
  "source_card": {
   "title": [
    "KYA BAAT",
    "FACTS"
   ],
-  "sub": "Harvard BioNumbers · arithmetic from BioNumbers · PMC review",
+  "sub": "Harvard BioNumbers · PLoS ONE · NCBI Bookshelf · Smithsonian",
   "edition": "SOURCES CHECKED"
  },
  "category": "Dimaag Ka Khel",
@@ -18,43 +18,53 @@
  "claims": [
   {
    "claim": "The human brain is about 2% of body weight but accounts for about 20% of the body's resting energy use",
-   "ref": "Harvard BioNumbers; PNAS (Herculano-Houzel) via PMC",
+   "ref": "Harvard BioNumbers 108620/108621; Herculano-Houzel 2011, PLoS ONE",
    "sources": [
-    "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108621",
     "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108620",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3046985"
+    "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108621",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3046985/"
    ],
    "verified": true
   },
   {
-   "claim": "A 70 kg person's brain is about 1.4 kg (2% of body weight; arithmetic)",
-   "ref": "arithmetic from BioNumbers",
+   "claim": "A 70 kg person's brain is about 1.4 kg (2% of body weight; arithmetic), said as 'about one and a half kilos'",
+   "ref": "arithmetic from BioNumbers 108620",
    "sources": [
     "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=108620"
    ],
    "verified": true
   },
   {
-   "claim": "The brain's high energy use is largely explained by its very large number of neurons and their signalling",
-   "ref": "PMC review",
+   "claim": "The human brain has about 86 billion neurons ('billions of neurons')",
+   "ref": "Azevedo et al. 2009, J Comp Neurol",
    "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3046985"
+    "https://pubmed.ncbi.nlm.nih.gov/19226510/"
    ],
    "verified": true
   },
   {
-   "claim": "The brain uses about 20% of the body's total oxygen supply (at rest)",
-   "ref": "NCBI Bookshelf (Basic Neurochemistry)",
+   "claim": "The brain's energy cost is explained by its large number of neurons, and signalling between neurons uses a large share of the brain's energy",
+   "ref": "Herculano-Houzel 2011, PLoS ONE; Attwell & Laughlin 2001, JCBFM",
    "sources": [
-    "https://www.ncbi.nlm.nih.gov/books/NBK28124/"
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3046985/",
+    "https://pubmed.ncbi.nlm.nih.gov/11598490/"
    ],
    "verified": true
   },
   {
-   "claim": "Scientists link humans' large, energy-hungry brain to our success; it needs a lot of food energy",
-   "ref": "Smithsonian Human Origins",
+   "claim": "Even at rest the brain uses about 20% of the body's total oxygen",
+   "ref": "Basic Neurochemistry, 6th ed. (NCBI Bookshelf); Smithsonian Human Origins, Brains",
    "sources": [
-    "https://humanorigins.si.edu/education/fun-facts/our-big-hungry-brain"
+    "https://www.ncbi.nlm.nih.gov/books/NBK28124/",
+    "https://humanorigins.si.edu/human-characteristics/brains"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Large, complex brains helped early humans in social life and in unfamiliar environments, but a big brain costs a lot of energy",
+   "ref": "Smithsonian Human Origins, Brains (benefits and costs)",
+   "sources": [
+    "https://humanorigins.si.edu/human-characteristics/brains"
    ],
    "verified": true
   }
@@ -82,7 +92,7 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "Harvard BioNumbers · PNAS review",
+   "cite": "Harvard BioNumbers · Herculano-Houzel, PLoS ONE 2011",
    "min": 3.0
   },
   {
@@ -102,16 +112,16 @@
   {
    "id": 3,
    "voice": "narrator",
-   "hi": "और ये एनर्जी जाती कहाँ? अरबों न्यूरॉन लगातार एक-दूसरे को सिग्नल भेजते रहते हैं... इसी में सबसे ज़्यादा खर्च होता है!",
-   "en": "And where does that energy go? Billions of neurons keep sending each other signals... that's where most of it is spent!",
+   "hi": "और ये एनर्जी जाती कहाँ? अरबों न्यूरॉन लगातार एक-दूसरे को सिग्नल भेजते रहते हैं... एनर्जी का बड़ा हिस्सा इसी में खर्च होता है!",
+   "en": "And where does that energy go? Billions of neurons keep sending each other signals... a big share of the energy goes into that!",
    "units": [
     "[curious] और ये एनर्जी जाती कहाँ?",
-    "[serious] अरबों न्यूरॉन लगातार एक-दूसरे को सिग्नल भेजते रहते हैं... इसी में सबसे ज़्यादा खर्च होता है!"
+    "[serious] अरबों न्यूरॉन लगातार एक-दूसरे को सिग्नल भेजते रहते हैं... एनर्जी का बड़ा हिस्सा इसी में खर्च होता है!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
-   "cite": "Herculano-Houzel, PNAS / PMC"
+   "cite": "Herculano-Houzel, PLoS ONE 2011 · Attwell & Laughlin 2001 · Azevedo et al. 2009"
   },
   {
    "id": 4,
@@ -126,7 +136,7 @@
    "lead": 0.15,
    "tail": 0.45,
    "unit_gap": 0.3,
-   "cite": "NCBI Bookshelf (Basic Neurochemistry)",
+   "cite": "Basic Neurochemistry (NCBI Bookshelf) · Smithsonian Human Origins",
    "signature_unit": 2,
    "no_cut": [
     2
@@ -136,25 +146,25 @@
   {
    "id": 5,
    "voice": "narrator",
-   "hi": "वैज्ञानिक मानते हैं, यही बड़ा और भूखा दिमाग़ इंसान की सबसे बड़ी ताक़त बना... बस इसे चलाने के लिए, पेट भी भरा होना चाहिए!",
-   "en": "Scientists think this big, hungry brain became humans' greatest strength... it just needs a full stomach to run!",
+   "hi": "वैज्ञानिक कहते हैं, इसी बड़े दिमाग़ ने हमारे पूर्वजों को नई-नई जगहों में जीने में मदद की... पर इसे चलाने के लिए, खाना भी तो ज़्यादा चाहिए!",
+   "en": "Scientists say this big brain helped our ancestors survive in new places... but running it takes a lot more food!",
    "units": [
-    "[curious] वैज्ञानिक मानते हैं, यही बड़ा और भूखा दिमाग़ इंसान की सबसे बड़ी ताक़त बना...",
-    "[playfully] बस इसे चलाने के लिए, पेट भी भरा होना चाहिए!"
+    "[curious] वैज्ञानिक कहते हैं, इसी बड़े दिमाग़ ने हमारे पूर्वजों को नई-नई जगहों में जीने में मदद की...",
+    "[playfully] पर इसे चलाने के लिए, खाना भी तो ज़्यादा चाहिए!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
-   "cite": "Smithsonian Human Origins"
+   "cite": "Smithsonian Human Origins (Brains)"
   },
   {
    "id": 6,
    "voice": "narrator",
-   "hi": "तो अगली बार कोई बोले, दिमाग़ मत खाओ... बोलना: दिमाग़ तो ख़ुद सबसे ज़्यादा खाता है!",
-   "en": "So next time someone says 'don't eat my brain'... say: the brain itself is the biggest eater!",
+   "hi": "तो अगली बार कोई बोले, दिमाग़ मत खाओ... बोलना: दिमाग़ तो ख़ुद ही बड़ा खाऊ है!",
+   "en": "So next time someone says 'don't eat my brain'... say: the brain itself is a big eater!",
    "units": [
     "[playfully] तो अगली बार कोई बोले, दिमाग़ मत खाओ...",
-    "[excited] बोलना: दिमाग़ तो ख़ुद सबसे ज़्यादा खाता है!"
+    "[excited] बोलना: दिमाग़ तो ख़ुद ही बड़ा खाऊ है!"
    ],
    "lead": 0.15,
    "tail": 0.3,
@@ -220,9 +230,11 @@
  "avoid": [
   "'thinking hard burns lots of calories'",
   "the 50% glucose outlier",
-  "the 10% brain myth (that's R005)"
+  "the 10% brain myth (that's R005)",
+  "'the brain is the biggest energy user' (liver and muscle are comparable at rest)",
+  "'most of the energy goes to action potentials' (revised; say signalling takes a big share)"
  ],
- "verify_note": "Brain ~2% of body weight, ~20% of resting energy (BioNumbers, PMC) and ~20% of oxygen (NCBI); cost driven by neurons signalling; big hungry brain linked to human success (Smithsonian).",
+ "verify_note": "Brain ~2% of body weight, ~20% of resting energy (BioNumbers, Herculano-Houzel 2011) and ~20% of oxygen at rest (Basic Neurochemistry; Smithsonian); ~86 billion neurons (Azevedo 2009); signalling a large share (Attwell & Laughlin 2001); big brain helped early humans but costs energy (Smithsonian). Not the biggest-consuming organ (liver/muscle are similar), so the loop says 'a big eater', not 'the biggest'.",
  "caption": "Tumhara dimaag sharir ke vazan ka sirf 2% hai... par 20% energy kha jaata hai! 🧠⚡\n\n⚖️ 70 kilo ke insaan ka dimaag bas ~1.4 kilo, phir bhi har 5 unit energy mein se 1 dimaag ki! Arabon neurons lagaataar signal bhejte rehte hain. Aur aaraam karte hue bhi dimaag sharir ki ~20% oxygen le leta hai.\n\nSources: Harvard BioNumbers, NCBI, PMC, Smithsonian Human Origins.\n\nComment karo: kisi ne tumhara 'dimaag khaaya' aaj? 😄👇",
  "youtube_title": "Dimaag 2% Vazan, 20% Energy! 🧠 | Kya Baat Facts #Shorts",
  "comment_prompt": "Aaj kisne dimaag khaaya? 👇",
