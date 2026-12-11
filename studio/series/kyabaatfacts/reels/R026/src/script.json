@@ -3,14 +3,14 @@
  "title": "Japan mein train 20 second jaldi gayi - aur company ne maafi maangi!",
  "series": "kyabaatfacts",
  "fps": 24,
- "status": "VOICING — sources re-checked 11 Dec 2026",
- "source": "NPR · JR Central",
+ "status": "VOICED + RENDERING — sources re-checked 11 Dec 2026",
+ "source": "NPR · AFP · JR Central",
  "source_card": {
   "title": [
    "KYA BAAT",
    "FACTS"
   ],
-  "sub": "NPR · JR Central",
+  "sub": "NPR · AFP · JR Central",
   "edition": "SOURCES CHECKED"
  },
  "category": "Ajeeb Duniya",
@@ -235,7 +235,7 @@
   "faces of passengers/staff"
  ],
  "verify_note": "14 Nov 2017 Tsukuba Express left Minami-Nagareyama 20 s early (9:44:20 vs 9:44:40); 'deeply apologise...'; nobody missed it, next train 4 min; conductor didn't check timetable; Tokaido Shinkansen avg delay 1.6 min/train FY2023 incl. natural disasters (JR Central).",
- "caption": "Japan mein ek train 20 second JALDI nikal gayi... aur company ne maafi maangi! 🚆🙇\n\n⏱️ 14 Nov 2017, Tokyo ke paas: train ko 9:44:40 pe nikalna tha, nikal gayi 9:44:20 pe. Kisi ki train nahi chhuti, agli train 4 minute mein thi, phir bhi: 'gehra khed hai'! Aur wahan ki bullet train ki average deri? Bas ~1.6 minute, toofan-bhookamp mila ke.\n\nSources: NPR, SBS, JR Central.\n\nComment karo: tumhari train sabse zyada kitni late hui? 👇",
+ "caption": "Japan mein ek train 20 second JALDI nikal gayi... aur company ne maafi maangi! 🚆🙇\n\n⏱️ 14 Nov 2017, Tokyo ke paas: train ko 9:44:40 pe nikalna tha, nikal gayi 9:44:20 pe. Kisi ki train nahi chhuti, agli train 4 minute mein thi, phir bhi: 'gehra khed hai'! Aur wahan ki bullet train ki average deri? Bas ~1.6 minute, toofan-bhookamp mila ke.\n\nSources: NPR, AFP, Bloomberg, JR Central.\nPhotos: inukkoro / Flickr (CC BY-SA 2.0), Charlie fong / Wikimedia (CC BY-SA 4.0), NASA (public domain).\n\nComment karo: tumhari train sabse zyada kitni late hui? 👇",
  "youtube_title": "Train 20 Second Jaldi Gayi... Aur Maafi Maangi! 🚆 | Kya Baat Facts #Shorts",
  "comment_prompt": "Tumhari train sabse zyada kitni late? 👇",
  "hashtags": [
@@ -268,7 +268,7 @@
    "what": "Tokyo and Tokyo Bay at night, photographed from the International Space Station (Dec 2020)",
    "source": "https://images.nasa.gov/details/iss064e014965",
    "license": "public domain",
-   "credit": "NASA / NASA",
+   "credit": "NASA (ISS crew photo)",
    "shot": 2
   },
   {
@@ -276,7 +276,7 @@
    "what": "Night lights of Tokyo, Nagoya and Osaka (the cities the Tokaido Shinkansen joins) from the ISS, Nov 2022 (cropped)",
    "source": "https://images.nasa.gov/details/iss068e021122",
    "license": "public domain",
-   "credit": "NASA / NASA",
+   "credit": "NASA (ISS crew photo)",
    "shot": 5
   }
  ]
