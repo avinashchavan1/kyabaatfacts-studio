@@ -127,10 +127,12 @@ function st1(c, T, B) {   // "14 November 2017, a station near Tokyo... due at 9
       c.letterSpacing = '2px'; c.font = '800 70px Montserrat'; c.textAlign = 'right';
       const due = T < B.chaal2 ? (T < B.chav2 ? '9:--:--' : '9:44:--') : '9:44:40'; c.fillStyle = '#FFB648'; c.fillText(due, 330, -60);
       if (T > B.par2) { c.fillStyle = VC.TERRA; c.fillText('9:44:20', 330, 50); }
-      c.restore(); }
+      c.restore();
+      ring(c, 680, y + 1020, 210, 58, inn(T, B.chaal2, 0.4) * (1 - inn(T, B.par2, 0.2)), VC.SKY, 7);
+      strip(c, 'ON TIME = 9:44:40', 760, y + 900, { s: pop(T, B.chaal2 + 0.1, 0.3) * (T < B.bees2 - 0.1 ? 1 : 0), col: VC.SKY, font: '900 36px Montserrat', ls: '2px', rot: 0.04 }); }
     if (T > B.bees2) { strip(c, '20 SEC EARLY!', 760, y + 900, { s: pop(T, B.bees2, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 50px Montserrat', ls: '2px', rot: -0.06 });
       ring(c, 700, y + 1130, 230, 62, inn(T, B.bees2 + 0.15, 0.4), VC.MUSTARD, 8); }
-    VOX.buddy(c, 150, y + 1250, 0.6, T, { pose: T < B.par2 ? 'idle' : 'shock', at: B.nau2 + 0.2, out: B.st[2] - 0.4, look: [540, y + 1120], seed: 6 });
+    VOX.buddy(c, 150, y + 1250, 0.6, T, { pose: T < B.chav2 ? 'idle' : T < B.par2 ? 'point' : 'shock', target: [540, y + 1020], at: B.nau2 + 0.2, out: B.st[2] - 0.4, look: [540, y + 1120], seed: 6 });
     if (T > B.pahle2) source26(c, 'SOURCE: NPR · NZ HERALD', 540, y + 1250, pop(T, B.pahle2 + 0.2));
   }
 }
@@ -147,7 +149,10 @@ function st2(c, T, B) {   // the apology letter, then: nobody missed it, the nex
     c.restore();
     if (!up) { marker(c, 330, y + 670, 200, 16, VC.MUSTARD, inn(T, B.gahra3, 0.35), 21); marker(c, 260, y + 740, 190, 16, VC.MUSTARD, inn(T, B.gahra3 + 0.3, 0.35), 22); }
     tape(c, 200, ly - 280 * sc, -0.45); tape(c, 880, ly - 280 * sc, 0.4);
-    source26(c, 'AS QUOTED BY AFP · NPR', 540, ly + 300 * sc, pop(T, B.khed3), 1); }
+    source26(c, 'AS QUOTED BY AFP · NPR', 540, ly + 300 * sc, pop(T, B.khed3), 1);
+    strip(c, 'REAL QUOTE', 250, ly - 330 * sc, { s: pop(T, B.yatri3, 0.3) * (1 - up), col: VC.MUSTARD, font: '900 32px Montserrat', ls: '4px', rot: -0.08 });
+    strip(c, '(for 20 seconds!)', 760, ly + 210 * sc, { s: pop(T, B.asuv3 + 0.3, 0.3) * (1 - up), col: VC.TERRA, ink: VC.PAPER, font: 'italic 800 40px PlayfairI, Playfair', ls: '0px', rot: 0.06 });
+    VOX.buddy(c, 960, y + 1060, 0.55, T, { pose: 'shock', at: B.bhari3, out: B.jabki3, look: [540, y + 760], seed: 11 }); }
   // "Even though nobody missed the train, and the next one was due in four minutes!"
   if (T > B.jabki3) {
     paper(c, 330, y + 1080, 300, 300, VC.PAPER, { seed: 223, rot: -0.06, s: pop(T, B.kisi3, 0.35), lift: 1.2 });
@@ -243,7 +248,7 @@ const SHOTS = VOX.reel({
   theme: 'ODD',
   // every cue is a SPOKEN WORD (timeline words from build_voice.py)
   beats: () => { const w = VOX.word; return {
-    bees1: w(1, 'बीस'), jaldi1: w(1, 'जल्दी'), company1: w(1, 'कंपनी'), maafi1: w(1, 'माफ़ी'), haan: SENT(1, 2), nahi1: w(1, 'नहीं...'), jaldi2: w(1, 'जल्दी!'),
+    bees1: w(1, 'बीस'), jaldi1: w(1, 'जल्दी'), company1: w(1, 'कंपनी'), maafi1: w(1, 'माफ़ी'), haan: SENT(1, 2), nahi1: w(1, 'नहीं...'), jaldi2: w(1, 'जल्दी', 2),
     tokyo: w(2, 'टोक्यो'), station2: w(2, 'स्टेशन...'), train2: w(2, 'ट्रेन'), nau2: w(2, 'नौ'), chav2: w(2, 'चवालीस'), chaal2: w(2, 'चालीस'), par2: w(2, 'पर'), bees2: w(2, 'बीस'), pahle2: w(2, 'पहले'),
     company3: w(3, 'कंपनी'), likha3: w(3, 'लिखा:'), yatri3: w(3, 'यात्रियों'), bhari3: w(3, 'भारी'), asuv3: w(3, 'असुविधा'), ke3: w(3, 'लिए'), gahra3: w(3, 'गहरा'), khed3: w(3, 'खेद'),
     jabki3: w(3, 'जबकि'), kisi3: w(3, 'किसी'), nahi3: w(3, 'नहीं'), agli3: w(3, 'अगली'), chaar3: w(3, 'चार'),

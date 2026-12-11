@@ -240,5 +240,36 @@
   "#Words",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/clip_canopy",
+   "type": "video",
+   "what": "Rainforest canopy, Mondah forest, Gabon (NASA AfriSAR video)",
+   "source": "https://images.nasa.gov/details/GSFC_20160225_AfriSAR_m12159",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 3,
+   "clip": {
+    "start_s": 185.5,
+    "dur_s": 4.0,
+    "frames": 48
+   }
+  },
+  {
+   "file": "src/proof_trail.jpg",
+   "what": "A trail through the Mondah rainforest, Gabon (NASA AfriSAR 2016); people seen from behind",
+   "source": "https://images.nasa.gov/details/AFRC2016-0054-105",
+   "license": "public domain",
+   "credit": "NASA / NASA",
+   "shot": 3
+  },
+  {
+   "file": "src/proof_dry.jpg",
+   "what": "Dry, sandy land in the Thar Desert near Bikaner, Rajasthan (a look-alike of 'dry, waterless land', not an old Sanskrit place)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=92679918",
+   "license": "CC BY-SA 4.0",
+   "credit": "Jakub Hałun / Wikimedia Commons",
+   "shot": 3
+  }
+ ]
 }
