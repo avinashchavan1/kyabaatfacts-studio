@@ -277,6 +277,6 @@ const SHOTS = VOX.reel({
     [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-60, 9300, 260, 560, 'MUSTARD', 0.22], [1150, 10700, 280, 480, 'CREAM', -0.12], [-80, 12000, 300, 600, 'TERRA', 0.16]],
   // cover (art-only frame, thumbnail "plain": true); Instagram grid crop = centre 1080 x 1440, so words stay between y 300 and 1600
   cover: c => VOX.coverCard(c, { claim: ['Bijli do baar', 'nahi girti?'], sub: 'MYTH!', bean: 'shock',
-    art: c => { print(c, 'esb', 420, 1060, 400, 0, 0, { rot: -0.04, focus: [0.44, 0.45], push: 0 }); stamp(c, 640, 960, 1, 0, 'MYTH!', { rot: -0.17, size: 70, w: 340 }); } }),
+    art: c => print(c, 'esb', 420, 1060, 400, 0, 0, { rot: -0.04, focus: [0.44, 0.45], push: 0 }) }),
 });
 function buildScenes() { return VOX.load(); }
