@@ -146,10 +146,10 @@ function st1(c, T, B) {   // "Don't believe it? NOAA itself says so! In this yea
   // the real sonar map: only the strips are mapped
   if (T > tC - 0.2 && out2 > 0) { c.save(); c.globalAlpha *= out2;
     const pr = print(c, 'seafloor', 360, y + 770, 400, T, tC, { rot: -0.03, focus: [0.45, 0.55], push: 0.15, dur: 5, s: pop(T, tC, 0.4), cap: 'Sonar map off Greenland · NASA/JPL-Caltech OMG · PD' });
-    if (pr) { ring(c, 380, y + 740, 70, 110, inn(T, B.tareeqon2, 0.5), VC.MUSTARD, 8); vxArrow31(c, 640, y + 980, 470, y + 830, inn(T, B.tareeqon2 + 0.2, 0.5), VC.CREAM, 7);
+    if (pr) { ring(c, 380, y + 740, 70, 110, inn(T, B.aaj2, 0.5), VC.MUSTARD, 8); vxArrow31(c, 640, y + 980, 470, y + 830, inn(T, B.tareeqon2 + 0.2, 0.5), VC.CREAM, 7);
       strip(c, 'MAPPED STRIPS', 700, y + 1020, { s: pop(T, B.tareeqon2 + 0.3), col: VC.MUSTARD, font: '900 30px Montserrat', ls: '3px', rot: -0.03 }); }
     glyph(c, '28.7%', 720, y + 600, 118, VC.SKY, { font: 'Playfair', weight: 800, s: pop(T, B.untees2, 0.3) * (1 + 0.04 * Math.sin(stp(T) * 7)), rot: 0.04 });
-    strip(c, 'MAPPED BY 2026', 720, y + 720, { s: pop(T, B.parsent2, 0.3), col: VC.PAPER, font: '900 32px Montserrat', ls: '3px', rot: 0.03 });
+    strip(c, 'MAPPED BY 2026', 720, y + 720, { s: pop(T, B.kam2, 0.3), col: VC.PAPER, font: '900 32px Montserrat', ls: '3px', rot: 0.03 });
     source31(c, 'SEABED 2030 · GEBCO 2026', 720, y + 810, pop(T, B.naapi2, 0.3));
     VOX.buddy(c, 880, y + 1060, 0.45, T, { pose: 'point', at: tC + 0.3, out: tY - 0.2, target: [380, y + 760], look: [380, y + 760], seed: 4 });
     c.restore(); }
@@ -220,6 +220,7 @@ function st4(c, T, B) {   // "And in 1957, the first map of the North Atlantic f
       strip(c, 'NORTH ATLANTIC FLOOR', 540, y + 1080, { s: pop(T, B.atlantic5, 0.3), col: VC.SKY, font: '900 30px Montserrat', ls: '3px', rot: 0.02 });
       // the pencil drawing it
       const ix = Math.min(20, Math.floor(p * 20)), [qx, qy] = pts[ix]; c.save(); c.translate(qx + 20, qy - 40); c.rotate(0.6); shape31(c, [[-10, -90], [10, -90], [10, 30], [0, 50], [-10, 30]], VC.MUSTARD, 0.8); c.restore(); }
+    strip(c, 'FIRST MAP', 300, y + 560, { s: pop(T, B.pehla5, 0.3), col: VC.MUSTARD, font: '900 34px Montserrat', ls: '4px', rot: -0.05 });
     strip(c, 'MARIE THARP', 780, y + 520, { s: pop(T, B.thaarp5, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 42px Montserrat', ls: '4px', rot: 0.04 });
     strip(c, '+ BRUCE HEEZEN', 790, y + 600, { s: pop(T, B.saathi5, 0.3), col: VC.CREAM, font: '800 26px Montserrat', ls: '3px', rot: 0.03 });
     VOX.buddy(c, 200, y + 1090, 0.5, T, { pose: 'point', at: B.thaarp5, out: tJ - 0.2, target: [540, y + 790], look: [540, y + 790], seed: 10 });
@@ -240,8 +241,9 @@ function st5(c, T, B) {   // "And now India is going down itself! Samudrayaan's 
   head(c, 'Now India', 540, y + 430, { size: 96, italic: true, s: pop(T, B.bharat6, 0.35), rot: -0.03 });
   head(c, 'goes down!', 540, y + 540, { size: 96, italic: true, col: VC.MUSTARD, s: pop(T, B.neeche6, 0.35), rot: -0.03 });
   india31(c, 830, y + 400, 110, pop(T, B.bharat6 + 0.1, 0.3), 0.08 + Math.sin(stp(T) * 3) * 0.04);
+  vxArrow31(c, 330, y + 610, 330, y + 900, inn(T, B.jaayega6, 0.5), VC.MUSTARD, 10);
   // depth gauge 0 → 6 km on the left; the sphere sinks down it
-  const sG = pop(T, B.samudrayaan6, 0.4);
+  const sG = pop(T, B.jaayega6 + 0.5, 0.4);
   if (sG > 0) { c.save(); c.globalAlpha *= Math.min(1, sG); shape31(c, [[150, y + 600], [190, y + 600], [190, y + 1080], [150, y + 1080]], VC.CREAM, 0.8);
     c.font = '800 26px Montserrat'; c.fillStyle = VC.CREAM; c.textAlign = 'left'; for (let k = 0; k <= 6; k++) { const py = y + 600 + k * 80; c.fillRect(190, py - 2, 22, 4); c.fillText(k + ' km', 222, py + 9); } c.restore(); }
   const dive = smo(T, B.chhe6, 3.0), my = y + 760 + dive * 200;
@@ -264,7 +266,8 @@ function st6(c, T, B) {   // "Would you ride Matsya down there? Yes or no, comme
     strip(c, 'YES', 380, y + 900, { s: pop(T, B.haan7, 0.3) * (1 + 0.05 * Math.sin(stp(T) * 7)), col: VC.GREEN, ink: VC.PAPER, font: '900 64px Montserrat', ls: '4px', rot: -0.05 + wig(0), padX: 50, padY: 24 });
     strip(c, 'NO', 700, y + 900, { s: pop(T, B.na7, 0.3) * (1 + 0.05 * Math.sin(stp(T) * 7 + 1)), col: VC.TERRA2, ink: VC.PAPER, font: '900 64px Montserrat', ls: '4px', rot: 0.05 + wig(2), padX: 50, padY: 24 });
     strip(c, 'COMMENT! 👇', 540, y + 1050, { s: pop(T, B.comment7, 0.3), col: VC.MUSTARD, font: '900 48px Montserrat', ls: '3px', rot: -0.02 });
-    matsya31(c, 860, y + 1060, 0.4, pop(T, B.matsya7, 0.4), T);
+    matsya31(c, 860, y + 1060 + 30 * smo(T, B.neeche7, 1.2), 0.4, pop(T, B.baith7, 0.4), T);
+    vxArrow31(c, 760, y + 780, 840, y + 960, inn(T, B.neeche7, 0.5), VC.CREAM, 7);
     VOX.buddy(c, 170, y + 1080, 0.6, T, { pose: 'wave', at: SHOT(7).vStart + 0.2, out: tL - 0.2, look: [540, y + 900], seed: 13 });
     c.restore(); }
   // loop: the map down there is behind even Mars
@@ -291,13 +294,13 @@ const SHOTS = VOX.reel({
   // every cue is a SPOKEN WORD (timeline words from build_voice.py)
   beats: () => { const w = VOX.word; return {
     mangal1: w(1, 'मंगल'), naqsha1: w(1, 'नक़्शा,'), samundar1: w(1, 'समुंदर'), behtar1: w(1, 'बेहतर'), samundar1b: w(1, 'समुंदर', 2), sattar1: w(1, 'सत्तर'), zyada1: w(1, 'ज़्यादा'), naapi1: w(1, 'नापी'),
-    noaa2: w(2, 'नोआ'), yahi2: w(2, 'यही'), kehta2: w(2, 'कहता'), saal2: w(2, 'साल'), untees2: w(2, 'उनतीस'), parsent2: w(2, 'परसेंट'), tareeqon2: w(2, 'तरीक़ों'), naapi2: w(2, 'नापी'),
+    noaa2: w(2, 'नोआ'), yahi2: w(2, 'यही'), kehta2: w(2, 'कहता'), saal2: w(2, 'साल'), untees2: w(2, 'उनतीस'), parsent2: w(2, 'परसेंट'), tareeqon2: w(2, 'तरीक़ों'), aaj2: w(2, 'आज'), kam2: w(2, 'कम'), naapi2: w(2, 'नापी'),
     yaani2: w(2, 'यानी'), anjaana2: w(2, 'अनजाना'), bharat2: w(2, 'भारत,'), assi2: w(2, 'अस्सी'),
     upar3: w(3, 'ऊपर'), mangal3: w(3, 'मंगल'), laser3: w(3, 'लेज़र'), camera3: w(3, 'कैमरों'), naap3: w(3, 'नाप'), par3: w(3, 'पर'), paani3: w(3, 'पानी,'), laser3b: w(3, 'लेज़र', 2), radar3: w(3, 'रडार'), pahunchne3: w(3, 'पहुँचने'),
     jahaaz4: w(4, 'जहाज़'), neeche4: w(4, 'नीचे'), aawaaz4: w(4, 'आवाज़'), aur4: w(4, 'और'), goonj4: w(4, 'गूँज'), waqt4: w(4, 'वक़्त'), kitni4: w(4, 'कितनी'), gehraai4: w(4, 'गहराई'), kya: w(4, 'क्या'),
-    sattavan5: w(5, 'सत्तावन'), atlantic5: w(5, 'अटलांटिक'), naqsha5: w(5, 'नक़्शा,'), thaarp5: w(5, 'थार्प'), saathi5: w(5, 'साथी'), jabki5: w(5, 'जबकि'), aurat5: w(5, 'औरत'), jahaaz5: w(5, 'जहाज़'), jaane5: w(5, 'जाने'), nahi5: w(5, 'नहीं'),
-    bharat6: w(6, 'भारत'), neeche6: w(6, 'नीचे'), samudrayaan6: w(6, 'समुद्रयान'), matsya6: w(6, 'मत्स्य'), teen6: w(6, 'तीन'), chhe6: w(6, 'छह', 2), taiyaar6: w(6, 'तैयार'),
-    matsya7: w(7, 'मत्स्य'), haan7: w(7, 'हाँ'), na7: w(7, 'ना,'), comment7: w(7, 'कमेंट'), kyonki7: w(7, 'क्योंकि'), naqsha7: w(7, 'नक़्शा'), mangal7: w(7, 'मंगल'), peeche7: w(7, 'पीछे') }; },
+    sattavan5: w(5, 'सत्तावन'), atlantic5: w(5, 'अटलांटिक'), pehla5: w(5, 'पहला'), naqsha5: w(5, 'नक़्शा,'), thaarp5: w(5, 'थार्प'), saathi5: w(5, 'साथी'), jabki5: w(5, 'जबकि'), aurat5: w(5, 'औरत'), jahaaz5: w(5, 'जहाज़'), jaane5: w(5, 'जाने'), nahi5: w(5, 'नहीं'),
+    bharat6: w(6, 'भारत'), neeche6: w(6, 'नीचे'), jaayega6: w(6, 'जाएगा!'), samudrayaan6: w(6, 'समुद्रयान'), matsya6: w(6, 'मत्स्य'), teen6: w(6, 'तीन'), chhe6: w(6, 'छह', 2), taiyaar6: w(6, 'तैयार'),
+    matsya7: w(7, 'मत्स्य'), baith7: w(7, 'बैठ'), neeche7: w(7, 'नीचे'), haan7: w(7, 'हाँ'), na7: w(7, 'ना,'), comment7: w(7, 'कमेंट'), kyonki7: w(7, 'क्योंकि'), naqsha7: w(7, 'नक़्शा'), mangal7: w(7, 'मंगल'), peeche7: w(7, 'पीछे') }; },
   stations: STATIONS,
   // camera push-ins: [time, x, station, y at frame centre (station-relative), zoom]
   focus: (B, add0) => { const s = B.st, add = (t, x, i, yy, z) => add0(t, x, i, i < 7 ? yy + 110 : yy, z);   // +110: keeps every piece above the captions
@@ -317,10 +320,10 @@ const SHOTS = VOX.reel({
     1: [['Mars', 'मंगल'], ['map', 'नक़्शा,'], ['sea', 'समुंदर'], ['More', 'समुंदर'], ['70', 'सत्तर'], ['percent', 'परसेंट'], ['properly', 'ठीक'], ['mapped!', 'नापी']],
     2: [["Don't", 'यक़ीन'], ['NOAA', 'नोआ'], ['says', 'कहता'], ["year's", 'साल'], ['29', 'उनतीस'], ['percent', 'परसेंट'], ['modern', 'आज'], ['methods...', 'तरीक़ों'], ['unknown', 'अनजाना'], ['India', 'भारत,'], ['80', 'अस्सी'], ['times!', 'बार']],
     3: [['Why', 'इतना'], ['hard?', 'मुश्किल'], ['Mars', 'मंगल'], ['above,', 'ऊपर'], ['lasers', 'लेज़र'], ['cameras...', 'कैमरों'], ['but', 'पर'], ['seawater', 'पानी,'], ['radar', 'रडार'], ['bottom!', 'पहुँचने']],
-    4: [['ships', 'जहाज़'], ['sound', 'आवाज़'], ['down...', 'भेजते'], ['echo', 'गूँज'], ['time', 'वक़्त'], ['how', 'कितनी'], ['deep', 'गहराई'], ['Kya', 'क्या'], ['baat', 'बात'], ['hai!', 'है!']],
-    5: [['1957,', 'उन्नीस'], ['North', 'अटलांटिक'], ['map', 'नक़्शा,'], ['Marie', 'मैरी'], ['Tharp', 'थार्प'], ['partner...', 'साथी'], ['even', 'जबकि'], ['woman,', 'औरत'], ['allowed', 'जाने'], ['ship!', 'नहीं']],
-    6: [['India', 'भारत'], ['down', 'नीचे'], ["Samudrayaan's", 'समुद्रयान'], ['Matsya-6000', 'मत्स्य'], ['readied', 'तैयार'], ['three', 'तीन'], ['6', 'छह'], ['deep!', 'गहराई']],
-    7: [['ride', 'बैठ'], ['Matsya', 'मत्स्य'], ['Yes', 'हाँ'], ['no,', 'ना,'], ['comment!', 'कमेंट'], ['Because', 'क्योंकि'], ['map', 'नक़्शा'], ['Mars!', 'मंगल']],
+    4: [['ships', 'जहाज़'], ['sound', 'आवाज़'], ['down...', 'भेजते'], ['echo', 'गूँज'], ['tells', 'बता'], ['how', 'कितनी'], ['deep', 'गहराई'], ['Kya', 'क्या'], ['baat', 'बात'], ['hai!', 'है!']],
+    5: [['1957,', 'उन्नीस'], ['North', 'अटलांटिक'], ['Marie', 'मैरी'], ['Tharp', 'थार्प'], ['partner...', 'साथी'], ['even', 'जबकि'], ['woman,', 'औरत'], ['allowed', 'जाने']],
+    6: [['India', 'भारत'], ['down', 'नीचे'], ["Samudrayaan's", 'समुद्रयान'], ['Matsya-6000', 'मत्स्य'], ['three', 'तीन'], ['6', 'छह'], ['deep!', 'गहराई']],
+    7: [['Matsya', 'मत्स्य'], ['down', 'नीचे'], ['Yes', 'हाँ'], ['no,', 'ना,'], ['comment!', 'कमेंट'], ['Because', 'क्योंकि'], ['map', 'नक़्शा'], ['Mars!', 'मंगल']],
   },
   punches: B => [[B.behtar1, 0.04], [B.sattar1, 0.05], [B.untees2, 0.04], [B.assi2, 0.05], [B.radar3, 0.04], [B.goonj4, 0.035], [B.kya, 0.06], [B.nahi5, 0.05], [B.chhe6, 0.04], [B.comment7, 0.04], [B.mangal7, 0.05]],
   sounds: B => [[B.behtar1, 'hit', { g: 0.5 }], [B.sattar1, 'hit', { g: 0.6 }], [B.untees2, 'hit', { g: 0.5 }], [B.bharat2, 'riffle'], [B.assi2, 'hit', { g: 0.6 }], [B.laser3, 'whoosh2'], [B.radar3, 'hit', { g: 0.5 }],
