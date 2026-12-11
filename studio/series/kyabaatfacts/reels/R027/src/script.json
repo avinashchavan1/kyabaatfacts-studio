@@ -270,6 +270,22 @@
    "license": "CC BY-SA 4.0",
    "credit": "Jakub Hałun / Wikimedia Commons",
    "shot": 3
+  },
+  {
+   "file": "src/proof_pyjama.jpg",
+   "what": "A boy's pyjama (trousers) from India, museum object photo (part of a kurta-pyjama set)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=158228037",
+   "license": "Public domain",
+   "credit": "Chirayu / DPLA / Wikimedia Commons",
+   "shot": 4
+  },
+  {
+   "file": "src/proof_bungalow.jpg",
+   "what": "Colonial-style bungalow, Hastings Road, Allahabad (Prayagraj), Uttar Pradesh",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=64176631",
+   "license": "CC BY-SA 2.0",
+   "credit": "Adam Jones / Wikimedia Commons",
+   "shot": 5
   }
  ]
 }
