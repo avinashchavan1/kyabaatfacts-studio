@@ -246,7 +246,7 @@ const SHOTS = VOX.reel({
   near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [-80, 3900, 300, 480, 'CREAM', -0.25], [1150, 5200, 260, 560, 'MUSTARD', 0.18],
     [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-60, 9300, 260, 560, 'MUSTARD', 0.22], [1150, 10700, 280, 480, 'CREAM', -0.12]],
   // cover (art-only frame, thumbnail "plain": true); Instagram grid crop keeps words between y 300 and 1600
-  cover: c => VOX.coverCard(c, { claim: ['Shampoo?', 'Hindi hai!'], sub: 'JUNGLE · PYJAMA · THUG BHI!', bean: 'point',
-    art: c => { r27Tile(c, 330, 1060, 'SHAMPOO', 'चाँपो', 1, { rot: -0.06, seed: 10, w: 420, h: 210, size: 66 }); r27Tile(c, 700, 1230, 'JUNGLE', 'जंगल', 1, { rot: 0.05, seed: 11, col: VC.CREAM, w: 400, h: 210, size: 66 }); } }),
+  cover: c => VOX.coverCard(c, { claim: ['Shampoo?', 'Hindi hai!'], sub: 'THUG BHI!', bean: 'point',
+    art: c => { r27Tile(c, 330, 1010, 'SHAMPOO', 'चाँपो', 1, { rot: -0.06, seed: 10, w: 420, h: 210, size: 66 }); r27Tile(c, 480, 1230, 'JUNGLE', 'जंगल', 1, { rot: 0.05, seed: 11, col: VC.CREAM, w: 400, h: 210, size: 66 }); } }),
 });
 function buildScenes() { return VOX.load(); }
