@@ -30,6 +30,11 @@
 - ElevenLabs credits: check before voicing a batch (Starter plan).
 - Owner to do: tap "Apply brand to YouTube" (Bean banner); set Bean profile picture on Instagram/YouTube by hand.
 
+## Daily reel (owner, 11 Dec 2026: "upload daily one reel rather than skipping days")
+Post every day: calendar.json post_days = all 7 days (Autopilot already had all 7). A scheduled task ("Kya Baat Facts: daily reel",
+01:23 IST every day, fresh session) runs the "Next reel" procedure below for one reel and leaves it in review; the owner reviews and
+Autopilot schedules approved + citation-checked reels. Days are only skipped when no checked reel is left, so keep the buffer ≥ 3.
+
 ## "Next reel" (owner, 11 Dec 2026)
 When the owner just says "next reel": no questions. Pick the next unvoiced reel by the fair rotation (PLAN.md → Fair rotation:
 the category that has waited longest; PERF.md "favoured" reels break ties), then:
