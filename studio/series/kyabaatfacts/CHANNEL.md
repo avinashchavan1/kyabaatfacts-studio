@@ -169,7 +169,7 @@ Full content plan: PLAN.md (same folder)
 - Regenerate: python3 brand/make_kyabaat_brand.py brand brand/kit
 
 ## Studio app access
-- App: https://kyabaatfacts.vercel.app (email login link; moved from Netlify on 11 Dec 2026, the old address still signs in)
+- App: https://kyabaatfacts.avinashchavan.com (email login link; Vercel, moved from Netlify on 11 Dec 2026; kyabaatfacts.vercel.app and the old Netlify address still sign in)
 - Admins (public.app_admins): sonamrathod888@gmail.com, avinashchavan1433@gmail.com
 
 ## Narrator (locked Nov 24 2026)
