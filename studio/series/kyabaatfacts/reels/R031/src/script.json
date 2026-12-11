@@ -3,57 +3,87 @@
  "title": "Samundar ki zameen ka 70% hissa ab tak naapa hi nahi gaya",
  "series": "kyabaatfacts",
  "fps": 24,
- "status": "PREPARED — sources checked by web search; voice pending",
- "source": "NOAA Ocean Exploration · Seabed 2030 / Nippon Foundation · Nautilus · Frontiers in Marine Science (2025)",
+ "status": "Sources re-checked 11 Dec 2026 (source sites blocked from the cloud session: claims re-read in web-search text quoting each source); rewritten on CONTENT_FRAMEWORK.md",
+ "source": "NOAA · Seabed 2030 / GEBCO 2026 · NASA · Nautilus · ESA · Library of Congress · Ministry of Earth Sciences",
  "source_card": {
   "title": [
    "KYA BAAT",
    "FACTS"
   ],
-  "sub": "NOAA Ocean Exploration · Seabed 2030 / Nippon Foundation · N",
+  "sub": "NOAA · Seabed 2030 · NASA · Library of Congress · MoES",
   "edition": "SOURCES CHECKED"
  },
  "category": "Samundar Ke Raaz",
  "layout": "safe_v2",
  "claims": [
   {
-   "claim": "We know less about the ocean floor than about the surfaces of the Moon and Mars",
-   "ref": "NOAA Ocean Exploration; NOAA Ocean Service",
+   "claim": "We know less about the ocean floor than about the surfaces of the Moon and Mars (better maps of Mars than of our sea floor)",
+   "ref": "NOAA Ocean Service (June 2022); NOAA Ocean Exploration; NOAA Coast Survey Seabed 2030 white paper (Moon ~7 m, Mars ~20 m resolution)",
    "sources": [
+    "https://oceanservice.noaa.gov/news/jun22/seabed-2030.html",
     "https://oceanexplorer.noaa.gov/news/seabed-2030/",
-    "https://oceanservice.noaa.gov/news/jun22/seabed-2030.html"
+    "https://nauticalcharts.noaa.gov/hsrp/meetings/miami-2018/reference-materials-articles-miami-hsrp-meeting/seabed-2030-white-paper-rdml-smithocs-draft-jan2018.pdf"
    ],
    "verified": true
   },
   {
-   "claim": "As of June 2025, 27.3% of the ocean floor had been mapped to modern standards (Seabed 2030); a later update says 28.7%",
-   "ref": "Seabed 2030 / Nippon Foundation; IHO",
+   "claim": "28.7% of the ocean floor mapped to modern standards (Seabed 2030, GEBCO_2026 grid, April 2026; about 104 million km²), so more than 70% is unmapped",
+   "ref": "Seabed 2030 / Nippon Foundation / IHO; GEBCO",
    "sources": [
-    "https://tnfsa.nippon-foundation.or.jp/news/2756701",
-    "https://iho.int/en/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year"
+    "https://iho.int/en/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year",
+    "https://www.gebco.net/news/release-gebco2026-grid",
+    "https://www.hydro-international.com/content/news/global-seabed-mapping-sets-new-record-with-five-million-square-kilometres-added-in-a-year"
    ],
    "verified": true
   },
   {
-   "claim": "Radar and lasers map the Moon, Mars and Venus, but seawater blocks them",
-   "ref": "Nautilus; GRID-Arendal",
+   "claim": "Unmapped area ≈ 258 million km² (104 M km² / 0.287 × 0.713) ≈ 79 × India's 3,287,263 km² → 'about 80 times'",
+   "ref": "Arithmetic from Seabed 2030 figures; India area from Government of India fact sheet",
    "sources": [
+    "https://eoiminsk.gov.in/page/factsheet-on-india",
+    "https://www.gebco.net/news/release-gebco2026-grid"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Mars is mapped from orbit with lasers (MOLA laser altimeter) and cameras; seawater absorbs radar and laser/light, so they cannot reach the sea floor",
+   "ref": "NASA (PIA02653, MOLA); Nautilus; ESA 'Mapping the ocean floor'",
+   "sources": [
+    "https://images.nasa.gov/details/PIA02653",
     "https://nautil.us/why-is-it-so-difficult-to-map-the-ocean-436109/",
-    "https://news.grida.no/earths-ocean-floor-is-less-well-mapped-than-other-planets"
+    "https://www.esa.int/ESA_Multimedia/Images/2012/05/Mapping_the_ocean_floor"
    ],
    "verified": true
   },
   {
-   "claim": "Ship echosounders (multibeam sonar) measure the time sound takes to reach the seafloor and return, giving the depth",
+   "claim": "Ship sonar (multibeam) measures depth from the time sound takes to travel to the seafloor and back",
    "ref": "NOAA Ocean Exploration",
    "sources": [
-    "https://oceanexplorer.noaa.gov/technology/sonar/multibeam.html",
-    "https://www.oceanexplorer.noaa.gov/world-oceans-day-2015/mapping-the-seafloor-one-ping-at-a-time.html"
+    "https://oceanexplorer.noaa.gov/technology/sonar/multibeam.html"
    ],
    "verified": true
   },
   {
-   "claim": "At ~3.2% of the seafloor mapped per year, the whole seafloor could be mapped in about 20 years",
+   "claim": "Marie Tharp (with Bruce Heezen) completed the first map of the North Atlantic floor in 1957; women were not allowed on the research ship Vema at the time",
+   "ref": "Library of Congress; WHOI; Columbia Magazine",
+   "sources": [
+    "https://www.loc.gov/loc/lcib/0211/tharp.html",
+    "https://www.whoi.edu/person/marie-tharp",
+    "https://magazine.columbia.edu/article/saluting-marie-tharp-trailblazing-scientist-whose-maps-shook-world"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "Matsya-6000 (Samudrayaan, Deep Ocean Mission, NIOT) is designed to carry three people to 6,000 m; trials are under way (not yet dived to 6,000 m)",
+   "ref": "Ministry of Earth Sciences / PIB",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2104039",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2112793"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "(caption only) At ~3.2% of the seafloor mapped per year, the whole seafloor could take about 20 years",
    "ref": "Frontiers in Marine Science (2025)",
    "sources": [
     "https://www.frontiersin.org/articles/10.3389/fmars.2025.1543885/full"
@@ -65,64 +95,65 @@
   {
    "id": 1,
    "voice": "narrator",
-   "hi": "हमारे पास चाँद और मंगल की ज़मीन के बेहतर नक़्शे हैं... अपने ही समुंदर की ज़मीन से! सच में! सुनो.",
-   "en": "We have better maps of the Moon and Mars... than of our own ocean floor! Really! Listen.",
+   "hi": "मंगल का नक़्शा, अपने समुंदर की ज़मीन से बेहतर है! समुंदर की सत्तर परसेंट से ज़्यादा ज़मीन, अब तक ठीक से नापी ही नहीं गई!",
+   "en": "We have a better map of Mars than of our own sea floor! More than 70 percent of the sea floor still hasn't been properly mapped!",
    "units": [
-    "[excited] हमारे पास चाँद और मंगल की ज़मीन के बेहतर नक़्शे हैं... अपने ही समुंदर की ज़मीन से!",
-    "[curious] सच में! सुनो."
+    "[excited] मंगल का नक़्शा, अपने समुंदर की ज़मीन से बेहतर है!",
+    "[amazed] समुंदर की सत्तर परसेंट से ज़्यादा ज़मीन, अब तक ठीक से नापी ही नहीं गई!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
+   "cite": "NOAA · Seabed 2030 (April 2026)",
    "card": [
     [
-     "CHAAND KA NAQSHA ✓",
+     "BETTER MAP OF MARS",
      null
     ],
     [
-     "SAMUNDAR KA? NAHI!",
+     "THAN OUR SEA FLOOR!",
      "#FF4B3E"
     ]
    ],
-   "cite": "NOAA Ocean Exploration",
    "min": 3.0
   },
   {
    "id": 2,
    "voice": "narrator",
-   "hi": "दो हज़ार पच्चीस तक, समुंदर की ज़मीन का सिर्फ़ सत्ताईस प्रतिशत हिस्सा ही, आज के तरीक़ों से नापा गया था... यानी करीब तीन-चौथाई, अब भी अनजाना!",
-   "en": "By 2025, only 27 percent of the ocean floor had been mapped with modern methods... so about three-quarters is still unknown!",
+   "hi": "यक़ीन नहीं? नोआ ख़ुद यही कहता है! इस साल की गिनती में, सिर्फ़ उनतीस परसेंट से भी कम ज़मीन, आज के तरीक़ों से नापी गई है... यानी जो अनजाना है, उसमें पूरा भारत, करीब अस्सी बार समा जाए!",
+   "en": "Don't believe it? NOAA itself says so! In this year's count, less than 29 percent of the sea floor has been mapped with modern methods... so the unknown part could hold all of India about 80 times!",
    "units": [
-    "[curious] दो हज़ार पच्चीस तक, समुंदर की ज़मीन का सिर्फ़ सत्ताईस प्रतिशत हिस्सा ही, आज के तरीक़ों से नापा गया था...",
-    "[amazed] यानी करीब तीन-चौथाई, अब भी अनजाना!"
+    "[curious] यक़ीन नहीं? नोआ ख़ुद यही कहता है!",
+    "[serious] इस साल की गिनती में, सिर्फ़ उनतीस परसेंट से भी कम ज़मीन, आज के तरीक़ों से नापी गई है...",
+    "[amazed] यानी जो अनजाना है, उसमें पूरा भारत, करीब अस्सी बार समा जाए!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
-   "cite": "Seabed 2030 (June 2025)"
+   "cite": "NOAA Ocean Service · Seabed 2030 / GEBCO 2026 · India area (Govt of India)"
   },
   {
    "id": 3,
    "voice": "narrator",
-   "hi": "इतना मुश्किल क्यों? चाँद और मंगल को रडार और लेज़र से नाप लेते हैं... पर समुंदर का पानी इन्हें नीचे तक पहुँचने ही नहीं देता!",
-   "en": "Why so hard? The Moon and Mars are mapped with radar and lasers... but seawater won't let them reach the bottom!",
+   "hi": "इतना मुश्किल क्यों? मंगल को तो ऊपर से, लेज़र और कैमरों से नाप लेते हैं... पर समुंदर का पानी, लेज़र और रडार को नीचे तक पहुँचने ही नहीं देता!",
+   "en": "Why so hard? Mars gets measured from above, with lasers and cameras... but seawater won't let lasers or radar reach the bottom!",
    "units": [
     "[curious] इतना मुश्किल क्यों?",
-    "[serious] चाँद और मंगल को रडार और लेज़र से नाप लेते हैं... पर समुंदर का पानी इन्हें नीचे तक पहुँचने ही नहीं देता!"
+    "[serious] मंगल को तो ऊपर से, लेज़र और कैमरों से नाप लेते हैं... पर समुंदर का पानी, लेज़र और रडार को नीचे तक पहुँचने ही नहीं देता!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
-   "cite": "NOAA · Nautilus"
+   "cite": "NASA (Mars Orbiter Laser Altimeter) · Nautilus · ESA"
   },
   {
    "id": 4,
    "voice": "narrator",
-   "hi": "इसलिए जहाज़ नीचे आवाज़ भेजते हैं, सोनार से... और गूँज लौटने में लगा वक़्त बता देता है, नीचे कितनी गहराई है! क्या बात है!",
-   "en": "So ships send sound down, with sonar... and the time the echo takes to come back tells you how deep it is! Kya baat hai!",
+   "hi": "इसलिए जहाज़ नीचे आवाज़ भेजते हैं... और गूँज लौटने का वक़्त बता देता है, नीचे कितनी गहराई है! क्या बात है!",
+   "en": "So ships send sound down... and the time the echo takes to come back tells you how deep it is! Kya baat hai!",
    "units": [
-    "[curious] इसलिए जहाज़ नीचे आवाज़ भेजते हैं, सोनार से...",
-    "[amazed] और गूँज लौटने में लगा वक़्त बता देता है, नीचे कितनी गहराई है!",
+    "[curious] इसलिए जहाज़ नीचे आवाज़ भेजते हैं...",
+    "[amazed] और गूँज लौटने का वक़्त बता देता है, नीचे कितनी गहराई है!",
     "क्या बात है!"
    ],
    "lead": 0.15,
@@ -138,32 +169,46 @@
   {
    "id": 5,
    "voice": "narrator",
-   "hi": "अभी की रफ़्तार से, हर साल करीब तीन प्रतिशत नया हिस्सा नापा जा रहा है... यानी पूरा नक़्शा बनने में, करीब बीस साल और!",
-   "en": "At the current pace, about 3 percent more is mapped each year... so the full map needs about 20 more years!",
+   "hi": "और उन्नीस सौ सत्तावन में, अटलांटिक की ज़मीन का पहला नक़्शा, मैरी थार्प ने अपने साथी के साथ बनाया... जबकि औरत होने की वजह से, उन्हें उस जहाज़ पर जाने ही नहीं दिया जाता था!",
+   "en": "And in 1957, the first map of the North Atlantic floor was made by Marie Tharp with her partner... even though, as a woman, she wasn't allowed on that ship!",
    "units": [
-    "[curious] अभी की रफ़्तार से, हर साल करीब तीन प्रतिशत नया हिस्सा नापा जा रहा है...",
-    "[playfully] यानी पूरा नक़्शा बनने में, करीब बीस साल और!"
+    "[warmly] और उन्नीस सौ सत्तावन में, अटलांटिक की ज़मीन का पहला नक़्शा, मैरी थार्प ने अपने साथी के साथ बनाया...",
+    "[serious] जबकि औरत होने की वजह से, उन्हें उस जहाज़ पर जाने ही नहीं दिया जाता था!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
-   "cite": "Frontiers in Marine Science (2025)"
+   "cite": "Library of Congress · Columbia / Lamont · WHOI"
   },
   {
    "id": 6,
    "voice": "narrator",
-   "hi": "तो अगली बार कोई बोले, सब कुछ तो खोजा जा चुका है... बोलना: समुंदर की ज़मीन का नक़्शा भी पूरा नहीं है!",
-   "en": "So next time someone says everything has already been discovered... say: we haven't even finished mapping the ocean floor!",
+   "hi": "और अब भारत ख़ुद नीचे जाएगा! समुद्रयान मिशन की मत्स्य छह हज़ार, तीन लोगों को छह किलोमीटर गहराई तक ले जाने के लिए तैयार हो रही है!",
+   "en": "And now India is going down itself! Samudrayaan's Matsya-6000 is being readied to take three people 6 kilometres deep!",
    "units": [
-    "[playfully] तो अगली बार कोई बोले, सब कुछ तो खोजा जा चुका है...",
-    "[excited] बोलना: समुंदर की ज़मीन का नक़्शा भी पूरा नहीं है!"
+    "[excited] और अब भारत ख़ुद नीचे जाएगा!",
+    "[amazed] समुद्रयान मिशन की मत्स्य छह हज़ार, तीन लोगों को छह किलोमीटर गहराई तक ले जाने के लिए तैयार हो रही है!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Ministry of Earth Sciences (PIB) · NIOT"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तुम मत्स्य में बैठ के, नीचे जाओगे? हाँ या ना, कमेंट करो! क्योंकि वहाँ का नक़्शा तो, मंगल से भी पीछे है!",
+   "en": "Would you ride Matsya down there? Yes or no, comment! Because the map down there is behind even Mars!",
+   "units": [
+    "[playfully] तुम मत्स्य में बैठ के, नीचे जाओगे? हाँ या ना, कमेंट करो!",
+    "[excited] क्योंकि वहाँ का नक़्शा तो, मंगल से भी पीछे है!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3
   },
   {
-   "id": 7,
+   "id": 8,
    "voice": "narrator",
    "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
    "en": "",
@@ -178,35 +223,35 @@
  ],
  "hook_options": [
   {
-   "hi": "[excited] हमारे पास चाँद और मंगल के बेहतर नक़्शे हैं... अपने ही समुंदर की ज़मीन से!",
-   "en": "We have better maps of the Moon and Mars than our own seafloor!",
+   "hi": "[excited] मंगल का नक़्शा, अपने समुंदर की ज़मीन से बेहतर है!",
+   "en": "We have a better map of Mars than of our own sea floor!",
    "card": [
-    "CHAAND KA NAQSHA ✓",
-    "SAMUNDAR KA? NAHI!"
+    "BETTER MAP OF MARS",
+    "THAN OUR SEA FLOOR!"
    ]
   },
   {
-   "hi": "[amazed] समुंदर की ज़मीन का करीब तीन-चौथाई हिस्सा, आज तक ठीक से नापा ही नहीं गया!",
-   "en": "Three-quarters of the seafloor has never been properly mapped!",
+   "hi": "[amazed] समुंदर की सत्तर परसेंट से ज़्यादा ज़मीन, आज तक ठीक से नापी ही नहीं गई!",
+   "en": "Over 70% of the sea floor has never been properly mapped!",
    "card": [
-    "SAMUNDAR KI ZAMEEN",
-    "3/4 ANJAANA!"
+    "71% OF THE SEA FLOOR",
+    "STILL UNMAPPED!"
    ]
   },
   {
-   "hi": "[curious] समुंदर की गहराई नापने के लिए, जहाज़ आवाज़ फेंकते हैं... और गूँज सुनते हैं!",
-   "en": "To measure ocean depth, ships throw sound and listen for the echo!",
+   "hi": "[amazed] समुंदर की अनजानी ज़मीन में, पूरा भारत अस्सी बार समा जाए!",
+   "en": "The unmapped sea floor could hold India 80 times!",
    "card": [
-    "GEHRAAI KAISE NAAPEIN?",
-    "AAWAAZ SE!"
+    "UNMAPPED SEA FLOOR",
+    "= 80 INDIAS!"
    ]
   }
  ],
  "thumbnail": {
   "frame": "1.5s",
-  "hook": "CHAAND KA NAQSHA HAI",
-  "stamp": "SAMUNDAR KA NAHI!",
-  "line": "Three-quarters of the seafloor is unmapped",
+  "hook": "BETTER MAP OF MARS",
+  "stamp": "THAN OUR SEA FLOOR!",
+  "line": "71% of the sea floor is still unmapped",
   "badge": "SAMUNDAR KE RAAZ",
   "art_shift": 0,
   "plain": true
@@ -214,36 +259,54 @@
  "score": {
   "engine": "elevenlabs music_v1",
   "file": "audio/score.mp3",
-  "duration_s": 70,
+  "duration_s": 80,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Deep, mysterious ocean underscore: low watery synth drones and slow whale-like swells, sonar 'ping' sounds as a rhythmic motif through the mapping section, a sense of vast unknown depth, a glowing wondrous swell at the 'echo tells the depth' reveal around 30 seconds, ending curious and adventurous. No vocals."
+  "prompt": "Deep, mysterious ocean underscore: low watery synth drones and slow swells, a soft sonar ping as a rhythmic motif, tension and wonder under the opening, a glowing wondrous lift at the echo reveal around 30 seconds, a warm reflective middle, then a brave adventurous rise for a deep-sea dive and a playful bouncy ending. Melodic and pleasant, smooth swells, no harsh hits. No vocals."
  },
  "avoid": [
   "the outdated '80% unexplored' figure",
   "'95% unexplored' claims",
-  "the unsourced '71% of Earth' figure"
+  "'Mars is mapped by radar' (Mars topography is laser altimetry + cameras; radar mapped Venus)",
+  "saying Matsya-6000 has already dived to 6,000 m (trials only, Dec 2026)",
+  "'first map of the whole ocean floor' (1957 was the North Atlantic)"
  ],
- "verify_note": "NOAA: less known about the seafloor than the Moon/Mars; Seabed 2030: 27.3% mapped (Jun 2025); radar/lasers blocked by water; sonar echo time = depth; ~3.2%/yr → ~20 yrs (Frontiers 2025). Re-check the latest Seabed 2030 % before recording.",
- "caption": "Humaare paas chaand aur mangal ke behtar naqshe hain... apne hi samundar ki zameen se! 🌊🗺️\n\n📡 2025 tak samundar ki zameen ka sirf ~27% hi aaj ke tareeqon se naapa gaya tha. Radar aur laser paani mein kaam nahi karte, isliye jahaz sonar se aawaaz bhejte hain aur goonj ka waqt gehraai batata hai. Is raftaar se poora naqsha ~20 saal aur!\n\nSources: NOAA, Seabed 2030, Frontiers in Marine Science.\n\nComment karo: samundar ki sabse gehri jagah ka naam pata hai? 👇",
- "youtube_title": "Chaand Ka Naqsha Hai, Samundar Ka Nahi! 🌊 | Kya Baat Facts #Shorts",
- "comment_prompt": "Samundar ki sabse gehri jagah? 👇",
+ "verify_note": "NOAA: less known about the seafloor than the Moon/Mars; Seabed 2030 GEBCO_2026: 28.7% mapped, ~104 M km² (Apr 2026) → >70% unmapped, ~79 Indias; Mars mapped by MOLA laser + cameras, water blocks radar/laser (NASA, Nautilus, ESA); multibeam sonar echo time = depth (NOAA); Marie Tharp + Heezen first North Atlantic floor map 1957, women barred from Vema (LOC, WHOI); Matsya-6000 designed for 3 people to 6,000 m, trials under way (MoES/PIB).",
+ "caption": "Mangal ka naqsha apne samundar ki zameen se behtar hai! 🌊 71% sea floor ab tak naapa hi nahi gaya 🗺️\n\n📡 April 2026 tak sirf 28.7% sea floor aaj ke tareeqon se naapa gaya. Jo anjaana hai, usmein poora Bharat ~80 baar samaa jaaye! Laser aur radar paani mein neeche nahi pahunchte, isliye jahaaz sonar se aawaaz bhejte hain aur goonj ka waqt gehraai batata hai. 1957 mein Marie Tharp ne North Atlantic ka pehla naqsha banaya, jabki unhe jahaaz par jaane nahi diya jaata tha. Aur ab India ka Samudrayaan: Matsya-6000, 3 logon ko 6 km neeche le jaane ke liye taiyaar ho rahi hai! Is raftaar se poora naqsha ~20 saal aur.\n\nSources: NOAA, Seabed 2030 / GEBCO 2026, NASA, Nautilus, ESA, Library of Congress, WHOI, Ministry of Earth Sciences (PIB), Frontiers in Marine Science.\nPhotos/clips: NASA (public domain), NASA/JPL-Caltech OMG (public domain), Alex O'Neal / Wikimedia (CC BY-SA 2.0).\n\nTum Matsya mein baith ke neeche jaaoge? Haan ya naa, comment karo! 👇",
+ "youtube_title": "Mangal Ka Naqsha Hai, Samundar Ka Nahi? 🌊 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Matsya mein baith ke neeche jaaoge? Haan ya naa? 👇",
  "hashtags": [
   "#KyaBaatFacts",
   "#SamundarKeRaaz",
   "#Ocean",
+  "#Samudrayaan",
   "#Science",
-  "#Exploration",
   "#HindiFacts"
  ],
  "media": [
   {
+   "file": "src/proof_mars.jpg",
+   "what": "Mars, a global mosaic of Viking Orbiter images centred on Valles Marineris",
+   "source": "https://images.nasa.gov/details/PIA00407",
+   "license": "public domain",
+   "credit": "NASA/JPL-Caltech / NASA",
+   "shot": 1
+  },
+  {
    "file": "src/proof_seafloor.jpg",
    "what": "Multibeam sonar map of the sea floor off northwest Greenland (NASA OMG); the coloured strips are where ships mapped (legend and label cropped off)",
    "source": "https://images.nasa.gov/details/PIA20476",
-   "license": "Public domain (NASA)",
+   "license": "public domain",
    "credit": "NASA/JPL-Caltech (OMG)",
    "shot": 2
+  },
+  {
+   "file": "src/clip_waves",
+   "what": "Aerial clip of breaking ocean waves (from NASA Goddard's EXPORTS video, 2018; cropped, NASA bug cropped off)",
+   "source": "https://images.nasa.gov/details/GSFC_20180808_m13032_EXPORTS",
+   "license": "public domain",
+   "credit": "NASA Goddard / NASA",
+   "shot": 3
   },
   {
    "file": "src/proof_ship.jpg",
@@ -253,5 +316,7 @@
    "credit": "Alex O'Neal / Wikimedia Commons",
    "shot": 4
   }
- ]
+ ],
+ "contrast": 5,
+ "contrast_note": "C yes (a better map of Mars than of our own sea floor), Y yes (the unmapped part holds India ~80 times), I yes (India's Samudrayaan / Matsya-6000 + India yardstick), D yes (sonar echo, Marie Tharp, Matsya-6000), P yes (NASA seafloor map, Mars mosaic, waves clip, research ship). First reel built fully on CONTENT_FRAMEWORK.md."
 }
