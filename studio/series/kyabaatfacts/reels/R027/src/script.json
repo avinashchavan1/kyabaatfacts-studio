@@ -3,7 +3,7 @@
  "title": "Shampoo, Jungle, Pyjama, Thug - English ne Hindi se liye shabd",
  "series": "kyabaatfacts",
  "fps": 24,
- "status": "PREPARED — sources checked by web search; voice pending",
+ "status": "VOICING: sources re-checked 11 Dec 2026 (dictionary entries)",
  "source": "Merriam-Webster · Dictionary.com",
  "source_card": {
   "title": [
@@ -17,46 +17,49 @@
  "layout": "safe_v2",
  "claims": [
   {
-   "claim": "'Shampoo' comes from Hindi/Urdu 'champo' (cā̃po), imperative of cā̃pnā 'to press, massage'; its earliest English sense was massage",
-   "ref": "Merriam-Webster; Dictionary.com",
+   "claim": "'Shampoo' comes from Hindi/Urdu cā̃po, imperative of cā̃pnā 'to press, massage'; the verb's first English sense (1762, now archaic) was 'to massage', hair-washing came later",
+   "ref": "Merriam-Webster (shampoo); Dictionary.com (shampoo)",
    "sources": [
-    "https://www.merriam-webster.com/wordplay/10-english-words-from-hindi-and-urdu",
-    "https://www.dictionary.com/e/words-from-urdu-hindi/"
+    "https://www.merriam-webster.com/dictionary/shampoo",
+    "https://www.dictionary.com/browse/shampoo",
+    "https://www.merriam-webster.com/wordplay/10-english-words-from-hindi-and-urdu"
    ],
    "verified": true
   },
   {
-   "claim": "'Jungle' comes from Hindi 'jangal', from Sanskrit 'jangala' meaning rough, waterless (arid) land",
-   "ref": "Dictionary.com",
+   "claim": "'Jungle' comes from Hindi jaṅgal, from Sanskrit jaṅgala, glossed 'dry land, waterless place' / 'desert region' (Sanskrit origin itself uncertain)",
+   "ref": "Dictionary.com (jungle); Merriam-Webster (jungle)",
    "sources": [
-    "https://www.dictionary.com/e/words-from-urdu-hindi/"
+    "https://www.dictionary.com/browse/jungle",
+    "https://www.merriam-webster.com/dictionary/jungle"
    ],
    "verified": true
   },
   {
-   "claim": "'Pyjama' comes from Hindi/Urdu 'payjama': 'pay' (leg) + 'jama' (garment)",
-   "ref": "Dictionary.com; Better India",
+   "claim": "'Pyjama/pajama' comes from Hindi & Urdu pājāma, from Persian pā/pāy 'leg' + jāma 'garment'",
+   "ref": "Merriam-Webster (pajama); Dictionary.com (pyjamas)",
    "sources": [
-    "https://www.dictionary.com/e/words-from-urdu-hindi/",
-    "https://thebetterindia.com/57965/english-words-borrowed-from-hindi"
+    "https://www.merriam-webster.com/dictionary/pajama",
+    "https://www.dictionary.com/browse/pyjamas"
    ],
    "verified": true
   },
   {
-   "claim": "'Thug' comes from Hindi 'thag' meaning cheat, swindler, rogue",
-   "ref": "Merriam-Webster; Dictionary.com",
+   "claim": "'Thug' comes from Hindi ṭhag (swindler, cheat, rogue; M-W glosses 'thief')",
+   "ref": "Dictionary.com (thug); Merriam-Webster (thug); Etymonline",
    "sources": [
-    "https://www.merriam-webster.com/wordplay/10-english-words-from-hindi-and-urdu",
-    "https://www.dictionary.com/e/words-from-urdu-hindi/"
+    "https://www.dictionary.com/browse/thug",
+    "https://www.merriam-webster.com/dictionary/thug",
+    "https://www.etymonline.com/word/thug"
    ],
    "verified": true
   },
   {
-   "claim": "'Bungalow' comes from Hindi/Urdu for a house 'in the Bengal style'; 'loot' from Hindi 'lūṭ' (booty, spoil)",
-   "ref": "Merriam-Webster; Dictionary.com",
+   "claim": "'Bungalow' comes from Hindi baṅglā / Urdu banglā, literally '(house) in the Bengal style'; 'loot' from Hindi & Urdu lūṭ",
+   "ref": "Merriam-Webster (bungalow, loot)",
    "sources": [
-    "https://www.merriam-webster.com/wordplay/10-english-words-from-hindi-and-urdu",
-    "https://www.dictionary.com/e/words-from-urdu-hindi/"
+    "https://www.merriam-webster.com/dictionary/bungalow",
+    "https://www.merriam-webster.com/dictionary/loot"
    ],
    "verified": true
   }
@@ -138,16 +141,16 @@
   {
    "id": 5,
    "voice": "narrator",
-   "hi": "और लिस्ट यहीं ख़त्म नहीं होती... बंगला से बंगलो, और लूट से लूट! अंग्रेज़ी में भी 'लूट' ही बोलते हैं!",
-   "en": "And the list doesn't end there... 'bangla' became bungalow, and 'loot' stayed loot! English says 'loot' too!",
+   "hi": "और लिस्ट यहीं ख़त्म नहीं होती... 'बंगला', यानी बंगाल स्टाइल वाला घर, बन गया बंगलो! और लूट? अंग्रेज़ी में भी 'लूट' ही है!",
+   "en": "And the list doesn't end there... 'bangla', a Bengal-style house, became bungalow! And loot? In English it's 'loot' too!",
    "units": [
     "[curious] और लिस्ट यहीं ख़त्म नहीं होती...",
-    "[excited] बंगला से बंगलो, और लूट से लूट! अंग्रेज़ी में भी 'लूट' ही बोलते हैं!"
+    "[excited] 'बंगला', यानी बंगाल स्टाइल वाला घर, बन गया बंगलो! और लूट? अंग्रेज़ी में भी 'लूट' ही है!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
-   "cite": "Merriam-Webster · Dictionary.com"
+   "cite": "Merriam-Webster"
   },
   {
    "id": 6,
@@ -224,7 +227,7 @@
   "the 'bangri' outlier etymology for thug",
   "claiming exact first-use years in narration"
  ],
- "verify_note": "shampoo < champo (press/massage; first English sense massage); jungle < jangal < Skt jangala (arid land); pyjama < pay + jama; thug < thag (cheat); bungalow < Bengal-style house; loot < lut.",
+ "verify_note": "Re-checked 11 Dec 2026 against dictionary entries (M-W, Dictionary.com, Etymonline): shampoo < cā̃po (press/massage; first English sense massage, 1762); jungle < jaṅgal < Skt jaṅgala (dry, waterless land); pyjama < pājāma < Persian pāy 'leg' + jāma 'garment'; thug < ṭhag (cheat/swindler/thief); bungalow < baṅglā 'Bengal-style (house)'; loot < lūṭ.",
  "caption": "Shampoo, Jungle, Pyjama, Thug... ye English ke shabd asal mein Hindi se gaye hain! 🧴🌳👖\n\n✍️ Shampoo = 'champo' (dabao, maalish karo: English mein bhi pehle matlab maalish tha!). Jungle = jangal (Sanskrit mein matlab sookhi zameen!). Pyjama = pay (pair) + jama (kapda). Thug = thag. Aur bungalow, loot bhi!\n\nSources: Merriam-Webster, Dictionary.com.\n\nComment karo: tumhe aur kaun sa English shabd pata hai jo Hindi se gaya? 👇",
  "youtube_title": "Shampoo, Jungle, Pyjama: English Ne Hindi Se Liye! ✍️ | Kya Baat Facts #Shorts",
  "comment_prompt": "Aur kaun sa shabd Hindi se gaya? 👇",
