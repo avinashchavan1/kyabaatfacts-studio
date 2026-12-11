@@ -225,7 +225,8 @@
   "duration_s": 70,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Smart, electric, curious underscore for a brain-energy short: pulsing synth arpeggios like firing neurons over a soft beat, a sense of buzzing activity growing through the 'billions of neurons' section, a calm breathy pad that blooms into a bright swell at the 'even at rest, 20% of your oxygen' reveal around 30 seconds, ending playful and witty. No vocals."
+  "prompt": "Smart, electric, curious underscore for a brain-energy short: pulsing synth arpeggios like firing neurons over a soft beat, a sense of buzzing activity growing through the 'billions of neurons' section, a calm breathy pad that blooms into a bright swell at the 'even at rest, 20% of your oxygen' reveal around 30 seconds, ending playful and witty. No vocals.",
+  "take": "take 2 of 2: steady pulse from the start with swells around the neuron section (~16 s, ~24 s) and the loop (~48-56 s), and it runs to ~64 s so the end card keeps its music; take 1 started quieter but faded out at ~60 s, under the end card."
  },
  "avoid": [
   "'thinking hard burns lots of calories'",
