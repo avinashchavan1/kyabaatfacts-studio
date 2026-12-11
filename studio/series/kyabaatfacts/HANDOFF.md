@@ -23,6 +23,11 @@
 - **App is on Vercel (11 Dec 2026)**: https://kyabaatfacts.vercel.app (project `kyabaatfacts`). Deploy with `bash scripts/deploy.sh`
   (token: network secret for api.vercel.com). Supabase login redirect list has the Vercel address added (shared project: ADD only,
   never remove other apps' entries); function secret APP_URL = Vercel, APP_URL_ALT = the old Netlify address (still signs in).
+- **Custom domain kyabaat.avinashchavan.com (11 Dec 2026)**: attached to the Vercel project; already in the login list and APP_URL_ALT.
+  Waiting for the owner's DNS record at Squarespace (CNAME `kyabaat` → `cname.vercel-dns.com`). Check:
+  `curl -s https://api.vercel.com/v6/domains/kyabaat.avinashchavan.com/config -H "Authorization: Bearer proxy-injected"` → misconfigured false.
+  Then: channel.json app_url + APP_URL secret → https://kyabaat.avinashchavan.com, APP_URL_ALT keeps the vercel.app + netlify addresses,
+  `python3 scripts/media_index.py`, `bash scripts/deploy.sh`, commit.
 - Wikimedia Commons and Openverse often answer 429 (rate limit); NASA works. Retry slowly, one request at a time.
 - Idea bank is empty; Facebook views read as 0 (excluded from perf stats).
 - ElevenLabs credits: check before voicing a batch (Starter plan).
