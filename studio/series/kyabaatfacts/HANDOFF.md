@@ -30,10 +30,12 @@
 - ElevenLabs credits: check before voicing a batch (Starter plan).
 - Owner to do: tap "Apply brand to YouTube" (Bean banner); set Bean profile picture on Instagram/YouTube by hand.
 
-## Daily reel (owner, 11 Dec 2026: "upload daily one reel rather than skipping days")
-Post every day: calendar.json post_days = all 7 days (Autopilot already had all 7). A scheduled task ("Kya Baat Facts: daily reel",
-01:23 IST every day, fresh session) runs the "Next reel" procedure below for one reel and leaves it in review; the owner reviews and
-Autopilot schedules approved + citation-checked reels. Days are only skipped when no checked reel is left, so keep the buffer ≥ 3.
+## Weekly batch (owner, 11 Dec 2026: "generate 8-10 reels at once, I review all at once, once a week")
+Post every day (calendar.json post_days = all 7; Autopilot too). A scheduled task ("Kya Baat Facts: weekly reel batch", Saturdays
+22:37 IST, fresh session, no notifications: the owner checks the app) makes up to 8 reels by the "Next reel" procedure below, helpers
+3 at a time, and leaves them in review. The owner reviews them all on Sunday; Autopilot posts approved + citation-checked reels one a day.
+Limit: ElevenLabs Starter = 40k credits/month, about 4k a reel, so about 10 reels a month; daily posting needs ~100k+ (Creator plan).
+When credits are low, reuse an earlier score (allowed by the music rule) and say so.
 
 ## "Next reel" (owner, 11 Dec 2026)
 When the owner just says "next reel": no questions. Pick the next unvoiced reel by the fair rotation (PLAN.md → Fair rotation:
