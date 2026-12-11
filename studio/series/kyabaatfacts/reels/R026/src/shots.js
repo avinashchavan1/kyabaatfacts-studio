@@ -100,7 +100,7 @@ function st0(c, T, B) {   // "In Japan a train left 20 seconds early... and the 
     const sE = pop(T, B.jaldi2, 0.3);
     strip(c, 'EARLY!', 690, y + 980, { s: sE * (1 + 0.03 * Math.sin(stp(T) * 9)), col: VC.TERRA, ink: VC.PAPER, font: 'italic 800 130px PlayfairI, Playfair', ls: '0px', rot: 0.04, padX: 50, padY: 24 });
     ring(c, 690, y + 975, 280, 120, inn(T, B.jaldi2 + 0.2, 0.45), VC.MUSTARD, 9);
-    VOX.buddy(c, 250, y + 1130, 0.78, T, { pose: T < B.jaldi2 ? 'peek' : 'shock', at: tq + 0.1, out: B.st[1] - 0.4, look: [690, y + 980], seed: 1 });
+    VOX.buddy(c, 190, y + 1000, 0.72, T, { pose: T < B.jaldi2 ? 'peek' : 'shock', at: tq + 0.1, out: B.st[1] - 0.4, look: [690, y + 980], seed: 1 });
   }
 }
 function st1(c, T, B) {   // "14 November 2017, a station near Tokyo... due at 9:44:40... but it left 20 seconds early!"
@@ -132,7 +132,7 @@ function st1(c, T, B) {   // "14 November 2017, a station near Tokyo... due at 9
       strip(c, 'ON TIME = 9:44:40', 760, y + 900, { s: pop(T, B.chaal2 + 0.1, 0.3) * (T < B.bees2 - 0.1 ? 1 : 0), col: VC.SKY, font: '900 36px Montserrat', ls: '2px', rot: 0.04 }); }
     if (T > B.bees2) { strip(c, '20 SEC EARLY!', 760, y + 900, { s: pop(T, B.bees2, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 50px Montserrat', ls: '2px', rot: -0.06 });
       ring(c, 700, y + 1130, 230, 62, inn(T, B.bees2 + 0.15, 0.4), VC.MUSTARD, 8); }
-    VOX.buddy(c, 150, y + 1250, 0.6, T, { pose: T < B.chav2 ? 'idle' : T < B.par2 ? 'point' : 'shock', target: [540, y + 1020], at: B.nau2 + 0.2, out: B.st[2] - 0.4, look: [540, y + 1120], seed: 6 });
+    VOX.buddy(c, 115, y + 1190, 0.55, T, { pose: T < B.chav2 ? 'idle' : T < B.par2 ? 'point' : 'shock', target: [540, y + 1020], at: B.nau2 + 0.2, out: B.st[2] - 0.4, look: [540, y + 1120], seed: 6 });
     if (T > B.pahle2) source26(c, 'SOURCE: NPR · NZ HERALD', 540, y + 1250, pop(T, B.pahle2 + 0.2));
   }
 }
