@@ -263,6 +263,22 @@
    "license": "public domain",
    "credit": "NASA/JSC / NASA",
    "shot": 3
+  },
+  {
+   "file": "src/proof_skull.jpg",
+   "what": "Cast of a Homo erectus skull, an early human ancestor (Wrexham Museum) (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=26231202",
+   "license": "CC BY-SA 3.0",
+   "credit": "Rept0n1x / Wikimedia Commons",
+   "shot": 5
+  },
+  {
+   "file": "src/proof_meal.jpg",
+   "what": "A vegetarian Andhra meal (thali) (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=20568734",
+   "license": "CC BY 2.0",
+   "credit": "PriyaBooks / Wikimedia Commons",
+   "shot": 5
   }
  ]
 }
