@@ -206,13 +206,13 @@ function st4(c, T, B) {   // "And their bullet train? Tokaido Shinkansen: averag
     clock26(c, 260, y + 660, 110, 0, 0, (T - tc) * 30, pop(T, tc + 0.1, 0.4));
     strip(c, v + ' MIN', 640, y + 660, { s: pop(T, B.sirf5, 0.3) * (T > B.dedh5 + 0.4 && T < B.dedh5 + 0.6 ? 1.1 : 1), font: '900 120px Playfair', col: VC.TERRA, ink: VC.PAPER, rot: -0.03, ls: '0px', padX: 40, padY: 20 });
     strip(c, '~ dedh minute', 640, y + 800, { s: pop(T, B.dedh5 + 0.3), font: 'italic 700 44px PlayfairI, Playfair', col: VC.MUSTARD, rot: 0.03, ls: '0px' });
-    source26(c, 'SOURCE: JR CENTRAL · FY2023', 540, y + 900, pop(T, B.dedh5 + 0.6)); }
+    source26(c, 'SOURCE: JR CENTRAL · FY2023', 540, y + 885, pop(T, B.dedh5 + 0.6)); }
   if (T > B.toofan5 - 0.1) { const sT = pop(T, B.toofan5, 0.35);
-    strip(c, 'STORMS', 330, y + 990, { s: sT, col: VC.SKY, font: '900 46px Montserrat', ls: '3px', rot: -0.05 });
-    strip(c, '+ EARTHQUAKES', 700, y + 990, { s: pop(T, B.bhookamp5, 0.35), col: VC.SKY, font: '900 46px Montserrat', ls: '3px', rot: 0.04 });
-    doodle(c, [[300, y + 1045], [270, y + 1095], [320, y + 1095], [290, y + 1160]], inn(T, B.toofan5 + 0.2, 0.4), VC.MUSTARD, 9);   // lightning
-    const q = inn(T, B.bhookamp5 + 0.2, 0.6), pts = []; for (let i = 0; i <= 16; i++) pts.push([560 + i * 22, y + 1080 + ((i % 2) ? -30 : 30) * (i % 4 === 1 ? 1.4 : 1)]); doodle(c, pts, q, VC.TERRA, 7);   // quake line
-    strip(c, 'ALL INCLUDED!', 540, y + 1175, { s: pop(T, B.milakar5, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 40px Montserrat', ls: '3px', rot: -0.02 });
+    strip(c, 'STORMS', 250, y + 1030, { s: sT, col: VC.SKY, font: '900 46px Montserrat', ls: '3px', rot: -0.05 });
+    strip(c, '+ EARTHQUAKES', 720, y + 1030, { s: pop(T, B.bhookamp5, 0.35), col: VC.SKY, font: '900 46px Montserrat', ls: '3px', rot: 0.04 });
+    doodle(c, [[260, y + 1085], [230, y + 1135], [280, y + 1135], [250, y + 1200]], inn(T, B.toofan5 + 0.2, 0.4), VC.MUSTARD, 9);   // lightning
+    const q = inn(T, B.bhookamp5 + 0.2, 0.6), pts = []; for (let i = 0; i <= 16; i++) pts.push([560 + i * 22, y + 1115 + ((i % 2) ? -30 : 30) * (i % 4 === 1 ? 1.4 : 1)]); doodle(c, pts, q, VC.TERRA, 7);   // quake line
+    strip(c, 'ALL INCLUDED!', 540, y + 1200, { s: pop(T, B.milakar5, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 40px Montserrat', ls: '3px', rot: -0.02 });
     VOX.buddy(c, 920, y + 880, 0.6, T, { pose: 'shock', at: B.toofan5, out: B.st[5] - 0.4, look: [640, y + 660], seed: 8 }); }
 }
 function st5(c, T, B) {   // "So next time someone says 'coming in five minutes'... say: in Japan, even 20 seconds gets an apology!"
