@@ -797,7 +797,7 @@
   {
    "code": "R018",
    "title": "Bijli ek jagah do baar nahi girti?",
-   "stage": "review",
+   "stage": "approved",
    "app": "https://kyabaatfacts.avinashchavan.com/reels/R018",
    "masters": {
     "instagram_facebook": {
@@ -825,8 +825,8 @@
    },
    "posts": {
     "instagram": {
-     "state": "failed",
-     "scheduled_for": "2026-12-11T07:00:00+00:00"
+     "state": "scheduled",
+     "scheduled_for": "2026-12-11T14:30:00+00:00"
     },
     "youtube": {
      "state": "scheduled",
@@ -870,22 +870,22 @@
    "posts": {
     "instagram": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-14T07:00:00+00:00"
+     "scheduled_for": "2026-12-12T14:30:00+00:00"
     },
     "youtube": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-14T13:30:00+00:00"
+     "scheduled_for": "2026-12-12T13:30:00+00:00"
     },
     "facebook": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-14T14:30:00+00:00"
+     "scheduled_for": "2026-12-12T14:30:00+00:00"
     }
    }
   },
   {
    "code": "R020",
    "title": "Hichki kyun aati hai?",
-   "stage": "review",
+   "stage": "approved",
    "app": "https://kyabaatfacts.avinashchavan.com/reels/R020",
    "masters": {
     "instagram_facebook": {
@@ -914,15 +914,15 @@
    "posts": {
     "youtube": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-15T13:30:00+00:00"
+     "scheduled_for": "2026-12-13T13:30:00+00:00"
     },
     "facebook": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-15T14:30:00+00:00"
+     "scheduled_for": "2026-12-13T14:30:00+00:00"
     },
     "instagram": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-15T07:00:00+00:00"
+     "scheduled_for": "2026-12-13T14:30:00+00:00"
     }
    }
   },
@@ -958,22 +958,22 @@
    "posts": {
     "instagram": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-17T07:00:00+00:00"
+     "scheduled_for": "2026-12-14T07:30:00+00:00"
     },
     "youtube": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-17T13:30:00+00:00"
+     "scheduled_for": "2026-12-14T13:30:00+00:00"
     },
     "facebook": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-17T07:30:00+00:00"
+     "scheduled_for": "2026-12-14T07:30:00+00:00"
     }
    }
   },
   {
    "code": "R022",
    "title": "Mawsynram: duniya ki sabse geeli jagah",
-   "stage": "review",
+   "stage": "approved",
    "app": "https://kyabaatfacts.avinashchavan.com/reels/R022",
    "masters": {
     "instagram_facebook": {
@@ -999,12 +999,25 @@
     "citations": "kyabaatfacts/R022/R022_citations.md",
     "caption": "kyabaatfacts/R022/R022_caption.txt"
    },
-   "posts": {}
+   "posts": {
+    "instagram": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-15T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-15T07:30:00+00:00"
+    },
+    "facebook": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-15T14:30:00+00:00"
+    }
+   }
   },
   {
    "code": "R023",
    "title": "Pyaaz kaatne pe aansu kyun aate hain?",
-   "stage": "review",
+   "stage": "approved",
    "app": "https://kyabaatfacts.avinashchavan.com/reels/R023",
    "masters": {
     "instagram_facebook": {
@@ -1033,22 +1046,22 @@
    "posts": {
     "instagram": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-18T14:30:00+00:00"
+     "scheduled_for": "2026-12-16T07:30:00+00:00"
     },
     "youtube": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-18T07:30:00+00:00"
+     "scheduled_for": "2026-12-16T13:30:00+00:00"
     },
     "facebook": {
      "state": "scheduled",
-     "scheduled_for": "2026-12-18T14:30:00+00:00"
+     "scheduled_for": "2026-12-16T14:30:00+00:00"
     }
    }
   },
   {
    "code": "R024",
    "title": "₹ symbol kisne banaya?",
-   "stage": "review",
+   "stage": "approved",
    "app": "https://kyabaatfacts.avinashchavan.com/reels/R024",
    "masters": {
     "instagram_facebook": {
@@ -1073,6 +1086,50 @@
     "thumbnail": "kyabaatfacts/R024/R024_cover.jpg",
     "citations": "kyabaatfacts/R024/R024_citations.md",
     "caption": "kyabaatfacts/R024/R024_caption.txt"
+   },
+   "posts": {
+    "instagram": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-17T07:30:00+00:00"
+    },
+    "youtube": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-17T13:30:00+00:00"
+    },
+    "facebook": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-17T14:30:00+00:00"
+    }
+   }
+  },
+  {
+   "code": "R026",
+   "title": "Japan mein train 20 second jaldi gayi - aur company ne maafi maangi!",
+   "stage": "review",
+   "app": "https://kyabaatfacts.avinashchavan.com/reels/R026",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R026/R026_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R026/R026_INSTAGRAM_MASTER.mp4",
+     "mb": 124,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R026/R026_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R026/R026_YOUTUBE_MASTER.mp4",
+     "mb": 306,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R026/R026_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R026/R026_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R026/R026_final.mp4",
+    "thumbnail": "kyabaatfacts/R026/R026_cover.jpg",
+    "citations": "kyabaatfacts/R026/R026_citations.md",
+    "caption": "kyabaatfacts/R026/R026_caption.txt"
    },
    "posts": {}
   }
