@@ -72,12 +72,13 @@ function st1(c, T, B) {   // "Shampoo came from 'champo'... meaning press, massa
     const sD = pop(T, tE, 0.4); paper(c, 540, y + 860, 760, 420, VC.PAPER, { rot: -0.02, seed: 64, s: sD, lift: 1.3, crease: true });
     if (sD > 0) { c.save(); c.translate(540, y + 860); c.rotate(-0.02); c.scale(sD, sD); c.textAlign = 'left';
       c.font = '800 64px Playfair'; c.fillStyle = VC.INK; c.fillText('sham·poo', -330, -100);
-      c.font = 'italic 600 34px PlayfairI, Playfair'; c.fillStyle = VC.TERRA2; c.fillText('verb · first known use 1762', -330, -40);
+      c.font = 'italic 600 34px PlayfairI, Playfair'; c.fillStyle = VC.TERRA2; c.globalAlpha = inn(T, B.pehle, 0.3); c.fillText('verb · first known use 1762', -330, -40); c.globalAlpha = 1;
       c.font = '700 40px Montserrat'; c.fillStyle = VC.INK; c.fillText('1.  to massage', -330, 40);
       const p2 = inn(T, B.baal, 0.4); c.globalAlpha = p2; c.fillText('2.  to wash the hair', -330, 110); c.globalAlpha = 1;
       c.font = '700 26px Montserrat'; c.fillStyle = 'rgba(20,24,35,0.55)'; c.fillText('(sense 1 is now archaic)', -330, 170); c.restore();
       tape(c, 220, y + 650, -0.4); tape(c, 860, y + 660, 0.4); }
     ring(c, 380, y + 898, 210, 50, inn(T, B.malish2, 0.4), VC.TERRA, 8);
+    strip(c, 'FIRST MEANING', 740, y + 1150, { s: pop(T, B.pehle, 0.3) * (1 - inn(T, B.baal, 0.3)), col: VC.TERRA, ink: VC.PAPER, font: '900 36px Montserrat', ls: '3px', rot: 0.06 });
     strip(c, 'CAME LATER!', 760, y + 1150, { s: pop(T, B.baad, 0.3), col: VC.MUSTARD, font: '900 48px Montserrat', ls: '4px', rot: 0.05 });
     r27Src(c, 'MERRIAM-WEBSTER', 330, y + 1245, pop(T, tE + 0.5));
   }
@@ -159,6 +160,7 @@ function st4(c, T, B) {   // "And the list doesn't end there... 'bangla', a Beng
   if (T > tb - 0.15 && outB > 0) { c.save(); c.globalAlpha *= outB;
     const pr = print(c, 'bungalow', 540, y + 720, 640, T, tb, { rot: 0.025, focus: [0.5, 0.45], push: 0.1, s: pop(T, tb, 0.4) * outB, cap: 'Colonial-style bungalow, Allahabad · Adam Jones · Wikimedia · CC BY-SA 2.0' });
     if (pr) ring(c, 600, y + 680, 200, 110, inn(T, B.ghar, 0.4), VC.MUSTARD, 8);
+    const sg = pop(T, B.ghar, 0.3); if (sg > 0) { paper(c, 910, y + 1120, 150, 110, VC.MUSTARD, { rot: 0.08, seed: 95, s: sg, lift: 1 }); glyph(c, 'घर', 910, y + 1118, 70, VC.INK, { font: 'Mukta', weight: 800, s: sg, rot: 0.08, lift: 0 }); }
     strip(c, "'BANGLA'", 280, y + 410, { s: pop(T, tb + 0.1, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 46px Montserrat', ls: '3px', rot: -0.05 });
     strip(c, 'HOUSE IN THE BENGAL STYLE', 520, y + 1030, { s: pop(T, B.bengal, 0.3), col: VC.CREAM, font: '800 36px Montserrat', ls: '3px', rot: 0.02 });
     const sb = pop(T, B.bungalow, 0.3); if (sb > 0) strip(c, '= BUNGALOW', 560, y + 1140, { s: sb, col: VC.MUSTARD, font: '900 58px Montserrat', ls: '4px', rot: -0.04 });
@@ -175,7 +177,8 @@ function st4(c, T, B) {   // "And the list doesn't end there... 'bangla', a Beng
     const r = rng(12); for (let i = 0; i < 8; i++) { const st = tl + 0.3 + i * 0.12, k = clamp((stp(T) - st) / 1.2); if (k <= 0) continue;
       const cx = 300 + (r() - 0.5) * 260, cy = y + 900 + k * k * 260; c.save(); c.translate(cx, Math.min(cy, y + 1180)); c.fillStyle = VC.MUSTARD; shadow(c, 0.5); c.beginPath(); c.ellipse(0, 0, 26, 18, 0, 0, 6.283); c.fill(); noShadow(c); c.restore(); }
   }
-  r27Src(c, 'MERRIAM-WEBSTER', 770, y + 415, pop(T, tb + 0.5));
+  if (T > tl) r27Src(c, 'MERRIAM-WEBSTER', 560, y + 1245, pop(T, tl + 0.4));
+  if (T < tl) r27Src(c, 'MERRIAM-WEBSTER', 720, y + 412, pop(T, tb + 0.5) * outB);
   VOX.buddy(c, 880, y + 1180, 0.55, T, { pose: 'cheer', at: B.loot5 + 0.4, out: B.st[5] - 0.3, look: [540, y + 760], seed: 6 });
 }
 function st5(c, T, B) {   // "So next time someone says 'shampoo' in English... say: bro, that word is ours!"
@@ -207,7 +210,7 @@ const SHOTS = VOX.reel({
   // every cue is a SPOKEN WORD (timeline words from build_voice.py): the art lands when Bunty says it
   beats: () => { const w = VOX.word; return {
     w_sh: w(1, 'शैम्पू,'), w_ju: w(1, 'जंगल,'), w_py: w(1, 'पजामा,'), w_th: w(1, 'ठग...'), hindi1: w(1, 'हिंदी'), yaqeen: w(1, 'यक़ीन'), ekek: w(1, 'एक-एक'),
-    sh2: w(2, 'शैम्पू'), champo: w(2, "'चाँपो'"), dabao: w(2, 'दबाओ,'), malish1: w(2, 'मालिश'), eng2: w(2, 'अंग्रेज़ी'), malish2: w(2, 'मालिश', 2), baal: w(2, 'बाल'), baad: w(2, 'बाद'),
+    sh2: w(2, 'शैम्पू'), champo: w(2, "'चाँपो'"), dabao: w(2, 'दबाओ,'), malish1: w(2, 'मालिश'), eng2: w(2, 'अंग्रेज़ी'), malish2: w(2, 'मालिश', 2), pehle: w(2, 'पहले'), baal: w(2, 'बाल'), baad: w(2, 'बाद'),
     ju3: w(3, 'जंगल'), hindi3: w(3, 'हिंदी'), skt3a: w(3, 'संस्कृत'), par3: w(3, 'पर'), skt3b: w(3, 'संस्कृत', 2), sookhi: w(3, 'सूखी,'), banjar: w(3, 'बंजर'), zameen: w(3, 'ज़मीन!'),
     py4: w(4, 'पजामा?'), pay: w(4, "'पाय'"), pair: w(4, 'पैर,'), jama: w(4, "'जामा'"), pairon: w(4, 'पैरों'), thug4: w(4, 'ठग?'), seedha: w(4, 'सीधा'), thag2: w(4, "'ठग',"), angr4: w(4, 'अंग्रेज़ी'), thug2: w(4, "'थग'"), kya: w(4, 'क्या'),
     list: w(5, 'लिस्ट'), bangla: w(5, "'बंगला',"), bengal: w(5, 'बंगाल'), ghar: w(5, 'घर,'), bungalow: w(5, 'बंगलो!'), loot5: w(5, 'लूट?'), angr5: w(5, 'अंग्रेज़ी'), loot5b: w(5, "'लूट'"),
