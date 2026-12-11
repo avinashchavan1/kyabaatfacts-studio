@@ -28,3 +28,12 @@
 - Idea bank is empty; Facebook views read as 0 (excluded from perf stats).
 - ElevenLabs credits: check before voicing a batch (Starter plan).
 - Owner to do: tap "Apply brand to YouTube" (Bean banner); set Bean profile picture on Instagram/YouTube by hand.
+
+## "Next reel" (owner, 11 Dec 2026)
+When the owner just says "next reel": no questions. Pick the next unvoiced reel by the fair rotation (PLAN.md → Fair rotation:
+the category that has waited longest; PERF.md "favoured" reels break ties), then:
+1. `python3 scripts/audiopack.py pull` is NOT needed (new reel). Check ElevenLabs credits.
+2. Voice: `cd studio && python3 make_reel.py narration series/kyabaatfacts/reels/<ID> api`, then `import`, `pick`, `audio` (2 takes; own score via engine/py/gen_score.py).
+3. Refine `src/shots.js` (Vox draft) to R024 quality using timeline words (`VOX.word`), capAnchors, Bean, real photos/clips (photo_find/photo_add/clip_add, NASA).
+4. Stills + contact sheet → `make_reel.py render` → `scripts/pace_check.py` + loudness check → upload (render pipeline: thumb, sheet, desk, sync.py, media.py, masters.py, audiopack push) → stage review.
+5. Commit + push after each step.

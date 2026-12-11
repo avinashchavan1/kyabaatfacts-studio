@@ -1,6 +1,7 @@
 # This channel: Kya Baat Facts (mixed facts, Hindi/Hinglish narration, English on screen)
 - Instagram @kyabaatfacts · YouTube @kyabaatfacts (both registered). Series folder: `studio/series/kyabaatfacts/`
   (CHANNEL.md = decisions, PLAN.md = 100 reels + 10 long videos + 400-reel roadmap, LONGFORM.md).
+- **Picking up (owner, 11 Dec 2026):** read `studio/series/kyabaatfacts/HANDOFF.md` first. When the owner says "next reel", take the next unvoiced reel by the fair rotation (category waited longest; PERF.md favours break ties), voice it, refine its Vox draft to R024 quality, check, render, upload for review — no questions needed.
 - 20 categories in a **fair rotation** (owner, 27 Nov 2026): no fixed weekdays; each category gets one reel per turn before any repeats, and Autopilot gives each posting day to the category that has waited longest (`channel.json → categories`, PLAN.md → Fair rotation). When a category runs out of ideas, add 3-5 more in the next batch.
 - **Sources instead of verses:** this is a mixed facts channel with no single base text. Wherever the rules below say
   "verse", "base text" or `source_verse.py`, read: every claim lists its own source (publisher, title, URL) and is verified by
