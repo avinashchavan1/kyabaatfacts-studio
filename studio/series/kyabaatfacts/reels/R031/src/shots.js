@@ -117,11 +117,11 @@ function st0(c, T, B) {   // "We have a better map of Mars than of our own sea f
     const pr = print(c, 'mars', 310, y + 720, 380, T, B.mangal1, { rot: -0.04, focus: [0.5, 0.5], push: 0.1, dur: 4, s: pop(T, B.mangal1, 0.4), cap: 'Mars, Viking Orbiter mosaic · NASA · public domain' });
     if (pr) { strip(c, 'MARS', 310, y + 470, { s: pop(T, B.mangal1 + 0.2), col: MARS31, ink: VC.PAPER, font: '900 44px Montserrat', ls: '6px', rot: -0.04 }); badge31(c, 460, y + 560, true, pop(T, B.naqsha1, 0.3)); }
     // our own sea floor: a blue paper sheet, mostly blank
-    const sB = pop(T, B.samundar1, 0.4); paper(c, 740, y + 720, 330, 380, SEA31D, { seed: 312, rot: 0.04, s: sB, lift: 1.3 });
-    if (sB > 0) { glyph(c, '?', 740, y + 740, 190, VC.PAPER, { s: sB * (1 + 0.05 * Math.sin(stp(T) * 6)), rot: 0.06 }); strip(c, 'OUR SEA FLOOR', 740, y + 470, { s: sB, col: VC.SKY, font: '900 34px Montserrat', ls: '3px', rot: 0.03 }); }
-    badge31(c, 880, y + 560, false, pop(T, B.behtar1, 0.3));
+    const sB = pop(T, B.samundar1, 0.4); paper(c, 720, y + 720, 320, 380, SEA31D, { seed: 312, rot: 0.04, s: sB, lift: 1.3 });
+    if (sB > 0) { glyph(c, '?', 720, y + 740, 190, VC.PAPER, { s: sB * (1 + 0.05 * Math.sin(stp(T) * 6)), rot: 0.06 }); strip(c, 'OUR SEA FLOOR', 710, y + 470, { s: sB, col: VC.SKY, font: '900 34px Montserrat', ls: '3px', rot: 0.03 }); }
+    badge31(c, 850, y + 560, false, pop(T, B.behtar1, 0.3));
     head(c, 'Better map of Mars!', 540, y + 1030, { size: 76, italic: true, s: pop(T, B.behtar1, 0.35), rot: -0.03 });
-    VOX.buddy(c, 540, y + 1180, 0.55, T, { pose: 'shock', at: B.behtar1 + 0.1, out: tS - 0.2, look: [540, y + 720], seed: 1 });
+    VOX.buddy(c, 160, y + 1090, 0.55, T, { pose: 'shock', at: B.behtar1 + 0.1, out: tS - 0.2, look: [540, y + 720], seed: 1 });
     c.restore(); }
   // 71% of the sea floor: not properly mapped (100 squares, 29 lit)
   if (T > tS - 0.15) {
@@ -129,7 +129,7 @@ function st0(c, T, B) {   // "We have a better map of Mars than of our own sea f
     glyph(c, '71%', 780, y + 680, 150, VC.MUSTARD, { font: 'Playfair', weight: 800, s: pop(T, B.sattar1, 0.3) * (1 + 0.04 * Math.sin(stp(T) * 8)), rot: 0.05 });
     strip(c, 'NOT MAPPED', 780, y + 800, { s: pop(T, B.naapi1, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 40px Montserrat', ls: '3px', rot: -0.04 });
     strip(c, 'BLUE = MAPPED', 360, y + 1050, { s: pop(T, B.zyada1, 0.3), col: VC.SKY, font: '800 28px Montserrat', ls: '3px', rot: 0.02 });
-    VOX.buddy(c, 800, y + 1100, 0.6, T, { pose: 'point', at: B.zyada1, out: B.st[1] - 0.3, target: [360, y + 760], look: [360, y + 760], seed: 2 });
+    VOX.buddy(c, 800, y + 1060, 0.6, T, { pose: 'point', at: B.zyada1, out: B.st[1] - 0.3, target: [360, y + 760], look: [360, y + 760], seed: 2 });
   }
 }
 function st1(c, T, B) {   // "Don't believe it? NOAA itself says so! In this year's count, less than 29%... so the unknown part could hold all of India about 80 times!"
@@ -141,7 +141,7 @@ function st1(c, T, B) {   // "Don't believe it? NOAA itself says so! In this yea
       ['"We know less about the ocean', 'floor than we do about the', 'surface of the Moon and Mars."'].forEach((l, i) => c.fillText(l, 0, -70 + i * 62)); c.restore();
       marker(c, 300, y + 850, 480, 18, VC.TERRA, inn(T, B.yahi2, 0.5), 7); }
     source31(c, 'NOAA OCEAN SERVICE (2022)', 540, y + 1030, pop(T, B.kehta2, 0.3));
-    VOX.buddy(c, 860, y + 1150, 0.5, T, { pose: 'hold', at: B.noaa2 + 0.2, out: tC - 0.2, look: [540, y + 790], seed: 3 });
+    VOX.buddy(c, 860, y + 1080, 0.5, T, { pose: 'hold', at: B.noaa2 + 0.2, out: tC - 0.2, look: [540, y + 790], seed: 3 });
     c.restore(); }
   // the real sonar map: only the strips are mapped
   if (T > tC - 0.2 && out2 > 0) { c.save(); c.globalAlpha *= out2;
@@ -151,18 +151,18 @@ function st1(c, T, B) {   // "Don't believe it? NOAA itself says so! In this yea
     glyph(c, '28.7%', 720, y + 600, 118, VC.SKY, { font: 'Playfair', weight: 800, s: pop(T, B.untees2, 0.3) * (1 + 0.04 * Math.sin(stp(T) * 7)), rot: 0.04 });
     strip(c, 'MAPPED BY 2026', 720, y + 720, { s: pop(T, B.parsent2, 0.3), col: VC.PAPER, font: '900 32px Montserrat', ls: '3px', rot: 0.03 });
     source31(c, 'SEABED 2030 · GEBCO 2026', 720, y + 810, pop(T, B.naapi2, 0.3));
-    VOX.buddy(c, 860, y + 1170, 0.45, T, { pose: 'point', at: tC + 0.3, out: tY - 0.2, target: [380, y + 760], look: [380, y + 760], seed: 4 });
+    VOX.buddy(c, 880, y + 1060, 0.45, T, { pose: 'point', at: tC + 0.3, out: tY - 0.2, target: [380, y + 760], look: [380, y + 760], seed: 4 });
     c.restore(); }
   // the yardstick: ~80 Indias fit in the unmapped part
   if (T > tY - 0.15) {
-    head(c, 'Unmapped sea floor =', 540, y + 440, { size: 76, italic: true, s: pop(T, B.anjaana2, 0.35), rot: -0.03 });
+    head(c, 'Unmapped sea floor =', 540, y + 440, { size: 76, italic: true, s: pop(T, tY, 0.35), rot: -0.03 });
     paper(c, 540, y + 770, 800, 460, SEA31D, { seed: 322, rot: 0.01, s: pop(T, tY, 0.4), lift: 1.2 });
-    const t0 = B.bharat2;
+    const t0 = Math.min(B.bharat2, tY + 0.4);
     for (let i = 0; i < 80; i++) { const r = Math.floor(i / 10), k = i % 10, x = 205 + k * 74, yy = y + 590 + r * 52 + Math.sin(stp(T) * 2 + i) * 2;
       india31(c, x, yy, 56, pop(T, t0 + i * 0.022, 0.25), ((i * 37) % 7 - 3) * 0.02); }
     strip(c, '≈ 80 × INDIA', 540, y + 1080, { s: pop(T, B.assi2, 0.3) * (1 + 0.04 * Math.sin(stp(T) * 8)), col: VC.TERRA, ink: VC.PAPER, font: 'italic 800 76px PlayfairI, Playfair', ls: '0px', rot: -0.03, padX: 40, padY: 18 });
-    credit(c, 'Unmapped ≈ 258 million km² · India ≈ 3.29 million km²', 540, y + 1170, inn(T, B.assi2 + 0.3));
-    VOX.buddy(c, 880, y + 1230, 0.5, T, { pose: 'shock', at: B.assi2, out: B.st[2] - 0.3, look: [540, y + 770], seed: 5 });
+    credit(c, 'Unmapped ≈ 258 million km² · India ≈ 3.29 million km²', 540, y + 1135, inn(T, B.assi2 + 0.3));
+    VOX.buddy(c, 140, y + 1100, 0.5, T, { pose: 'shock', at: B.assi2, out: B.st[2] - 0.3, look: [540, y + 770], seed: 5 });
   }
 }
 function st2(c, T, B) {   // "Why so hard? Mars gets measured from above, with lasers and cameras... but seawater won't let lasers or radar reach the bottom!"
@@ -170,13 +170,13 @@ function st2(c, T, B) {   // "Why so hard? Mars gets measured from above, with l
   head(c, 'Why so hard?', 540, y + 440, { size: 100, italic: true, s: pop(T, SHOT(3).vStart, 0.35), rot: -0.03, alpha: out });
   if (out > 0) { c.save(); c.globalAlpha *= out;
     sat31(c, 300, y + 620, pop(T, B.upar3, 0.35), -0.08);
-    disc31(c, 640, y + 980, 210 * Math.min(1, pop(T, B.mangal3, 0.4)), MARS31, 1.4);
-    if (T > B.mangal3) { c.save(); c.globalAlpha *= 0.5; c.fillStyle = MARS31D; [[580, 930, 40], [700, 1030, 30], [610, 1060, 22], [720, 920, 18]].forEach(([px, py, r]) => { c.beginPath(); c.arc(px, y + py - 0, r, 0, 6.283); c.fill(); }); c.restore(); }
-    strip(c, 'MARS', 640, y + 1230, { s: pop(T, B.mangal3 + 0.2), col: MARS31, ink: VC.PAPER, font: '900 36px Montserrat', ls: '6px', rot: 0.03 });
-    beam31(c, 320, y + 680, 600, y + 800, inn(T, B.laser3, 0.5), '#FF4B3E', T);
+    disc31(c, 640, y + 900, 180 * Math.min(1, pop(T, B.mangal3, 0.4)), MARS31, 1.4);
+    if (T > B.mangal3) { c.save(); c.globalAlpha *= 0.5; c.fillStyle = MARS31D; [[580, 930, 40], [700, 1030, 30], [610, 1060, 22], [720, 920, 18]].forEach(([px, py, r]) => { c.beginPath(); c.arc(px, y + py - 80, r, 0, 6.283); c.fill(); }); c.restore(); }
+    strip(c, 'MARS', 640, y + 1115, { s: pop(T, B.mangal3 + 0.2), col: MARS31, ink: VC.PAPER, font: '900 36px Montserrat', ls: '6px', rot: 0.03 });
+    beam31(c, 320, y + 680, 580, y + 760, inn(T, B.laser3, 0.5), '#FF4B3E', T);
     strip(c, 'LASERS + CAMERAS', 760, y + 640, { s: pop(T, B.camera3, 0.3), col: VC.MUSTARD, font: '900 32px Montserrat', ls: '3px', rot: 0.04 });
     badge31(c, 860, y + 780, true, pop(T, B.naap3, 0.3));
-    VOX.buddy(c, 220, y + 1150, 0.5, T, { pose: 'idle', at: SHOT(3).vStart + 0.3, out: tP - 0.2, look: [640, y + 980], seed: 6 });
+    VOX.buddy(c, 190, y + 1070, 0.5, T, { pose: 'idle', at: SHOT(3).vStart + 0.3, out: tP - 0.2, look: [640, y + 980], seed: 6 });
     c.restore(); }
   // seawater: the real waves clip; the laser stops at the surface
   if (T > tP - 0.2) {
@@ -187,33 +187,33 @@ function st2(c, T, B) {   // "Why so hard? Mars gets measured from above, with l
       if (T > B.laser3b + 0.4) { badge31(c, 500, yS, false, pop(T, B.laser3b + 0.4, 0.3), 40); }
       strip(c, 'WATER STOPS LASER & RADAR', 540, y + 1040, { s: pop(T, B.radar3, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 32px Montserrat', ls: '2px', rot: -0.03 }); }
     source31(c, 'NASA · NAUTILUS · ESA', 540, y + 1120, pop(T, B.pahunchne3, 0.3));
-    VOX.buddy(c, 880, y + 1180, 0.5, T, { pose: 'shock', at: B.radar3, out: B.st[3] - 0.3, look: [540, y + 800], seed: 7 });
+    VOX.buddy(c, 880, y + 1070, 0.5, T, { pose: 'shock', at: B.radar3, out: B.st[3] - 0.3, look: [540, y + 800], seed: 7 });
   }
 }
 function st3(c, T, B) {   // "So ships send sound down... and the time the echo takes to come back tells you how deep it is! Kya baat hai!"
   const y = SY(3), tk = B.kya, tA = B.aur4, out = 1 - inn(T, tk - 0.1, 0.25);
   if (out > 0) { c.save(); c.globalAlpha *= out;
-    const pr = print(c, 'ship', 540, y + 560, 520, T, B.jahaaz4, { rot: -0.025, focus: [0.62, 0.66], push: 0.18, dur: 6, s: pop(T, B.jahaaz4, 0.4), cap: "Research vessel Alucia · Alex O'Neal / Wikimedia · CC BY-SA 2.0" });
-    if (pr) strip(c, 'A RESEARCH SHIP', 300, y + 380, { s: pop(T, B.jahaaz4 + 0.3), col: VC.MUSTARD, font: '900 30px Montserrat', ls: '3px', rot: -0.04 });
-    floor31(c, y + 1130, pop(T, B.neeche4, 0.4));
-    sonar31(c, 560, y + 790, y + 1080, T, B.aawaaz4, VC.MUSTARD, false);
-    if (T > B.aawaaz4) strip(c, 'PING!', 760, y + 880, { s: pop(T, B.aawaaz4, 0.3), col: VC.MUSTARD, font: '900 40px Montserrat', ls: '4px', rot: 0.05 });
-    if (T > tA) { sonar31(c, 560, y + 790, y + 1080, T, B.goonj4, VC.SKY, true); strip(c, 'ECHO', 340, y + 960, { s: pop(T, B.goonj4, 0.3), col: VC.SKY, font: '900 40px Montserrat', ls: '4px', rot: -0.05 });
-      watch31(c, 820, y + 1000, 70, T, B.waqt4, pop(T, B.waqt4, 0.35));
-      strip(c, 'ECHO TIME = DEPTH', 540, y + 1250, { s: pop(T, B.gehraai4, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 40px Montserrat', ls: '3px', rot: -0.03 }); }
-    source31(c, 'SOURCE: NOAA OCEAN EXPLORATION', 540, y + 1330, pop(T, B.kitni4, 0.3));
-    VOX.buddy(c, 170, y + 1180, 0.45, T, { pose: 'point', at: B.aawaaz4, out: tk - 0.1, target: [560, y + 900], look: [560, y + 900], seed: 8 });
+    const pr = print(c, 'ship', 540, y + 520, 460, T, B.jahaaz4, { rot: -0.025, focus: [0.62, 0.66], push: 0.18, dur: 6, s: pop(T, B.jahaaz4, 0.4), cap: "Research vessel Alucia · Alex O'Neal / Wikimedia · CC BY-SA 2.0" });
+    if (pr) strip(c, 'A RESEARCH SHIP', 300, y + 340, { s: pop(T, B.jahaaz4 + 0.3), col: VC.MUSTARD, font: '900 30px Montserrat', ls: '3px', rot: -0.04 });
+    floor31(c, y + 1020, pop(T, B.neeche4, 0.4));
+    sonar31(c, 560, y + 760, y + 980, T, B.aawaaz4, VC.MUSTARD, false);
+    if (T > B.aawaaz4) strip(c, 'PING!', 770, y + 800, { s: pop(T, B.aawaaz4, 0.3), col: VC.MUSTARD, font: '900 40px Montserrat', ls: '4px', rot: 0.05 });
+    if (T > tA) { sonar31(c, 560, y + 760, y + 980, T, B.goonj4, VC.SKY, true); strip(c, 'ECHO', 330, y + 860, { s: pop(T, B.goonj4, 0.3), col: VC.SKY, font: '900 40px Montserrat', ls: '4px', rot: -0.05 });
+      watch31(c, 800, y + 900, 64, T, B.waqt4, pop(T, B.waqt4, 0.35));
+      strip(c, 'ECHO TIME = DEPTH', 540, y + 1080, { s: pop(T, B.gehraai4, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 40px Montserrat', ls: '3px', rot: -0.03 }); }
+    source31(c, 'SOURCE: NOAA OCEAN EXPLORATION', 560, y + 1165, pop(T, B.kitni4, 0.3));
+    VOX.buddy(c, 150, y + 1000, 0.45, T, { pose: 'point', at: B.aawaaz4, out: tk - 0.1, target: [560, y + 900], look: [560, y + 900], seed: 8 });
     c.restore(); }
   kyaBurst31(c, y, T, tk, B.st[4], 900);
-  VOX.buddy(c, 800, y + 1180, 0.85, T, { pose: 'cheer', at: tk + 0.1, out: B.st[4] - 0.3, look: [540, y + 840], seed: 9 });
+  VOX.buddy(c, 800, y + 1080, 0.85, T, { pose: 'cheer', at: tk + 0.1, out: B.st[4] - 0.3, look: [540, y + 840], seed: 9 });
 }
 function st4(c, T, B) {   // "And in 1957, the first map of the North Atlantic floor was made by Marie Tharp with her partner... even though, as a woman, she wasn't allowed on that ship!"
   const y = SY(4), tJ = B.jabki5, out = 1 - inn(T, tJ - 0.2, 0.3);
   if (out > 0) { c.save(); c.globalAlpha *= out;
     strip(c, '1957', 540, y + 420, { s: pop(T, B.sattavan5, 0.3), col: VC.MUSTARD, font: 'italic 800 80px PlayfairI, Playfair', ls: '0px', rot: -0.04, padX: 34, padY: 14 });
     // a drafting sheet: the Atlantic floor's ridge drawn in, then a rift line down its middle
-    const sP = pop(T, B.naqsha5, 0.4); paper(c, 540, y + 790, 760, 520, '#E9DFC9', { seed: 341, rot: 0.02, s: sP, lift: 1.3, crease: true });
-    if (sP > 0) { const p = inn(T, B.naqsha5 + 0.2, 2.2), pts = []; for (let i = 0; i <= 20; i++) pts.push([420 + Math.sin(i * 0.9) * 60 + i * 10, y + 580 + i * 21]);
+    const sP = pop(T, B.sattavan5 + 0.25, 0.4); paper(c, 540, y + 790, 760, 520, '#E9DFC9', { seed: 341, rot: 0.02, s: sP, lift: 1.3, crease: true });
+    if (sP > 0) { const p = inn(T, B.sattavan5 + 0.5, 2.6), pts = []; for (let i = 0; i <= 20; i++) pts.push([420 + Math.sin(i * 0.9) * 60 + i * 10, y + 580 + i * 21]);
       doodle(c, pts, p, SEA31D, 12, 0); const pts2 = pts.map(([px, py]) => [px + 70, py]); doodle(c, pts2, p, SEA31D, 12, 0);
       doodle(c, pts.map(([px, py]) => [px + 35, py]), inn(T, B.thaarp5, 1.2), VC.TERRA, 7, 0);
       for (let i = 0; i < 8; i++) { const px = 260 + (i % 2) * 520 + (i * 23) % 40, py = y + 620 + i * 40; doodle(c, [[px, py], [px + 40, py - 20], [px + 80, py]], p, 'rgba(20,24,35,0.5)', 5); }
@@ -222,7 +222,7 @@ function st4(c, T, B) {   // "And in 1957, the first map of the North Atlantic f
       const ix = Math.min(20, Math.floor(p * 20)), [qx, qy] = pts[ix]; c.save(); c.translate(qx + 20, qy - 40); c.rotate(0.6); shape31(c, [[-10, -90], [10, -90], [10, 30], [0, 50], [-10, 30]], VC.MUSTARD, 0.8); c.restore(); }
     strip(c, 'MARIE THARP', 780, y + 520, { s: pop(T, B.thaarp5, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 42px Montserrat', ls: '4px', rot: 0.04 });
     strip(c, '+ BRUCE HEEZEN', 790, y + 600, { s: pop(T, B.saathi5, 0.3), col: VC.CREAM, font: '800 26px Montserrat', ls: '3px', rot: 0.03 });
-    VOX.buddy(c, 200, y + 1170, 0.5, T, { pose: 'point', at: B.thaarp5, out: tJ - 0.2, target: [540, y + 790], look: [540, y + 790], seed: 10 });
+    VOX.buddy(c, 200, y + 1090, 0.5, T, { pose: 'point', at: B.thaarp5, out: tJ - 0.2, target: [540, y + 790], look: [540, y + 790], seed: 10 });
     c.restore(); }
   // ...not allowed on the ship
   if (T > tJ - 0.15) {
@@ -230,9 +230,9 @@ function st4(c, T, B) {   // "And in 1957, the first map of the North Atlantic f
     head(c, 'on the ship!', 540, y + 570, { size: 100, italic: true, col: VC.MUSTARD, s: pop(T, B.jahaaz5, 0.35), rot: -0.03 });
     const w = 0.5 + 0.5 * Math.sin(stp(T) * 2); for (let i = 0; i < 10; i++) { const px = 120 + i * 90; doodle(c, [[px, y + 1060 + Math.sin(i + stp(T) * 3) * 10], [px + 45, y + 1040 + Math.sin(i + 1 + stp(T) * 3) * 10], [px + 90, y + 1060 + Math.sin(i + 2 + stp(T) * 3) * 10]], 1, VC.SKY, 8); }
     ship31(c, 520 + w * 20, y + 950, 1.0, pop(T, tJ, 0.4), T);
-    stampMark31(c, 790, y + 800, T, B.nahi5, 'NOT', 'ALLOWED ON BOARD', 0.2, VC.TERRA2, 52);
-    source31(c, 'SOURCE: LIBRARY OF CONGRESS · WHOI', 540, y + 1180, pop(T, B.jaane5, 0.3));
-    VOX.buddy(c, 200, y + 1160, 0.55, T, { pose: 'shock', at: B.nahi5, out: B.st[5] - 0.3, look: [520, y + 950], seed: 11 });
+    stampMark31(c, 740, y + 860, T, B.nahi5, 'NOT', 'ALLOWED ON BOARD', 0.2, VC.TERRA2, 52);
+    source31(c, 'SOURCE: LIBRARY OF CONGRESS · WHOI', 560, y + 1130, pop(T, B.jaane5, 0.3));
+    VOX.buddy(c, 200, y + 1090, 0.55, T, { pose: 'shock', at: B.nahi5, out: B.st[5] - 0.3, look: [520, y + 950], seed: 11 });
   }
 }
 function st5(c, T, B) {   // "And now India is going down itself! Samudrayaan's Matsya-6000 is being readied to take three people 6 km deep!"
@@ -242,17 +242,17 @@ function st5(c, T, B) {   // "And now India is going down itself! Samudrayaan's 
   india31(c, 830, y + 400, 110, pop(T, B.bharat6 + 0.1, 0.3), 0.08 + Math.sin(stp(T) * 3) * 0.04);
   // depth gauge 0 → 6 km on the left; the sphere sinks down it
   const sG = pop(T, B.samudrayaan6, 0.4);
-  if (sG > 0) { c.save(); c.globalAlpha *= Math.min(1, sG); shape31(c, [[150, y + 640], [190, y + 640], [190, y + 1240], [150, y + 1240]], VC.CREAM, 0.8);
-    c.font = '800 26px Montserrat'; c.fillStyle = VC.CREAM; c.textAlign = 'left'; for (let k = 0; k <= 6; k++) { const py = y + 640 + k * 100; c.fillRect(190, py - 2, 22, 4); c.fillText(k + ' km', 222, py + 9); } c.restore(); }
-  const dive = smo(T, B.chhe6, 3.0), my = y + 760 + dive * 360;
-  matsya31(c, 560, my, 0.9, pop(T, tM, 0.4), T);
-  if (T > tM) { for (let i = 0; i < 6; i++) { const ph = ((stp(T) - tM) * 0.5 + i / 6) % 1; disc31(c, 470 + (i * 37) % 180, my - 120 - ph * 260, 6 + (i % 3) * 4, 'rgba(241,234,221,0.6)', 0.1); } }
-  strip(c, 'MATSYA-6000', 560, my - 170, { s: pop(T, tM, 0.3), col: VC.SAFFRON, ink: VC.INK, font: '900 38px Montserrat', ls: '3px', rot: -0.03 });
-  strip(c, '3 PEOPLE', 830, y + 760, { s: pop(T, B.teen6, 0.3), col: VC.PAPER, font: '900 34px Montserrat', ls: '3px', rot: 0.04 });
-  strip(c, '6 KM DEEP', 830, y + 850, { s: pop(T, B.chhe6, 0.3) * (1 + 0.04 * Math.sin(stp(T) * 8)), col: VC.TERRA, ink: VC.PAPER, font: '900 40px Montserrat', ls: '3px', rot: -0.04 });
-  strip(c, 'TRIALS UNDER WAY', 830, y + 940, { s: pop(T, B.taiyaar6, 0.3), col: VC.SKY, font: '800 26px Montserrat', ls: '3px', rot: 0.03 });
-  source31(c, 'SOURCE: MINISTRY OF EARTH SCIENCES (PIB)', 560, y + 1330, pop(T, B.samudrayaan6 + 0.3, 0.3));
-  VOX.buddy(c, 850, y + 1160, 0.55, T, { pose: T < B.chhe6 ? 'wave' : 'cheer', at: t0 + 0.2, out: B.st[6] - 0.3, look: [560, my], seed: 12 });
+  if (sG > 0) { c.save(); c.globalAlpha *= Math.min(1, sG); shape31(c, [[150, y + 600], [190, y + 600], [190, y + 1080], [150, y + 1080]], VC.CREAM, 0.8);
+    c.font = '800 26px Montserrat'; c.fillStyle = VC.CREAM; c.textAlign = 'left'; for (let k = 0; k <= 6; k++) { const py = y + 600 + k * 80; c.fillRect(190, py - 2, 22, 4); c.fillText(k + ' km', 222, py + 9); } c.restore(); }
+  const dive = smo(T, B.chhe6, 3.0), my = y + 760 + dive * 200;
+  matsya31(c, 500, my, 0.85, pop(T, tM, 0.4), T);
+  if (T > tM) { for (let i = 0; i < 6; i++) { const ph = ((stp(T) - tM) * 0.5 + i / 6) % 1; disc31(c, 420 + (i * 37) % 160, my - 120 - ph * 200, 6 + (i % 3) * 4, 'rgba(241,234,221,0.6)', 0.1); } }
+  strip(c, 'MATSYA-6000', 850, y + 670, { s: pop(T, tM, 0.3), col: VC.SAFFRON, ink: VC.INK, font: '900 36px Montserrat', ls: '3px', rot: -0.03 });
+  strip(c, '3 PEOPLE', 850, y + 760, { s: pop(T, B.teen6, 0.3), col: VC.PAPER, font: '900 34px Montserrat', ls: '3px', rot: 0.04 });
+  strip(c, '6 KM DEEP', 850, y + 850, { s: pop(T, B.chhe6, 0.3) * (1 + 0.04 * Math.sin(stp(T) * 8)), col: VC.TERRA, ink: VC.PAPER, font: '900 40px Montserrat', ls: '3px', rot: -0.04 });
+  strip(c, 'TRIALS UNDER WAY', 850, y + 940, { s: pop(T, B.taiyaar6, 0.3), col: VC.SKY, font: '800 26px Montserrat', ls: '3px', rot: 0.03 });
+  source31(c, 'SOURCE: MINISTRY OF EARTH SCIENCES (PIB)', 560, y + 1135, pop(T, B.samudrayaan6 + 0.3, 0.3));
+  VOX.buddy(c, 850, y + 1070, 0.5, T, { pose: T < B.chhe6 ? 'wave' : 'cheer', at: t0 + 0.2, out: B.st[6] - 0.3, look: [500, my], seed: 12 });
 }
 function st6(c, T, B) {   // "Would you ride Matsya down there? Yes or no, comment! Because the map down there is behind even Mars!"
   const y = SY(6), tL = B.kyonki7, out = 1 - inn(T, tL - 0.2, 0.3);
@@ -264,8 +264,8 @@ function st6(c, T, B) {   // "Would you ride Matsya down there? Yes or no, comme
     strip(c, 'YES', 380, y + 900, { s: pop(T, B.haan7, 0.3) * (1 + 0.05 * Math.sin(stp(T) * 7)), col: VC.GREEN, ink: VC.PAPER, font: '900 64px Montserrat', ls: '4px', rot: -0.05 + wig(0), padX: 50, padY: 24 });
     strip(c, 'NO', 700, y + 900, { s: pop(T, B.na7, 0.3) * (1 + 0.05 * Math.sin(stp(T) * 7 + 1)), col: VC.TERRA2, ink: VC.PAPER, font: '900 64px Montserrat', ls: '4px', rot: 0.05 + wig(2), padX: 50, padY: 24 });
     strip(c, 'COMMENT! 👇', 540, y + 1050, { s: pop(T, B.comment7, 0.3), col: VC.MUSTARD, font: '900 48px Montserrat', ls: '3px', rot: -0.02 });
-    matsya31(c, 860, y + 1160, 0.4, pop(T, B.matsya7, 0.4), T);
-    VOX.buddy(c, 220, y + 1160, 0.6, T, { pose: 'wave', at: SHOT(7).vStart + 0.2, out: tL - 0.2, look: [540, y + 900], seed: 13 });
+    matsya31(c, 860, y + 1060, 0.4, pop(T, B.matsya7, 0.4), T);
+    VOX.buddy(c, 170, y + 1080, 0.6, T, { pose: 'wave', at: SHOT(7).vStart + 0.2, out: tL - 0.2, look: [540, y + 900], seed: 13 });
     c.restore(); }
   // loop: the map down there is behind even Mars
   if (T > tL - 0.15) {
@@ -276,7 +276,7 @@ function st6(c, T, B) {   // "Would you ride Matsya down there? Yes or no, comme
     paper(c, 760, y + 860, 280, 300, SEA31D, { seed: 362, rot: 0.05, s: pop(T, tL, 0.35), lift: 1.2 });
     glyph(c, '71%', 760, y + 850, 90, VC.MUSTARD, { font: 'Playfair', weight: 800, s: pop(T, tL + 0.1, 0.3), rot: 0.05 });
     strip(c, 'UNMAPPED', 760, y + 940, { s: pop(T, tL + 0.2, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 26px Montserrat', ls: '3px', rot: -0.03 });
-    VOX.buddy(c, 540, y + 1150, 0.6, T, { pose: 'cheer', at: B.peeche7, out: B.st[7] - 0.3, look: [540, y + 860], seed: 14 });
+    VOX.buddy(c, 540, y + 1090, 0.55, T, { pose: 'cheer', at: B.peeche7, out: B.st[7] - 0.3, look: [540, y + 860], seed: 14 });
   }
 }
 function st7(c, T, B) { VOX.endCard(c, T, SY(7), B.st[7]); }   // end card: Bean holds up FOLLOW / SUBSCRIBE
@@ -300,13 +300,13 @@ const SHOTS = VOX.reel({
     matsya7: w(7, 'मत्स्य'), haan7: w(7, 'हाँ'), na7: w(7, 'ना,'), comment7: w(7, 'कमेंट'), kyonki7: w(7, 'क्योंकि'), naqsha7: w(7, 'नक़्शा'), mangal7: w(7, 'मंगल'), peeche7: w(7, 'पीछे') }; },
   stations: STATIONS,
   // camera push-ins: [time, x, station, y at frame centre (station-relative), zoom]
-  focus: (B, add) => { const s = B.st;
+  focus: (B, add0) => { const s = B.st, add = (t, x, i, yy, z) => add0(t, x, i, i < 7 ? yy + 110 : yy, z);   // +110: keeps every piece above the captions
     add(s[0], 540, 0, 820, 1.0); add(B.mangal1, 400, 0, 760, 1.04); add(B.behtar1, 540, 0, 820, 1.02); add(B.samundar1b, 540, 0, 820, 1.0); add(B.sattar1, 600, 0, 760, 1.05);
     add(s[1], 540, 1, 760, 1.0); add(B.noaa2, 540, 1, 800, 1.04); add(B.saal2, 500, 1, 780, 1.02); add(B.untees2, 620, 1, 700, 1.05); add(B.yaani2, 540, 1, 780, 1.0); add(B.assi2, 540, 1, 860, 1.04);
     add(s[2], 540, 2, 820, 1.0); add(B.laser3, 500, 2, 820, 1.04); add(B.par3, 540, 2, 800, 1.0); add(B.radar3, 540, 2, 860, 1.04);
-    add(s[3], 540, 3, 700, 1.02); add(B.aawaaz4, 560, 3, 900, 1.04); add(B.goonj4, 600, 3, 960, 1.05); add(B.kya, 540, 3, 900, 1.04);
+    add(s[3], 540, 3, 780, 1.02); add(B.aawaaz4, 560, 3, 790, 1.03); add(B.goonj4, 580, 3, 800, 1.04); add(B.kya, 540, 3, 800, 1.04);
     add(s[4], 540, 4, 760, 1.0); add(B.thaarp5, 600, 4, 760, 1.04); add(B.jabki5, 540, 4, 780, 1.0); add(B.nahi5, 640, 4, 820, 1.05);
-    add(s[5], 540, 5, 760, 1.0); add(B.matsya6, 560, 5, 860, 1.04); add(B.chhe6, 600, 5, 940, 1.05);
+    add(s[5], 540, 5, 740, 1.0); add(B.matsya6, 560, 5, 760, 1.03); add(B.chhe6, 580, 5, 790, 1.04);
     add(s[6], 540, 6, 820, 1.0); add(B.haan7, 540, 6, 880, 1.04); add(B.kyonki7, 540, 6, 760, 1.0); add(B.mangal7, 540, 6, 800, 1.05);
     add(s[7], 540, 7, 960, 1.0); },
   // frame 1: the claim on a paper sheet; it tears open, and closes again on the last frame (loop)
