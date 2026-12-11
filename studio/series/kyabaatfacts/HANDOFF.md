@@ -20,11 +20,9 @@
 - Auto Vox per topic: `scripts/vox_draft.py`, run automatically by `prep_reel.py`.
 - Photo finder: `scripts/photo_suggest.py <ID>` → owner approves in the app (reel → Photos) → `scripts/photo_apply.py <ID>`.
 - Performance → ideas: `scripts/perf_ideas.py` (writes PERF.md + perf_insights; idea scoring). Run it by hand for now (could be added to a timer).
-- **App moves to Vercel (owner, 11 Dec 2026)**: code ready (`vercel.json`, `scripts/deploy_vercel.py`, `infra.app_host = "vercel"`,
-  project `kyabaatfacts`); api.vercel.com is on the network allowlist. Waiting for the owner to add a Vercel token as a network secret
-  (host api.vercel.com, header Authorization) or as the environment variable VERCEL_TOKEN. Then: `bash scripts/deploy.sh`; set `app_url` to the address it prints; add
-  `<address>/**` to the Supabase auth redirect list (shared project: ADD only, never remove the other apps' entries); set the
-  APP_URL function secret to it and put the old Netlify address in APP_URL_ALT. Netlify stays as fallback (`app_host: "netlify"`).
+- **App is on Vercel (11 Dec 2026)**: https://kyabaatfacts.vercel.app (project `kyabaatfacts`). Deploy with `bash scripts/deploy.sh`
+  (token: network secret for api.vercel.com). Supabase login redirect list has the Vercel address added (shared project: ADD only,
+  never remove other apps' entries); function secret APP_URL = Vercel, APP_URL_ALT = the old Netlify address (still signs in).
 - Wikimedia Commons and Openverse often answer 429 (rate limit); NASA works. Retry slowly, one request at a time.
 - Idea bank is empty; Facebook views read as 0 (excluded from perf stats).
 - ElevenLabs credits: check before voicing a batch (Starter plan).

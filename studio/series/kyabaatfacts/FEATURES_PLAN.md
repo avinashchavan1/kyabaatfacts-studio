@@ -27,6 +27,6 @@ Published reels are frozen (PLAYBOOK 45) — never touched.
 - [x] App: Ideas page shows "Why this next" from the insights; Stats page gets a "What works" card.
 - [ ] Template sync; deploy.
 
-Note: app deploys go to Netlify (kyabaatfacts.netlify.app); that account ran out of build credits on 7 Dec — check before deploying.
+Note (11 Dec 2026): the app moved to Vercel (kyabaatfacts.vercel.app, `bash scripts/deploy.sh`). Earlier: Netlify ran out of build credits on 7 Dec — check before deploying.
 
 Deploy status (10 Dec 2026): app builds; Netlify refuses new deploys (account credits exhausted). Template has both features (PR #93).

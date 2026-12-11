@@ -7,7 +7,7 @@
    "code": "R001",
    "title": "Bijli ka taapmaan suraj ki surface se 5 guna zyada!",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R001",
+   "app": "https://kyabaatfacts.vercel.app/reels/R001",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R001/R001_INSTAGRAM_MASTER.mp4?download=true",
@@ -33,11 +33,6 @@
     "caption": "kyabaatfacts/R001/R001_caption.txt"
    },
    "posts": {
-    "youtube": {
-     "state": "posted",
-     "post_url": "https://youtube.com/shorts/IxO7tzEc9Xw",
-     "posted_at": "2026-11-25T06:54:50.425+00:00"
-    },
     "instagram": {
      "state": "posted",
      "post_url": "https://www.instagram.com/reel/DgJ8E8SAd7y/",
@@ -47,6 +42,11 @@
      "state": "posted",
      "post_url": "https://www.facebook.com/reel/3515323065337363",
      "posted_at": "2026-11-25T07:12:58.016+00:00"
+    },
+    "youtube": {
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/IxO7tzEc9Xw",
+     "posted_at": "2026-11-25T06:54:50.425+00:00"
     }
    }
   },
@@ -54,7 +54,7 @@
    "code": "R002",
    "title": "Taj Mahal: 22 saal, 20,000 mazdoor - the real cost",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R002",
+   "app": "https://kyabaatfacts.vercel.app/reels/R002",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R002/R002_INSTAGRAM_MASTER.mp4?download=true",
@@ -66,7 +66,7 @@
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R002/R002_YOUTUBE_MASTER.mp4?download=true",
      "path": "kyabaatfacts/R002/R002_YOUTUBE_MASTER.mp4",
      "mb": 277,
-     "spec": "2160×3840 (4K) · H.264 High CRF 14 · AAC 384k · YouTube"
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
     }
    },
    "audio_pack": {
@@ -74,7 +74,7 @@
     "path": "kyabaatfacts/R002/R002_audio.tar.gz"
    },
    "storage": {
-    "preview": "kyabaatfacts/R002/R002_final.mp4",
+    "preview": "kyabaatfacts/R002/R002_INSTAGRAM_MASTER_web.mp4",
     "thumbnail": "kyabaatfacts/R002/R002_cover.jpg",
     "citations": "kyabaatfacts/R002/R002_citations.md",
     "caption": "kyabaatfacts/R002/R002_caption.txt"
@@ -85,15 +85,15 @@
      "post_url": "https://www.facebook.com/reel/1180314198271519",
      "posted_at": "2026-11-26T04:12:42.437+00:00"
     },
-    "instagram": {
-     "state": "posted",
-     "post_url": "https://www.instagram.com/reel/DgMN3JTBQMj/",
-     "posted_at": "2026-11-26T04:13:36.17+00:00"
-    },
     "youtube": {
      "state": "posted",
      "post_url": "https://youtube.com/shorts/dbEVbOLJHD8",
      "posted_at": "2026-11-26T04:09:32.287+00:00"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_url": "https://www.instagram.com/reel/DgMN3JTBQMj/",
+     "posted_at": "2026-11-26T04:13:36.17+00:00"
     }
    }
   },
@@ -101,7 +101,7 @@
    "code": "R003",
    "title": "Octopus ke 3 dil aur neela khoon!",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R003",
+   "app": "https://kyabaatfacts.vercel.app/reels/R003",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R003/R003_INSTAGRAM_MASTER.mp4?download=true",
@@ -148,7 +148,7 @@
    "code": "R004",
    "title": "Kailasa Mandir: ek hi pathar, upar se neeche kaata gaya",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R004",
+   "app": "https://kyabaatfacts.vercel.app/reels/R004",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R004/R004_INSTAGRAM_MASTER.mp4?download=true",
@@ -198,7 +198,7 @@
    "code": "R005",
    "title": "Hum dimaag ka sirf 10% use karte hain?",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R005",
+   "app": "https://kyabaatfacts.vercel.app/reels/R005",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R005/R005_INSTAGRAM_MASTER.mp4?download=true",
@@ -224,12 +224,6 @@
     "caption": "kyabaatfacts/R005/R005_caption.txt"
    },
    "posts": {
-    "youtube": {
-     "state": "posted",
-     "post_url": "https://youtube.com/shorts/9TCgRUuphOc",
-     "posted_at": "2026-11-28T13:31:02.323+00:00",
-     "scheduled_for": "2026-11-28T13:30:00+00:00"
-    },
     "instagram": {
      "state": "posted",
      "post_url": "https://www.instagram.com/reel/DgSehVfscx4/",
@@ -241,6 +235,12 @@
      "post_url": "https://www.facebook.com/reel/1879839820118646",
      "posted_at": "2026-11-28T14:34:22.522+00:00",
      "scheduled_for": "2026-11-28T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/9TCgRUuphOc",
+     "posted_at": "2026-11-28T13:31:02.323+00:00",
+     "scheduled_for": "2026-11-28T13:30:00+00:00"
     }
    }
   },
@@ -248,7 +248,7 @@
    "code": "R006",
    "title": "Aloo, tamatar, mirch - Indian nahi hain! Portuguese laaye",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R006",
+   "app": "https://kyabaatfacts.vercel.app/reels/R006",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R006/R006_INSTAGRAM_MASTER.mp4?download=true",
@@ -280,17 +280,17 @@
      "posted_at": "2026-11-29T14:34:20.81+00:00",
      "scheduled_for": "2026-11-29T14:30:00+00:00"
     },
-    "facebook": {
-     "state": "posted",
-     "post_url": "https://www.facebook.com/reel/1124641923705638",
-     "posted_at": "2026-11-29T14:33:23.077+00:00",
-     "scheduled_for": "2026-11-29T14:30:00+00:00"
-    },
     "youtube": {
      "state": "posted",
      "post_url": "https://youtube.com/shorts/3FWr4Ht8NCI",
      "posted_at": "2026-11-29T13:31:02.238+00:00",
      "scheduled_for": "2026-11-29T13:30:00+00:00"
+    },
+    "facebook": {
+     "state": "posted",
+     "post_url": "https://www.facebook.com/reel/1124641923705638",
+     "posted_at": "2026-11-29T14:33:23.077+00:00",
+     "scheduled_for": "2026-11-29T14:30:00+00:00"
     }
    }
   },
@@ -298,7 +298,7 @@
    "code": "R007",
    "title": "Shahad kabhi kharab kyun nahi hota?",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R007",
+   "app": "https://kyabaatfacts.vercel.app/reels/R007",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R007/R007_INSTAGRAM_MASTER.mp4?download=true",
@@ -348,7 +348,7 @@
    "code": "R008",
    "title": "Mohenjo-daro mein 4,500 saal pehle drainage system tha!",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R008",
+   "app": "https://kyabaatfacts.vercel.app/reels/R008",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R008/R008_INSTAGRAM_MASTER.mp4?download=true",
@@ -360,7 +360,7 @@
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R008/R008_YOUTUBE_MASTER.mp4?download=true",
      "path": "kyabaatfacts/R008/R008_YOUTUBE_MASTER.mp4",
      "mb": 257,
-     "spec": "2160×3840 (4K) · H.264 High CRF 14 · AAC 384k · YouTube"
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
     }
    },
    "audio_pack": {
@@ -368,7 +368,7 @@
     "path": "kyabaatfacts/R008/R008_audio.tar.gz"
    },
    "storage": {
-    "preview": "kyabaatfacts/R008/R008_final.mp4",
+    "preview": "kyabaatfacts/R008/R008_INSTAGRAM_MASTER_web.mp4",
     "thumbnail": "kyabaatfacts/R008/R008_cover.jpg",
     "citations": "kyabaatfacts/R008/R008_citations.md",
     "caption": "kyabaatfacts/R008/R008_caption.txt"
@@ -398,7 +398,7 @@
    "code": "R009",
    "title": "Shukra (Venus) ka ek din uske ek saal se lamba!",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R009",
+   "app": "https://kyabaatfacts.vercel.app/reels/R009",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R009/R009_INSTAGRAM_MASTER.mp4?download=true",
@@ -430,17 +430,17 @@
      "posted_at": "2026-12-03T05:33:10.106+00:00",
      "scheduled_for": "2026-12-03T05:30:00+00:00"
     },
-    "youtube": {
-     "state": "posted",
-     "post_url": "https://youtube.com/shorts/P2HxLRn3SPc",
-     "posted_at": "2026-12-02T13:31:03.398+00:00",
-     "scheduled_for": "2026-12-02T13:30:00+00:00"
-    },
     "instagram": {
      "state": "posted",
      "post_url": "https://www.instagram.com/reel/DgfWqMDpckZ/",
      "posted_at": "2026-12-03T14:35:12.148+00:00",
      "scheduled_for": "2026-12-02T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/P2HxLRn3SPc",
+     "posted_at": "2026-12-02T13:31:03.398+00:00",
+     "scheduled_for": "2026-12-02T13:30:00+00:00"
     }
    }
   },
@@ -448,7 +448,7 @@
    "code": "R010",
    "title": "Delhi ka loha stambh: 1,600 saal, phir bhi zang nahi!",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R010",
+   "app": "https://kyabaatfacts.vercel.app/reels/R010",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R010/R010_INSTAGRAM_MASTER.mp4?download=true",
@@ -474,12 +474,6 @@
     "caption": "kyabaatfacts/R010/R010_caption.txt"
    },
    "posts": {
-    "youtube": {
-     "state": "posted",
-     "post_url": "https://youtube.com/shorts/5o67FisctY8",
-     "posted_at": "2026-12-03T13:31:05.261+00:00",
-     "scheduled_for": "2026-12-03T13:30:00+00:00"
-    },
     "facebook": {
      "state": "posted",
      "post_url": "https://www.facebook.com/reel/1459939002401761",
@@ -491,6 +485,12 @@
      "post_url": "https://www.instagram.com/reel/DgfWtf7ASVb/",
      "posted_at": "2026-12-03T14:35:39.656+00:00",
      "scheduled_for": "2026-12-03T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/5o67FisctY8",
+     "posted_at": "2026-12-03T13:31:05.261+00:00",
+     "scheduled_for": "2026-12-03T13:30:00+00:00"
     }
    }
   },
@@ -498,7 +498,7 @@
    "code": "R011",
    "title": "Great Wall space se dikhti hai? MYTH!",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R011",
+   "app": "https://kyabaatfacts.vercel.app/reels/R011",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R011/R011_INSTAGRAM_MASTER.mp4?download=true",
@@ -548,7 +548,7 @@
    "code": "R012",
    "title": "ATM PIN sirf 4 digit ka kyun?",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R012",
+   "app": "https://kyabaatfacts.vercel.app/reels/R012",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R012/R012_INSTAGRAM_MASTER.mp4?download=true",
@@ -560,7 +560,7 @@
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R012/R012_YOUTUBE_MASTER.mp4?download=true",
      "path": "kyabaatfacts/R012/R012_YOUTUBE_MASTER.mp4",
      "mb": 275,
-     "spec": "2160×3840 (4K) · H.264 High CRF 14 · AAC 384k · YouTube"
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
     }
    },
    "audio_pack": {
@@ -568,18 +568,12 @@
     "path": "kyabaatfacts/R012/R012_audio.tar.gz"
    },
    "storage": {
-    "preview": "kyabaatfacts/R012/R012_final.mp4",
+    "preview": "kyabaatfacts/R012/R012_INSTAGRAM_MASTER_web.mp4",
     "thumbnail": "kyabaatfacts/R012/R012_cover.jpg",
     "citations": "kyabaatfacts/R012/R012_citations.md",
     "caption": "kyabaatfacts/R012/R012_caption.txt"
    },
    "posts": {
-    "youtube": {
-     "state": "posted",
-     "post_url": "https://youtube.com/shorts/XfiNxFNZYrc",
-     "posted_at": "2026-12-04T13:31:05.711+00:00",
-     "scheduled_for": "2026-12-04T13:30:00+00:00"
-    },
     "facebook": {
      "state": "posted",
      "post_url": "https://www.facebook.com/reel/3847870098697033",
@@ -591,14 +585,20 @@
      "post_url": "https://www.instagram.com/reel/Dgh7ha-BIkt/",
      "posted_at": "2026-12-04T14:36:12.061+00:00",
      "scheduled_for": "2026-12-04T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/XfiNxFNZYrc",
+     "posted_at": "2026-12-04T13:31:05.711+00:00",
+     "scheduled_for": "2026-12-04T13:30:00+00:00"
     }
    }
   },
   {
    "code": "R013",
    "title": "Bachche 300 haddiyon ke saath, bade hokar 206 kyun?",
-   "stage": "approved",
-   "app": "https://kyabaatfacts.netlify.app/reels/R013",
+   "stage": "published",
+   "app": "https://kyabaatfacts.vercel.app/reels/R013",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R013/R013_INSTAGRAM_MASTER.mp4?download=true",
@@ -624,17 +624,23 @@
     "caption": "kyabaatfacts/R013/R013_caption.txt"
    },
    "posts": {
-    "youtube": {
-     "state": "scheduled",
-     "scheduled_for": "2026-12-07T13:30:00+00:00"
-    },
     "instagram": {
-     "state": "scheduled",
+     "state": "posted",
+     "post_url": "https://www.instagram.com/reel/Dgppxzih9DV/",
+     "posted_at": "2026-12-07T14:34:33.215+00:00",
      "scheduled_for": "2026-12-07T14:30:00+00:00"
     },
     "facebook": {
-     "state": "scheduled",
+     "state": "posted",
+     "post_url": "https://www.facebook.com/reel/1633980767914338",
+     "posted_at": "2026-12-07T14:33:27.855+00:00",
      "scheduled_for": "2026-12-07T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/qQgrmojis7g",
+     "posted_at": "2026-12-07T13:31:19.603+00:00",
+     "scheduled_for": "2026-12-07T13:30:00+00:00"
     }
    }
   },
@@ -642,7 +648,7 @@
    "code": "R014",
    "title": "Akbar padh-likh nahi sakte the, phir bhi empire kaise chalaya?",
    "stage": "published",
-   "app": "https://kyabaatfacts.netlify.app/reels/R014",
+   "app": "https://kyabaatfacts.vercel.app/reels/R014",
    "masters": {
     "instagram_facebook": {
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R014/R014_INSTAGRAM_MASTER.mp4?download=true",
@@ -654,7 +660,7 @@
      "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R014/R014_YOUTUBE_MASTER.mp4?download=true",
      "path": "kyabaatfacts/R014/R014_YOUTUBE_MASTER.mp4",
      "mb": 440,
-     "spec": "2160×3840 (4K) · H.264 High CRF 14 · AAC 384k · YouTube"
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
     }
    },
    "audio_pack": {
@@ -662,18 +668,12 @@
     "path": "kyabaatfacts/R014/R014_audio.tar.gz"
    },
    "storage": {
-    "preview": "kyabaatfacts/R014/R014_final.mp4",
+    "preview": "kyabaatfacts/R014/R014_INSTAGRAM_MASTER_web.mp4",
     "thumbnail": "kyabaatfacts/R014/R014_cover.jpg",
     "citations": "kyabaatfacts/R014/R014_citations.md",
     "caption": "kyabaatfacts/R014/R014_caption.txt"
    },
    "posts": {
-    "youtube": {
-     "state": "posted",
-     "post_url": "https://youtube.com/shorts/KYMHrYs3Bno",
-     "posted_at": "2026-12-06T13:31:13.035+00:00",
-     "scheduled_for": "2026-12-06T13:30:00+00:00"
-    },
     "facebook": {
      "state": "posted",
      "post_url": "https://www.facebook.com/reel/977554655209726",
@@ -685,8 +685,396 @@
      "post_url": "https://www.instagram.com/reel/DgnFFd7i219/",
      "posted_at": "2026-12-06T14:35:19.783+00:00",
      "scheduled_for": "2026-12-06T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/KYMHrYs3Bno",
+     "posted_at": "2026-12-06T13:31:13.035+00:00",
+     "scheduled_for": "2026-12-06T13:30:00+00:00"
     }
    }
+  },
+  {
+   "code": "R015",
+   "title": "Agar dharti ghoomna band kar de toh?",
+   "stage": "published",
+   "app": "https://kyabaatfacts.vercel.app/reels/R015",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R015/R015_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R015/R015_INSTAGRAM_MASTER.mp4",
+     "mb": 133,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R015/R015_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R015/R015_YOUTUBE_MASTER.mp4",
+     "mb": 320,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R015/R015_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R015/R015_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R015/R015_final.mp4",
+    "thumbnail": "kyabaatfacts/R015/R015_cover.jpg",
+    "citations": "kyabaatfacts/R015/R015_citations.md",
+    "caption": "kyabaatfacts/R015/R015_caption.txt"
+   },
+   "posts": {
+    "instagram": {
+     "state": "posted",
+     "post_url": "https://www.instagram.com/reel/DgsOovyBXhg/",
+     "posted_at": "2026-12-08T14:35:26.384+00:00",
+     "scheduled_for": "2026-12-08T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/lL0RXkIaNOU",
+     "posted_at": "2026-12-08T13:31:13.994+00:00",
+     "scheduled_for": "2026-12-08T13:30:00+00:00"
+    },
+    "facebook": {
+     "state": "posted",
+     "post_url": "https://www.facebook.com/reel/1657057512835123",
+     "posted_at": "2026-12-08T07:34:30.428+00:00",
+     "scheduled_for": "2026-12-08T07:30:00+00:00"
+    }
+   }
+  },
+  {
+   "code": "R016",
+   "title": "Kauwe tumhara chehra yaad rakhte hain",
+   "stage": "published",
+   "app": "https://kyabaatfacts.vercel.app/reels/R016",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R016/R016_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R016/R016_INSTAGRAM_MASTER.mp4",
+     "mb": 125,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R016/R016_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R016/R016_YOUTUBE_MASTER.mp4",
+     "mb": 300,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R016/R016_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R016/R016_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R016/R016_final.mp4",
+    "thumbnail": "kyabaatfacts/R016/R016_cover.jpg",
+    "citations": "kyabaatfacts/R016/R016_citations.md",
+    "caption": "kyabaatfacts/R016/R016_caption.txt"
+   },
+   "posts": {
+    "facebook": {
+     "state": "posted",
+     "post_url": "https://www.facebook.com/reel/1204852895444814",
+     "posted_at": "2026-12-10T14:34:24.695+00:00",
+     "scheduled_for": "2026-12-10T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/QxhlvOyMD3Y",
+     "posted_at": "2026-12-10T13:31:26.85+00:00",
+     "scheduled_for": "2026-12-10T13:30:00+00:00"
+    },
+    "instagram": {
+     "state": "posted",
+     "post_url": "https://www.instagram.com/reel/DgxYPfwlmyc/",
+     "posted_at": "2026-12-10T14:36:03.588+00:00",
+     "scheduled_for": "2026-12-10T14:30:00+00:00"
+    }
+   }
+  },
+  {
+   "code": "R018",
+   "title": "Bijli ek jagah do baar nahi girti?",
+   "stage": "review",
+   "app": "https://kyabaatfacts.vercel.app/reels/R018",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R018/R018_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R018/R018_INSTAGRAM_MASTER.mp4",
+     "mb": 116,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R018/R018_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R018/R018_YOUTUBE_MASTER.mp4",
+     "mb": 275,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R018/R018_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R018/R018_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R018/R018_final.mp4",
+    "thumbnail": "kyabaatfacts/R018/R018_cover.jpg",
+    "citations": "kyabaatfacts/R018/R018_citations.md",
+    "caption": "kyabaatfacts/R018/R018_caption.txt"
+   },
+   "posts": {
+    "instagram": {
+     "state": "failed",
+     "scheduled_for": "2026-12-11T07:00:00+00:00"
+    },
+    "youtube": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-11T13:30:00+00:00"
+    },
+    "facebook": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-11T14:30:00+00:00"
+    }
+   }
+  },
+  {
+   "code": "R019",
+   "title": "UPI payment 2 second mein kaise pahunch jaata hai?",
+   "stage": "approved",
+   "app": "https://kyabaatfacts.vercel.app/reels/R019",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R019/R019_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R019/R019_INSTAGRAM_MASTER.mp4",
+     "mb": 126,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R019/R019_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R019/R019_YOUTUBE_MASTER.mp4",
+     "mb": 299,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R019/R019_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R019/R019_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R019/R019_final.mp4",
+    "thumbnail": "kyabaatfacts/R019/R019_cover.jpg",
+    "citations": "kyabaatfacts/R019/R019_citations.md",
+    "caption": "kyabaatfacts/R019/R019_caption.txt"
+   },
+   "posts": {
+    "instagram": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-14T07:00:00+00:00"
+    },
+    "youtube": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-14T13:30:00+00:00"
+    },
+    "facebook": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-14T14:30:00+00:00"
+    }
+   }
+  },
+  {
+   "code": "R020",
+   "title": "Hichki kyun aati hai?",
+   "stage": "review",
+   "app": "https://kyabaatfacts.vercel.app/reels/R020",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R020/R020_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R020/R020_INSTAGRAM_MASTER.mp4",
+     "mb": 117,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R020/R020_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R020/R020_YOUTUBE_MASTER.mp4",
+     "mb": 288,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R020/R020_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R020/R020_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R020/R020_final.mp4",
+    "thumbnail": "kyabaatfacts/R020/R020_cover.jpg",
+    "citations": "kyabaatfacts/R020/R020_citations.md",
+    "caption": "kyabaatfacts/R020/R020_caption.txt"
+   },
+   "posts": {
+    "youtube": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-15T13:30:00+00:00"
+    },
+    "facebook": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-15T14:30:00+00:00"
+    },
+    "instagram": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-15T07:00:00+00:00"
+    }
+   }
+  },
+  {
+   "code": "R021",
+   "title": "Kohinoor: India se London tak ka safar",
+   "stage": "approved",
+   "app": "https://kyabaatfacts.vercel.app/reels/R021",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R021/R021_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R021/R021_INSTAGRAM_MASTER.mp4",
+     "mb": 118,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R021/R021_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R021/R021_YOUTUBE_MASTER.mp4",
+     "mb": 297,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R021/R021_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R021/R021_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R021/R021_final.mp4",
+    "thumbnail": "kyabaatfacts/R021/R021_cover.jpg",
+    "citations": "kyabaatfacts/R021/R021_citations.md",
+    "caption": "kyabaatfacts/R021/R021_caption.txt"
+   },
+   "posts": {
+    "instagram": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-17T07:00:00+00:00"
+    },
+    "youtube": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-17T13:30:00+00:00"
+    },
+    "facebook": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-17T07:30:00+00:00"
+    }
+   }
+  },
+  {
+   "code": "R022",
+   "title": "Mawsynram: duniya ki sabse geeli jagah",
+   "stage": "review",
+   "app": "https://kyabaatfacts.vercel.app/reels/R022",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R022/R022_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R022/R022_INSTAGRAM_MASTER.mp4",
+     "mb": 136,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R022/R022_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R022/R022_YOUTUBE_MASTER.mp4",
+     "mb": 308,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R022/R022_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R022/R022_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R022/R022_final.mp4",
+    "thumbnail": "kyabaatfacts/R022/R022_cover.jpg",
+    "citations": "kyabaatfacts/R022/R022_citations.md",
+    "caption": "kyabaatfacts/R022/R022_caption.txt"
+   },
+   "posts": {}
+  },
+  {
+   "code": "R023",
+   "title": "Pyaaz kaatne pe aansu kyun aate hain?",
+   "stage": "review",
+   "app": "https://kyabaatfacts.vercel.app/reels/R023",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R023/R023_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R023/R023_INSTAGRAM_MASTER.mp4",
+     "mb": 89,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R023/R023_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R023/R023_YOUTUBE_MASTER.mp4",
+     "mb": 215,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R023/R023_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R023/R023_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R023/R023_final.mp4",
+    "thumbnail": "kyabaatfacts/R023/R023_cover.jpg",
+    "citations": "kyabaatfacts/R023/R023_citations.md",
+    "caption": "kyabaatfacts/R023/R023_caption.txt"
+   },
+   "posts": {
+    "instagram": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-18T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-18T07:30:00+00:00"
+    },
+    "facebook": {
+     "state": "scheduled",
+     "scheduled_for": "2026-12-18T14:30:00+00:00"
+    }
+   }
+  },
+  {
+   "code": "R024",
+   "title": "₹ symbol kisne banaya?",
+   "stage": "review",
+   "app": "https://kyabaatfacts.vercel.app/reels/R024",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R024/R024_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R024/R024_INSTAGRAM_MASTER.mp4",
+     "mb": 98,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R024/R024_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R024/R024_YOUTUBE_MASTER.mp4",
+     "mb": 252,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R024/R024_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R024/R024_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R024/R024_final.mp4",
+    "thumbnail": "kyabaatfacts/R024/R024_cover.jpg",
+    "citations": "kyabaatfacts/R024/R024_citations.md",
+    "caption": "kyabaatfacts/R024/R024_caption.txt"
+   },
+   "posts": {}
   }
  ]
 }
