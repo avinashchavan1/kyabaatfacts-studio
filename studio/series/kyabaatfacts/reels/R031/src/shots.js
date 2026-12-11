@@ -336,7 +336,7 @@ const SHOTS = VOX.reel({
   near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [-80, 3900, 300, 480, 'CREAM', -0.25], [1150, 5200, 260, 560, 'MUSTARD', 0.18],
     [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-60, 9300, 260, 560, 'MUSTARD', 0.22], [1150, 10700, 280, 480, 'CREAM', -0.12], [-80, 12000, 300, 600, 'TERRA', 0.16], [1140, 13600, 280, 520, 'SKY', -0.14]],
   // cover (art-only frame, thumbnail "plain": true); Instagram grid crop = centre 1080 x 1440, so words stay between y 300 and 1600
-  cover: c => VOX.coverCard(c, { claim: ['Mars ka naqsha,', 'samundar ka nahi!'], sub: 'SAMUNDAR KE RAAZ', bean: 'shock',
-    art: c => { print(c, 'mars', 330, 1000, 380, 0, -1, { rot: -0.05, push: 0, cap: 'Mars · NASA' }); paper(c, 720, 1010, 320, 380, SEA31D, { seed: 312, rot: 0.05, lift: 1.3 }); glyph(c, '71%', 720, 990, 110, VC.MUSTARD, { font: 'Playfair', weight: 800, rot: 0.05 }); strip(c, 'UNMAPPED', 720, 1110, { col: VC.TERRA, ink: VC.PAPER, font: '900 30px Montserrat', ls: '3px', rot: -0.03 }); } }),
+  cover: c => VOX.coverCard(c, { claim: ['Mars mapped,', 'our sea? No!'], sub: 'SAMUNDAR KE RAAZ', bean: null,
+    art: c => { VOX.buddy(c, 880, 1290, 0.9, 1, { pose: 'shock', at: -1, look: [540, 600], seed: 5 }); print(c, 'mars', 330, 1000, 380, 0, -1, { rot: -0.05, push: 0, cap: 'Mars · NASA' }); paper(c, 720, 1010, 320, 380, SEA31D, { seed: 312, rot: 0.05, lift: 1.3 }); glyph(c, '71%', 720, 990, 110, VC.MUSTARD, { font: 'Playfair', weight: 800, rot: 0.05 }); strip(c, 'UNMAPPED', 720, 1110, { col: VC.TERRA, ink: VC.PAPER, font: '900 30px Montserrat', ls: '3px', rot: -0.03 }); } }),
 });
 function buildScenes() { return VOX.load(); }
