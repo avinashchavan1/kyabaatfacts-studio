@@ -262,7 +262,8 @@
   "duration_s": 80,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Deep, mysterious ocean underscore: low watery synth drones and slow swells, a soft sonar ping as a rhythmic motif, tension and wonder under the opening, a glowing wondrous lift at the echo reveal around 30 seconds, a warm reflective middle, then a brave adventurous rise for a deep-sea dive and a playful bouncy ending. Melodic and pleasant, smooth swells, no harsh hits. No vocals."
+  "prompt": "Deep, mysterious ocean underscore: low watery synth drones and slow swells, a soft sonar ping as a rhythmic motif, tension and wonder under the opening, a glowing wondrous lift at the echo reveal around 30 seconds, a warm reflective middle, then a brave adventurous rise for a deep-sea dive and a playful bouncy ending. Melodic and pleasant, smooth swells, no harsh hits. No vocals.",
+  "take": "take 2 of 2: starts quiet (about -37 dB) under the hook and builds to its peak around the echo reveal and the Matsya dive; take 1 sat at one flat level from 8 s on. Both fade out around 72-76 s, so the end card has a soft tail."
  },
  "avoid": [
   "the outdated '80% unexplored' figure",
