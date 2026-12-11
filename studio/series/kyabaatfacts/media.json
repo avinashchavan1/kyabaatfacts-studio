@@ -1182,6 +1182,37 @@
     "caption": "kyabaatfacts/R027/R027_caption.txt"
    },
    "posts": {}
+  },
+  {
+   "code": "R030",
+   "title": "Dimaag sharir ki 20% energy kha jaata hai",
+   "stage": "review",
+   "app": "https://kyabaatfacts.avinashchavan.com/reels/R030",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R030/R030_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R030/R030_INSTAGRAM_MASTER.mp4",
+     "mb": 109,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R030/R030_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R030/R030_YOUTUBE_MASTER.mp4",
+     "mb": 273,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R030/R030_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R030/R030_audio.tar.gz"
+   },
+   "storage": {
+    "preview": "kyabaatfacts/R030/R030_final.mp4",
+    "thumbnail": "kyabaatfacts/R030/R030_cover.jpg",
+    "citations": "kyabaatfacts/R030/R030_citations.md",
+    "caption": "kyabaatfacts/R030/R030_caption.txt"
+   },
+   "posts": {}
   }
  ]
 }
