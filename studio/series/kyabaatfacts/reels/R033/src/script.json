@@ -3,22 +3,22 @@
  "title": "Sirf 23 log, aur 50% chance ki do ka birthday same!",
  "series": "kyabaatfacts",
  "fps": 24,
- "status": "PREPARED — sources checked by web search; voice pending",
- "source": "Wikipedia (Birthday problem) · Science Buddies",
+ "status": "Rewritten on CONTENT_FRAMEWORK.md 13 Dec 2026; sources re-checked (Wikipedia read directly; Scientific American / Science Buddies / BBC-derived reports via search-result text, sites blocked)",
+ "source": "Wikipedia (Birthday problem) · Scientific American / Science Buddies · BBC (World Cup 2014 squads)",
  "source_card": {
   "title": [
    "KYA BAAT",
    "FACTS"
   ],
-  "sub": "Wikipedia (Birthday problem) · Science Buddies",
+  "sub": "Wikipedia · Scientific American · BBC",
   "edition": "SOURCES CHECKED"
  },
  "category": "Numbers Ka Jaadu",
  "layout": "safe_v2",
  "claims": [
   {
-   "claim": "With 23 people, the probability that at least two share a birthday is about 50.7%",
-   "ref": "Wikipedia (Birthday problem); Harvey Mudd Math Fun Facts",
+   "claim": "In a group of 23 people, the probability that at least two share a birthday is 50.7% (365 equally likely days)",
+   "ref": "Wikipedia, Birthday problem (lead + table)",
    "sources": [
     "https://en.wikipedia.org/wiki/Birthday_problem",
     "https://math.hmc.edu/funfacts/?p=206"
@@ -26,29 +26,56 @@
    "verified": true
   },
   {
-   "claim": "The surprise comes from comparing every person with every other person, not just with one birthday",
-   "ref": "Science Buddies; Scientific American",
+   "claim": "At the 2014 FIFA World Cup each of the 32 squads had 23 players; an analysis of the official squad lists found 16 squads with a pair of players sharing a birthday",
+   "ref": "Wikipedia, Birthday problem (2014 World Cup); BBC News analysis June 2014 as reported by Dunya News / Express Tribune / Neatorama",
    "sources": [
-    "https://www.sciencebuddies.org/stem-activities/the-birthday-paradox",
-    "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/"
+    "https://en.wikipedia.org/wiki/Birthday_problem",
+    "https://dunyanews.tv/en/Sports/225640-Football-World-Cup-demonstrates-Birthday-paradox",
+    "https://tribune.com.pk/story/722866/the-birthday-paradox"
    ],
    "verified": true
   },
   {
-   "claim": "23 people form 253 pairs (22+21+...+1)",
-   "ref": "Science Buddies; Scientific American",
+   "claim": "With 40 people the probability is 89.1%",
+   "ref": "Wikipedia, Birthday problem (table)",
    "sources": [
-    "https://www.sciencebuddies.org/stem-activities/the-birthday-paradox",
-    "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/"
+    "https://en.wikipedia.org/wiki/Birthday_problem"
    ],
    "verified": true
   },
   {
-   "claim": "With 70 people the probability is about 99.9%",
-   "ref": "Wikipedia (Birthday problem); GeeksforGeeks",
+   "claim": "The surprise comes from comparing every person with every other: 23 people form 23×22/2 = 253 pairs",
+   "ref": "Wikipedia, Birthday problem; Scientific American / Science Buddies (253 comparisons)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Birthday_problem",
+    "https://www.scientificamerican.com/article/bring-science-home-probability-birthday-paradox/",
+    "https://www.sciencebuddies.org/stem-activities/the-birthday-paradox"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "For a greater than 50% chance that someone shares YOUR birthday, you need at least 253 people",
+   "ref": "Wikipedia, Birthday problem ('Same birthday as you')",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Birthday_problem"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "With 70 people the probability is 99.9%",
+   "ref": "Wikipedia, Birthday problem (table); GeeksforGeeks",
    "sources": [
     "https://en.wikipedia.org/wiki/Birthday_problem",
     "https://www.geeksforgeeks.org/?p=132935"
+   ],
+   "verified": true
+  },
+  {
+   "claim": "100% is guaranteed only at 367 people: there are 366 possible birthdays including 29 February (pigeonhole principle)",
+   "ref": "Pigeonhole principle (Wikipedia); University of Waterloo CEMC math circle lesson; Brilliant",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pigeonhole_principle",
+    "https://brilliant.org/wiki/birthday-paradox/"
    ],
    "verified": true
   }
@@ -57,18 +84,19 @@
   {
    "id": 1,
    "voice": "narrator",
-   "hi": "किसी कमरे में सिर्फ़ तेईस लोग हों... तो पचास प्रतिशत चांस है कि दो लोगों का बर्थडे एक ही दिन हो! पर साल में तो तीन सौ पैंसठ दिन होते हैं?",
-   "en": "Put just 23 people in a room... and there's a 50% chance two of them share a birthday! But there are 365 days in a year?",
+   "hi": "सिर्फ़ तेईस लोग... और पचास परसेंट चांस, कि दो का बर्थडे एक ही दिन हो! जबकि साल में, तीन सौ पैंसठ दिन होते हैं!",
+   "en": "Just 23 people... and a 50 percent chance two share a birthday! Even though a year has 365 days!",
    "units": [
-    "[excited] किसी कमरे में सिर्फ़ तेईस लोग हों... तो पचास प्रतिशत चांस है कि दो लोगों का बर्थडे एक ही दिन हो!",
-    "[curious] पर साल में तो तीन सौ पैंसठ दिन होते हैं?"
+    "[excited] सिर्फ़ तेईस लोग... और पचास परसेंट चांस, कि दो का बर्थडे एक ही दिन हो!",
+    "[amazed] जबकि साल में, तीन सौ पैंसठ दिन होते हैं!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
+   "cite": "Wikipedia (Birthday problem)",
    "card": [
     [
-     "SIRF 23 LOG...",
+     "JUST 23 PEOPLE",
      null
     ],
     [
@@ -76,51 +104,51 @@
      "#FF4B3E"
     ]
    ],
-   "cite": "Wikipedia (Birthday problem) · Scientific American",
    "min": 3.0
   },
   {
    "id": 2,
    "voice": "narrator",
-   "hi": "ट्रिक ये है: सिर्फ़ तुम्हारे बर्थडे से मिलान नहीं हो रहा... हर इंसान का, हर दूसरे इंसान से मिलान हो रहा है!",
-   "en": "Here's the trick: it's not just your birthday being matched... every person is being compared with every other person!",
+   "hi": "यक़ीन नहीं? दो हज़ार चौदह का फ़ुटबॉल वर्ल्ड कप देखो! हर टीम में, तेईस खिलाड़ी थे... और बत्तीस में से सोलह टीमों में, दो खिलाड़ियों का बर्थडे एक ही दिन निकला! ठीक आधी टीमें!",
+   "en": "Don't believe it? Look at the 2014 football World Cup! Every team had 23 players... and in 16 of the 32 teams, two players shared a birthday! Exactly half the teams!",
    "units": [
-    "[curious] ट्रिक ये है: सिर्फ़ तुम्हारे बर्थडे से मिलान नहीं हो रहा...",
-    "[amazed] हर इंसान का, हर दूसरे इंसान से मिलान हो रहा है!"
+    "[curious] यक़ीन नहीं? दो हज़ार चौदह का फ़ुटबॉल वर्ल्ड कप देखो!",
+    "[serious] हर टीम में, तेईस खिलाड़ी थे... और बत्तीस में से सोलह टीमों में, दो खिलाड़ियों का बर्थडे एक ही दिन निकला!",
+    "[amazed] ठीक आधी टीमें!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
-   "cite": "Science Buddies"
+   "cite": "Wikipedia (Birthday problem) · BBC analysis of FIFA squad lists (2014)"
   },
   {
    "id": 3,
    "voice": "narrator",
-   "hi": "तो तेईस लोगों में कितनी जोड़ियाँ बनती हैं? पूरी दो सौ तिरेपन!",
-   "en": "So how many pairs do 23 people make? A full 253!",
+   "hi": "और तुम्हारी क्लास में, चालीस बच्चे हों तो? चांस हो जाता है, नवासी परसेंट!",
+   "en": "And if your class has 40 kids? The chance jumps to 89 percent!",
    "units": [
-    "[curious] तो तेईस लोगों में कितनी जोड़ियाँ बनती हैं?",
-    "[amazed] पूरी दो सौ तिरेपन!"
+    "[excited] और तुम्हारी क्लास में, चालीस बच्चे हों तो?",
+    "[amazed] चांस हो जाता है, नवासी परसेंट!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
-   "cite": "Science Buddies · Scientific American"
+   "cite": "Wikipedia (Birthday problem)"
   },
   {
    "id": 4,
    "voice": "narrator",
-   "hi": "इतनी सारी जोड़ियों में, कहीं न कहीं मैच होना आसान है... सटीक हिसाब लगाओ, तो चांस है पचास दशमलव सात प्रतिशत! क्या बात है!",
-   "en": "With so many pairs, a match somewhere is easy... do the exact maths and the chance is 50.7 percent! Kya baat hai!",
+   "hi": "ये कैसे? क्योंकि सिर्फ़ तुम्हारा बर्थडे नहीं मिलाया जा रहा... हर इंसान, हर दूसरे इंसान से मिल रहा है! तेईस लोगों में, पूरी दो सौ तिरेपन जोड़ियाँ! क्या बात है!",
+   "en": "How? Because it's not just your birthday being matched... everyone is matched with everyone else! 23 people make a full 253 pairs! Kya baat hai!",
    "units": [
-    "[curious] इतनी सारी जोड़ियों में, कहीं न कहीं मैच होना आसान है...",
-    "[amazed] सटीक हिसाब लगाओ, तो चांस है पचास दशमलव सात प्रतिशत!",
+    "[curious] ये कैसे? क्योंकि सिर्फ़ तुम्हारा बर्थडे नहीं मिलाया जा रहा...",
+    "[amazed] हर इंसान, हर दूसरे इंसान से मिल रहा है! तेईस लोगों में, पूरी दो सौ तिरेपन जोड़ियाँ!",
     "क्या बात है!"
    ],
    "lead": 0.15,
    "tail": 0.45,
    "unit_gap": 0.3,
-   "cite": "Wikipedia (Birthday problem)",
+   "cite": "Wikipedia · Scientific American / Science Buddies",
    "signature_unit": 2,
    "no_cut": [
     2
@@ -130,32 +158,47 @@
   {
    "id": 5,
    "voice": "narrator",
-   "hi": "और कमरे में सत्तर लोग हों तो? चांस हो जाता है, निन्यानवे दशमलव नौ प्रतिशत! लगभग पक्का!",
-   "en": "And if there are 70 people in the room? The chance becomes 99.9 percent! Almost certain!",
+   "hi": "पर अगर कोई, ठीक तुम्हारे बर्थडे वाला चाहिए? तब पचास परसेंट चांस के लिए, दो सौ तिरेपन लोग चाहिए!",
+   "en": "But what if you want someone born on YOUR birthday? Then for a 50 percent chance, you need 253 people!",
    "units": [
-    "[curious] और कमरे में सत्तर लोग हों तो?",
-    "[amazed] चांस हो जाता है, निन्यानवे दशमलव नौ प्रतिशत! लगभग पक्का!"
+    "[playfully] पर अगर कोई, ठीक तुम्हारे बर्थडे वाला चाहिए?",
+    "[amazed] तब पचास परसेंट चांस के लिए, दो सौ तिरेपन लोग चाहिए!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3,
-   "cite": "Wikipedia (Birthday problem)"
+   "cite": "Wikipedia (Birthday problem: same birthday as you)"
   },
   {
    "id": 6,
    "voice": "narrator",
-   "hi": "तो अगली क्लास या शादी में, तेईस लोग गिनो... और चेक करो, किसी दो का बर्थडे एक निकलता है या नहीं!",
-   "en": "So at your next class or wedding, count 23 people... and check whether two of them share a birthday!",
+   "hi": "और सत्तर लोग हों, तो चांस निन्यानवे दशमलव नौ परसेंट! पर पूरा सौ परसेंट पक्का, तीन सौ सड़सठ लोगों पर ही होता है... क्योंकि उनतीस फ़रवरी मिलाकर, दिन ही तीन सौ छियासठ हैं!",
+   "en": "And with 70 people, the chance is 99.9 percent! But a full 100 percent only comes at 367 people... because counting 29 February, there are only 366 days!",
    "units": [
-    "[playfully] तो अगली क्लास या शादी में, तेईस लोग गिनो...",
-    "[excited] और चेक करो, किसी दो का बर्थडे एक निकलता है या नहीं!"
+    "[curious] और सत्तर लोग हों, तो चांस निन्यानवे दशमलव नौ परसेंट!",
+    "[serious] पर पूरा सौ परसेंट पक्का, तीन सौ सड़सठ लोगों पर ही होता है...",
+    "[playfully] क्योंकि उनतीस फ़रवरी मिलाकर, दिन ही तीन सौ छियासठ हैं!"
+   ],
+   "lead": 0.15,
+   "tail": 0.3,
+   "unit_gap": 0.3,
+   "cite": "Wikipedia (Birthday problem; Pigeonhole principle)"
+  },
+  {
+   "id": 7,
+   "voice": "narrator",
+   "hi": "तुम्हारी क्लास या ऑफ़िस में, किसी दो का बर्थडे एक है? हाँ या ना, कमेंट करो! क्योंकि बस तेईस लोग, और आधा चांस!",
+   "en": "In your class or office, do two people share a birthday? Yes or no, comment! Because just 23 people means a half chance!",
+   "units": [
+    "[playfully] तुम्हारी क्लास या ऑफ़िस में, किसी दो का बर्थडे एक है? हाँ या ना, कमेंट करो!",
+    "[excited] क्योंकि बस तेईस लोग, और आधा चांस!"
    ],
    "lead": 0.15,
    "tail": 0.3,
    "unit_gap": 0.3
   },
   {
-   "id": 7,
+   "id": 8,
    "voice": "narrator",
    "hi": "ऐसे और मज़ेदार facts के लिए... फ़ॉलो करो!",
    "en": "",
@@ -170,35 +213,35 @@
  ],
  "hook_options": [
   {
-   "hi": "[excited] किसी कमरे में सिर्फ़ तेईस लोग हों... तो पचास प्रतिशत चांस है कि दो का बर्थडे एक ही दिन हो!",
-   "en": "Just 23 people: 50% chance two share a birthday!",
+   "hi": "[excited] सिर्फ़ तेईस लोग... और पचास परसेंट चांस, कि दो का बर्थडे एक ही दिन हो!",
+   "en": "Just 23 people, and a 50% chance two share a birthday!",
    "card": [
-    "SIRF 23 LOG...",
+    "JUST 23 PEOPLE",
     "50% CHANCE: SAME BIRTHDAY!"
    ]
   },
   {
-   "hi": "[amazed] सत्तर लोगों की पार्टी में, दो का बर्थडे एक होना लगभग पक्का है!",
-   "en": "At a party of 70, a shared birthday is almost certain!",
+   "hi": "[amazed] दो हज़ार चौदह के वर्ल्ड कप में, आधी टीमों में दो खिलाड़ियों का बर्थडे एक था!",
+   "en": "At the 2014 World Cup, half the teams had two players with the same birthday!",
    "card": [
-    "70 LOG KI PARTY",
-    "SAME BIRTHDAY: PAKKA!"
+    "16 OF 32 TEAMS",
+    "SHARED A BIRTHDAY!"
    ]
   },
   {
-   "hi": "[curious] तीन सौ पैंसठ दिन... पर बर्थडे मैच के लिए सिर्फ़ तेईस लोग काफ़ी? कैसे?",
-   "en": "365 days, but 23 people are enough? How?",
+   "hi": "[excited] चालीस बच्चों की क्लास में, नवासी परसेंट चांस कि दो का बर्थडे एक हो!",
+   "en": "A class of 40: 89% chance two share a birthday!",
    "card": [
-    "365 DIN...",
-    "SIRF 23 LOG KAAFI?"
+    "CLASS OF 40",
+    "89% SAME BIRTHDAY!"
    ]
   }
  ],
  "thumbnail": {
   "frame": "1.5s",
-  "hook": "SIRF 23 LOG",
+  "hook": "JUST 23 PEOPLE",
   "stamp": "50% SAME BIRTHDAY!",
-  "line": "The birthday paradox",
+  "line": "365 days, yet only 23 people",
   "badge": "NUMBERS KA JAADU",
   "art_shift": 0,
   "plain": true
@@ -206,26 +249,49 @@
  "score": {
   "engine": "elevenlabs music_v1",
   "file": "audio/score.mp3",
-  "duration_s": 70,
+  "duration_s": 80,
   "gain": 2.0,
   "duck": 0.6,
-  "prompt": "Playful, puzzle-like maths underscore: ticking pizzicato and celesta, a curious 'hmm?' motif under the question, a cascading arpeggio that builds as the 253 lines draw in, a bright party-like swell at the '50.7 percent' reveal around 30 seconds, then a festive, bouncy ending. No vocals."
+  "prompt": "Playful puzzle underscore: ticking pizzicato strings and celesta, a curious questioning motif under the opening, a light stadium-like drum lift around 6 seconds, a cascading arpeggio that builds and a bright, warm, party-like swell at the big reveal around 30 seconds, a cheeky bouncy middle, then a festive, joyful ending. Melodic and pleasant, smooth swells, no harsh hits. No vocals.",
+  "take": "(pending)"
  },
  "avoid": [
   "betting/gambling framing",
-  "the 50.05% approximation as the exact figure"
+  "the 50.05% approximation as the exact figure",
+  "'100% at 366 people' (with 29 February it is 367)",
+  "any unsourced anecdote (e.g. a TV host trying it live: no source found, dropped)",
+  "naming individual footballers (identifiable people)"
  ],
- "verify_note": "23 people → 50.7% chance of a shared birthday (exact); 253 pairs; 70 people → 99.9%; assumes 365 equally likely days.",
- "caption": "Kamre mein sirf 23 log hon... toh 50% chance hai ki do ka birthday ek hi din ho! 🎂\n\n🔢 Trick: sirf tumhara birthday nahi, har insaan ka har doosre se milaan hota hai. 23 logon mein 253 jodiyan banti hain! Sateek hisaab: 50.7%. Aur 70 log hon toh 99.9%: lagbhag pakka! (Maan ke chalte hain ki saal ke 365 din barabar hain.)\n\nSources: Wikipedia (Birthday problem), Scientific American, Science Buddies, Harvey Mudd College.\n\nComment karo: tumhari class mein kisi ka birthday tumhare saath match hua? 👇",
- "youtube_title": "Sirf 23 Log, 50% Chance Same Birthday! 🎂 | Kya Baat Facts #Shorts",
- "comment_prompt": "Kisi ka birthday tumhare saath match hua? 👇",
+ "verify_note": "Wikipedia (read): 23 → 50.7%, 40 → 89.1%, 70 → 99.9%, 23×22/2 = 253 pairs, ≥253 people for >50% someone shares YOUR birthday, 2014 World Cup: 32 squads of 23, 16 with a shared birthday. 367 = pigeonhole with 366 days incl. 29 Feb (Wikipedia Pigeonhole principle, CEMC Waterloo, Brilliant). Assumes equally likely days, no twins.",
+ "caption": "Sirf 23 log... aur 50% chance ki do ka birthday ek hi din! 🎂 Jabki saal mein 365 din hain 🤯\n\n⚽ 2014 World Cup: har team mein 23 khiladi, aur 32 mein se 16 teams mein do khiladiyon ka birthday same nikla! 40 bachchon ki class? 89% chance. Raaz: har insaan ka har doosre se milaan hota hai: 23 logon mein 253 jodiyaan. Par koi TUMHARE birthday wala chahiye? Tab 253 log chahiye! 70 log = 99.9%, aur 100% pakka sirf 367 logon pe (29 Feb milaakar 366 din). (Maan ke chalte hain ki har din barabar ho.)\n\nSources: Wikipedia (Birthday problem, Pigeonhole principle), Scientific American / Science Buddies, BBC analysis of FIFA 2014 squad lists.\nPhotos: CREDITS_PENDING\n\nTumhari class ya office mein kisi do ka birthday same hai? Haan ya naa, comment karo! 👇",
+ "youtube_title": "23 Log, Aur 50% Chance Same Birthday? 🎂 | Kya Baat Facts #Shorts",
+ "comment_prompt": "Tumhari class ya office mein kisi do ka birthday same hai? Haan ya naa? 👇",
  "hashtags": [
   "#KyaBaatFacts",
   "#NumbersKaJaadu",
   "#Maths",
   "#BirthdayParadox",
-  "#Science",
+  "#WorldCup",
   "#HindiFacts"
  ],
- "media": []
+ "media": [
+  {
+   "file": "src/proof_cake.jpg",
+   "what": "A birthday cake with candles (Milan, Italy) (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=23334221",
+   "license": "CC BY-SA 3.0 it",
+   "credit": "Francesca Cesa Bianchi, Milano / Wikimedia Commons",
+   "shot": 1
+  },
+  {
+   "file": "src/proof_stadium.jpg",
+   "what": "The Maracanã stadium, Rio de Janeiro (a 2014 World Cup venue; the final was played here) (cropped)",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=39541008",
+   "license": "CC0",
+   "credit": "ianjvoos / Wikimedia Commons",
+   "shot": 2
+  }
+ ],
+ "contrast": 4,
+ "contrast_note": "C yes (just 23 people, yet 50% for a shared birthday with 365 days), Y yes (your class of 40 → 89%; your own birthday needs 253), I weak (Indian class/office yardstick only, no Indian place or person), D yes (253 pairs, your-birthday twist, 99.9% at 70 / 100% only at 367), P yes (2014 World Cup squads: 16 of 32, real stadium photo + birthday cake + classroom)."
 }
