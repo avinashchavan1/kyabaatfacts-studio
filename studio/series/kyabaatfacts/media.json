@@ -874,12 +874,6 @@
     "caption": "kyabaatfacts/R019/R019_caption.txt"
    },
    "posts": {
-    "youtube": {
-     "state": "posted",
-     "post_url": "https://youtube.com/shorts/HaxMQnKBB_8",
-     "posted_at": "2026-12-12T13:31:33.512+00:00",
-     "scheduled_for": "2026-12-12T13:30:00+00:00"
-    },
     "instagram": {
      "state": "posted",
      "post_url": "https://www.instagram.com/reel/Dg2h15VxRjR/",
@@ -891,6 +885,12 @@
      "post_url": "https://www.facebook.com/reel/1138026969263378",
      "posted_at": "2026-12-12T14:37:00.295+00:00",
      "scheduled_for": "2026-12-12T14:30:00+00:00"
+    },
+    "youtube": {
+     "state": "posted",
+     "post_url": "https://youtube.com/shorts/HaxMQnKBB_8",
+     "posted_at": "2026-12-12T13:31:33.512+00:00",
+     "scheduled_for": "2026-12-12T13:30:00+00:00"
     }
    }
   },
@@ -1248,6 +1248,35 @@
     "thumbnail": "kyabaatfacts/R031/R031_cover.jpg",
     "citations": "kyabaatfacts/R031/R031_citations.md",
     "caption": "kyabaatfacts/R031/R031_caption.txt"
+   },
+   "posts": {}
+  },
+  {
+   "code": "R033",
+   "title": "Sirf 23 log, aur 50% chance ki do ka birthday same!",
+   "stage": "review",
+   "app": "https://kyabaatfacts.avinashchavan.com/reels/R033",
+   "masters": {
+    "instagram_facebook": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R033/R033_INSTAGRAM_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R033/R033_INSTAGRAM_MASTER.mp4",
+     "mb": 154,
+     "spec": "1080×1920 · H.264 High CRF 12 · AAC 320k · Instagram & Facebook"
+    },
+    "youtube": {
+     "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R033/R033_YOUTUBE_MASTER.mp4?download=true",
+     "path": "kyabaatfacts/R033/R033_YOUTUBE_MASTER.mp4",
+     "mb": 381,
+     "spec": "2160×3840 · H.264 High CRF 14 · AAC 384k · YouTube"
+    }
+   },
+   "audio_pack": {
+    "url": "https://huggingface.co/datasets/Avinash1443/kyabaatfacts-masters/resolve/main/kyabaatfacts/R033/R033_audio.tar.gz?download=true",
+    "path": "kyabaatfacts/R033/R033_audio.tar.gz"
+   },
+   "storage": {
+    "thumbnail": "kyabaatfacts/R033/R033_cover.jpg",
+    "caption": "kyabaatfacts/R033/R033_caption.txt"
    },
    "posts": {}
   }

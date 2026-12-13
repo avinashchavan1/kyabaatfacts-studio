@@ -320,9 +320,8 @@ const SHOTS = VOX.reel({
   near: [[-60, 900, 260, 520, 'TERRA', 0.2], [1130, 2300, 240, 600, 'CREAM', -0.15], [-80, 3900, 300, 480, 'CREAM', -0.25], [1150, 5200, 260, 560, 'MUSTARD', 0.18],
     [-70, 6700, 280, 600, 'CREAM', 0.12], [1140, 8000, 300, 520, 'TERRA', -0.2], [-60, 9300, 260, 560, 'MUSTARD', 0.22], [1150, 10700, 280, 480, 'CREAM', -0.12], [-80, 12000, 300, 600, 'TERRA', 0.16], [1140, 13600, 280, 520, 'SKY', -0.14]],
   // cover (art-only frame, thumbnail "plain": true); Instagram grid crop = centre 1080 x 1440, so words stay between y 300 and 1600
-  cover: c => VOX.coverCard(c, { claim: ['Just 23 people,', '50% same birthday!'], sub: 'NUMBERS KA JAADU', bean: null,
-    art: c => { const P = grid33(23, 6, 230, 880, 120, 110); P.forEach(([px, py], i) => peep33(c, px, py, 30, PEEP33[i % PEEP33.length], 1, i === 8 || i === 19, 0, i));
-      print(c, 'cake', 300, 1330, 260, 0, -1, { rot: -0.06, push: 0, cap: '' }); glyph(c, '365?', 760, 1330, 110, VC.MUSTARD, { font: 'Playfair', weight: 800, rot: 0.05 });
-      VOX.buddy(c, 900, 1500, 0.6, 1, { pose: 'shock', at: -1, look: [540, 900], seed: 5 }); } }),
+  cover: c => VOX.coverCard(c, { claim: ['Just 23 people,', '50% chance:', 'same birthday!'], sub: 'NUMBERS KA JAADU', bean: null,
+    art: c => { for (let i = 0; i < 23; i++) { const k = i % 8, r = Math.floor(i / 8); peep33(c, 160 + k * 108 + (r % 2) * 54, 960 + r * 105, 30, PEEP33[i % PEEP33.length], 1, i === 9 || i === 20, 0, i); }
+      print(c, 'cake', 260, 1310, 220, 0, -1, { rot: -0.06, push: 0, cap: '' }); glyph(c, '365 days?', 720, 1300, 90, VC.MUSTARD, { font: 'Playfair', weight: 800, rot: 0.04 }); } }),
 });
 function buildScenes() { return VOX.load(); }
