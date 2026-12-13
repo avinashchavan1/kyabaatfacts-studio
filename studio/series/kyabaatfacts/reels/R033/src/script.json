@@ -110,7 +110,7 @@
    "id": 2,
    "voice": "narrator",
    "hi": "यक़ीन नहीं? दो हज़ार चौदह का फ़ुटबॉल वर्ल्ड कप देखो! हर टीम में, तेईस खिलाड़ी थे... और बत्तीस में से सोलह टीमों में, दो खिलाड़ियों का बर्थडे एक ही दिन निकला! ठीक आधी टीमें!",
-   "en": "Don't believe it? Look at the 2014 football World Cup! Every team had 23 players... and in 16 of the 32 teams, two players shared a birthday! Exactly half the teams!",
+   "en": "Don't believe it? Look at the 2014 football World Cup! Every team had 23 players... and out of 32 teams, 16 had two players with the same birthday! Exactly half the teams!",
    "units": [
     "[curious] यक़ीन नहीं? दो हज़ार चौदह का फ़ुटबॉल वर्ल्ड कप देखो!",
     "[serious] हर टीम में, तेईस खिलाड़ी थे... और बत्तीस में से सोलह टीमों में, दो खिलाड़ियों का बर्थडे एक ही दिन निकला!",
@@ -248,12 +248,18 @@
  },
  "score": {
   "engine": "elevenlabs music_v1",
-  "file": "audio/score.mp3",
+  "file": "score.mp3",
   "duration_s": 80,
   "gain": 2.0,
   "duck": 0.6,
   "prompt": "Playful puzzle underscore: ticking pizzicato strings and celesta, a curious questioning motif under the opening, a light stadium-like drum lift around 6 seconds, a cascading arpeggio that builds and a bright, warm, party-like swell at the big reveal around 30 seconds, a cheeky bouncy middle, then a festive, joyful ending. Melodic and pleasant, smooth swells, no harsh hits. No vocals.",
-  "take": "(pending)"
+  "take": "take2.mp3",
+  "pick": {
+   "lift": 1.08,
+   "tail": 0.88,
+   "dur_s": 80.0,
+   "reveal_s": 40.0
+  }
  },
  "avoid": [
   "betting/gambling framing",
@@ -285,11 +291,19 @@
   },
   {
    "file": "src/proof_stadium.jpg",
-   "what": "The Maracanã stadium, Rio de Janeiro (a 2014 World Cup venue; the final was played here) (cropped)",
+   "what": "The Maracanã stadium, Rio de Janeiro, during the 2014 FIFA World Cup (cropped to the pitch and stands; sponsor boards too small to read)",
    "source": "https://commons.wikimedia.org/w/index.php?curid=39541008",
    "license": "CC0",
    "credit": "ianjvoos / Wikimedia Commons",
    "shot": 2
+  },
+  {
+   "file": "src/proof_class.jpg",
+   "what": "An empty classroom, Baidya Para Girls High School, West Bengal, India",
+   "source": "https://commons.wikimedia.org/w/index.php?curid=97391901",
+   "license": "CC BY-SA 4.0",
+   "credit": "Sumita Roy Dutta / Wikimedia Commons",
+   "shot": 3
   }
  ],
  "contrast": 4,
