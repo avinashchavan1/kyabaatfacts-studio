@@ -3,7 +3,7 @@
  "title": "Sirf 23 log, aur 50% chance ki do ka birthday same!",
  "series": "kyabaatfacts",
  "fps": 24,
- "status": "Rewritten on CONTENT_FRAMEWORK.md 13 Dec 2026; sources re-checked (Wikipedia read directly; Scientific American / Science Buddies / BBC-derived reports via search-result text, sites blocked)",
+ "status": "Rewritten on CONTENT_FRAMEWORK.md 13 Dec 2026; sources re-checked (Wikipedia read directly; Scientific American / Science Buddies / BBC-derived reports via search-result text, sites blocked); voiced (2 takes), own score, rendered, in review",
  "source": "Wikipedia (Birthday problem) · Scientific American / Science Buddies · BBC (World Cup 2014 squads)",
  "source_card": {
   "title": [
@@ -253,7 +253,7 @@
   "gain": 2.0,
   "duck": 0.6,
   "prompt": "Playful puzzle underscore: ticking pizzicato strings and celesta, a curious questioning motif under the opening, a light stadium-like drum lift around 6 seconds, a cascading arpeggio that builds and a bright, warm, party-like swell at the big reveal around 30 seconds, a cheeky bouncy middle, then a festive, joyful ending. Melodic and pleasant, smooth swells, no harsh hits. No vocals.",
-  "take": "take2.mp3",
+  "take": "take 2 of 2 (pick_score: lift x1.08 at the 40 s reveal, tail x0.88; take 1 dipped at the reveal, lift x0.81).",
   "pick": {
    "lift": 1.08,
    "tail": 0.88,
@@ -269,7 +269,7 @@
   "naming individual footballers (identifiable people)"
  ],
  "verify_note": "Wikipedia (read): 23 → 50.7%, 40 → 89.1%, 70 → 99.9%, 23×22/2 = 253 pairs, ≥253 people for >50% someone shares YOUR birthday, 2014 World Cup: 32 squads of 23, 16 with a shared birthday. 367 = pigeonhole with 366 days incl. 29 Feb (Wikipedia Pigeonhole principle, CEMC Waterloo, Brilliant). Assumes equally likely days, no twins.",
- "caption": "Sirf 23 log... aur 50% chance ki do ka birthday ek hi din! 🎂 Jabki saal mein 365 din hain 🤯\n\n⚽ 2014 World Cup: har team mein 23 khiladi, aur 32 mein se 16 teams mein do khiladiyon ka birthday same nikla! 40 bachchon ki class? 89% chance. Raaz: har insaan ka har doosre se milaan hota hai: 23 logon mein 253 jodiyaan. Par koi TUMHARE birthday wala chahiye? Tab 253 log chahiye! 70 log = 99.9%, aur 100% pakka sirf 367 logon pe (29 Feb milaakar 366 din). (Maan ke chalte hain ki har din barabar ho.)\n\nSources: Wikipedia (Birthday problem, Pigeonhole principle), Scientific American / Science Buddies, BBC analysis of FIFA 2014 squad lists.\nPhotos: CREDITS_PENDING\n\nTumhari class ya office mein kisi do ka birthday same hai? Haan ya naa, comment karo! 👇",
+ "caption": "Sirf 23 log... aur 50% chance ki do ka birthday ek hi din! 🎂 Jabki saal mein 365 din hain 🤯\n\n⚽ 2014 World Cup: har team mein 23 khiladi, aur 32 mein se 16 teams mein do khiladiyon ka birthday same nikla! 40 bachchon ki class? 89% chance. Raaz: har insaan ka har doosre se milaan hota hai: 23 logon mein 253 jodiyaan. Par koi TUMHARE birthday wala chahiye? Tab 253 log chahiye! 70 log = 99.9%, aur 100% pakka sirf 367 logon pe (29 Feb milaakar 366 din). (Maan ke chalte hain ki har din barabar ho.)\n\nSources: Wikipedia (Birthday problem, Pigeonhole principle), Scientific American / Science Buddies, BBC analysis of FIFA 2014 squad lists.\nPhotos: Francesca Cesa Bianchi / Wikimedia (CC BY-SA 3.0 IT), ianjvoos / Wikimedia (CC0), Sumita Roy Dutta / Wikimedia (CC BY-SA 4.0).\n\nTumhari class ya office mein kisi do ka birthday same hai? Haan ya naa, comment karo! 👇",
  "youtube_title": "23 Log, Aur 50% Chance Same Birthday? 🎂 | Kya Baat Facts #Shorts",
  "comment_prompt": "Tumhari class ya office mein kisi do ka birthday same hai? Haan ya naa? 👇",
  "hashtags": [

@@ -174,6 +174,10 @@ function st3(c, T, B) {   // "How? Because it's not just your birthday being mat
     if (T > tH) pairs33(c, P, k, CAKE33, 2.4, 0.6);
     P.forEach(([px, py], i) => peep33(c, px, py - 20, 24, PEEP33[i % PEEP33.length], pop(T, SHOT(4).vStart + i * 0.02, 0.2), i === 0 && T < tH, T, i));
     if (T > tH) { const cnt = Math.min(253, k); glyph(c, String(cnt), 540, y + 750, cnt === 253 ? 150 : 120, VC.MUSTARD, { font: 'Playfair', weight: 800, s: (T > B.teen4b ? pop(T, B.teen4b, 0.3) : 1) * (1 + 0.04 * Math.sin(stp(T) * 8)), rot: -0.03 }); }
+    if (T > B.doosre4 && T < B.teen4b + 0.3) { const k2 = Math.min(252, k); let m = 0, ii = 0, jj = 1; outer: for (let i = 0; i < 23; i++) for (let j = i + 1; j < 23; j++, m++) if (m === k2) { ii = i; jj = j; break outer; }
+      ring(c, P[ii][0], P[ii][1] - 10, 40, 46, 1, VC.MUSTARD, 6); ring(c, P[jj][0], P[jj][1] - 10, 40, 46, 1, VC.MUSTARD, 6); }
+    strip(c, 'EVERY PAIR CHECKED', 540, y + 1095, { s: pop(T, B.doosre4, 0.3) * (1 - inn(T, B.jodiyaan4 - 0.2, 0.2)), col: VC.MUSTARD, font: '900 36px Montserrat', ls: '3px', rot: 0.03 });
+    strip(c, 'TOTAL', 760, y + 450, { s: pop(T, B.mil4, 0.3), col: VC.PAPER, font: '900 30px Montserrat', ls: '4px', rot: 0.06 });
     strip(c, '253 PAIRS!', 540, y + 1095, { s: pop(T, B.jodiyaan4, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 50px Montserrat', ls: '4px', rot: -0.03 });
     credit(c, '23 × 22 ÷ 2 = 253', 760, y + 1040, inn(T, B.jodiyaan4 + 0.2));
     source33(c, 'WIKIPEDIA · SCIENTIFIC AMERICAN', 540, y + 1165, pop(T, B.log4, 0.3));
@@ -196,6 +200,8 @@ function st4(c, T, B) {   // "But what if you want someone born on YOUR birthday
     paper(c, 540, y + 790, 900, 560, '#2A3340', { seed: 334, rot: 0.01, s: pop(T, tT, 0.4), lift: 1.2 });
     const P = grid33(253, 23, 125, y + 560, 36, 46), t1 = B.tab5 + 0.2, dt = Math.max(0.004, (B.tirepan5 - t1) / 253);
     P.forEach(([px, py], i) => peep33(c, px, py, 12, PEEP33[i % PEEP33.length], pop(T, t1 + i * dt, 0.2), 0, T, i));
+    strip(c, '50%', 900, y + 525, { s: pop(T, B.pachaas5, 0.3) * (1 + 0.05 * Math.sin(stp(T) * 8)), col: CAKE33, ink: VC.INK, font: '900 44px Montserrat', ls: '2px', rot: 0.08 });
+    strip(c, 'SOMEONE WITH YOUR DAY', 540, y + 1030, { s: pop(T, B.chance5, 0.3) * (1 - inn(T, B.tirepan5 - 0.2, 0.2)), col: VC.MUSTARD, font: '900 32px Montserrat', ls: '3px', rot: -0.02 });
     glyph(c, '253', 470, y + 1120, 130, VC.MUSTARD, { font: 'Playfair', weight: 800, s: pop(T, B.tirepan5, 0.3) * (1 + 0.04 * Math.sin(stp(T) * 8)), rot: -0.03 });
     strip(c, 'PEOPLE!', 740, y + 1130, { s: pop(T, B.log5, 0.3), col: VC.TERRA, ink: VC.PAPER, font: '900 40px Montserrat', ls: '4px', rot: 0.05 });
     VOX.buddy(c, 160, y + 1110, 0.42, T, { pose: 'shock', at: B.tirepan5, out: B.st[5] - 0.3, look: [540, y + 790], seed: 7 });
@@ -241,6 +247,7 @@ function st6(c, T, B) {   // "In your class or office, do two people share a bir
     const sB = pop(T, SHOT(7).vStart, 0.4); paper(c, 540, y + 600, 820, 300, VC.PAPER, { seed: 361, rot: -0.03, s: sB, lift: 1.4 });
     if (sB > 0) { shape33(c, [[330, y + 730], [280, y + 830], [410, y + 735]], VC.PAPER, 1.0);
       head(c, 'Two with one birthday', 540, y + 580, { size: 60, italic: true, col: VC.INK, s: sB, rot: -0.03 }); head(c, 'in your class / office?', 540, y + 665, { size: 60, italic: true, col: VC.TERRA2, s: pop(T, B.office7, 0.3), rot: -0.03 }); }
+    [[400, 0], [500, 1], [600, 2], [700, 3]].forEach(([px, i]) => peep33(c, px, y + 790, 26, PEEP33[(i * 3) % PEEP33.length], pop(T, B.kisi7 + i * 0.08, 0.25), T > B.do7 && (i === 1 || i === 3), T, i));
     const wig = k => Math.sin(stp(T) * 6 + k) * 0.06;
     strip(c, 'YES', 380, y + 900, { s: pop(T, B.haan7, 0.3) * (1 + 0.05 * Math.sin(stp(T) * 7)), col: VC.GREEN, ink: VC.PAPER, font: '900 64px Montserrat', ls: '4px', rot: -0.05 + wig(0), padX: 50, padY: 24 });
     strip(c, 'NO', 700, y + 900, { s: pop(T, B.na7, 0.3) * (1 + 0.05 * Math.sin(stp(T) * 7 + 1)), col: VC.TERRA2, ink: VC.PAPER, font: '900 64px Montserrat', ls: '4px', rot: 0.05 + wig(2), padX: 50, padY: 24 });
@@ -271,10 +278,10 @@ const SHOTS = VOX.reel({
     chaudah2: w(2, 'चौदह'), football2: w(2, 'फ़ुटबॉल'), world2: w(2, 'वर्ल्ड'), dekho2: w(2, 'देखो!'), har2: w(2, 'हर'), teis2: w(2, 'तेईस'), khiladi2: w(2, 'खिलाड़ी'), battees2: w(2, 'बत्तीस'), solah2: w(2, 'सोलह'),
     birthday2: w(2, 'बर्थडे'), nikla2: w(2, 'निकला!'), theek2: w(2, 'ठीक'),
     class3: w(3, 'क्लास'), chaalis3: w(3, 'चालीस'), chance3: w(3, 'चांस'), navaasi3: w(3, 'नवासी'),
-    tumhara4: w(4, 'तुम्हारा'), milaya4: w(4, 'मिलाया'), har4: w(4, 'हर'), teen4: w(4, 'तेईस'), log4: w(4, 'लोगों'), teen4b: w(4, 'तिरेपन'), jodiyaan4: w(4, 'जोड़ियाँ!'), kya: w(4, 'क्या'),
-    koi5: w(5, 'कोई,'), birthday5: w(5, 'बर्थडे'), chahiye5: w(5, 'चाहिए?'), tab5: w(5, 'तब'), do5: w(5, 'दो'), tirepan5: w(5, 'तिरेपन'), log5: w(5, 'लोग'),
+    tumhara4: w(4, 'तुम्हारा'), milaya4: w(4, 'मिलाया'), har4: w(4, 'हर'), teen4: w(4, 'तेईस'), log4: w(4, 'लोगों'), teen4b: w(4, 'तिरेपन'), doosre4: w(4, 'दूसरे'), mil4: w(4, 'मिल'), jodiyaan4: w(4, 'जोड़ियाँ!'), kya: w(4, 'क्या'),
+    koi5: w(5, 'कोई,'), birthday5: w(5, 'बर्थडे'), chahiye5: w(5, 'चाहिए?'), tab5: w(5, 'तब'), do5: w(5, 'दो'), tirepan5: w(5, 'तिरेपन'), pachaas5: w(5, 'पचास'), chance5: w(5, 'चांस'), log5: w(5, 'लोग'),
     sattar6: w(6, 'सत्तर'), ninyaanve6: w(6, 'निन्यानवे'), par6: w(6, 'पर'), sau6: w(6, 'सौ'), sadsath6: w(6, 'सड़सठ'), teen6: w(6, 'तीन'), kyonki6: w(6, 'क्योंकि'), untees6: w(6, 'उनतीस'), farvari6: w(6, 'फ़रवरी'), milakar6: w(6, 'मिलाकर,'), din6: w(6, 'दिन'), chhiyaasath6: w(6, 'छियासठ'),
-    office7: w(7, 'ऑफ़िस'), birthday7: w(7, 'बर्थडे'), haan7: w(7, 'हाँ'), na7: w(7, 'ना,'), comment7: w(7, 'कमेंट'), kyonki7: w(7, 'क्योंकि'), teis7: w(7, 'तेईस'), aadha7: w(7, 'आधा') }; },
+    office7: w(7, 'ऑफ़िस'), kisi7: w(7, 'किसी'), do7: w(7, 'दो'), birthday7: w(7, 'बर्थडे'), haan7: w(7, 'हाँ'), na7: w(7, 'ना,'), comment7: w(7, 'कमेंट'), kyonki7: w(7, 'क्योंकि'), teis7: w(7, 'तेईस'), aadha7: w(7, 'आधा') }; },
   stations: STATIONS,
   // camera push-ins: [time, x, station, y at frame centre (station-relative), zoom]
   focus: (B, add0) => { const s = B.st, add = (t, x, i, yy, z) => add0(t, x, i, i < 7 ? yy + 110 : yy, z);   // +110: keeps every piece above the captions
