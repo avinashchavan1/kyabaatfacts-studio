@@ -247,7 +247,8 @@ function st6(c, T, B) {   // "In your class or office, do two people share a bir
     const sB = pop(T, SHOT(7).vStart, 0.4); paper(c, 540, y + 600, 820, 300, VC.PAPER, { seed: 361, rot: -0.03, s: sB, lift: 1.4 });
     if (sB > 0) { shape33(c, [[330, y + 730], [280, y + 830], [410, y + 735]], VC.PAPER, 1.0);
       head(c, 'Two with one birthday', 540, y + 580, { size: 60, italic: true, col: VC.INK, s: sB, rot: -0.03 }); head(c, 'in your class / office?', 540, y + 665, { size: 60, italic: true, col: VC.TERRA2, s: pop(T, B.office7, 0.3), rot: -0.03 }); }
-    [[400, 0], [500, 1], [600, 2], [700, 3]].forEach(([px, i]) => peep33(c, px, y + 790, 26, PEEP33[(i * 3) % PEEP33.length], pop(T, B.kisi7 + i * 0.08, 0.25), T > B.do7 && (i === 1 || i === 3), T, i));
+    strip(c, '?', 880, y + 480, { s: pop(T, B.kisi7 - 0.3, 0.3) * (1 + 0.08 * Math.sin(stp(T) * 9)), col: VC.TERRA, ink: VC.PAPER, font: '900 110px Montserrat', ls: '0px', rot: 0.12, padX: 40, padY: 16 });
+    [[380, 0], [500, 1], [620, 2], [740, 3]].forEach(([px, i]) => peep33(c, px, y + 790, 36, PEEP33[(i * 3) % PEEP33.length], pop(T, B.kisi7 + i * 0.12, 0.3), T > B.do7 && (i === 1 || i === 3), T, i));
     const wig = k => Math.sin(stp(T) * 6 + k) * 0.06;
     strip(c, 'YES', 380, y + 900, { s: pop(T, B.haan7, 0.3) * (1 + 0.05 * Math.sin(stp(T) * 7)), col: VC.GREEN, ink: VC.PAPER, font: '900 64px Montserrat', ls: '4px', rot: -0.05 + wig(0), padX: 50, padY: 24 });
     strip(c, 'NO', 700, y + 900, { s: pop(T, B.na7, 0.3) * (1 + 0.05 * Math.sin(stp(T) * 7 + 1)), col: VC.TERRA2, ink: VC.PAPER, font: '900 64px Montserrat', ls: '4px', rot: 0.05 + wig(2), padX: 50, padY: 24 });
